@@ -3114,6 +3114,69 @@ func (e PostV1CharacterPerformance400JSONResponseBodyReason29) Valid() bool {
 	}
 }
 
+// Defines values for PostV1CharacterPerformance400JSONResponseBodyReason30.
+const (
+	PostV1CharacterPerformance400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE PostV1CharacterPerformance400JSONResponseBodyReason30 = "SAFETY.INPUT.PUBLIC_FIGURE_VOICE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1CharacterPerformance400JSONResponseBodyReason30 enum.
+func (e PostV1CharacterPerformance400JSONResponseBodyReason30) Valid() bool {
+	switch e {
+	case PostV1CharacterPerformance400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1CharacterPerformance400JSONResponseBodyReason31.
+const (
+	PostV1CharacterPerformance400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID PostV1CharacterPerformance400JSONResponseBodyReason31 = "INTERNAL.OUTPUT_MEDIA_INVALID"
+)
+
+// Valid indicates whether the value is a known member of the PostV1CharacterPerformance400JSONResponseBodyReason31 enum.
+func (e PostV1CharacterPerformance400JSONResponseBodyReason31) Valid() bool {
+	switch e {
+	case PostV1CharacterPerformance400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1CharacterPerformance400JSONResponseBodyReasonCode.
+const (
+	PostV1CharacterPerformance400JSONResponseBodyReasonCodeAdminDisabled     PostV1CharacterPerformance400JSONResponseBodyReasonCode = "admin_disabled"
+	PostV1CharacterPerformance400JSONResponseBodyReasonCodeCapabilityMissing PostV1CharacterPerformance400JSONResponseBodyReasonCode = "capability_missing"
+	PostV1CharacterPerformance400JSONResponseBodyReasonCodeNotPurchased      PostV1CharacterPerformance400JSONResponseBodyReasonCode = "not_purchased"
+	PostV1CharacterPerformance400JSONResponseBodyReasonCodeRegionRestricted  PostV1CharacterPerformance400JSONResponseBodyReasonCode = "region_restricted"
+	PostV1CharacterPerformance400JSONResponseBodyReasonCodeRunwayDisabled    PostV1CharacterPerformance400JSONResponseBodyReasonCode = "runway_disabled"
+	PostV1CharacterPerformance400JSONResponseBodyReasonCodeSunset            PostV1CharacterPerformance400JSONResponseBodyReasonCode = "sunset"
+	PostV1CharacterPerformance400JSONResponseBodyReasonCodeUpgrade           PostV1CharacterPerformance400JSONResponseBodyReasonCode = "upgrade"
+)
+
+// Valid indicates whether the value is a known member of the PostV1CharacterPerformance400JSONResponseBodyReasonCode enum.
+func (e PostV1CharacterPerformance400JSONResponseBodyReasonCode) Valid() bool {
+	switch e {
+	case PostV1CharacterPerformance400JSONResponseBodyReasonCodeAdminDisabled:
+		return true
+	case PostV1CharacterPerformance400JSONResponseBodyReasonCodeCapabilityMissing:
+		return true
+	case PostV1CharacterPerformance400JSONResponseBodyReasonCodeNotPurchased:
+		return true
+	case PostV1CharacterPerformance400JSONResponseBodyReasonCodeRegionRestricted:
+		return true
+	case PostV1CharacterPerformance400JSONResponseBodyReasonCodeRunwayDisabled:
+		return true
+	case PostV1CharacterPerformance400JSONResponseBodyReasonCodeSunset:
+		return true
+	case PostV1CharacterPerformance400JSONResponseBodyReasonCodeUpgrade:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for GetV1DocumentsParamsSort.
 const (
 	GetV1DocumentsParamsSortCreatedAt GetV1DocumentsParamsSort = "createdAt"
@@ -3927,6 +3990,375 @@ func (e PostV1GenerateImage404JSONResponseBodyCode) Valid() bool {
 	}
 }
 
+// Defines values for PostV1GenerateMeshJSONBodyInput0GeometryQuality.
+const (
+	PostV1GenerateMeshJSONBodyInput0GeometryQualityDetailed PostV1GenerateMeshJSONBodyInput0GeometryQuality = "detailed"
+	PostV1GenerateMeshJSONBodyInput0GeometryQualityStandard PostV1GenerateMeshJSONBodyInput0GeometryQuality = "standard"
+)
+
+// Valid indicates whether the value is a known member of the PostV1GenerateMeshJSONBodyInput0GeometryQuality enum.
+func (e PostV1GenerateMeshJSONBodyInput0GeometryQuality) Valid() bool {
+	switch e {
+	case PostV1GenerateMeshJSONBodyInput0GeometryQualityDetailed:
+		return true
+	case PostV1GenerateMeshJSONBodyInput0GeometryQualityStandard:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1GenerateMeshJSONBodyInput0Orientation.
+const (
+	PostV1GenerateMeshJSONBodyInput0OrientationAlignImage PostV1GenerateMeshJSONBodyInput0Orientation = "align_image"
+	PostV1GenerateMeshJSONBodyInput0OrientationDefault    PostV1GenerateMeshJSONBodyInput0Orientation = "default"
+)
+
+// Valid indicates whether the value is a known member of the PostV1GenerateMeshJSONBodyInput0Orientation enum.
+func (e PostV1GenerateMeshJSONBodyInput0Orientation) Valid() bool {
+	switch e {
+	case PostV1GenerateMeshJSONBodyInput0OrientationAlignImage:
+		return true
+	case PostV1GenerateMeshJSONBodyInput0OrientationDefault:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1GenerateMeshJSONBodyInput0TextureAlignment.
+const (
+	PostV1GenerateMeshJSONBodyInput0TextureAlignmentGeometry      PostV1GenerateMeshJSONBodyInput0TextureAlignment = "geometry"
+	PostV1GenerateMeshJSONBodyInput0TextureAlignmentOriginalImage PostV1GenerateMeshJSONBodyInput0TextureAlignment = "original_image"
+)
+
+// Valid indicates whether the value is a known member of the PostV1GenerateMeshJSONBodyInput0TextureAlignment enum.
+func (e PostV1GenerateMeshJSONBodyInput0TextureAlignment) Valid() bool {
+	switch e {
+	case PostV1GenerateMeshJSONBodyInput0TextureAlignmentGeometry:
+		return true
+	case PostV1GenerateMeshJSONBodyInput0TextureAlignmentOriginalImage:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1GenerateMeshJSONBodyInput0TextureQuality.
+const (
+	PostV1GenerateMeshJSONBodyInput0TextureQualityDetailed PostV1GenerateMeshJSONBodyInput0TextureQuality = "detailed"
+	PostV1GenerateMeshJSONBodyInput0TextureQualityStandard PostV1GenerateMeshJSONBodyInput0TextureQuality = "standard"
+)
+
+// Valid indicates whether the value is a known member of the PostV1GenerateMeshJSONBodyInput0TextureQuality enum.
+func (e PostV1GenerateMeshJSONBodyInput0TextureQuality) Valid() bool {
+	switch e {
+	case PostV1GenerateMeshJSONBodyInput0TextureQualityDetailed:
+		return true
+	case PostV1GenerateMeshJSONBodyInput0TextureQualityStandard:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1GenerateMeshJSONBodyInput1GeometryQuality.
+const (
+	PostV1GenerateMeshJSONBodyInput1GeometryQualityDetailed PostV1GenerateMeshJSONBodyInput1GeometryQuality = "detailed"
+	PostV1GenerateMeshJSONBodyInput1GeometryQualityStandard PostV1GenerateMeshJSONBodyInput1GeometryQuality = "standard"
+)
+
+// Valid indicates whether the value is a known member of the PostV1GenerateMeshJSONBodyInput1GeometryQuality enum.
+func (e PostV1GenerateMeshJSONBodyInput1GeometryQuality) Valid() bool {
+	switch e {
+	case PostV1GenerateMeshJSONBodyInput1GeometryQualityDetailed:
+		return true
+	case PostV1GenerateMeshJSONBodyInput1GeometryQualityStandard:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1GenerateMeshJSONBodyInput1Orientation.
+const (
+	PostV1GenerateMeshJSONBodyInput1OrientationAlignImage PostV1GenerateMeshJSONBodyInput1Orientation = "align_image"
+	PostV1GenerateMeshJSONBodyInput1OrientationDefault    PostV1GenerateMeshJSONBodyInput1Orientation = "default"
+)
+
+// Valid indicates whether the value is a known member of the PostV1GenerateMeshJSONBodyInput1Orientation enum.
+func (e PostV1GenerateMeshJSONBodyInput1Orientation) Valid() bool {
+	switch e {
+	case PostV1GenerateMeshJSONBodyInput1OrientationAlignImage:
+		return true
+	case PostV1GenerateMeshJSONBodyInput1OrientationDefault:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1GenerateMeshJSONBodyInput1ReferenceImagesType.
+const (
+	PostV1GenerateMeshJSONBodyInput1ReferenceImagesTypeBack  PostV1GenerateMeshJSONBodyInput1ReferenceImagesType = "back"
+	PostV1GenerateMeshJSONBodyInput1ReferenceImagesTypeFront PostV1GenerateMeshJSONBodyInput1ReferenceImagesType = "front"
+	PostV1GenerateMeshJSONBodyInput1ReferenceImagesTypeLeft  PostV1GenerateMeshJSONBodyInput1ReferenceImagesType = "left"
+	PostV1GenerateMeshJSONBodyInput1ReferenceImagesTypeRight PostV1GenerateMeshJSONBodyInput1ReferenceImagesType = "right"
+)
+
+// Valid indicates whether the value is a known member of the PostV1GenerateMeshJSONBodyInput1ReferenceImagesType enum.
+func (e PostV1GenerateMeshJSONBodyInput1ReferenceImagesType) Valid() bool {
+	switch e {
+	case PostV1GenerateMeshJSONBodyInput1ReferenceImagesTypeBack:
+		return true
+	case PostV1GenerateMeshJSONBodyInput1ReferenceImagesTypeFront:
+		return true
+	case PostV1GenerateMeshJSONBodyInput1ReferenceImagesTypeLeft:
+		return true
+	case PostV1GenerateMeshJSONBodyInput1ReferenceImagesTypeRight:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1GenerateMeshJSONBodyInput1TextureAlignment.
+const (
+	PostV1GenerateMeshJSONBodyInput1TextureAlignmentGeometry      PostV1GenerateMeshJSONBodyInput1TextureAlignment = "geometry"
+	PostV1GenerateMeshJSONBodyInput1TextureAlignmentOriginalImage PostV1GenerateMeshJSONBodyInput1TextureAlignment = "original_image"
+)
+
+// Valid indicates whether the value is a known member of the PostV1GenerateMeshJSONBodyInput1TextureAlignment enum.
+func (e PostV1GenerateMeshJSONBodyInput1TextureAlignment) Valid() bool {
+	switch e {
+	case PostV1GenerateMeshJSONBodyInput1TextureAlignmentGeometry:
+		return true
+	case PostV1GenerateMeshJSONBodyInput1TextureAlignmentOriginalImage:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1GenerateMeshJSONBodyInput1TextureQuality.
+const (
+	PostV1GenerateMeshJSONBodyInput1TextureQualityDetailed PostV1GenerateMeshJSONBodyInput1TextureQuality = "detailed"
+	PostV1GenerateMeshJSONBodyInput1TextureQualityStandard PostV1GenerateMeshJSONBodyInput1TextureQuality = "standard"
+)
+
+// Valid indicates whether the value is a known member of the PostV1GenerateMeshJSONBodyInput1TextureQuality enum.
+func (e PostV1GenerateMeshJSONBodyInput1TextureQuality) Valid() bool {
+	switch e {
+	case PostV1GenerateMeshJSONBodyInput1TextureQualityDetailed:
+		return true
+	case PostV1GenerateMeshJSONBodyInput1TextureQualityStandard:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1GenerateMesh200JSONResponseBody0DryRun.
+const (
+	PostV1GenerateMesh200JSONResponseBody0DryRunFalse PostV1GenerateMesh200JSONResponseBody0DryRun = false
+)
+
+// Valid indicates whether the value is a known member of the PostV1GenerateMesh200JSONResponseBody0DryRun enum.
+func (e PostV1GenerateMesh200JSONResponseBody0DryRun) Valid() bool {
+	switch e {
+	case PostV1GenerateMesh200JSONResponseBody0DryRunFalse:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1GenerateMesh200JSONResponseBody0RoutingResolvedInputOutputFormat.
+const (
+	PostV1GenerateMesh200JSONResponseBody0RoutingResolvedInputOutputFormatGlb PostV1GenerateMesh200JSONResponseBody0RoutingResolvedInputOutputFormat = "glb"
+)
+
+// Valid indicates whether the value is a known member of the PostV1GenerateMesh200JSONResponseBody0RoutingResolvedInputOutputFormat enum.
+func (e PostV1GenerateMesh200JSONResponseBody0RoutingResolvedInputOutputFormat) Valid() bool {
+	switch e {
+	case PostV1GenerateMesh200JSONResponseBody0RoutingResolvedInputOutputFormatGlb:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1GenerateMesh200JSONResponseBody0RoutingResolvedSettingsOptimizeFor.
+const (
+	PostV1GenerateMesh200JSONResponseBody0RoutingResolvedSettingsOptimizeForCost    PostV1GenerateMesh200JSONResponseBody0RoutingResolvedSettingsOptimizeFor = "cost"
+	PostV1GenerateMesh200JSONResponseBody0RoutingResolvedSettingsOptimizeForLatency PostV1GenerateMesh200JSONResponseBody0RoutingResolvedSettingsOptimizeFor = "latency"
+	PostV1GenerateMesh200JSONResponseBody0RoutingResolvedSettingsOptimizeForQuality PostV1GenerateMesh200JSONResponseBody0RoutingResolvedSettingsOptimizeFor = "quality"
+)
+
+// Valid indicates whether the value is a known member of the PostV1GenerateMesh200JSONResponseBody0RoutingResolvedSettingsOptimizeFor enum.
+func (e PostV1GenerateMesh200JSONResponseBody0RoutingResolvedSettingsOptimizeFor) Valid() bool {
+	switch e {
+	case PostV1GenerateMesh200JSONResponseBody0RoutingResolvedSettingsOptimizeForCost:
+		return true
+	case PostV1GenerateMesh200JSONResponseBody0RoutingResolvedSettingsOptimizeForLatency:
+		return true
+	case PostV1GenerateMesh200JSONResponseBody0RoutingResolvedSettingsOptimizeForQuality:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1GenerateMesh200JSONResponseBody1DryRun.
+const (
+	PostV1GenerateMesh200JSONResponseBody1DryRunTrue PostV1GenerateMesh200JSONResponseBody1DryRun = true
+)
+
+// Valid indicates whether the value is a known member of the PostV1GenerateMesh200JSONResponseBody1DryRun enum.
+func (e PostV1GenerateMesh200JSONResponseBody1DryRun) Valid() bool {
+	switch e {
+	case PostV1GenerateMesh200JSONResponseBody1DryRunTrue:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1GenerateMesh200JSONResponseBody1RoutingResolvedInputOutputFormat.
+const (
+	PostV1GenerateMesh200JSONResponseBody1RoutingResolvedInputOutputFormatGlb PostV1GenerateMesh200JSONResponseBody1RoutingResolvedInputOutputFormat = "glb"
+)
+
+// Valid indicates whether the value is a known member of the PostV1GenerateMesh200JSONResponseBody1RoutingResolvedInputOutputFormat enum.
+func (e PostV1GenerateMesh200JSONResponseBody1RoutingResolvedInputOutputFormat) Valid() bool {
+	switch e {
+	case PostV1GenerateMesh200JSONResponseBody1RoutingResolvedInputOutputFormatGlb:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1GenerateMesh200JSONResponseBody1RoutingResolvedSettingsOptimizeFor.
+const (
+	PostV1GenerateMesh200JSONResponseBody1RoutingResolvedSettingsOptimizeForCost    PostV1GenerateMesh200JSONResponseBody1RoutingResolvedSettingsOptimizeFor = "cost"
+	PostV1GenerateMesh200JSONResponseBody1RoutingResolvedSettingsOptimizeForLatency PostV1GenerateMesh200JSONResponseBody1RoutingResolvedSettingsOptimizeFor = "latency"
+	PostV1GenerateMesh200JSONResponseBody1RoutingResolvedSettingsOptimizeForQuality PostV1GenerateMesh200JSONResponseBody1RoutingResolvedSettingsOptimizeFor = "quality"
+)
+
+// Valid indicates whether the value is a known member of the PostV1GenerateMesh200JSONResponseBody1RoutingResolvedSettingsOptimizeFor enum.
+func (e PostV1GenerateMesh200JSONResponseBody1RoutingResolvedSettingsOptimizeFor) Valid() bool {
+	switch e {
+	case PostV1GenerateMesh200JSONResponseBody1RoutingResolvedSettingsOptimizeForCost:
+		return true
+	case PostV1GenerateMesh200JSONResponseBody1RoutingResolvedSettingsOptimizeForLatency:
+		return true
+	case PostV1GenerateMesh200JSONResponseBody1RoutingResolvedSettingsOptimizeForQuality:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1GenerateMesh400JSONResponseBody0Code.
+const (
+	PostV1GenerateMesh400JSONResponseBody0CodeNoEligibleModel PostV1GenerateMesh400JSONResponseBody0Code = "no_eligible_model"
+)
+
+// Valid indicates whether the value is a known member of the PostV1GenerateMesh400JSONResponseBody0Code enum.
+func (e PostV1GenerateMesh400JSONResponseBody0Code) Valid() bool {
+	switch e {
+	case PostV1GenerateMesh400JSONResponseBody0CodeNoEligibleModel:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1GenerateMesh400JSONResponseBody0EmptiedBy.
+const (
+	PostV1GenerateMesh400JSONResponseBody0EmptiedByAllowDeny    PostV1GenerateMesh400JSONResponseBody0EmptiedBy = "allow_deny"
+	PostV1GenerateMesh400JSONResponseBody0EmptiedByCapability   PostV1GenerateMesh400JSONResponseBody0EmptiedBy = "capability"
+	PostV1GenerateMesh400JSONResponseBody0EmptiedByInputSupport PostV1GenerateMesh400JSONResponseBody0EmptiedBy = "input_support"
+	PostV1GenerateMesh400JSONResponseBody0EmptiedByPrice        PostV1GenerateMesh400JSONResponseBody0EmptiedBy = "price"
+	PostV1GenerateMesh400JSONResponseBody0EmptiedByPromptLength PostV1GenerateMesh400JSONResponseBody0EmptiedBy = "prompt_length"
+)
+
+// Valid indicates whether the value is a known member of the PostV1GenerateMesh400JSONResponseBody0EmptiedBy enum.
+func (e PostV1GenerateMesh400JSONResponseBody0EmptiedBy) Valid() bool {
+	switch e {
+	case PostV1GenerateMesh400JSONResponseBody0EmptiedByAllowDeny:
+		return true
+	case PostV1GenerateMesh400JSONResponseBody0EmptiedByCapability:
+		return true
+	case PostV1GenerateMesh400JSONResponseBody0EmptiedByInputSupport:
+		return true
+	case PostV1GenerateMesh400JSONResponseBody0EmptiedByPrice:
+		return true
+	case PostV1GenerateMesh400JSONResponseBody0EmptiedByPromptLength:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1GenerateMesh400JSONResponseBody0PipelineFilter.
+const (
+	PostV1GenerateMesh400JSONResponseBody0PipelineFilterAllowDeny    PostV1GenerateMesh400JSONResponseBody0PipelineFilter = "allow_deny"
+	PostV1GenerateMesh400JSONResponseBody0PipelineFilterCapability   PostV1GenerateMesh400JSONResponseBody0PipelineFilter = "capability"
+	PostV1GenerateMesh400JSONResponseBody0PipelineFilterInputSupport PostV1GenerateMesh400JSONResponseBody0PipelineFilter = "input_support"
+	PostV1GenerateMesh400JSONResponseBody0PipelineFilterPrice        PostV1GenerateMesh400JSONResponseBody0PipelineFilter = "price"
+	PostV1GenerateMesh400JSONResponseBody0PipelineFilterPromptLength PostV1GenerateMesh400JSONResponseBody0PipelineFilter = "prompt_length"
+)
+
+// Valid indicates whether the value is a known member of the PostV1GenerateMesh400JSONResponseBody0PipelineFilter enum.
+func (e PostV1GenerateMesh400JSONResponseBody0PipelineFilter) Valid() bool {
+	switch e {
+	case PostV1GenerateMesh400JSONResponseBody0PipelineFilterAllowDeny:
+		return true
+	case PostV1GenerateMesh400JSONResponseBody0PipelineFilterCapability:
+		return true
+	case PostV1GenerateMesh400JSONResponseBody0PipelineFilterInputSupport:
+		return true
+	case PostV1GenerateMesh400JSONResponseBody0PipelineFilterPrice:
+		return true
+	case PostV1GenerateMesh400JSONResponseBody0PipelineFilterPromptLength:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1GenerateMesh400JSONResponseBody0PipelineType.
+const (
+	PostV1GenerateMesh400JSONResponseBody0PipelineTypeFilter PostV1GenerateMesh400JSONResponseBody0PipelineType = "filter"
+)
+
+// Valid indicates whether the value is a known member of the PostV1GenerateMesh400JSONResponseBody0PipelineType enum.
+func (e PostV1GenerateMesh400JSONResponseBody0PipelineType) Valid() bool {
+	switch e {
+	case PostV1GenerateMesh400JSONResponseBody0PipelineTypeFilter:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1GenerateMesh404JSONResponseBodyCode.
+const (
+	PostV1GenerateMesh404JSONResponseBodyCodeRouterConfigNotFound PostV1GenerateMesh404JSONResponseBodyCode = "router_config_not_found"
+)
+
+// Valid indicates whether the value is a known member of the PostV1GenerateMesh404JSONResponseBodyCode enum.
+func (e PostV1GenerateMesh404JSONResponseBodyCode) Valid() bool {
+	switch e {
+	case PostV1GenerateMesh404JSONResponseBodyCodeRouterConfigNotFound:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1GenerateVideoJSONBodyInputAspectRatio.
 const (
 	PostV1GenerateVideoJSONBodyInputAspectRatioN11  PostV1GenerateVideoJSONBodyInputAspectRatio = "1:1"
@@ -4203,6 +4635,696 @@ const (
 func (e PostV1GenerateVideo404JSONResponseBodyCode) Valid() bool {
 	switch e {
 	case PostV1GenerateVideo404JSONResponseBodyCodeRouterConfigNotFound:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMeshJSONBody0GeometryQuality.
+const (
+	PostV1ImageToMeshJSONBody0GeometryQualityDetailed PostV1ImageToMeshJSONBody0GeometryQuality = "detailed"
+	PostV1ImageToMeshJSONBody0GeometryQualityStandard PostV1ImageToMeshJSONBody0GeometryQuality = "standard"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMeshJSONBody0GeometryQuality enum.
+func (e PostV1ImageToMeshJSONBody0GeometryQuality) Valid() bool {
+	switch e {
+	case PostV1ImageToMeshJSONBody0GeometryQualityDetailed:
+		return true
+	case PostV1ImageToMeshJSONBody0GeometryQualityStandard:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMeshJSONBody0Model.
+const (
+	PostV1ImageToMeshJSONBody0ModelTripo3dH31 PostV1ImageToMeshJSONBody0Model = "tripo3d_h3_1"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMeshJSONBody0Model enum.
+func (e PostV1ImageToMeshJSONBody0Model) Valid() bool {
+	switch e {
+	case PostV1ImageToMeshJSONBody0ModelTripo3dH31:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMeshJSONBody0Orientation.
+const (
+	PostV1ImageToMeshJSONBody0OrientationAlignImage PostV1ImageToMeshJSONBody0Orientation = "align_image"
+	PostV1ImageToMeshJSONBody0OrientationDefault    PostV1ImageToMeshJSONBody0Orientation = "default"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMeshJSONBody0Orientation enum.
+func (e PostV1ImageToMeshJSONBody0Orientation) Valid() bool {
+	switch e {
+	case PostV1ImageToMeshJSONBody0OrientationAlignImage:
+		return true
+	case PostV1ImageToMeshJSONBody0OrientationDefault:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMeshJSONBody0ReferenceImagesType.
+const (
+	PostV1ImageToMeshJSONBody0ReferenceImagesTypeBack  PostV1ImageToMeshJSONBody0ReferenceImagesType = "back"
+	PostV1ImageToMeshJSONBody0ReferenceImagesTypeFront PostV1ImageToMeshJSONBody0ReferenceImagesType = "front"
+	PostV1ImageToMeshJSONBody0ReferenceImagesTypeLeft  PostV1ImageToMeshJSONBody0ReferenceImagesType = "left"
+	PostV1ImageToMeshJSONBody0ReferenceImagesTypeRight PostV1ImageToMeshJSONBody0ReferenceImagesType = "right"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMeshJSONBody0ReferenceImagesType enum.
+func (e PostV1ImageToMeshJSONBody0ReferenceImagesType) Valid() bool {
+	switch e {
+	case PostV1ImageToMeshJSONBody0ReferenceImagesTypeBack:
+		return true
+	case PostV1ImageToMeshJSONBody0ReferenceImagesTypeFront:
+		return true
+	case PostV1ImageToMeshJSONBody0ReferenceImagesTypeLeft:
+		return true
+	case PostV1ImageToMeshJSONBody0ReferenceImagesTypeRight:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMeshJSONBody0TextureAlignment.
+const (
+	PostV1ImageToMeshJSONBody0TextureAlignmentGeometry      PostV1ImageToMeshJSONBody0TextureAlignment = "geometry"
+	PostV1ImageToMeshJSONBody0TextureAlignmentOriginalImage PostV1ImageToMeshJSONBody0TextureAlignment = "original_image"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMeshJSONBody0TextureAlignment enum.
+func (e PostV1ImageToMeshJSONBody0TextureAlignment) Valid() bool {
+	switch e {
+	case PostV1ImageToMeshJSONBody0TextureAlignmentGeometry:
+		return true
+	case PostV1ImageToMeshJSONBody0TextureAlignmentOriginalImage:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMeshJSONBody0TextureQuality.
+const (
+	PostV1ImageToMeshJSONBody0TextureQualityDetailed PostV1ImageToMeshJSONBody0TextureQuality = "detailed"
+	PostV1ImageToMeshJSONBody0TextureQualityStandard PostV1ImageToMeshJSONBody0TextureQuality = "standard"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMeshJSONBody0TextureQuality enum.
+func (e PostV1ImageToMeshJSONBody0TextureQuality) Valid() bool {
+	switch e {
+	case PostV1ImageToMeshJSONBody0TextureQualityDetailed:
+		return true
+	case PostV1ImageToMeshJSONBody0TextureQualityStandard:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMeshJSONBody1GenerateType.
+const (
+	PostV1ImageToMeshJSONBody1GenerateTypeGeometry PostV1ImageToMeshJSONBody1GenerateType = "Geometry"
+	PostV1ImageToMeshJSONBody1GenerateTypeNormal   PostV1ImageToMeshJSONBody1GenerateType = "Normal"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMeshJSONBody1GenerateType enum.
+func (e PostV1ImageToMeshJSONBody1GenerateType) Valid() bool {
+	switch e {
+	case PostV1ImageToMeshJSONBody1GenerateTypeGeometry:
+		return true
+	case PostV1ImageToMeshJSONBody1GenerateTypeNormal:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMeshJSONBody1Model.
+const (
+	PostV1ImageToMeshJSONBody1ModelHunyuan3d31Pro PostV1ImageToMeshJSONBody1Model = "hunyuan_3d_3_1_pro"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMeshJSONBody1Model enum.
+func (e PostV1ImageToMeshJSONBody1Model) Valid() bool {
+	switch e {
+	case PostV1ImageToMeshJSONBody1ModelHunyuan3d31Pro:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMeshJSONBody1ReferenceImagesType.
+const (
+	PostV1ImageToMeshJSONBody1ReferenceImagesTypeBack       PostV1ImageToMeshJSONBody1ReferenceImagesType = "back"
+	PostV1ImageToMeshJSONBody1ReferenceImagesTypeBottom     PostV1ImageToMeshJSONBody1ReferenceImagesType = "bottom"
+	PostV1ImageToMeshJSONBody1ReferenceImagesTypeFront      PostV1ImageToMeshJSONBody1ReferenceImagesType = "front"
+	PostV1ImageToMeshJSONBody1ReferenceImagesTypeLeft       PostV1ImageToMeshJSONBody1ReferenceImagesType = "left"
+	PostV1ImageToMeshJSONBody1ReferenceImagesTypeLeftFront  PostV1ImageToMeshJSONBody1ReferenceImagesType = "left_front"
+	PostV1ImageToMeshJSONBody1ReferenceImagesTypeRight      PostV1ImageToMeshJSONBody1ReferenceImagesType = "right"
+	PostV1ImageToMeshJSONBody1ReferenceImagesTypeRightFront PostV1ImageToMeshJSONBody1ReferenceImagesType = "right_front"
+	PostV1ImageToMeshJSONBody1ReferenceImagesTypeTop        PostV1ImageToMeshJSONBody1ReferenceImagesType = "top"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMeshJSONBody1ReferenceImagesType enum.
+func (e PostV1ImageToMeshJSONBody1ReferenceImagesType) Valid() bool {
+	switch e {
+	case PostV1ImageToMeshJSONBody1ReferenceImagesTypeBack:
+		return true
+	case PostV1ImageToMeshJSONBody1ReferenceImagesTypeBottom:
+		return true
+	case PostV1ImageToMeshJSONBody1ReferenceImagesTypeFront:
+		return true
+	case PostV1ImageToMeshJSONBody1ReferenceImagesTypeLeft:
+		return true
+	case PostV1ImageToMeshJSONBody1ReferenceImagesTypeLeftFront:
+		return true
+	case PostV1ImageToMeshJSONBody1ReferenceImagesTypeRight:
+		return true
+	case PostV1ImageToMeshJSONBody1ReferenceImagesTypeRightFront:
+		return true
+	case PostV1ImageToMeshJSONBody1ReferenceImagesTypeTop:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMeshJSONBody2Model.
+const (
+	PostV1ImageToMeshJSONBody2ModelTrellis2 PostV1ImageToMeshJSONBody2Model = "trellis_2"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMeshJSONBody2Model enum.
+func (e PostV1ImageToMeshJSONBody2Model) Valid() bool {
+	switch e {
+	case PostV1ImageToMeshJSONBody2ModelTrellis2:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMeshJSONBody2Resolution.
+const (
+	PostV1ImageToMeshJSONBody2ResolutionN1024 PostV1ImageToMeshJSONBody2Resolution = 1024
+	PostV1ImageToMeshJSONBody2ResolutionN1536 PostV1ImageToMeshJSONBody2Resolution = 1536
+	PostV1ImageToMeshJSONBody2ResolutionN512  PostV1ImageToMeshJSONBody2Resolution = 512
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMeshJSONBody2Resolution enum.
+func (e PostV1ImageToMeshJSONBody2Resolution) Valid() bool {
+	switch e {
+	case PostV1ImageToMeshJSONBody2ResolutionN1024:
+		return true
+	case PostV1ImageToMeshJSONBody2ResolutionN1536:
+		return true
+	case PostV1ImageToMeshJSONBody2ResolutionN512:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMeshJSONBody2TextureSize.
+const (
+	PostV1ImageToMeshJSONBody2TextureSizeN1024 PostV1ImageToMeshJSONBody2TextureSize = 1024
+	PostV1ImageToMeshJSONBody2TextureSizeN2048 PostV1ImageToMeshJSONBody2TextureSize = 2048
+	PostV1ImageToMeshJSONBody2TextureSizeN4096 PostV1ImageToMeshJSONBody2TextureSize = 4096
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMeshJSONBody2TextureSize enum.
+func (e PostV1ImageToMeshJSONBody2TextureSize) Valid() bool {
+	switch e {
+	case PostV1ImageToMeshJSONBody2TextureSizeN1024:
+		return true
+	case PostV1ImageToMeshJSONBody2TextureSizeN2048:
+		return true
+	case PostV1ImageToMeshJSONBody2TextureSizeN4096:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMesh400JSONResponseBodyReason1.
+const (
+	PostV1ImageToMesh400JSONResponseBodyReason1SAFETYINPUTPUBLICFIGURE PostV1ImageToMesh400JSONResponseBodyReason1 = "SAFETY.INPUT.PUBLIC_FIGURE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMesh400JSONResponseBodyReason1 enum.
+func (e PostV1ImageToMesh400JSONResponseBodyReason1) Valid() bool {
+	switch e {
+	case PostV1ImageToMesh400JSONResponseBodyReason1SAFETYINPUTPUBLICFIGURE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMesh400JSONResponseBodyReason2.
+const (
+	PostV1ImageToMesh400JSONResponseBodyReason2SAFETYINPUTPUBLICFIGUREVOICE PostV1ImageToMesh400JSONResponseBodyReason2 = "SAFETY.INPUT.PUBLIC_FIGURE_VOICE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMesh400JSONResponseBodyReason2 enum.
+func (e PostV1ImageToMesh400JSONResponseBodyReason2) Valid() bool {
+	switch e {
+	case PostV1ImageToMesh400JSONResponseBodyReason2SAFETYINPUTPUBLICFIGUREVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMesh400JSONResponseBodyReason3.
+const (
+	PostV1ImageToMesh400JSONResponseBodyReason3SAFETYINPUTMULTIMODAL PostV1ImageToMesh400JSONResponseBodyReason3 = "SAFETY.INPUT.MULTIMODAL"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMesh400JSONResponseBodyReason3 enum.
+func (e PostV1ImageToMesh400JSONResponseBodyReason3) Valid() bool {
+	switch e {
+	case PostV1ImageToMesh400JSONResponseBodyReason3SAFETYINPUTMULTIMODAL:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMesh400JSONResponseBodyReason4.
+const (
+	PostV1ImageToMesh400JSONResponseBodyReason4SAFETYOUTPUTMULTIMODAL PostV1ImageToMesh400JSONResponseBodyReason4 = "SAFETY.OUTPUT.MULTIMODAL"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMesh400JSONResponseBodyReason4 enum.
+func (e PostV1ImageToMesh400JSONResponseBodyReason4) Valid() bool {
+	switch e {
+	case PostV1ImageToMesh400JSONResponseBodyReason4SAFETYOUTPUTMULTIMODAL:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMesh400JSONResponseBodyReason5.
+const (
+	PostV1ImageToMesh400JSONResponseBodyReason5SAFETYINPUTTHIRDPARTY PostV1ImageToMesh400JSONResponseBodyReason5 = "SAFETY.INPUT.THIRD_PARTY"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMesh400JSONResponseBodyReason5 enum.
+func (e PostV1ImageToMesh400JSONResponseBodyReason5) Valid() bool {
+	switch e {
+	case PostV1ImageToMesh400JSONResponseBodyReason5SAFETYINPUTTHIRDPARTY:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMesh400JSONResponseBodyReason6.
+const (
+	PostV1ImageToMesh400JSONResponseBodyReason6SAFETYOUTPUTTHIRDPARTY PostV1ImageToMesh400JSONResponseBodyReason6 = "SAFETY.OUTPUT.THIRD_PARTY"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMesh400JSONResponseBodyReason6 enum.
+func (e PostV1ImageToMesh400JSONResponseBodyReason6) Valid() bool {
+	switch e {
+	case PostV1ImageToMesh400JSONResponseBodyReason6SAFETYOUTPUTTHIRDPARTY:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMesh400JSONResponseBodyReason7.
+const (
+	PostV1ImageToMesh400JSONResponseBodyReason7INPUTPREPROCESSINGSAFETYTHIRDPARTY PostV1ImageToMesh400JSONResponseBodyReason7 = "INPUT_PREPROCESSING.SAFETY.THIRD_PARTY"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMesh400JSONResponseBodyReason7 enum.
+func (e PostV1ImageToMesh400JSONResponseBodyReason7) Valid() bool {
+	switch e {
+	case PostV1ImageToMesh400JSONResponseBodyReason7INPUTPREPROCESSINGSAFETYTHIRDPARTY:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMesh400JSONResponseBodyReason8.
+const (
+	PostV1ImageToMesh400JSONResponseBodyReason8DEPRECATEDMODELTHIRDPARTY PostV1ImageToMesh400JSONResponseBodyReason8 = "DEPRECATED_MODEL.THIRD_PARTY"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMesh400JSONResponseBodyReason8 enum.
+func (e PostV1ImageToMesh400JSONResponseBodyReason8) Valid() bool {
+	switch e {
+	case PostV1ImageToMesh400JSONResponseBodyReason8DEPRECATEDMODELTHIRDPARTY:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMesh400JSONResponseBodyReason9.
+const (
+	PostV1ImageToMesh400JSONResponseBodyReason9DEPRECATEDMODEL PostV1ImageToMesh400JSONResponseBodyReason9 = "DEPRECATED_MODEL"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMesh400JSONResponseBodyReason9 enum.
+func (e PostV1ImageToMesh400JSONResponseBodyReason9) Valid() bool {
+	switch e {
+	case PostV1ImageToMesh400JSONResponseBodyReason9DEPRECATEDMODEL:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMesh400JSONResponseBodyReason12.
+const (
+	PostV1ImageToMesh400JSONResponseBodyReason12INPUTPREPROCESSINGINTERNAL PostV1ImageToMesh400JSONResponseBodyReason12 = "INPUT_PREPROCESSING.INTERNAL"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMesh400JSONResponseBodyReason12 enum.
+func (e PostV1ImageToMesh400JSONResponseBodyReason12) Valid() bool {
+	switch e {
+	case PostV1ImageToMesh400JSONResponseBodyReason12INPUTPREPROCESSINGINTERNAL:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMesh400JSONResponseBodyReason13.
+const (
+	PostV1ImageToMesh400JSONResponseBodyReason13INPUTPREPROCESSINGVALIDATION PostV1ImageToMesh400JSONResponseBodyReason13 = "INPUT_PREPROCESSING.VALIDATION"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMesh400JSONResponseBodyReason13 enum.
+func (e PostV1ImageToMesh400JSONResponseBodyReason13) Valid() bool {
+	switch e {
+	case PostV1ImageToMesh400JSONResponseBodyReason13INPUTPREPROCESSINGVALIDATION:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMesh400JSONResponseBodyReason14.
+const (
+	PostV1ImageToMesh400JSONResponseBodyReason14INPUTVALIDATIONVIDEOTOOMANYSHOTS PostV1ImageToMesh400JSONResponseBodyReason14 = "INPUT_VALIDATION.VIDEO.TOO_MANY_SHOTS"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMesh400JSONResponseBodyReason14 enum.
+func (e PostV1ImageToMesh400JSONResponseBodyReason14) Valid() bool {
+	switch e {
+	case PostV1ImageToMesh400JSONResponseBodyReason14INPUTVALIDATIONVIDEOTOOMANYSHOTS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMesh400JSONResponseBodyReason15.
+const (
+	PostV1ImageToMesh400JSONResponseBodyReason15INPUTVALIDATIONVIDEOUNSUPPORTEDFPS PostV1ImageToMesh400JSONResponseBodyReason15 = "INPUT_VALIDATION.VIDEO.UNSUPPORTED_FPS"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMesh400JSONResponseBodyReason15 enum.
+func (e PostV1ImageToMesh400JSONResponseBodyReason15) Valid() bool {
+	switch e {
+	case PostV1ImageToMesh400JSONResponseBodyReason15INPUTVALIDATIONVIDEOUNSUPPORTEDFPS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMesh400JSONResponseBodyReason16.
+const (
+	PostV1ImageToMesh400JSONResponseBodyReason16INPUTVALIDATIONVIDEOHDRSOURCE PostV1ImageToMesh400JSONResponseBodyReason16 = "INPUT_VALIDATION.VIDEO.HDR_SOURCE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMesh400JSONResponseBodyReason16 enum.
+func (e PostV1ImageToMesh400JSONResponseBodyReason16) Valid() bool {
+	switch e {
+	case PostV1ImageToMesh400JSONResponseBodyReason16INPUTVALIDATIONVIDEOHDRSOURCE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMesh400JSONResponseBodyReason17.
+const (
+	PostV1ImageToMesh400JSONResponseBodyReason17INPUTVALIDATIONVIDEOUNSUPPORTEDCODEC PostV1ImageToMesh400JSONResponseBodyReason17 = "INPUT_VALIDATION.VIDEO.UNSUPPORTED_CODEC"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMesh400JSONResponseBodyReason17 enum.
+func (e PostV1ImageToMesh400JSONResponseBodyReason17) Valid() bool {
+	switch e {
+	case PostV1ImageToMesh400JSONResponseBodyReason17INPUTVALIDATIONVIDEOUNSUPPORTEDCODEC:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMesh400JSONResponseBodyReason18.
+const (
+	PostV1ImageToMesh400JSONResponseBodyReason18ASSETMISSING PostV1ImageToMesh400JSONResponseBodyReason18 = "ASSET.MISSING"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMesh400JSONResponseBodyReason18 enum.
+func (e PostV1ImageToMesh400JSONResponseBodyReason18) Valid() bool {
+	switch e {
+	case PostV1ImageToMesh400JSONResponseBodyReason18ASSETMISSING:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMesh400JSONResponseBodyReason19.
+const (
+	PostV1ImageToMesh400JSONResponseBodyReason19ASSETINVALID PostV1ImageToMesh400JSONResponseBodyReason19 = "ASSET.INVALID"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMesh400JSONResponseBodyReason19 enum.
+func (e PostV1ImageToMesh400JSONResponseBodyReason19) Valid() bool {
+	switch e {
+	case PostV1ImageToMesh400JSONResponseBodyReason19ASSETINVALID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMesh400JSONResponseBodyReason20.
+const (
+	PostV1ImageToMesh400JSONResponseBodyReason20SANDBOXWORKSPACELIMIT PostV1ImageToMesh400JSONResponseBodyReason20 = "SANDBOX.WORKSPACE_LIMIT"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMesh400JSONResponseBodyReason20 enum.
+func (e PostV1ImageToMesh400JSONResponseBodyReason20) Valid() bool {
+	switch e {
+	case PostV1ImageToMesh400JSONResponseBodyReason20SANDBOXWORKSPACELIMIT:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMesh400JSONResponseBodyReason21.
+const (
+	PostV1ImageToMesh400JSONResponseBodyReason21SANDBOXCONTAINERLOST PostV1ImageToMesh400JSONResponseBodyReason21 = "SANDBOX.CONTAINER_LOST"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMesh400JSONResponseBodyReason21 enum.
+func (e PostV1ImageToMesh400JSONResponseBodyReason21) Valid() bool {
+	switch e {
+	case PostV1ImageToMesh400JSONResponseBodyReason21SANDBOXCONTAINERLOST:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMesh400JSONResponseBodyReason22.
+const (
+	PostV1ImageToMesh400JSONResponseBodyReason22SANDBOXNOTRESUMABLE PostV1ImageToMesh400JSONResponseBodyReason22 = "SANDBOX.NOT_RESUMABLE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMesh400JSONResponseBodyReason22 enum.
+func (e PostV1ImageToMesh400JSONResponseBodyReason22) Valid() bool {
+	switch e {
+	case PostV1ImageToMesh400JSONResponseBodyReason22SANDBOXNOTRESUMABLE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMesh400JSONResponseBodyReason23.
+const (
+	PostV1ImageToMesh400JSONResponseBodyReason23FORBIDDEN PostV1ImageToMesh400JSONResponseBodyReason23 = "FORBIDDEN"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMesh400JSONResponseBodyReason23 enum.
+func (e PostV1ImageToMesh400JSONResponseBodyReason23) Valid() bool {
+	switch e {
+	case PostV1ImageToMesh400JSONResponseBodyReason23FORBIDDEN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMesh400JSONResponseBodyReason24.
+const (
+	PostV1ImageToMesh400JSONResponseBodyReason24QUOTA PostV1ImageToMesh400JSONResponseBodyReason24 = "QUOTA"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMesh400JSONResponseBodyReason24 enum.
+func (e PostV1ImageToMesh400JSONResponseBodyReason24) Valid() bool {
+	switch e {
+	case PostV1ImageToMesh400JSONResponseBodyReason24QUOTA:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMesh400JSONResponseBodyReason26.
+const (
+	PostV1ImageToMesh400JSONResponseBodyReason26INTERNALTIMEOUT PostV1ImageToMesh400JSONResponseBodyReason26 = "INTERNAL.TIMEOUT"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMesh400JSONResponseBodyReason26 enum.
+func (e PostV1ImageToMesh400JSONResponseBodyReason26) Valid() bool {
+	switch e {
+	case PostV1ImageToMesh400JSONResponseBodyReason26INTERNALTIMEOUT:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMesh400JSONResponseBodyReason27.
+const (
+	PostV1ImageToMesh400JSONResponseBodyReason27INTERNALHDRCOMPOSE PostV1ImageToMesh400JSONResponseBodyReason27 = "INTERNAL.HDR_COMPOSE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMesh400JSONResponseBodyReason27 enum.
+func (e PostV1ImageToMesh400JSONResponseBodyReason27) Valid() bool {
+	switch e {
+	case PostV1ImageToMesh400JSONResponseBodyReason27INTERNALHDRCOMPOSE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMesh400JSONResponseBodyReason28.
+const (
+	PostV1ImageToMesh400JSONResponseBodyReason28INTERNALOUTPUTMEDIAINVALID PostV1ImageToMesh400JSONResponseBodyReason28 = "INTERNAL.OUTPUT_MEDIA_INVALID"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMesh400JSONResponseBodyReason28 enum.
+func (e PostV1ImageToMesh400JSONResponseBodyReason28) Valid() bool {
+	switch e {
+	case PostV1ImageToMesh400JSONResponseBodyReason28INTERNALOUTPUTMEDIAINVALID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMesh400JSONResponseBodyReason29.
+const (
+	PostV1ImageToMesh400JSONResponseBodyReason29INTERNALRESOURCES PostV1ImageToMesh400JSONResponseBodyReason29 = "INTERNAL.RESOURCES"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMesh400JSONResponseBodyReason29 enum.
+func (e PostV1ImageToMesh400JSONResponseBodyReason29) Valid() bool {
+	switch e {
+	case PostV1ImageToMesh400JSONResponseBodyReason29INTERNALRESOURCES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMesh400JSONResponseBodyReason30.
+const (
+	PostV1ImageToMesh400JSONResponseBodyReason30INTERNAL PostV1ImageToMesh400JSONResponseBodyReason30 = "INTERNAL"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMesh400JSONResponseBodyReason30 enum.
+func (e PostV1ImageToMesh400JSONResponseBodyReason30) Valid() bool {
+	switch e {
+	case PostV1ImageToMesh400JSONResponseBodyReason30INTERNAL:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMesh400JSONResponseBodyReason31.
+const (
+	PostV1ImageToMesh400JSONResponseBodyReason31UNKNOWN PostV1ImageToMesh400JSONResponseBodyReason31 = "UNKNOWN"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMesh400JSONResponseBodyReason31 enum.
+func (e PostV1ImageToMesh400JSONResponseBodyReason31) Valid() bool {
+	switch e {
+	case PostV1ImageToMesh400JSONResponseBodyReason31UNKNOWN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToMesh400JSONResponseBodyReasonCode.
+const (
+	PostV1ImageToMesh400JSONResponseBodyReasonCodeAdminDisabled     PostV1ImageToMesh400JSONResponseBodyReasonCode = "admin_disabled"
+	PostV1ImageToMesh400JSONResponseBodyReasonCodeCapabilityMissing PostV1ImageToMesh400JSONResponseBodyReasonCode = "capability_missing"
+	PostV1ImageToMesh400JSONResponseBodyReasonCodeNotPurchased      PostV1ImageToMesh400JSONResponseBodyReasonCode = "not_purchased"
+	PostV1ImageToMesh400JSONResponseBodyReasonCodeRegionRestricted  PostV1ImageToMesh400JSONResponseBodyReasonCode = "region_restricted"
+	PostV1ImageToMesh400JSONResponseBodyReasonCodeRunwayDisabled    PostV1ImageToMesh400JSONResponseBodyReasonCode = "runway_disabled"
+	PostV1ImageToMesh400JSONResponseBodyReasonCodeSunset            PostV1ImageToMesh400JSONResponseBodyReasonCode = "sunset"
+	PostV1ImageToMesh400JSONResponseBodyReasonCodeUpgrade           PostV1ImageToMesh400JSONResponseBodyReasonCode = "upgrade"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToMesh400JSONResponseBodyReasonCode enum.
+func (e PostV1ImageToMesh400JSONResponseBodyReasonCode) Valid() bool {
+	switch e {
+	case PostV1ImageToMesh400JSONResponseBodyReasonCodeAdminDisabled:
+		return true
+	case PostV1ImageToMesh400JSONResponseBodyReasonCodeCapabilityMissing:
+		return true
+	case PostV1ImageToMesh400JSONResponseBodyReasonCodeNotPurchased:
+		return true
+	case PostV1ImageToMesh400JSONResponseBodyReasonCodeRegionRestricted:
+		return true
+	case PostV1ImageToMesh400JSONResponseBodyReasonCodeRunwayDisabled:
+		return true
+	case PostV1ImageToMesh400JSONResponseBodyReasonCodeSunset:
+		return true
+	case PostV1ImageToMesh400JSONResponseBodyReasonCodeUpgrade:
 		return true
 	default:
 		return false
@@ -4626,6 +5748,69 @@ const (
 func (e PostV1ImageToVector400JSONResponseBodyReason29) Valid() bool {
 	switch e {
 	case PostV1ImageToVector400JSONResponseBodyReason29UNKNOWN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToVector400JSONResponseBodyReason30.
+const (
+	PostV1ImageToVector400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE PostV1ImageToVector400JSONResponseBodyReason30 = "SAFETY.INPUT.PUBLIC_FIGURE_VOICE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToVector400JSONResponseBodyReason30 enum.
+func (e PostV1ImageToVector400JSONResponseBodyReason30) Valid() bool {
+	switch e {
+	case PostV1ImageToVector400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToVector400JSONResponseBodyReason31.
+const (
+	PostV1ImageToVector400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID PostV1ImageToVector400JSONResponseBodyReason31 = "INTERNAL.OUTPUT_MEDIA_INVALID"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToVector400JSONResponseBodyReason31 enum.
+func (e PostV1ImageToVector400JSONResponseBodyReason31) Valid() bool {
+	switch e {
+	case PostV1ImageToVector400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToVector400JSONResponseBodyReasonCode.
+const (
+	PostV1ImageToVector400JSONResponseBodyReasonCodeAdminDisabled     PostV1ImageToVector400JSONResponseBodyReasonCode = "admin_disabled"
+	PostV1ImageToVector400JSONResponseBodyReasonCodeCapabilityMissing PostV1ImageToVector400JSONResponseBodyReasonCode = "capability_missing"
+	PostV1ImageToVector400JSONResponseBodyReasonCodeNotPurchased      PostV1ImageToVector400JSONResponseBodyReasonCode = "not_purchased"
+	PostV1ImageToVector400JSONResponseBodyReasonCodeRegionRestricted  PostV1ImageToVector400JSONResponseBodyReasonCode = "region_restricted"
+	PostV1ImageToVector400JSONResponseBodyReasonCodeRunwayDisabled    PostV1ImageToVector400JSONResponseBodyReasonCode = "runway_disabled"
+	PostV1ImageToVector400JSONResponseBodyReasonCodeSunset            PostV1ImageToVector400JSONResponseBodyReasonCode = "sunset"
+	PostV1ImageToVector400JSONResponseBodyReasonCodeUpgrade           PostV1ImageToVector400JSONResponseBodyReasonCode = "upgrade"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToVector400JSONResponseBodyReasonCode enum.
+func (e PostV1ImageToVector400JSONResponseBodyReasonCode) Valid() bool {
+	switch e {
+	case PostV1ImageToVector400JSONResponseBodyReasonCodeAdminDisabled:
+		return true
+	case PostV1ImageToVector400JSONResponseBodyReasonCodeCapabilityMissing:
+		return true
+	case PostV1ImageToVector400JSONResponseBodyReasonCodeNotPurchased:
+		return true
+	case PostV1ImageToVector400JSONResponseBodyReasonCodeRegionRestricted:
+		return true
+	case PostV1ImageToVector400JSONResponseBodyReasonCodeRunwayDisabled:
+		return true
+	case PostV1ImageToVector400JSONResponseBodyReasonCodeSunset:
+		return true
+	case PostV1ImageToVector400JSONResponseBodyReasonCodeUpgrade:
 		return true
 	default:
 		return false
@@ -6834,6 +8019,7 @@ func (e PostV1ImageToVideoJSONBody24Model) Valid() bool {
 // Defines values for PostV1ImageToVideoJSONBody24Ratio.
 const (
 	PostV1ImageToVideoJSONBody24RatioAuto1080p PostV1ImageToVideoJSONBody24Ratio = "auto_1080p"
+	PostV1ImageToVideoJSONBody24RatioAuto4k    PostV1ImageToVideoJSONBody24Ratio = "auto_4k"
 	PostV1ImageToVideoJSONBody24RatioAuto720p  PostV1ImageToVideoJSONBody24Ratio = "auto_720p"
 )
 
@@ -6841,6 +8027,8 @@ const (
 func (e PostV1ImageToVideoJSONBody24Ratio) Valid() bool {
 	switch e {
 	case PostV1ImageToVideoJSONBody24RatioAuto1080p:
+		return true
+	case PostV1ImageToVideoJSONBody24RatioAuto4k:
 		return true
 	case PostV1ImageToVideoJSONBody24RatioAuto720p:
 		return true
@@ -7725,6 +8913,69 @@ func (e PostV1ImageToVideo400JSONResponseBodyReason29) Valid() bool {
 	}
 }
 
+// Defines values for PostV1ImageToVideo400JSONResponseBodyReason30.
+const (
+	PostV1ImageToVideo400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE PostV1ImageToVideo400JSONResponseBodyReason30 = "SAFETY.INPUT.PUBLIC_FIGURE_VOICE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToVideo400JSONResponseBodyReason30 enum.
+func (e PostV1ImageToVideo400JSONResponseBodyReason30) Valid() bool {
+	switch e {
+	case PostV1ImageToVideo400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToVideo400JSONResponseBodyReason31.
+const (
+	PostV1ImageToVideo400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID PostV1ImageToVideo400JSONResponseBodyReason31 = "INTERNAL.OUTPUT_MEDIA_INVALID"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToVideo400JSONResponseBodyReason31 enum.
+func (e PostV1ImageToVideo400JSONResponseBodyReason31) Valid() bool {
+	switch e {
+	case PostV1ImageToVideo400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToVideo400JSONResponseBodyReasonCode.
+const (
+	PostV1ImageToVideo400JSONResponseBodyReasonCodeAdminDisabled     PostV1ImageToVideo400JSONResponseBodyReasonCode = "admin_disabled"
+	PostV1ImageToVideo400JSONResponseBodyReasonCodeCapabilityMissing PostV1ImageToVideo400JSONResponseBodyReasonCode = "capability_missing"
+	PostV1ImageToVideo400JSONResponseBodyReasonCodeNotPurchased      PostV1ImageToVideo400JSONResponseBodyReasonCode = "not_purchased"
+	PostV1ImageToVideo400JSONResponseBodyReasonCodeRegionRestricted  PostV1ImageToVideo400JSONResponseBodyReasonCode = "region_restricted"
+	PostV1ImageToVideo400JSONResponseBodyReasonCodeRunwayDisabled    PostV1ImageToVideo400JSONResponseBodyReasonCode = "runway_disabled"
+	PostV1ImageToVideo400JSONResponseBodyReasonCodeSunset            PostV1ImageToVideo400JSONResponseBodyReasonCode = "sunset"
+	PostV1ImageToVideo400JSONResponseBodyReasonCodeUpgrade           PostV1ImageToVideo400JSONResponseBodyReasonCode = "upgrade"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToVideo400JSONResponseBodyReasonCode enum.
+func (e PostV1ImageToVideo400JSONResponseBodyReasonCode) Valid() bool {
+	switch e {
+	case PostV1ImageToVideo400JSONResponseBodyReasonCodeAdminDisabled:
+		return true
+	case PostV1ImageToVideo400JSONResponseBodyReasonCodeCapabilityMissing:
+		return true
+	case PostV1ImageToVideo400JSONResponseBodyReasonCodeNotPurchased:
+		return true
+	case PostV1ImageToVideo400JSONResponseBodyReasonCodeRegionRestricted:
+		return true
+	case PostV1ImageToVideo400JSONResponseBodyReasonCodeRunwayDisabled:
+		return true
+	case PostV1ImageToVideo400JSONResponseBodyReasonCodeSunset:
+		return true
+	case PostV1ImageToVideo400JSONResponseBodyReasonCodeUpgrade:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1ImageUpscaleJSONBody0Flavor.
 const (
 	PostV1ImageUpscaleJSONBody0FlavorPhoto         PostV1ImageUpscaleJSONBody0Flavor = "photo"
@@ -8175,6 +9426,144 @@ func (e PostV1ImageUpscale400JSONResponseBodyReason29) Valid() bool {
 	}
 }
 
+// Defines values for PostV1ImageUpscale400JSONResponseBodyReason30.
+const (
+	PostV1ImageUpscale400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE PostV1ImageUpscale400JSONResponseBodyReason30 = "SAFETY.INPUT.PUBLIC_FIGURE_VOICE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageUpscale400JSONResponseBodyReason30 enum.
+func (e PostV1ImageUpscale400JSONResponseBodyReason30) Valid() bool {
+	switch e {
+	case PostV1ImageUpscale400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageUpscale400JSONResponseBodyReason31.
+const (
+	PostV1ImageUpscale400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID PostV1ImageUpscale400JSONResponseBodyReason31 = "INTERNAL.OUTPUT_MEDIA_INVALID"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageUpscale400JSONResponseBodyReason31 enum.
+func (e PostV1ImageUpscale400JSONResponseBodyReason31) Valid() bool {
+	switch e {
+	case PostV1ImageUpscale400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageUpscale400JSONResponseBodyReasonCode.
+const (
+	PostV1ImageUpscale400JSONResponseBodyReasonCodeAdminDisabled     PostV1ImageUpscale400JSONResponseBodyReasonCode = "admin_disabled"
+	PostV1ImageUpscale400JSONResponseBodyReasonCodeCapabilityMissing PostV1ImageUpscale400JSONResponseBodyReasonCode = "capability_missing"
+	PostV1ImageUpscale400JSONResponseBodyReasonCodeNotPurchased      PostV1ImageUpscale400JSONResponseBodyReasonCode = "not_purchased"
+	PostV1ImageUpscale400JSONResponseBodyReasonCodeRegionRestricted  PostV1ImageUpscale400JSONResponseBodyReasonCode = "region_restricted"
+	PostV1ImageUpscale400JSONResponseBodyReasonCodeRunwayDisabled    PostV1ImageUpscale400JSONResponseBodyReasonCode = "runway_disabled"
+	PostV1ImageUpscale400JSONResponseBodyReasonCodeSunset            PostV1ImageUpscale400JSONResponseBodyReasonCode = "sunset"
+	PostV1ImageUpscale400JSONResponseBodyReasonCodeUpgrade           PostV1ImageUpscale400JSONResponseBodyReasonCode = "upgrade"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageUpscale400JSONResponseBodyReasonCode enum.
+func (e PostV1ImageUpscale400JSONResponseBodyReasonCode) Valid() bool {
+	switch e {
+	case PostV1ImageUpscale400JSONResponseBodyReasonCodeAdminDisabled:
+		return true
+	case PostV1ImageUpscale400JSONResponseBodyReasonCodeCapabilityMissing:
+		return true
+	case PostV1ImageUpscale400JSONResponseBodyReasonCodeNotPurchased:
+		return true
+	case PostV1ImageUpscale400JSONResponseBodyReasonCodeRegionRestricted:
+		return true
+	case PostV1ImageUpscale400JSONResponseBodyReasonCodeRunwayDisabled:
+		return true
+	case PostV1ImageUpscale400JSONResponseBodyReasonCodeSunset:
+		return true
+	case PostV1ImageUpscale400JSONResponseBodyReasonCodeUpgrade:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV1ModelCatalog200JSONResponseBodyModelsEntriesState.
+const (
+	GetV1ModelCatalog200JSONResponseBodyModelsEntriesStateAvailable GetV1ModelCatalog200JSONResponseBodyModelsEntriesState = "available"
+	GetV1ModelCatalog200JSONResponseBodyModelsEntriesStateGated     GetV1ModelCatalog200JSONResponseBodyModelsEntriesState = "gated"
+)
+
+// Valid indicates whether the value is a known member of the GetV1ModelCatalog200JSONResponseBodyModelsEntriesState enum.
+func (e GetV1ModelCatalog200JSONResponseBodyModelsEntriesState) Valid() bool {
+	switch e {
+	case GetV1ModelCatalog200JSONResponseBodyModelsEntriesStateAvailable:
+		return true
+	case GetV1ModelCatalog200JSONResponseBodyModelsEntriesStateGated:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV1ModelCatalog200JSONResponseBodyModelsMedium.
+const (
+	GetV1ModelCatalog200JSONResponseBodyModelsMediumAudio GetV1ModelCatalog200JSONResponseBodyModelsMedium = "audio"
+	GetV1ModelCatalog200JSONResponseBodyModelsMediumImage GetV1ModelCatalog200JSONResponseBodyModelsMedium = "image"
+	GetV1ModelCatalog200JSONResponseBodyModelsMediumMesh  GetV1ModelCatalog200JSONResponseBodyModelsMedium = "mesh"
+	GetV1ModelCatalog200JSONResponseBodyModelsMediumVideo GetV1ModelCatalog200JSONResponseBodyModelsMedium = "video"
+)
+
+// Valid indicates whether the value is a known member of the GetV1ModelCatalog200JSONResponseBodyModelsMedium enum.
+func (e GetV1ModelCatalog200JSONResponseBodyModelsMedium) Valid() bool {
+	switch e {
+	case GetV1ModelCatalog200JSONResponseBodyModelsMediumAudio:
+		return true
+	case GetV1ModelCatalog200JSONResponseBodyModelsMediumImage:
+		return true
+	case GetV1ModelCatalog200JSONResponseBodyModelsMediumMesh:
+		return true
+	case GetV1ModelCatalog200JSONResponseBodyModelsMediumVideo:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV1ModelCatalog200JSONResponseBodySchemaVersion.
+const (
+	GetV1ModelCatalog200JSONResponseBodySchemaVersionN1 GetV1ModelCatalog200JSONResponseBodySchemaVersion = 1
+)
+
+// Valid indicates whether the value is a known member of the GetV1ModelCatalog200JSONResponseBodySchemaVersion enum.
+func (e GetV1ModelCatalog200JSONResponseBodySchemaVersion) Valid() bool {
+	switch e {
+	case GetV1ModelCatalog200JSONResponseBodySchemaVersionN1:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesState.
+const (
+	GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesStateAvailable GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesState = "available"
+	GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesStateGated     GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesState = "gated"
+)
+
+// Valid indicates whether the value is a known member of the GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesState enum.
+func (e GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesState) Valid() bool {
+	switch e {
+	case GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesStateAvailable:
+		return true
+	case GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesStateGated:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1OrganizationUsage200JSONResponseBodyModels.
 const (
 	PostV1OrganizationUsage200JSONResponseBodyModelsActTwo                        PostV1OrganizationUsage200JSONResponseBodyModels = "act_two"
@@ -8185,10 +9574,10 @@ const (
 	PostV1OrganizationUsage200JSONResponseBodyModelsElevenMultilingualStsV2       PostV1OrganizationUsage200JSONResponseBodyModels = "eleven_multilingual_sts_v2"
 	PostV1OrganizationUsage200JSONResponseBodyModelsElevenMultilingualV2          PostV1OrganizationUsage200JSONResponseBodyModels = "eleven_multilingual_v2"
 	PostV1OrganizationUsage200JSONResponseBodyModelsElevenMusicV25                PostV1OrganizationUsage200JSONResponseBodyModels = "eleven_music_v2_5"
-	PostV1OrganizationUsage200JSONResponseBodyModelsElevenScribeV2                PostV1OrganizationUsage200JSONResponseBodyModels = "eleven_scribe_v2"
 	PostV1OrganizationUsage200JSONResponseBodyModelsElevenTextToSoundV2           PostV1OrganizationUsage200JSONResponseBodyModels = "eleven_text_to_sound_v2"
 	PostV1OrganizationUsage200JSONResponseBodyModelsElevenV3                      PostV1OrganizationUsage200JSONResponseBodyModels = "eleven_v3"
 	PostV1OrganizationUsage200JSONResponseBodyModelsElevenV4                      PostV1OrganizationUsage200JSONResponseBodyModels = "eleven_v4"
+	PostV1OrganizationUsage200JSONResponseBodyModelsElevenV4Turbo                 PostV1OrganizationUsage200JSONResponseBodyModels = "eleven_v4_turbo"
 	PostV1OrganizationUsage200JSONResponseBodyModelsElevenVoiceDubbing            PostV1OrganizationUsage200JSONResponseBodyModels = "eleven_voice_dubbing"
 	PostV1OrganizationUsage200JSONResponseBodyModelsElevenVoiceIsolation          PostV1OrganizationUsage200JSONResponseBodyModels = "eleven_voice_isolation"
 	PostV1OrganizationUsage200JSONResponseBodyModelsEnhanceFrameRate              PostV1OrganizationUsage200JSONResponseBodyModels = "enhance_frame_rate"
@@ -8223,8 +9612,10 @@ const (
 	PostV1OrganizationUsage200JSONResponseBodyModelsHailuo3Highspeed              PostV1OrganizationUsage200JSONResponseBodyModels = "hailuo3_highspeed"
 	PostV1OrganizationUsage200JSONResponseBodyModelsHailuo3Lite                   PostV1OrganizationUsage200JSONResponseBodyModels = "hailuo3_lite"
 	PostV1OrganizationUsage200JSONResponseBodyModelsHappyhorse10                  PostV1OrganizationUsage200JSONResponseBodyModels = "happyhorse_1_0"
+	PostV1OrganizationUsage200JSONResponseBodyModelsHunyuan3d31Pro                PostV1OrganizationUsage200JSONResponseBodyModels = "hunyuan_3d_3_1_pro"
 	PostV1OrganizationUsage200JSONResponseBodyModelsIdeogram40                    PostV1OrganizationUsage200JSONResponseBodyModels = "ideogram_4_0"
 	PostV1OrganizationUsage200JSONResponseBodyModelsIdeogram45                    PostV1OrganizationUsage200JSONResponseBodyModels = "ideogram_4_5"
+	PostV1OrganizationUsage200JSONResponseBodyModelsIdeogram46                    PostV1OrganizationUsage200JSONResponseBodyModels = "ideogram_4_6"
 	PostV1OrganizationUsage200JSONResponseBodyModelsIdeogramVector                PostV1OrganizationUsage200JSONResponseBodyModels = "ideogram_vector"
 	PostV1OrganizationUsage200JSONResponseBodyModelsKling25TurboPro               PostV1OrganizationUsage200JSONResponseBodyModels = "kling2.5_turbo_pro"
 	PostV1OrganizationUsage200JSONResponseBodyModelsKling304k                     PostV1OrganizationUsage200JSONResponseBodyModels = "kling3.0_4k"
@@ -8262,6 +9653,8 @@ const (
 	PostV1OrganizationUsage200JSONResponseBodyModelsSeedream5Lite                 PostV1OrganizationUsage200JSONResponseBodyModels = "seedream5_lite"
 	PostV1OrganizationUsage200JSONResponseBodyModelsSeedream5Pro                  PostV1OrganizationUsage200JSONResponseBodyModels = "seedream5_pro"
 	PostV1OrganizationUsage200JSONResponseBodyModelsSeedream5ProLayers            PostV1OrganizationUsage200JSONResponseBodyModels = "seedream5_pro_layers"
+	PostV1OrganizationUsage200JSONResponseBodyModelsTrellis2                      PostV1OrganizationUsage200JSONResponseBodyModels = "trellis_2"
+	PostV1OrganizationUsage200JSONResponseBodyModelsTripo3dH31                    PostV1OrganizationUsage200JSONResponseBodyModels = "tripo3d_h3_1"
 	PostV1OrganizationUsage200JSONResponseBodyModelsVeo3                          PostV1OrganizationUsage200JSONResponseBodyModels = "veo3"
 	PostV1OrganizationUsage200JSONResponseBodyModelsVeo31                         PostV1OrganizationUsage200JSONResponseBodyModels = "veo3.1"
 	PostV1OrganizationUsage200JSONResponseBodyModelsVeo31Fast                     PostV1OrganizationUsage200JSONResponseBodyModels = "veo3.1_fast"
@@ -8289,13 +9682,13 @@ func (e PostV1OrganizationUsage200JSONResponseBodyModels) Valid() bool {
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyModelsElevenMusicV25:
 		return true
-	case PostV1OrganizationUsage200JSONResponseBodyModelsElevenScribeV2:
-		return true
 	case PostV1OrganizationUsage200JSONResponseBodyModelsElevenTextToSoundV2:
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyModelsElevenV3:
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyModelsElevenV4:
+		return true
+	case PostV1OrganizationUsage200JSONResponseBodyModelsElevenV4Turbo:
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyModelsElevenVoiceDubbing:
 		return true
@@ -8365,9 +9758,13 @@ func (e PostV1OrganizationUsage200JSONResponseBodyModels) Valid() bool {
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyModelsHappyhorse10:
 		return true
+	case PostV1OrganizationUsage200JSONResponseBodyModelsHunyuan3d31Pro:
+		return true
 	case PostV1OrganizationUsage200JSONResponseBodyModelsIdeogram40:
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyModelsIdeogram45:
+		return true
+	case PostV1OrganizationUsage200JSONResponseBodyModelsIdeogram46:
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyModelsIdeogramVector:
 		return true
@@ -8443,6 +9840,10 @@ func (e PostV1OrganizationUsage200JSONResponseBodyModels) Valid() bool {
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyModelsSeedream5ProLayers:
 		return true
+	case PostV1OrganizationUsage200JSONResponseBodyModelsTrellis2:
+		return true
+	case PostV1OrganizationUsage200JSONResponseBodyModelsTripo3dH31:
+		return true
 	case PostV1OrganizationUsage200JSONResponseBodyModelsVeo3:
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyModelsVeo31:
@@ -8470,10 +9871,10 @@ const (
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelElevenMultilingualStsV2       PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "eleven_multilingual_sts_v2"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelElevenMultilingualV2          PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "eleven_multilingual_v2"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelElevenMusicV25                PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "eleven_music_v2_5"
-	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelElevenScribeV2                PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "eleven_scribe_v2"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelElevenTextToSoundV2           PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "eleven_text_to_sound_v2"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelElevenV3                      PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "eleven_v3"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelElevenV4                      PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "eleven_v4"
+	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelElevenV4Turbo                 PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "eleven_v4_turbo"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelElevenVoiceDubbing            PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "eleven_voice_dubbing"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelElevenVoiceIsolation          PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "eleven_voice_isolation"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelEnhanceFrameRate              PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "enhance_frame_rate"
@@ -8508,8 +9909,10 @@ const (
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelHailuo3Highspeed              PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "hailuo3_highspeed"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelHailuo3Lite                   PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "hailuo3_lite"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelHappyhorse10                  PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "happyhorse_1_0"
+	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelHunyuan3d31Pro                PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "hunyuan_3d_3_1_pro"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelIdeogram40                    PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "ideogram_4_0"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelIdeogram45                    PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "ideogram_4_5"
+	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelIdeogram46                    PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "ideogram_4_6"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelIdeogramVector                PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "ideogram_vector"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelKling25TurboPro               PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "kling2.5_turbo_pro"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelKling304k                     PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "kling3.0_4k"
@@ -8547,6 +9950,8 @@ const (
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelSeedream5Lite                 PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "seedream5_lite"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelSeedream5Pro                  PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "seedream5_pro"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelSeedream5ProLayers            PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "seedream5_pro_layers"
+	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelTrellis2                      PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "trellis_2"
+	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelTripo3dH31                    PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "tripo3d_h3_1"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelVeo3                          PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "veo3"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelVeo31                         PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "veo3.1"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelVeo31Fast                     PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "veo3.1_fast"
@@ -8574,13 +9979,13 @@ func (e PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel) Valid
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelElevenMusicV25:
 		return true
-	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelElevenScribeV2:
-		return true
 	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelElevenTextToSoundV2:
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelElevenV3:
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelElevenV4:
+		return true
+	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelElevenV4Turbo:
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelElevenVoiceDubbing:
 		return true
@@ -8650,9 +10055,13 @@ func (e PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel) Valid
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelHappyhorse10:
 		return true
+	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelHunyuan3d31Pro:
+		return true
 	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelIdeogram40:
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelIdeogram45:
+		return true
+	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelIdeogram46:
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelIdeogramVector:
 		return true
@@ -8728,6 +10137,10 @@ func (e PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel) Valid
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelSeedream5ProLayers:
 		return true
+	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelTrellis2:
+		return true
+	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelTripo3dH31:
+		return true
 	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelVeo3:
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelVeo31:
@@ -8761,6 +10174,7 @@ const (
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAdConnectionDisconnected                   GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AdConnectionDisconnected"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAdCreativeApprovalRevoked                  GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AdCreativeApprovalRevoked"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAdCreativeArchived                         GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AdCreativeArchived"
+	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAdCreativeCopyUpdated                      GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AdCreativeCopyUpdated"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAdCreativeReviewCancelled                  GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AdCreativeReviewCancelled"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAdCreativeReviewDecided                    GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AdCreativeReviewDecided"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAdCreativeReviewSubmitted                  GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AdCreativeReviewSubmitted"
@@ -8771,6 +10185,7 @@ const (
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAdStatusChanged                            GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AdStatusChanged"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAdWorkspaceOnboardingUpdated               GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AdWorkspaceOnboardingUpdated"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAgentArtifactCommentCreated                GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AgentArtifactCommentCreated"
+	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAgentArtifactCommentDeleted                GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AgentArtifactCommentDeleted"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAgentArtifactCreated                       GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AgentArtifactCreated"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAgentArtifactSessionAttached               GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AgentArtifactSessionAttached"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAgentArtifactSessionDetached               GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AgentArtifactSessionDetached"
@@ -8819,6 +10234,7 @@ const (
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionCommentRemovalReasonChanged                GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "CommentRemovalReasonChanged"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionCommentRemovedByModerator                  GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "CommentRemovedByModerator"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionCommentRestoredByModerator                 GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "CommentRestoredByModerator"
+	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionCreditsGranted                             GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "CreditsGranted"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionCreditsTransferred                         GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "CreditsTransferred"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionEmailChangeRequested                       GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "EmailChangeRequested"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionEmailChanged                               GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "EmailChanged"
@@ -8857,6 +10273,7 @@ const (
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionSessionMadePrivateByAdmin                  GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "SessionMadePrivateByAdmin"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionSessionShared                              GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "SessionShared"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionSessionUnshared                            GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "SessionUnshared"
+	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionSpendCapAmountChanged                      GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "SpendCapAmountChanged"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionStudioSessionOpened                        GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "StudioSessionOpened"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionSubscriptionCancelled                      GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "SubscriptionCancelled"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionSubscriptionPlanSwitched                   GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "SubscriptionPlanSwitched"
@@ -8917,6 +10334,8 @@ func (e GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction) Valid() b
 		return true
 	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAdCreativeArchived:
 		return true
+	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAdCreativeCopyUpdated:
+		return true
 	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAdCreativeReviewCancelled:
 		return true
 	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAdCreativeReviewDecided:
@@ -8936,6 +10355,8 @@ func (e GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction) Valid() b
 	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAdWorkspaceOnboardingUpdated:
 		return true
 	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAgentArtifactCommentCreated:
+		return true
+	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAgentArtifactCommentDeleted:
 		return true
 	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAgentArtifactCreated:
 		return true
@@ -9033,6 +10454,8 @@ func (e GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction) Valid() b
 		return true
 	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionCommentRestoredByModerator:
 		return true
+	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionCreditsGranted:
+		return true
 	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionCreditsTransferred:
 		return true
 	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionEmailChangeRequested:
@@ -9109,6 +10532,8 @@ func (e GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction) Valid() b
 		return true
 	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionSessionUnshared:
 		return true
+	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionSpendCapAmountChanged:
+		return true
 	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionStudioSessionOpened:
 		return true
 	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionSubscriptionCancelled:
@@ -9184,6 +10609,7 @@ const (
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAdConnectionDisconnected                   GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AdConnectionDisconnected"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAdCreativeApprovalRevoked                  GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AdCreativeApprovalRevoked"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAdCreativeArchived                         GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AdCreativeArchived"
+	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAdCreativeCopyUpdated                      GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AdCreativeCopyUpdated"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAdCreativeReviewCancelled                  GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AdCreativeReviewCancelled"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAdCreativeReviewDecided                    GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AdCreativeReviewDecided"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAdCreativeReviewSubmitted                  GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AdCreativeReviewSubmitted"
@@ -9194,6 +10620,7 @@ const (
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAdStatusChanged                            GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AdStatusChanged"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAdWorkspaceOnboardingUpdated               GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AdWorkspaceOnboardingUpdated"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAgentArtifactCommentCreated                GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AgentArtifactCommentCreated"
+	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAgentArtifactCommentDeleted                GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AgentArtifactCommentDeleted"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAgentArtifactCreated                       GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AgentArtifactCreated"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAgentArtifactSessionAttached               GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AgentArtifactSessionAttached"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAgentArtifactSessionDetached               GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AgentArtifactSessionDetached"
@@ -9242,6 +10669,7 @@ const (
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionCommentRemovalReasonChanged                GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "CommentRemovalReasonChanged"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionCommentRemovedByModerator                  GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "CommentRemovedByModerator"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionCommentRestoredByModerator                 GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "CommentRestoredByModerator"
+	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionCreditsGranted                             GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "CreditsGranted"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionCreditsTransferred                         GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "CreditsTransferred"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionEmailChangeRequested                       GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "EmailChangeRequested"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionEmailChanged                               GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "EmailChanged"
@@ -9280,6 +10708,7 @@ const (
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionSessionMadePrivateByAdmin                  GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "SessionMadePrivateByAdmin"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionSessionShared                              GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "SessionShared"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionSessionUnshared                            GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "SessionUnshared"
+	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionSpendCapAmountChanged                      GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "SpendCapAmountChanged"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionStudioSessionOpened                        GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "StudioSessionOpened"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionSubscriptionCancelled                      GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "SubscriptionCancelled"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionSubscriptionPlanSwitched                   GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "SubscriptionPlanSwitched"
@@ -9340,6 +10769,8 @@ func (e GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction) Valid(
 		return true
 	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAdCreativeArchived:
 		return true
+	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAdCreativeCopyUpdated:
+		return true
 	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAdCreativeReviewCancelled:
 		return true
 	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAdCreativeReviewDecided:
@@ -9359,6 +10790,8 @@ func (e GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction) Valid(
 	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAdWorkspaceOnboardingUpdated:
 		return true
 	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAgentArtifactCommentCreated:
+		return true
+	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAgentArtifactCommentDeleted:
 		return true
 	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAgentArtifactCreated:
 		return true
@@ -9456,6 +10889,8 @@ func (e GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction) Valid(
 		return true
 	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionCommentRestoredByModerator:
 		return true
+	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionCreditsGranted:
+		return true
 	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionCreditsTransferred:
 		return true
 	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionEmailChangeRequested:
@@ -9531,6 +10966,8 @@ func (e GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction) Valid(
 	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionSessionShared:
 		return true
 	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionSessionUnshared:
+		return true
+	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionSpendCapAmountChanged:
 		return true
 	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionStudioSessionOpened:
 		return true
@@ -10713,6 +12150,69 @@ func (e PostV1RecipesAdLocalization400JSONResponseBodyReason29) Valid() bool {
 	}
 }
 
+// Defines values for PostV1RecipesAdLocalization400JSONResponseBodyReason30.
+const (
+	PostV1RecipesAdLocalization400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE PostV1RecipesAdLocalization400JSONResponseBodyReason30 = "SAFETY.INPUT.PUBLIC_FIGURE_VOICE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1RecipesAdLocalization400JSONResponseBodyReason30 enum.
+func (e PostV1RecipesAdLocalization400JSONResponseBodyReason30) Valid() bool {
+	switch e {
+	case PostV1RecipesAdLocalization400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1RecipesAdLocalization400JSONResponseBodyReason31.
+const (
+	PostV1RecipesAdLocalization400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID PostV1RecipesAdLocalization400JSONResponseBodyReason31 = "INTERNAL.OUTPUT_MEDIA_INVALID"
+)
+
+// Valid indicates whether the value is a known member of the PostV1RecipesAdLocalization400JSONResponseBodyReason31 enum.
+func (e PostV1RecipesAdLocalization400JSONResponseBodyReason31) Valid() bool {
+	switch e {
+	case PostV1RecipesAdLocalization400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1RecipesAdLocalization400JSONResponseBodyReasonCode.
+const (
+	PostV1RecipesAdLocalization400JSONResponseBodyReasonCodeAdminDisabled     PostV1RecipesAdLocalization400JSONResponseBodyReasonCode = "admin_disabled"
+	PostV1RecipesAdLocalization400JSONResponseBodyReasonCodeCapabilityMissing PostV1RecipesAdLocalization400JSONResponseBodyReasonCode = "capability_missing"
+	PostV1RecipesAdLocalization400JSONResponseBodyReasonCodeNotPurchased      PostV1RecipesAdLocalization400JSONResponseBodyReasonCode = "not_purchased"
+	PostV1RecipesAdLocalization400JSONResponseBodyReasonCodeRegionRestricted  PostV1RecipesAdLocalization400JSONResponseBodyReasonCode = "region_restricted"
+	PostV1RecipesAdLocalization400JSONResponseBodyReasonCodeRunwayDisabled    PostV1RecipesAdLocalization400JSONResponseBodyReasonCode = "runway_disabled"
+	PostV1RecipesAdLocalization400JSONResponseBodyReasonCodeSunset            PostV1RecipesAdLocalization400JSONResponseBodyReasonCode = "sunset"
+	PostV1RecipesAdLocalization400JSONResponseBodyReasonCodeUpgrade           PostV1RecipesAdLocalization400JSONResponseBodyReasonCode = "upgrade"
+)
+
+// Valid indicates whether the value is a known member of the PostV1RecipesAdLocalization400JSONResponseBodyReasonCode enum.
+func (e PostV1RecipesAdLocalization400JSONResponseBodyReasonCode) Valid() bool {
+	switch e {
+	case PostV1RecipesAdLocalization400JSONResponseBodyReasonCodeAdminDisabled:
+		return true
+	case PostV1RecipesAdLocalization400JSONResponseBodyReasonCodeCapabilityMissing:
+		return true
+	case PostV1RecipesAdLocalization400JSONResponseBodyReasonCodeNotPurchased:
+		return true
+	case PostV1RecipesAdLocalization400JSONResponseBodyReasonCodeRegionRestricted:
+		return true
+	case PostV1RecipesAdLocalization400JSONResponseBodyReasonCodeRunwayDisabled:
+		return true
+	case PostV1RecipesAdLocalization400JSONResponseBodyReasonCodeSunset:
+		return true
+	case PostV1RecipesAdLocalization400JSONResponseBodyReasonCodeUpgrade:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1RecipesMarketingStockImageJSONBodyQuality.
 const (
 	PostV1RecipesMarketingStockImageJSONBodyQualityHigh   PostV1RecipesMarketingStockImageJSONBodyQuality = "high"
@@ -11136,6 +12636,69 @@ const (
 func (e PostV1RecipesMarketingStockImage400JSONResponseBodyReason29) Valid() bool {
 	switch e {
 	case PostV1RecipesMarketingStockImage400JSONResponseBodyReason29UNKNOWN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1RecipesMarketingStockImage400JSONResponseBodyReason30.
+const (
+	PostV1RecipesMarketingStockImage400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE PostV1RecipesMarketingStockImage400JSONResponseBodyReason30 = "SAFETY.INPUT.PUBLIC_FIGURE_VOICE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1RecipesMarketingStockImage400JSONResponseBodyReason30 enum.
+func (e PostV1RecipesMarketingStockImage400JSONResponseBodyReason30) Valid() bool {
+	switch e {
+	case PostV1RecipesMarketingStockImage400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1RecipesMarketingStockImage400JSONResponseBodyReason31.
+const (
+	PostV1RecipesMarketingStockImage400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID PostV1RecipesMarketingStockImage400JSONResponseBodyReason31 = "INTERNAL.OUTPUT_MEDIA_INVALID"
+)
+
+// Valid indicates whether the value is a known member of the PostV1RecipesMarketingStockImage400JSONResponseBodyReason31 enum.
+func (e PostV1RecipesMarketingStockImage400JSONResponseBodyReason31) Valid() bool {
+	switch e {
+	case PostV1RecipesMarketingStockImage400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1RecipesMarketingStockImage400JSONResponseBodyReasonCode.
+const (
+	PostV1RecipesMarketingStockImage400JSONResponseBodyReasonCodeAdminDisabled     PostV1RecipesMarketingStockImage400JSONResponseBodyReasonCode = "admin_disabled"
+	PostV1RecipesMarketingStockImage400JSONResponseBodyReasonCodeCapabilityMissing PostV1RecipesMarketingStockImage400JSONResponseBodyReasonCode = "capability_missing"
+	PostV1RecipesMarketingStockImage400JSONResponseBodyReasonCodeNotPurchased      PostV1RecipesMarketingStockImage400JSONResponseBodyReasonCode = "not_purchased"
+	PostV1RecipesMarketingStockImage400JSONResponseBodyReasonCodeRegionRestricted  PostV1RecipesMarketingStockImage400JSONResponseBodyReasonCode = "region_restricted"
+	PostV1RecipesMarketingStockImage400JSONResponseBodyReasonCodeRunwayDisabled    PostV1RecipesMarketingStockImage400JSONResponseBodyReasonCode = "runway_disabled"
+	PostV1RecipesMarketingStockImage400JSONResponseBodyReasonCodeSunset            PostV1RecipesMarketingStockImage400JSONResponseBodyReasonCode = "sunset"
+	PostV1RecipesMarketingStockImage400JSONResponseBodyReasonCodeUpgrade           PostV1RecipesMarketingStockImage400JSONResponseBodyReasonCode = "upgrade"
+)
+
+// Valid indicates whether the value is a known member of the PostV1RecipesMarketingStockImage400JSONResponseBodyReasonCode enum.
+func (e PostV1RecipesMarketingStockImage400JSONResponseBodyReasonCode) Valid() bool {
+	switch e {
+	case PostV1RecipesMarketingStockImage400JSONResponseBodyReasonCodeAdminDisabled:
+		return true
+	case PostV1RecipesMarketingStockImage400JSONResponseBodyReasonCodeCapabilityMissing:
+		return true
+	case PostV1RecipesMarketingStockImage400JSONResponseBodyReasonCodeNotPurchased:
+		return true
+	case PostV1RecipesMarketingStockImage400JSONResponseBodyReasonCodeRegionRestricted:
+		return true
+	case PostV1RecipesMarketingStockImage400JSONResponseBodyReasonCodeRunwayDisabled:
+		return true
+	case PostV1RecipesMarketingStockImage400JSONResponseBodyReasonCodeSunset:
+		return true
+	case PostV1RecipesMarketingStockImage400JSONResponseBodyReasonCodeUpgrade:
 		return true
 	default:
 		return false
@@ -11700,6 +13263,69 @@ func (e PostV1RecipesMultiShotVideo400JSONResponseBodyReason29) Valid() bool {
 	}
 }
 
+// Defines values for PostV1RecipesMultiShotVideo400JSONResponseBodyReason30.
+const (
+	PostV1RecipesMultiShotVideo400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE PostV1RecipesMultiShotVideo400JSONResponseBodyReason30 = "SAFETY.INPUT.PUBLIC_FIGURE_VOICE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1RecipesMultiShotVideo400JSONResponseBodyReason30 enum.
+func (e PostV1RecipesMultiShotVideo400JSONResponseBodyReason30) Valid() bool {
+	switch e {
+	case PostV1RecipesMultiShotVideo400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1RecipesMultiShotVideo400JSONResponseBodyReason31.
+const (
+	PostV1RecipesMultiShotVideo400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID PostV1RecipesMultiShotVideo400JSONResponseBodyReason31 = "INTERNAL.OUTPUT_MEDIA_INVALID"
+)
+
+// Valid indicates whether the value is a known member of the PostV1RecipesMultiShotVideo400JSONResponseBodyReason31 enum.
+func (e PostV1RecipesMultiShotVideo400JSONResponseBodyReason31) Valid() bool {
+	switch e {
+	case PostV1RecipesMultiShotVideo400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1RecipesMultiShotVideo400JSONResponseBodyReasonCode.
+const (
+	PostV1RecipesMultiShotVideo400JSONResponseBodyReasonCodeAdminDisabled     PostV1RecipesMultiShotVideo400JSONResponseBodyReasonCode = "admin_disabled"
+	PostV1RecipesMultiShotVideo400JSONResponseBodyReasonCodeCapabilityMissing PostV1RecipesMultiShotVideo400JSONResponseBodyReasonCode = "capability_missing"
+	PostV1RecipesMultiShotVideo400JSONResponseBodyReasonCodeNotPurchased      PostV1RecipesMultiShotVideo400JSONResponseBodyReasonCode = "not_purchased"
+	PostV1RecipesMultiShotVideo400JSONResponseBodyReasonCodeRegionRestricted  PostV1RecipesMultiShotVideo400JSONResponseBodyReasonCode = "region_restricted"
+	PostV1RecipesMultiShotVideo400JSONResponseBodyReasonCodeRunwayDisabled    PostV1RecipesMultiShotVideo400JSONResponseBodyReasonCode = "runway_disabled"
+	PostV1RecipesMultiShotVideo400JSONResponseBodyReasonCodeSunset            PostV1RecipesMultiShotVideo400JSONResponseBodyReasonCode = "sunset"
+	PostV1RecipesMultiShotVideo400JSONResponseBodyReasonCodeUpgrade           PostV1RecipesMultiShotVideo400JSONResponseBodyReasonCode = "upgrade"
+)
+
+// Valid indicates whether the value is a known member of the PostV1RecipesMultiShotVideo400JSONResponseBodyReasonCode enum.
+func (e PostV1RecipesMultiShotVideo400JSONResponseBodyReasonCode) Valid() bool {
+	switch e {
+	case PostV1RecipesMultiShotVideo400JSONResponseBodyReasonCodeAdminDisabled:
+		return true
+	case PostV1RecipesMultiShotVideo400JSONResponseBodyReasonCodeCapabilityMissing:
+		return true
+	case PostV1RecipesMultiShotVideo400JSONResponseBodyReasonCodeNotPurchased:
+		return true
+	case PostV1RecipesMultiShotVideo400JSONResponseBodyReasonCodeRegionRestricted:
+		return true
+	case PostV1RecipesMultiShotVideo400JSONResponseBodyReasonCodeRunwayDisabled:
+		return true
+	case PostV1RecipesMultiShotVideo400JSONResponseBodyReasonCodeSunset:
+		return true
+	case PostV1RecipesMultiShotVideo400JSONResponseBodyReasonCodeUpgrade:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1RecipesProductAdJSONBodyRatio.
 const (
 	PostV1RecipesProductAdJSONBodyRatioN10801920 PostV1RecipesProductAdJSONBodyRatio = "1080:1920"
@@ -12147,6 +13773,69 @@ func (e PostV1RecipesProductAd400JSONResponseBodyReason29) Valid() bool {
 	}
 }
 
+// Defines values for PostV1RecipesProductAd400JSONResponseBodyReason30.
+const (
+	PostV1RecipesProductAd400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE PostV1RecipesProductAd400JSONResponseBodyReason30 = "SAFETY.INPUT.PUBLIC_FIGURE_VOICE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1RecipesProductAd400JSONResponseBodyReason30 enum.
+func (e PostV1RecipesProductAd400JSONResponseBodyReason30) Valid() bool {
+	switch e {
+	case PostV1RecipesProductAd400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1RecipesProductAd400JSONResponseBodyReason31.
+const (
+	PostV1RecipesProductAd400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID PostV1RecipesProductAd400JSONResponseBodyReason31 = "INTERNAL.OUTPUT_MEDIA_INVALID"
+)
+
+// Valid indicates whether the value is a known member of the PostV1RecipesProductAd400JSONResponseBodyReason31 enum.
+func (e PostV1RecipesProductAd400JSONResponseBodyReason31) Valid() bool {
+	switch e {
+	case PostV1RecipesProductAd400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1RecipesProductAd400JSONResponseBodyReasonCode.
+const (
+	PostV1RecipesProductAd400JSONResponseBodyReasonCodeAdminDisabled     PostV1RecipesProductAd400JSONResponseBodyReasonCode = "admin_disabled"
+	PostV1RecipesProductAd400JSONResponseBodyReasonCodeCapabilityMissing PostV1RecipesProductAd400JSONResponseBodyReasonCode = "capability_missing"
+	PostV1RecipesProductAd400JSONResponseBodyReasonCodeNotPurchased      PostV1RecipesProductAd400JSONResponseBodyReasonCode = "not_purchased"
+	PostV1RecipesProductAd400JSONResponseBodyReasonCodeRegionRestricted  PostV1RecipesProductAd400JSONResponseBodyReasonCode = "region_restricted"
+	PostV1RecipesProductAd400JSONResponseBodyReasonCodeRunwayDisabled    PostV1RecipesProductAd400JSONResponseBodyReasonCode = "runway_disabled"
+	PostV1RecipesProductAd400JSONResponseBodyReasonCodeSunset            PostV1RecipesProductAd400JSONResponseBodyReasonCode = "sunset"
+	PostV1RecipesProductAd400JSONResponseBodyReasonCodeUpgrade           PostV1RecipesProductAd400JSONResponseBodyReasonCode = "upgrade"
+)
+
+// Valid indicates whether the value is a known member of the PostV1RecipesProductAd400JSONResponseBodyReasonCode enum.
+func (e PostV1RecipesProductAd400JSONResponseBodyReasonCode) Valid() bool {
+	switch e {
+	case PostV1RecipesProductAd400JSONResponseBodyReasonCodeAdminDisabled:
+		return true
+	case PostV1RecipesProductAd400JSONResponseBodyReasonCodeCapabilityMissing:
+		return true
+	case PostV1RecipesProductAd400JSONResponseBodyReasonCodeNotPurchased:
+		return true
+	case PostV1RecipesProductAd400JSONResponseBodyReasonCodeRegionRestricted:
+		return true
+	case PostV1RecipesProductAd400JSONResponseBodyReasonCodeRunwayDisabled:
+		return true
+	case PostV1RecipesProductAd400JSONResponseBodyReasonCodeSunset:
+		return true
+	case PostV1RecipesProductAd400JSONResponseBodyReasonCodeUpgrade:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1RecipesProductCampaignImageJSONBodyVersion.
 const (
 	PostV1RecipesProductCampaignImageJSONBodyVersionN202606      PostV1RecipesProductCampaignImageJSONBodyVersion = "2026-06"
@@ -12549,6 +14238,69 @@ const (
 func (e PostV1RecipesProductCampaignImage400JSONResponseBodyReason29) Valid() bool {
 	switch e {
 	case PostV1RecipesProductCampaignImage400JSONResponseBodyReason29UNKNOWN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1RecipesProductCampaignImage400JSONResponseBodyReason30.
+const (
+	PostV1RecipesProductCampaignImage400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE PostV1RecipesProductCampaignImage400JSONResponseBodyReason30 = "SAFETY.INPUT.PUBLIC_FIGURE_VOICE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1RecipesProductCampaignImage400JSONResponseBodyReason30 enum.
+func (e PostV1RecipesProductCampaignImage400JSONResponseBodyReason30) Valid() bool {
+	switch e {
+	case PostV1RecipesProductCampaignImage400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1RecipesProductCampaignImage400JSONResponseBodyReason31.
+const (
+	PostV1RecipesProductCampaignImage400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID PostV1RecipesProductCampaignImage400JSONResponseBodyReason31 = "INTERNAL.OUTPUT_MEDIA_INVALID"
+)
+
+// Valid indicates whether the value is a known member of the PostV1RecipesProductCampaignImage400JSONResponseBodyReason31 enum.
+func (e PostV1RecipesProductCampaignImage400JSONResponseBodyReason31) Valid() bool {
+	switch e {
+	case PostV1RecipesProductCampaignImage400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1RecipesProductCampaignImage400JSONResponseBodyReasonCode.
+const (
+	PostV1RecipesProductCampaignImage400JSONResponseBodyReasonCodeAdminDisabled     PostV1RecipesProductCampaignImage400JSONResponseBodyReasonCode = "admin_disabled"
+	PostV1RecipesProductCampaignImage400JSONResponseBodyReasonCodeCapabilityMissing PostV1RecipesProductCampaignImage400JSONResponseBodyReasonCode = "capability_missing"
+	PostV1RecipesProductCampaignImage400JSONResponseBodyReasonCodeNotPurchased      PostV1RecipesProductCampaignImage400JSONResponseBodyReasonCode = "not_purchased"
+	PostV1RecipesProductCampaignImage400JSONResponseBodyReasonCodeRegionRestricted  PostV1RecipesProductCampaignImage400JSONResponseBodyReasonCode = "region_restricted"
+	PostV1RecipesProductCampaignImage400JSONResponseBodyReasonCodeRunwayDisabled    PostV1RecipesProductCampaignImage400JSONResponseBodyReasonCode = "runway_disabled"
+	PostV1RecipesProductCampaignImage400JSONResponseBodyReasonCodeSunset            PostV1RecipesProductCampaignImage400JSONResponseBodyReasonCode = "sunset"
+	PostV1RecipesProductCampaignImage400JSONResponseBodyReasonCodeUpgrade           PostV1RecipesProductCampaignImage400JSONResponseBodyReasonCode = "upgrade"
+)
+
+// Valid indicates whether the value is a known member of the PostV1RecipesProductCampaignImage400JSONResponseBodyReasonCode enum.
+func (e PostV1RecipesProductCampaignImage400JSONResponseBodyReasonCode) Valid() bool {
+	switch e {
+	case PostV1RecipesProductCampaignImage400JSONResponseBodyReasonCodeAdminDisabled:
+		return true
+	case PostV1RecipesProductCampaignImage400JSONResponseBodyReasonCodeCapabilityMissing:
+		return true
+	case PostV1RecipesProductCampaignImage400JSONResponseBodyReasonCodeNotPurchased:
+		return true
+	case PostV1RecipesProductCampaignImage400JSONResponseBodyReasonCodeRegionRestricted:
+		return true
+	case PostV1RecipesProductCampaignImage400JSONResponseBodyReasonCodeRunwayDisabled:
+		return true
+	case PostV1RecipesProductCampaignImage400JSONResponseBodyReasonCodeSunset:
+		return true
+	case PostV1RecipesProductCampaignImage400JSONResponseBodyReasonCodeUpgrade:
 		return true
 	default:
 		return false
@@ -13002,6 +14754,69 @@ func (e PostV1RecipesProductSwap400JSONResponseBodyReason29) Valid() bool {
 	}
 }
 
+// Defines values for PostV1RecipesProductSwap400JSONResponseBodyReason30.
+const (
+	PostV1RecipesProductSwap400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE PostV1RecipesProductSwap400JSONResponseBodyReason30 = "SAFETY.INPUT.PUBLIC_FIGURE_VOICE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1RecipesProductSwap400JSONResponseBodyReason30 enum.
+func (e PostV1RecipesProductSwap400JSONResponseBodyReason30) Valid() bool {
+	switch e {
+	case PostV1RecipesProductSwap400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1RecipesProductSwap400JSONResponseBodyReason31.
+const (
+	PostV1RecipesProductSwap400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID PostV1RecipesProductSwap400JSONResponseBodyReason31 = "INTERNAL.OUTPUT_MEDIA_INVALID"
+)
+
+// Valid indicates whether the value is a known member of the PostV1RecipesProductSwap400JSONResponseBodyReason31 enum.
+func (e PostV1RecipesProductSwap400JSONResponseBodyReason31) Valid() bool {
+	switch e {
+	case PostV1RecipesProductSwap400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1RecipesProductSwap400JSONResponseBodyReasonCode.
+const (
+	PostV1RecipesProductSwap400JSONResponseBodyReasonCodeAdminDisabled     PostV1RecipesProductSwap400JSONResponseBodyReasonCode = "admin_disabled"
+	PostV1RecipesProductSwap400JSONResponseBodyReasonCodeCapabilityMissing PostV1RecipesProductSwap400JSONResponseBodyReasonCode = "capability_missing"
+	PostV1RecipesProductSwap400JSONResponseBodyReasonCodeNotPurchased      PostV1RecipesProductSwap400JSONResponseBodyReasonCode = "not_purchased"
+	PostV1RecipesProductSwap400JSONResponseBodyReasonCodeRegionRestricted  PostV1RecipesProductSwap400JSONResponseBodyReasonCode = "region_restricted"
+	PostV1RecipesProductSwap400JSONResponseBodyReasonCodeRunwayDisabled    PostV1RecipesProductSwap400JSONResponseBodyReasonCode = "runway_disabled"
+	PostV1RecipesProductSwap400JSONResponseBodyReasonCodeSunset            PostV1RecipesProductSwap400JSONResponseBodyReasonCode = "sunset"
+	PostV1RecipesProductSwap400JSONResponseBodyReasonCodeUpgrade           PostV1RecipesProductSwap400JSONResponseBodyReasonCode = "upgrade"
+)
+
+// Valid indicates whether the value is a known member of the PostV1RecipesProductSwap400JSONResponseBodyReasonCode enum.
+func (e PostV1RecipesProductSwap400JSONResponseBodyReasonCode) Valid() bool {
+	switch e {
+	case PostV1RecipesProductSwap400JSONResponseBodyReasonCodeAdminDisabled:
+		return true
+	case PostV1RecipesProductSwap400JSONResponseBodyReasonCodeCapabilityMissing:
+		return true
+	case PostV1RecipesProductSwap400JSONResponseBodyReasonCodeNotPurchased:
+		return true
+	case PostV1RecipesProductSwap400JSONResponseBodyReasonCodeRegionRestricted:
+		return true
+	case PostV1RecipesProductSwap400JSONResponseBodyReasonCodeRunwayDisabled:
+		return true
+	case PostV1RecipesProductSwap400JSONResponseBodyReasonCodeSunset:
+		return true
+	case PostV1RecipesProductSwap400JSONResponseBodyReasonCodeUpgrade:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1RecipesProductUgcJSONBodyRatio.
 const (
 	PostV1RecipesProductUgcJSONBodyRatioN10801920 PostV1RecipesProductUgcJSONBodyRatio = "1080:1920"
@@ -13422,6 +15237,69 @@ const (
 func (e PostV1RecipesProductUgc400JSONResponseBodyReason29) Valid() bool {
 	switch e {
 	case PostV1RecipesProductUgc400JSONResponseBodyReason29UNKNOWN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1RecipesProductUgc400JSONResponseBodyReason30.
+const (
+	PostV1RecipesProductUgc400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE PostV1RecipesProductUgc400JSONResponseBodyReason30 = "SAFETY.INPUT.PUBLIC_FIGURE_VOICE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1RecipesProductUgc400JSONResponseBodyReason30 enum.
+func (e PostV1RecipesProductUgc400JSONResponseBodyReason30) Valid() bool {
+	switch e {
+	case PostV1RecipesProductUgc400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1RecipesProductUgc400JSONResponseBodyReason31.
+const (
+	PostV1RecipesProductUgc400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID PostV1RecipesProductUgc400JSONResponseBodyReason31 = "INTERNAL.OUTPUT_MEDIA_INVALID"
+)
+
+// Valid indicates whether the value is a known member of the PostV1RecipesProductUgc400JSONResponseBodyReason31 enum.
+func (e PostV1RecipesProductUgc400JSONResponseBodyReason31) Valid() bool {
+	switch e {
+	case PostV1RecipesProductUgc400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1RecipesProductUgc400JSONResponseBodyReasonCode.
+const (
+	PostV1RecipesProductUgc400JSONResponseBodyReasonCodeAdminDisabled     PostV1RecipesProductUgc400JSONResponseBodyReasonCode = "admin_disabled"
+	PostV1RecipesProductUgc400JSONResponseBodyReasonCodeCapabilityMissing PostV1RecipesProductUgc400JSONResponseBodyReasonCode = "capability_missing"
+	PostV1RecipesProductUgc400JSONResponseBodyReasonCodeNotPurchased      PostV1RecipesProductUgc400JSONResponseBodyReasonCode = "not_purchased"
+	PostV1RecipesProductUgc400JSONResponseBodyReasonCodeRegionRestricted  PostV1RecipesProductUgc400JSONResponseBodyReasonCode = "region_restricted"
+	PostV1RecipesProductUgc400JSONResponseBodyReasonCodeRunwayDisabled    PostV1RecipesProductUgc400JSONResponseBodyReasonCode = "runway_disabled"
+	PostV1RecipesProductUgc400JSONResponseBodyReasonCodeSunset            PostV1RecipesProductUgc400JSONResponseBodyReasonCode = "sunset"
+	PostV1RecipesProductUgc400JSONResponseBodyReasonCodeUpgrade           PostV1RecipesProductUgc400JSONResponseBodyReasonCode = "upgrade"
+)
+
+// Valid indicates whether the value is a known member of the PostV1RecipesProductUgc400JSONResponseBodyReasonCode enum.
+func (e PostV1RecipesProductUgc400JSONResponseBodyReasonCode) Valid() bool {
+	switch e {
+	case PostV1RecipesProductUgc400JSONResponseBodyReasonCodeAdminDisabled:
+		return true
+	case PostV1RecipesProductUgc400JSONResponseBodyReasonCodeCapabilityMissing:
+		return true
+	case PostV1RecipesProductUgc400JSONResponseBodyReasonCodeNotPurchased:
+		return true
+	case PostV1RecipesProductUgc400JSONResponseBodyReasonCodeRegionRestricted:
+		return true
+	case PostV1RecipesProductUgc400JSONResponseBodyReasonCodeRunwayDisabled:
+		return true
+	case PostV1RecipesProductUgc400JSONResponseBodyReasonCodeSunset:
+		return true
+	case PostV1RecipesProductUgc400JSONResponseBodyReasonCodeUpgrade:
 		return true
 	default:
 		return false
@@ -14436,6 +16314,69 @@ func (e PostV1SoundEffect400JSONResponseBodyReason29) Valid() bool {
 	}
 }
 
+// Defines values for PostV1SoundEffect400JSONResponseBodyReason30.
+const (
+	PostV1SoundEffect400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE PostV1SoundEffect400JSONResponseBodyReason30 = "SAFETY.INPUT.PUBLIC_FIGURE_VOICE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1SoundEffect400JSONResponseBodyReason30 enum.
+func (e PostV1SoundEffect400JSONResponseBodyReason30) Valid() bool {
+	switch e {
+	case PostV1SoundEffect400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1SoundEffect400JSONResponseBodyReason31.
+const (
+	PostV1SoundEffect400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID PostV1SoundEffect400JSONResponseBodyReason31 = "INTERNAL.OUTPUT_MEDIA_INVALID"
+)
+
+// Valid indicates whether the value is a known member of the PostV1SoundEffect400JSONResponseBodyReason31 enum.
+func (e PostV1SoundEffect400JSONResponseBodyReason31) Valid() bool {
+	switch e {
+	case PostV1SoundEffect400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1SoundEffect400JSONResponseBodyReasonCode.
+const (
+	PostV1SoundEffect400JSONResponseBodyReasonCodeAdminDisabled     PostV1SoundEffect400JSONResponseBodyReasonCode = "admin_disabled"
+	PostV1SoundEffect400JSONResponseBodyReasonCodeCapabilityMissing PostV1SoundEffect400JSONResponseBodyReasonCode = "capability_missing"
+	PostV1SoundEffect400JSONResponseBodyReasonCodeNotPurchased      PostV1SoundEffect400JSONResponseBodyReasonCode = "not_purchased"
+	PostV1SoundEffect400JSONResponseBodyReasonCodeRegionRestricted  PostV1SoundEffect400JSONResponseBodyReasonCode = "region_restricted"
+	PostV1SoundEffect400JSONResponseBodyReasonCodeRunwayDisabled    PostV1SoundEffect400JSONResponseBodyReasonCode = "runway_disabled"
+	PostV1SoundEffect400JSONResponseBodyReasonCodeSunset            PostV1SoundEffect400JSONResponseBodyReasonCode = "sunset"
+	PostV1SoundEffect400JSONResponseBodyReasonCodeUpgrade           PostV1SoundEffect400JSONResponseBodyReasonCode = "upgrade"
+)
+
+// Valid indicates whether the value is a known member of the PostV1SoundEffect400JSONResponseBodyReasonCode enum.
+func (e PostV1SoundEffect400JSONResponseBodyReasonCode) Valid() bool {
+	switch e {
+	case PostV1SoundEffect400JSONResponseBodyReasonCodeAdminDisabled:
+		return true
+	case PostV1SoundEffect400JSONResponseBodyReasonCodeCapabilityMissing:
+		return true
+	case PostV1SoundEffect400JSONResponseBodyReasonCodeNotPurchased:
+		return true
+	case PostV1SoundEffect400JSONResponseBodyReasonCodeRegionRestricted:
+		return true
+	case PostV1SoundEffect400JSONResponseBodyReasonCodeRunwayDisabled:
+		return true
+	case PostV1SoundEffect400JSONResponseBodyReasonCodeSunset:
+		return true
+	case PostV1SoundEffect400JSONResponseBodyReasonCodeUpgrade:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1SpeechToSpeechJSONBody0Media0Type.
 const (
 	PostV1SpeechToSpeechJSONBody0Media0TypeAudio PostV1SpeechToSpeechJSONBody0Media0Type = "audio"
@@ -15045,6 +16986,69 @@ func (e PostV1SpeechToSpeech400JSONResponseBodyReason29) Valid() bool {
 	}
 }
 
+// Defines values for PostV1SpeechToSpeech400JSONResponseBodyReason30.
+const (
+	PostV1SpeechToSpeech400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE PostV1SpeechToSpeech400JSONResponseBodyReason30 = "SAFETY.INPUT.PUBLIC_FIGURE_VOICE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1SpeechToSpeech400JSONResponseBodyReason30 enum.
+func (e PostV1SpeechToSpeech400JSONResponseBodyReason30) Valid() bool {
+	switch e {
+	case PostV1SpeechToSpeech400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1SpeechToSpeech400JSONResponseBodyReason31.
+const (
+	PostV1SpeechToSpeech400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID PostV1SpeechToSpeech400JSONResponseBodyReason31 = "INTERNAL.OUTPUT_MEDIA_INVALID"
+)
+
+// Valid indicates whether the value is a known member of the PostV1SpeechToSpeech400JSONResponseBodyReason31 enum.
+func (e PostV1SpeechToSpeech400JSONResponseBodyReason31) Valid() bool {
+	switch e {
+	case PostV1SpeechToSpeech400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1SpeechToSpeech400JSONResponseBodyReasonCode.
+const (
+	PostV1SpeechToSpeech400JSONResponseBodyReasonCodeAdminDisabled     PostV1SpeechToSpeech400JSONResponseBodyReasonCode = "admin_disabled"
+	PostV1SpeechToSpeech400JSONResponseBodyReasonCodeCapabilityMissing PostV1SpeechToSpeech400JSONResponseBodyReasonCode = "capability_missing"
+	PostV1SpeechToSpeech400JSONResponseBodyReasonCodeNotPurchased      PostV1SpeechToSpeech400JSONResponseBodyReasonCode = "not_purchased"
+	PostV1SpeechToSpeech400JSONResponseBodyReasonCodeRegionRestricted  PostV1SpeechToSpeech400JSONResponseBodyReasonCode = "region_restricted"
+	PostV1SpeechToSpeech400JSONResponseBodyReasonCodeRunwayDisabled    PostV1SpeechToSpeech400JSONResponseBodyReasonCode = "runway_disabled"
+	PostV1SpeechToSpeech400JSONResponseBodyReasonCodeSunset            PostV1SpeechToSpeech400JSONResponseBodyReasonCode = "sunset"
+	PostV1SpeechToSpeech400JSONResponseBodyReasonCodeUpgrade           PostV1SpeechToSpeech400JSONResponseBodyReasonCode = "upgrade"
+)
+
+// Valid indicates whether the value is a known member of the PostV1SpeechToSpeech400JSONResponseBodyReasonCode enum.
+func (e PostV1SpeechToSpeech400JSONResponseBodyReasonCode) Valid() bool {
+	switch e {
+	case PostV1SpeechToSpeech400JSONResponseBodyReasonCodeAdminDisabled:
+		return true
+	case PostV1SpeechToSpeech400JSONResponseBodyReasonCodeCapabilityMissing:
+		return true
+	case PostV1SpeechToSpeech400JSONResponseBodyReasonCodeNotPurchased:
+		return true
+	case PostV1SpeechToSpeech400JSONResponseBodyReasonCodeRegionRestricted:
+		return true
+	case PostV1SpeechToSpeech400JSONResponseBodyReasonCodeRunwayDisabled:
+		return true
+	case PostV1SpeechToSpeech400JSONResponseBodyReasonCodeSunset:
+		return true
+	case PostV1SpeechToSpeech400JSONResponseBodyReasonCodeUpgrade:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for GetV1TasksId200JSONResponseBody0Status.
 const (
 	GetV1TasksId200JSONResponseBody0StatusPENDING GetV1TasksId200JSONResponseBody0Status = "PENDING"
@@ -15114,6 +17118,24 @@ const (
 func (e GetV1TasksId200JSONResponseBody4Status) Valid() bool {
 	switch e {
 	case GetV1TasksId200JSONResponseBody4StatusFAILED:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV1TasksId200JSONResponseBody5AdsMediaType.
+const (
+	GetV1TasksId200JSONResponseBody5AdsMediaTypeImage GetV1TasksId200JSONResponseBody5AdsMediaType = "image"
+	GetV1TasksId200JSONResponseBody5AdsMediaTypeVideo GetV1TasksId200JSONResponseBody5AdsMediaType = "video"
+)
+
+// Valid indicates whether the value is a known member of the GetV1TasksId200JSONResponseBody5AdsMediaType enum.
+func (e GetV1TasksId200JSONResponseBody5AdsMediaType) Valid() bool {
+	switch e {
+	case GetV1TasksId200JSONResponseBody5AdsMediaTypeImage:
+		return true
+	case GetV1TasksId200JSONResponseBody5AdsMediaTypeVideo:
 		return true
 	default:
 		return false
@@ -18071,6 +20093,7 @@ const (
 	PostV1TextToImageJSONBody24RatioAuto15k   PostV1TextToImageJSONBody24Ratio = "auto_1.5k"
 	PostV1TextToImageJSONBody24RatioAuto1k    PostV1TextToImageJSONBody24Ratio = "auto_1k"
 	PostV1TextToImageJSONBody24RatioAuto2k    PostV1TextToImageJSONBody24Ratio = "auto_2k"
+	PostV1TextToImageJSONBody24RatioAuto4k    PostV1TextToImageJSONBody24Ratio = "auto_4k"
 	PostV1TextToImageJSONBody24RatioN10241024 PostV1TextToImageJSONBody24Ratio = "1024:1024"
 	PostV1TextToImageJSONBody24RatioN11522048 PostV1TextToImageJSONBody24Ratio = "1152:2048"
 	PostV1TextToImageJSONBody24RatioN1152864  PostV1TextToImageJSONBody24Ratio = "1152:864"
@@ -18087,11 +20110,19 @@ const (
 	PostV1TextToImageJSONBody24RatioN18721248 PostV1TextToImageJSONBody24Ratio = "1872:1248"
 	PostV1TextToImageJSONBody24RatioN20481152 PostV1TextToImageJSONBody24Ratio = "2048:1152"
 	PostV1TextToImageJSONBody24RatioN20482048 PostV1TextToImageJSONBody24Ratio = "2048:2048"
+	PostV1TextToImageJSONBody24RatioN21603840 PostV1TextToImageJSONBody24Ratio = "2160:3840"
+	PostV1TextToImageJSONBody24RatioN23363504 PostV1TextToImageJSONBody24Ratio = "2336:3504"
 	PostV1TextToImageJSONBody24RatioN23521008 PostV1TextToImageJSONBody24Ratio = "2352:1008"
 	PostV1TextToImageJSONBody24RatioN23681776 PostV1TextToImageJSONBody24Ratio = "2368:1776"
+	PostV1TextToImageJSONBody24RatioN24483264 PostV1TextToImageJSONBody24Ratio = "2448:3264"
 	PostV1TextToImageJSONBody24RatioN24961664 PostV1TextToImageJSONBody24Ratio = "2496:1664"
 	PostV1TextToImageJSONBody24RatioN28161584 PostV1TextToImageJSONBody24Ratio = "2816:1584"
+	PostV1TextToImageJSONBody24RatioN28802880 PostV1TextToImageJSONBody24Ratio = "2880:2880"
 	PostV1TextToImageJSONBody24RatioN31361344 PostV1TextToImageJSONBody24Ratio = "3136:1344"
+	PostV1TextToImageJSONBody24RatioN32642448 PostV1TextToImageJSONBody24Ratio = "3264:2448"
+	PostV1TextToImageJSONBody24RatioN35042336 PostV1TextToImageJSONBody24Ratio = "3504:2336"
+	PostV1TextToImageJSONBody24RatioN38402160 PostV1TextToImageJSONBody24Ratio = "3840:2160"
+	PostV1TextToImageJSONBody24RatioN43681872 PostV1TextToImageJSONBody24Ratio = "4368:1872"
 	PostV1TextToImageJSONBody24RatioN8001424  PostV1TextToImageJSONBody24Ratio = "800:1424"
 	PostV1TextToImageJSONBody24RatioN8321248  PostV1TextToImageJSONBody24Ratio = "832:1248"
 	PostV1TextToImageJSONBody24RatioN8641152  PostV1TextToImageJSONBody24Ratio = "864:1152"
@@ -18105,6 +20136,8 @@ func (e PostV1TextToImageJSONBody24Ratio) Valid() bool {
 	case PostV1TextToImageJSONBody24RatioAuto1k:
 		return true
 	case PostV1TextToImageJSONBody24RatioAuto2k:
+		return true
+	case PostV1TextToImageJSONBody24RatioAuto4k:
 		return true
 	case PostV1TextToImageJSONBody24RatioN10241024:
 		return true
@@ -18138,15 +20171,31 @@ func (e PostV1TextToImageJSONBody24Ratio) Valid() bool {
 		return true
 	case PostV1TextToImageJSONBody24RatioN20482048:
 		return true
+	case PostV1TextToImageJSONBody24RatioN21603840:
+		return true
+	case PostV1TextToImageJSONBody24RatioN23363504:
+		return true
 	case PostV1TextToImageJSONBody24RatioN23521008:
 		return true
 	case PostV1TextToImageJSONBody24RatioN23681776:
+		return true
+	case PostV1TextToImageJSONBody24RatioN24483264:
 		return true
 	case PostV1TextToImageJSONBody24RatioN24961664:
 		return true
 	case PostV1TextToImageJSONBody24RatioN28161584:
 		return true
+	case PostV1TextToImageJSONBody24RatioN28802880:
+		return true
 	case PostV1TextToImageJSONBody24RatioN31361344:
+		return true
+	case PostV1TextToImageJSONBody24RatioN32642448:
+		return true
+	case PostV1TextToImageJSONBody24RatioN35042336:
+		return true
+	case PostV1TextToImageJSONBody24RatioN38402160:
+		return true
+	case PostV1TextToImageJSONBody24RatioN43681872:
 		return true
 	case PostV1TextToImageJSONBody24RatioN8001424:
 		return true
@@ -18438,6 +20487,165 @@ func (e PostV1TextToImageJSONBody27Ratio) Valid() bool {
 	case PostV1TextToImageJSONBody27RatioN8641184:
 		return true
 	case PostV1TextToImageJSONBody27RatioN8961152:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToImageJSONBody28Background.
+const (
+	PostV1TextToImageJSONBody28BackgroundOpaque      PostV1TextToImageJSONBody28Background = "opaque"
+	PostV1TextToImageJSONBody28BackgroundTransparent PostV1TextToImageJSONBody28Background = "transparent"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToImageJSONBody28Background enum.
+func (e PostV1TextToImageJSONBody28Background) Valid() bool {
+	switch e {
+	case PostV1TextToImageJSONBody28BackgroundOpaque:
+		return true
+	case PostV1TextToImageJSONBody28BackgroundTransparent:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToImageJSONBody28MagicPrompt.
+const (
+	PostV1TextToImageJSONBody28MagicPromptAuto PostV1TextToImageJSONBody28MagicPrompt = "auto"
+	PostV1TextToImageJSONBody28MagicPromptOff  PostV1TextToImageJSONBody28MagicPrompt = "off"
+	PostV1TextToImageJSONBody28MagicPromptOn   PostV1TextToImageJSONBody28MagicPrompt = "on"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToImageJSONBody28MagicPrompt enum.
+func (e PostV1TextToImageJSONBody28MagicPrompt) Valid() bool {
+	switch e {
+	case PostV1TextToImageJSONBody28MagicPromptAuto:
+		return true
+	case PostV1TextToImageJSONBody28MagicPromptOff:
+		return true
+	case PostV1TextToImageJSONBody28MagicPromptOn:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToImageJSONBody28Model.
+const (
+	PostV1TextToImageJSONBody28ModelIdeogram46 PostV1TextToImageJSONBody28Model = "ideogram_4_6"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToImageJSONBody28Model enum.
+func (e PostV1TextToImageJSONBody28Model) Valid() bool {
+	switch e {
+	case PostV1TextToImageJSONBody28ModelIdeogram46:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToImageJSONBody28Quality.
+const (
+	PostV1TextToImageJSONBody28QualityHigh    PostV1TextToImageJSONBody28Quality = "high"
+	PostV1TextToImageJSONBody28QualityLow     PostV1TextToImageJSONBody28Quality = "low"
+	PostV1TextToImageJSONBody28QualityMedium  PostV1TextToImageJSONBody28Quality = "medium"
+	PostV1TextToImageJSONBody28QualityVeryLow PostV1TextToImageJSONBody28Quality = "very_low"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToImageJSONBody28Quality enum.
+func (e PostV1TextToImageJSONBody28Quality) Valid() bool {
+	switch e {
+	case PostV1TextToImageJSONBody28QualityHigh:
+		return true
+	case PostV1TextToImageJSONBody28QualityLow:
+		return true
+	case PostV1TextToImageJSONBody28QualityMedium:
+		return true
+	case PostV1TextToImageJSONBody28QualityVeryLow:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToImageJSONBody28Ratio.
+const (
+	PostV1TextToImageJSONBody28RatioAuto      PostV1TextToImageJSONBody28Ratio = "auto"
+	PostV1TextToImageJSONBody28RatioN14402560 PostV1TextToImageJSONBody28Ratio = "1440:2560"
+	PostV1TextToImageJSONBody28RatioN14402880 PostV1TextToImageJSONBody28Ratio = "1440:2880"
+	PostV1TextToImageJSONBody28RatioN16642496 PostV1TextToImageJSONBody28Ratio = "1664:2496"
+	PostV1TextToImageJSONBody28RatioN17282304 PostV1TextToImageJSONBody28Ratio = "1728:2304"
+	PostV1TextToImageJSONBody28RatioN17922240 PostV1TextToImageJSONBody28Ratio = "1792:2240"
+	PostV1TextToImageJSONBody28RatioN20482048 PostV1TextToImageJSONBody28Ratio = "2048:2048"
+	PostV1TextToImageJSONBody28RatioN20484096 PostV1TextToImageJSONBody28Ratio = "2048:4096"
+	PostV1TextToImageJSONBody28RatioN22401792 PostV1TextToImageJSONBody28Ratio = "2240:1792"
+	PostV1TextToImageJSONBody28RatioN23041728 PostV1TextToImageJSONBody28Ratio = "2304:1728"
+	PostV1TextToImageJSONBody28RatioN23044096 PostV1TextToImageJSONBody28Ratio = "2304:4096"
+	PostV1TextToImageJSONBody28RatioN24961664 PostV1TextToImageJSONBody28Ratio = "2496:1664"
+	PostV1TextToImageJSONBody28RatioN25601440 PostV1TextToImageJSONBody28Ratio = "2560:1440"
+	PostV1TextToImageJSONBody28RatioN25603840 PostV1TextToImageJSONBody28Ratio = "2560:3840"
+	PostV1TextToImageJSONBody28RatioN28801440 PostV1TextToImageJSONBody28Ratio = "2880:1440"
+	PostV1TextToImageJSONBody28RatioN30723840 PostV1TextToImageJSONBody28Ratio = "3072:3840"
+	PostV1TextToImageJSONBody28RatioN30724096 PostV1TextToImageJSONBody28Ratio = "3072:4096"
+	PostV1TextToImageJSONBody28RatioN38402560 PostV1TextToImageJSONBody28Ratio = "3840:2560"
+	PostV1TextToImageJSONBody28RatioN38403072 PostV1TextToImageJSONBody28Ratio = "3840:3072"
+	PostV1TextToImageJSONBody28RatioN40962048 PostV1TextToImageJSONBody28Ratio = "4096:2048"
+	PostV1TextToImageJSONBody28RatioN40962304 PostV1TextToImageJSONBody28Ratio = "4096:2304"
+	PostV1TextToImageJSONBody28RatioN40963072 PostV1TextToImageJSONBody28Ratio = "4096:3072"
+	PostV1TextToImageJSONBody28RatioN40964096 PostV1TextToImageJSONBody28Ratio = "4096:4096"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToImageJSONBody28Ratio enum.
+func (e PostV1TextToImageJSONBody28Ratio) Valid() bool {
+	switch e {
+	case PostV1TextToImageJSONBody28RatioAuto:
+		return true
+	case PostV1TextToImageJSONBody28RatioN14402560:
+		return true
+	case PostV1TextToImageJSONBody28RatioN14402880:
+		return true
+	case PostV1TextToImageJSONBody28RatioN16642496:
+		return true
+	case PostV1TextToImageJSONBody28RatioN17282304:
+		return true
+	case PostV1TextToImageJSONBody28RatioN17922240:
+		return true
+	case PostV1TextToImageJSONBody28RatioN20482048:
+		return true
+	case PostV1TextToImageJSONBody28RatioN20484096:
+		return true
+	case PostV1TextToImageJSONBody28RatioN22401792:
+		return true
+	case PostV1TextToImageJSONBody28RatioN23041728:
+		return true
+	case PostV1TextToImageJSONBody28RatioN23044096:
+		return true
+	case PostV1TextToImageJSONBody28RatioN24961664:
+		return true
+	case PostV1TextToImageJSONBody28RatioN25601440:
+		return true
+	case PostV1TextToImageJSONBody28RatioN25603840:
+		return true
+	case PostV1TextToImageJSONBody28RatioN28801440:
+		return true
+	case PostV1TextToImageJSONBody28RatioN30723840:
+		return true
+	case PostV1TextToImageJSONBody28RatioN30724096:
+		return true
+	case PostV1TextToImageJSONBody28RatioN38402560:
+		return true
+	case PostV1TextToImageJSONBody28RatioN38403072:
+		return true
+	case PostV1TextToImageJSONBody28RatioN40962048:
+		return true
+	case PostV1TextToImageJSONBody28RatioN40962304:
+		return true
+	case PostV1TextToImageJSONBody28RatioN40963072:
+		return true
+	case PostV1TextToImageJSONBody28RatioN40964096:
 		return true
 	default:
 		return false
@@ -18828,6 +21036,606 @@ const (
 func (e PostV1TextToImage400JSONResponseBodyReason29) Valid() bool {
 	switch e {
 	case PostV1TextToImage400JSONResponseBodyReason29UNKNOWN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToImage400JSONResponseBodyReason30.
+const (
+	PostV1TextToImage400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE PostV1TextToImage400JSONResponseBodyReason30 = "SAFETY.INPUT.PUBLIC_FIGURE_VOICE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToImage400JSONResponseBodyReason30 enum.
+func (e PostV1TextToImage400JSONResponseBodyReason30) Valid() bool {
+	switch e {
+	case PostV1TextToImage400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToImage400JSONResponseBodyReason31.
+const (
+	PostV1TextToImage400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID PostV1TextToImage400JSONResponseBodyReason31 = "INTERNAL.OUTPUT_MEDIA_INVALID"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToImage400JSONResponseBodyReason31 enum.
+func (e PostV1TextToImage400JSONResponseBodyReason31) Valid() bool {
+	switch e {
+	case PostV1TextToImage400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToImage400JSONResponseBodyReasonCode.
+const (
+	PostV1TextToImage400JSONResponseBodyReasonCodeAdminDisabled     PostV1TextToImage400JSONResponseBodyReasonCode = "admin_disabled"
+	PostV1TextToImage400JSONResponseBodyReasonCodeCapabilityMissing PostV1TextToImage400JSONResponseBodyReasonCode = "capability_missing"
+	PostV1TextToImage400JSONResponseBodyReasonCodeNotPurchased      PostV1TextToImage400JSONResponseBodyReasonCode = "not_purchased"
+	PostV1TextToImage400JSONResponseBodyReasonCodeRegionRestricted  PostV1TextToImage400JSONResponseBodyReasonCode = "region_restricted"
+	PostV1TextToImage400JSONResponseBodyReasonCodeRunwayDisabled    PostV1TextToImage400JSONResponseBodyReasonCode = "runway_disabled"
+	PostV1TextToImage400JSONResponseBodyReasonCodeSunset            PostV1TextToImage400JSONResponseBodyReasonCode = "sunset"
+	PostV1TextToImage400JSONResponseBodyReasonCodeUpgrade           PostV1TextToImage400JSONResponseBodyReasonCode = "upgrade"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToImage400JSONResponseBodyReasonCode enum.
+func (e PostV1TextToImage400JSONResponseBodyReasonCode) Valid() bool {
+	switch e {
+	case PostV1TextToImage400JSONResponseBodyReasonCodeAdminDisabled:
+		return true
+	case PostV1TextToImage400JSONResponseBodyReasonCodeCapabilityMissing:
+		return true
+	case PostV1TextToImage400JSONResponseBodyReasonCodeNotPurchased:
+		return true
+	case PostV1TextToImage400JSONResponseBodyReasonCodeRegionRestricted:
+		return true
+	case PostV1TextToImage400JSONResponseBodyReasonCodeRunwayDisabled:
+		return true
+	case PostV1TextToImage400JSONResponseBodyReasonCodeSunset:
+		return true
+	case PostV1TextToImage400JSONResponseBodyReasonCodeUpgrade:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMeshJSONBody0GeometryQuality.
+const (
+	PostV1TextToMeshJSONBody0GeometryQualityDetailed PostV1TextToMeshJSONBody0GeometryQuality = "detailed"
+	PostV1TextToMeshJSONBody0GeometryQualityStandard PostV1TextToMeshJSONBody0GeometryQuality = "standard"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMeshJSONBody0GeometryQuality enum.
+func (e PostV1TextToMeshJSONBody0GeometryQuality) Valid() bool {
+	switch e {
+	case PostV1TextToMeshJSONBody0GeometryQualityDetailed:
+		return true
+	case PostV1TextToMeshJSONBody0GeometryQualityStandard:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMeshJSONBody0Model.
+const (
+	PostV1TextToMeshJSONBody0ModelTripo3dH31 PostV1TextToMeshJSONBody0Model = "tripo3d_h3_1"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMeshJSONBody0Model enum.
+func (e PostV1TextToMeshJSONBody0Model) Valid() bool {
+	switch e {
+	case PostV1TextToMeshJSONBody0ModelTripo3dH31:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMeshJSONBody0TextureQuality.
+const (
+	PostV1TextToMeshJSONBody0TextureQualityDetailed PostV1TextToMeshJSONBody0TextureQuality = "detailed"
+	PostV1TextToMeshJSONBody0TextureQualityStandard PostV1TextToMeshJSONBody0TextureQuality = "standard"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMeshJSONBody0TextureQuality enum.
+func (e PostV1TextToMeshJSONBody0TextureQuality) Valid() bool {
+	switch e {
+	case PostV1TextToMeshJSONBody0TextureQualityDetailed:
+		return true
+	case PostV1TextToMeshJSONBody0TextureQualityStandard:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMeshJSONBody1GenerateType.
+const (
+	PostV1TextToMeshJSONBody1GenerateTypeGeometry PostV1TextToMeshJSONBody1GenerateType = "Geometry"
+	PostV1TextToMeshJSONBody1GenerateTypeNormal   PostV1TextToMeshJSONBody1GenerateType = "Normal"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMeshJSONBody1GenerateType enum.
+func (e PostV1TextToMeshJSONBody1GenerateType) Valid() bool {
+	switch e {
+	case PostV1TextToMeshJSONBody1GenerateTypeGeometry:
+		return true
+	case PostV1TextToMeshJSONBody1GenerateTypeNormal:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMeshJSONBody1Model.
+const (
+	PostV1TextToMeshJSONBody1ModelHunyuan3d31Pro PostV1TextToMeshJSONBody1Model = "hunyuan_3d_3_1_pro"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMeshJSONBody1Model enum.
+func (e PostV1TextToMeshJSONBody1Model) Valid() bool {
+	switch e {
+	case PostV1TextToMeshJSONBody1ModelHunyuan3d31Pro:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMesh400JSONResponseBodyReason1.
+const (
+	PostV1TextToMesh400JSONResponseBodyReason1SAFETYINPUTPUBLICFIGURE PostV1TextToMesh400JSONResponseBodyReason1 = "SAFETY.INPUT.PUBLIC_FIGURE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMesh400JSONResponseBodyReason1 enum.
+func (e PostV1TextToMesh400JSONResponseBodyReason1) Valid() bool {
+	switch e {
+	case PostV1TextToMesh400JSONResponseBodyReason1SAFETYINPUTPUBLICFIGURE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMesh400JSONResponseBodyReason2.
+const (
+	PostV1TextToMesh400JSONResponseBodyReason2SAFETYINPUTPUBLICFIGUREVOICE PostV1TextToMesh400JSONResponseBodyReason2 = "SAFETY.INPUT.PUBLIC_FIGURE_VOICE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMesh400JSONResponseBodyReason2 enum.
+func (e PostV1TextToMesh400JSONResponseBodyReason2) Valid() bool {
+	switch e {
+	case PostV1TextToMesh400JSONResponseBodyReason2SAFETYINPUTPUBLICFIGUREVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMesh400JSONResponseBodyReason3.
+const (
+	PostV1TextToMesh400JSONResponseBodyReason3SAFETYINPUTMULTIMODAL PostV1TextToMesh400JSONResponseBodyReason3 = "SAFETY.INPUT.MULTIMODAL"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMesh400JSONResponseBodyReason3 enum.
+func (e PostV1TextToMesh400JSONResponseBodyReason3) Valid() bool {
+	switch e {
+	case PostV1TextToMesh400JSONResponseBodyReason3SAFETYINPUTMULTIMODAL:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMesh400JSONResponseBodyReason4.
+const (
+	PostV1TextToMesh400JSONResponseBodyReason4SAFETYOUTPUTMULTIMODAL PostV1TextToMesh400JSONResponseBodyReason4 = "SAFETY.OUTPUT.MULTIMODAL"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMesh400JSONResponseBodyReason4 enum.
+func (e PostV1TextToMesh400JSONResponseBodyReason4) Valid() bool {
+	switch e {
+	case PostV1TextToMesh400JSONResponseBodyReason4SAFETYOUTPUTMULTIMODAL:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMesh400JSONResponseBodyReason5.
+const (
+	PostV1TextToMesh400JSONResponseBodyReason5SAFETYINPUTTHIRDPARTY PostV1TextToMesh400JSONResponseBodyReason5 = "SAFETY.INPUT.THIRD_PARTY"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMesh400JSONResponseBodyReason5 enum.
+func (e PostV1TextToMesh400JSONResponseBodyReason5) Valid() bool {
+	switch e {
+	case PostV1TextToMesh400JSONResponseBodyReason5SAFETYINPUTTHIRDPARTY:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMesh400JSONResponseBodyReason6.
+const (
+	PostV1TextToMesh400JSONResponseBodyReason6SAFETYOUTPUTTHIRDPARTY PostV1TextToMesh400JSONResponseBodyReason6 = "SAFETY.OUTPUT.THIRD_PARTY"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMesh400JSONResponseBodyReason6 enum.
+func (e PostV1TextToMesh400JSONResponseBodyReason6) Valid() bool {
+	switch e {
+	case PostV1TextToMesh400JSONResponseBodyReason6SAFETYOUTPUTTHIRDPARTY:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMesh400JSONResponseBodyReason7.
+const (
+	PostV1TextToMesh400JSONResponseBodyReason7INPUTPREPROCESSINGSAFETYTHIRDPARTY PostV1TextToMesh400JSONResponseBodyReason7 = "INPUT_PREPROCESSING.SAFETY.THIRD_PARTY"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMesh400JSONResponseBodyReason7 enum.
+func (e PostV1TextToMesh400JSONResponseBodyReason7) Valid() bool {
+	switch e {
+	case PostV1TextToMesh400JSONResponseBodyReason7INPUTPREPROCESSINGSAFETYTHIRDPARTY:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMesh400JSONResponseBodyReason8.
+const (
+	PostV1TextToMesh400JSONResponseBodyReason8DEPRECATEDMODELTHIRDPARTY PostV1TextToMesh400JSONResponseBodyReason8 = "DEPRECATED_MODEL.THIRD_PARTY"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMesh400JSONResponseBodyReason8 enum.
+func (e PostV1TextToMesh400JSONResponseBodyReason8) Valid() bool {
+	switch e {
+	case PostV1TextToMesh400JSONResponseBodyReason8DEPRECATEDMODELTHIRDPARTY:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMesh400JSONResponseBodyReason9.
+const (
+	PostV1TextToMesh400JSONResponseBodyReason9DEPRECATEDMODEL PostV1TextToMesh400JSONResponseBodyReason9 = "DEPRECATED_MODEL"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMesh400JSONResponseBodyReason9 enum.
+func (e PostV1TextToMesh400JSONResponseBodyReason9) Valid() bool {
+	switch e {
+	case PostV1TextToMesh400JSONResponseBodyReason9DEPRECATEDMODEL:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMesh400JSONResponseBodyReason12.
+const (
+	PostV1TextToMesh400JSONResponseBodyReason12INPUTPREPROCESSINGINTERNAL PostV1TextToMesh400JSONResponseBodyReason12 = "INPUT_PREPROCESSING.INTERNAL"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMesh400JSONResponseBodyReason12 enum.
+func (e PostV1TextToMesh400JSONResponseBodyReason12) Valid() bool {
+	switch e {
+	case PostV1TextToMesh400JSONResponseBodyReason12INPUTPREPROCESSINGINTERNAL:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMesh400JSONResponseBodyReason13.
+const (
+	PostV1TextToMesh400JSONResponseBodyReason13INPUTPREPROCESSINGVALIDATION PostV1TextToMesh400JSONResponseBodyReason13 = "INPUT_PREPROCESSING.VALIDATION"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMesh400JSONResponseBodyReason13 enum.
+func (e PostV1TextToMesh400JSONResponseBodyReason13) Valid() bool {
+	switch e {
+	case PostV1TextToMesh400JSONResponseBodyReason13INPUTPREPROCESSINGVALIDATION:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMesh400JSONResponseBodyReason14.
+const (
+	PostV1TextToMesh400JSONResponseBodyReason14INPUTVALIDATIONVIDEOTOOMANYSHOTS PostV1TextToMesh400JSONResponseBodyReason14 = "INPUT_VALIDATION.VIDEO.TOO_MANY_SHOTS"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMesh400JSONResponseBodyReason14 enum.
+func (e PostV1TextToMesh400JSONResponseBodyReason14) Valid() bool {
+	switch e {
+	case PostV1TextToMesh400JSONResponseBodyReason14INPUTVALIDATIONVIDEOTOOMANYSHOTS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMesh400JSONResponseBodyReason15.
+const (
+	PostV1TextToMesh400JSONResponseBodyReason15INPUTVALIDATIONVIDEOUNSUPPORTEDFPS PostV1TextToMesh400JSONResponseBodyReason15 = "INPUT_VALIDATION.VIDEO.UNSUPPORTED_FPS"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMesh400JSONResponseBodyReason15 enum.
+func (e PostV1TextToMesh400JSONResponseBodyReason15) Valid() bool {
+	switch e {
+	case PostV1TextToMesh400JSONResponseBodyReason15INPUTVALIDATIONVIDEOUNSUPPORTEDFPS:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMesh400JSONResponseBodyReason16.
+const (
+	PostV1TextToMesh400JSONResponseBodyReason16INPUTVALIDATIONVIDEOHDRSOURCE PostV1TextToMesh400JSONResponseBodyReason16 = "INPUT_VALIDATION.VIDEO.HDR_SOURCE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMesh400JSONResponseBodyReason16 enum.
+func (e PostV1TextToMesh400JSONResponseBodyReason16) Valid() bool {
+	switch e {
+	case PostV1TextToMesh400JSONResponseBodyReason16INPUTVALIDATIONVIDEOHDRSOURCE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMesh400JSONResponseBodyReason17.
+const (
+	PostV1TextToMesh400JSONResponseBodyReason17INPUTVALIDATIONVIDEOUNSUPPORTEDCODEC PostV1TextToMesh400JSONResponseBodyReason17 = "INPUT_VALIDATION.VIDEO.UNSUPPORTED_CODEC"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMesh400JSONResponseBodyReason17 enum.
+func (e PostV1TextToMesh400JSONResponseBodyReason17) Valid() bool {
+	switch e {
+	case PostV1TextToMesh400JSONResponseBodyReason17INPUTVALIDATIONVIDEOUNSUPPORTEDCODEC:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMesh400JSONResponseBodyReason18.
+const (
+	PostV1TextToMesh400JSONResponseBodyReason18ASSETMISSING PostV1TextToMesh400JSONResponseBodyReason18 = "ASSET.MISSING"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMesh400JSONResponseBodyReason18 enum.
+func (e PostV1TextToMesh400JSONResponseBodyReason18) Valid() bool {
+	switch e {
+	case PostV1TextToMesh400JSONResponseBodyReason18ASSETMISSING:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMesh400JSONResponseBodyReason19.
+const (
+	PostV1TextToMesh400JSONResponseBodyReason19ASSETINVALID PostV1TextToMesh400JSONResponseBodyReason19 = "ASSET.INVALID"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMesh400JSONResponseBodyReason19 enum.
+func (e PostV1TextToMesh400JSONResponseBodyReason19) Valid() bool {
+	switch e {
+	case PostV1TextToMesh400JSONResponseBodyReason19ASSETINVALID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMesh400JSONResponseBodyReason20.
+const (
+	PostV1TextToMesh400JSONResponseBodyReason20SANDBOXWORKSPACELIMIT PostV1TextToMesh400JSONResponseBodyReason20 = "SANDBOX.WORKSPACE_LIMIT"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMesh400JSONResponseBodyReason20 enum.
+func (e PostV1TextToMesh400JSONResponseBodyReason20) Valid() bool {
+	switch e {
+	case PostV1TextToMesh400JSONResponseBodyReason20SANDBOXWORKSPACELIMIT:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMesh400JSONResponseBodyReason21.
+const (
+	PostV1TextToMesh400JSONResponseBodyReason21SANDBOXCONTAINERLOST PostV1TextToMesh400JSONResponseBodyReason21 = "SANDBOX.CONTAINER_LOST"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMesh400JSONResponseBodyReason21 enum.
+func (e PostV1TextToMesh400JSONResponseBodyReason21) Valid() bool {
+	switch e {
+	case PostV1TextToMesh400JSONResponseBodyReason21SANDBOXCONTAINERLOST:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMesh400JSONResponseBodyReason22.
+const (
+	PostV1TextToMesh400JSONResponseBodyReason22SANDBOXNOTRESUMABLE PostV1TextToMesh400JSONResponseBodyReason22 = "SANDBOX.NOT_RESUMABLE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMesh400JSONResponseBodyReason22 enum.
+func (e PostV1TextToMesh400JSONResponseBodyReason22) Valid() bool {
+	switch e {
+	case PostV1TextToMesh400JSONResponseBodyReason22SANDBOXNOTRESUMABLE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMesh400JSONResponseBodyReason23.
+const (
+	PostV1TextToMesh400JSONResponseBodyReason23FORBIDDEN PostV1TextToMesh400JSONResponseBodyReason23 = "FORBIDDEN"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMesh400JSONResponseBodyReason23 enum.
+func (e PostV1TextToMesh400JSONResponseBodyReason23) Valid() bool {
+	switch e {
+	case PostV1TextToMesh400JSONResponseBodyReason23FORBIDDEN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMesh400JSONResponseBodyReason24.
+const (
+	PostV1TextToMesh400JSONResponseBodyReason24QUOTA PostV1TextToMesh400JSONResponseBodyReason24 = "QUOTA"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMesh400JSONResponseBodyReason24 enum.
+func (e PostV1TextToMesh400JSONResponseBodyReason24) Valid() bool {
+	switch e {
+	case PostV1TextToMesh400JSONResponseBodyReason24QUOTA:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMesh400JSONResponseBodyReason26.
+const (
+	PostV1TextToMesh400JSONResponseBodyReason26INTERNALTIMEOUT PostV1TextToMesh400JSONResponseBodyReason26 = "INTERNAL.TIMEOUT"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMesh400JSONResponseBodyReason26 enum.
+func (e PostV1TextToMesh400JSONResponseBodyReason26) Valid() bool {
+	switch e {
+	case PostV1TextToMesh400JSONResponseBodyReason26INTERNALTIMEOUT:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMesh400JSONResponseBodyReason27.
+const (
+	PostV1TextToMesh400JSONResponseBodyReason27INTERNALHDRCOMPOSE PostV1TextToMesh400JSONResponseBodyReason27 = "INTERNAL.HDR_COMPOSE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMesh400JSONResponseBodyReason27 enum.
+func (e PostV1TextToMesh400JSONResponseBodyReason27) Valid() bool {
+	switch e {
+	case PostV1TextToMesh400JSONResponseBodyReason27INTERNALHDRCOMPOSE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMesh400JSONResponseBodyReason28.
+const (
+	PostV1TextToMesh400JSONResponseBodyReason28INTERNALOUTPUTMEDIAINVALID PostV1TextToMesh400JSONResponseBodyReason28 = "INTERNAL.OUTPUT_MEDIA_INVALID"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMesh400JSONResponseBodyReason28 enum.
+func (e PostV1TextToMesh400JSONResponseBodyReason28) Valid() bool {
+	switch e {
+	case PostV1TextToMesh400JSONResponseBodyReason28INTERNALOUTPUTMEDIAINVALID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMesh400JSONResponseBodyReason29.
+const (
+	PostV1TextToMesh400JSONResponseBodyReason29INTERNALRESOURCES PostV1TextToMesh400JSONResponseBodyReason29 = "INTERNAL.RESOURCES"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMesh400JSONResponseBodyReason29 enum.
+func (e PostV1TextToMesh400JSONResponseBodyReason29) Valid() bool {
+	switch e {
+	case PostV1TextToMesh400JSONResponseBodyReason29INTERNALRESOURCES:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMesh400JSONResponseBodyReason30.
+const (
+	PostV1TextToMesh400JSONResponseBodyReason30INTERNAL PostV1TextToMesh400JSONResponseBodyReason30 = "INTERNAL"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMesh400JSONResponseBodyReason30 enum.
+func (e PostV1TextToMesh400JSONResponseBodyReason30) Valid() bool {
+	switch e {
+	case PostV1TextToMesh400JSONResponseBodyReason30INTERNAL:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMesh400JSONResponseBodyReason31.
+const (
+	PostV1TextToMesh400JSONResponseBodyReason31UNKNOWN PostV1TextToMesh400JSONResponseBodyReason31 = "UNKNOWN"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMesh400JSONResponseBodyReason31 enum.
+func (e PostV1TextToMesh400JSONResponseBodyReason31) Valid() bool {
+	switch e {
+	case PostV1TextToMesh400JSONResponseBodyReason31UNKNOWN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMesh400JSONResponseBodyReasonCode.
+const (
+	PostV1TextToMesh400JSONResponseBodyReasonCodeAdminDisabled     PostV1TextToMesh400JSONResponseBodyReasonCode = "admin_disabled"
+	PostV1TextToMesh400JSONResponseBodyReasonCodeCapabilityMissing PostV1TextToMesh400JSONResponseBodyReasonCode = "capability_missing"
+	PostV1TextToMesh400JSONResponseBodyReasonCodeNotPurchased      PostV1TextToMesh400JSONResponseBodyReasonCode = "not_purchased"
+	PostV1TextToMesh400JSONResponseBodyReasonCodeRegionRestricted  PostV1TextToMesh400JSONResponseBodyReasonCode = "region_restricted"
+	PostV1TextToMesh400JSONResponseBodyReasonCodeRunwayDisabled    PostV1TextToMesh400JSONResponseBodyReasonCode = "runway_disabled"
+	PostV1TextToMesh400JSONResponseBodyReasonCodeSunset            PostV1TextToMesh400JSONResponseBodyReasonCode = "sunset"
+	PostV1TextToMesh400JSONResponseBodyReasonCodeUpgrade           PostV1TextToMesh400JSONResponseBodyReasonCode = "upgrade"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMesh400JSONResponseBodyReasonCode enum.
+func (e PostV1TextToMesh400JSONResponseBodyReasonCode) Valid() bool {
+	switch e {
+	case PostV1TextToMesh400JSONResponseBodyReasonCodeAdminDisabled:
+		return true
+	case PostV1TextToMesh400JSONResponseBodyReasonCodeCapabilityMissing:
+		return true
+	case PostV1TextToMesh400JSONResponseBodyReasonCodeNotPurchased:
+		return true
+	case PostV1TextToMesh400JSONResponseBodyReasonCodeRegionRestricted:
+		return true
+	case PostV1TextToMesh400JSONResponseBodyReasonCodeRunwayDisabled:
+		return true
+	case PostV1TextToMesh400JSONResponseBodyReasonCodeSunset:
+		return true
+	case PostV1TextToMesh400JSONResponseBodyReasonCodeUpgrade:
 		return true
 	default:
 		return false
@@ -19233,6 +22041,69 @@ const (
 func (e PostV1TextToMusic400JSONResponseBodyReason29) Valid() bool {
 	switch e {
 	case PostV1TextToMusic400JSONResponseBodyReason29UNKNOWN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMusic400JSONResponseBodyReason30.
+const (
+	PostV1TextToMusic400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE PostV1TextToMusic400JSONResponseBodyReason30 = "SAFETY.INPUT.PUBLIC_FIGURE_VOICE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMusic400JSONResponseBodyReason30 enum.
+func (e PostV1TextToMusic400JSONResponseBodyReason30) Valid() bool {
+	switch e {
+	case PostV1TextToMusic400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMusic400JSONResponseBodyReason31.
+const (
+	PostV1TextToMusic400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID PostV1TextToMusic400JSONResponseBodyReason31 = "INTERNAL.OUTPUT_MEDIA_INVALID"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMusic400JSONResponseBodyReason31 enum.
+func (e PostV1TextToMusic400JSONResponseBodyReason31) Valid() bool {
+	switch e {
+	case PostV1TextToMusic400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMusic400JSONResponseBodyReasonCode.
+const (
+	PostV1TextToMusic400JSONResponseBodyReasonCodeAdminDisabled     PostV1TextToMusic400JSONResponseBodyReasonCode = "admin_disabled"
+	PostV1TextToMusic400JSONResponseBodyReasonCodeCapabilityMissing PostV1TextToMusic400JSONResponseBodyReasonCode = "capability_missing"
+	PostV1TextToMusic400JSONResponseBodyReasonCodeNotPurchased      PostV1TextToMusic400JSONResponseBodyReasonCode = "not_purchased"
+	PostV1TextToMusic400JSONResponseBodyReasonCodeRegionRestricted  PostV1TextToMusic400JSONResponseBodyReasonCode = "region_restricted"
+	PostV1TextToMusic400JSONResponseBodyReasonCodeRunwayDisabled    PostV1TextToMusic400JSONResponseBodyReasonCode = "runway_disabled"
+	PostV1TextToMusic400JSONResponseBodyReasonCodeSunset            PostV1TextToMusic400JSONResponseBodyReasonCode = "sunset"
+	PostV1TextToMusic400JSONResponseBodyReasonCodeUpgrade           PostV1TextToMusic400JSONResponseBodyReasonCode = "upgrade"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMusic400JSONResponseBodyReasonCode enum.
+func (e PostV1TextToMusic400JSONResponseBodyReasonCode) Valid() bool {
+	switch e {
+	case PostV1TextToMusic400JSONResponseBodyReasonCodeAdminDisabled:
+		return true
+	case PostV1TextToMusic400JSONResponseBodyReasonCodeCapabilityMissing:
+		return true
+	case PostV1TextToMusic400JSONResponseBodyReasonCodeNotPurchased:
+		return true
+	case PostV1TextToMusic400JSONResponseBodyReasonCodeRegionRestricted:
+		return true
+	case PostV1TextToMusic400JSONResponseBodyReasonCodeRunwayDisabled:
+		return true
+	case PostV1TextToMusic400JSONResponseBodyReasonCodeSunset:
+		return true
+	case PostV1TextToMusic400JSONResponseBodyReasonCodeUpgrade:
 		return true
 	default:
 		return false
@@ -19983,6 +22854,210 @@ func (e PostV1TextToSpeechJSONBody5Voice1Type) Valid() bool {
 	}
 }
 
+// Defines values for PostV1TextToSpeechJSONBody6Model.
+const (
+	PostV1TextToSpeechJSONBody6ModelElevenV4Turbo PostV1TextToSpeechJSONBody6Model = "eleven_v4_turbo"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToSpeechJSONBody6Model enum.
+func (e PostV1TextToSpeechJSONBody6Model) Valid() bool {
+	switch e {
+	case PostV1TextToSpeechJSONBody6ModelElevenV4Turbo:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToSpeechJSONBody6Voice0PresetId.
+const (
+	PostV1TextToSpeechJSONBody6Voice0PresetIdArjun    PostV1TextToSpeechJSONBody6Voice0PresetId = "Arjun"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdBenjamin PostV1TextToSpeechJSONBody6Voice0PresetId = "Benjamin"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdBernard  PostV1TextToSpeechJSONBody6Voice0PresetId = "Bernard"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdBilly    PostV1TextToSpeechJSONBody6Voice0PresetId = "Billy"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdBrodie   PostV1TextToSpeechJSONBody6Voice0PresetId = "Brodie"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdChad     PostV1TextToSpeechJSONBody6Voice0PresetId = "Chad"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdClaudia  PostV1TextToSpeechJSONBody6Voice0PresetId = "Claudia"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdClint    PostV1TextToSpeechJSONBody6Voice0PresetId = "Clint"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdEleanor  PostV1TextToSpeechJSONBody6Voice0PresetId = "Eleanor"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdElias    PostV1TextToSpeechJSONBody6Voice0PresetId = "Elias"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdElla     PostV1TextToSpeechJSONBody6Voice0PresetId = "Ella"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdElliot   PostV1TextToSpeechJSONBody6Voice0PresetId = "Elliot"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdFrank    PostV1TextToSpeechJSONBody6Voice0PresetId = "Frank"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdGrungle  PostV1TextToSpeechJSONBody6Voice0PresetId = "Grungle"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdJack     PostV1TextToSpeechJSONBody6Voice0PresetId = "Jack"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdJames    PostV1TextToSpeechJSONBody6Voice0PresetId = "James"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdKatie    PostV1TextToSpeechJSONBody6Voice0PresetId = "Katie"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdKendrick PostV1TextToSpeechJSONBody6Voice0PresetId = "Kendrick"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdKiana    PostV1TextToSpeechJSONBody6Voice0PresetId = "Kiana"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdKirk     PostV1TextToSpeechJSONBody6Voice0PresetId = "Kirk"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdKylie    PostV1TextToSpeechJSONBody6Voice0PresetId = "Kylie"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdLara     PostV1TextToSpeechJSONBody6Voice0PresetId = "Lara"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdLeslie   PostV1TextToSpeechJSONBody6Voice0PresetId = "Leslie"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdLisa     PostV1TextToSpeechJSONBody6Voice0PresetId = "Lisa"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdMabel    PostV1TextToSpeechJSONBody6Voice0PresetId = "Mabel"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdMaggie   PostV1TextToSpeechJSONBody6Voice0PresetId = "Maggie"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdMalachi  PostV1TextToSpeechJSONBody6Voice0PresetId = "Malachi"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdMariah   PostV1TextToSpeechJSONBody6Voice0PresetId = "Mariah"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdMark     PostV1TextToSpeechJSONBody6Voice0PresetId = "Mark"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdMarlene  PostV1TextToSpeechJSONBody6Voice0PresetId = "Marlene"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdMartin   PostV1TextToSpeechJSONBody6Voice0PresetId = "Martin"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdMaya     PostV1TextToSpeechJSONBody6Voice0PresetId = "Maya"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdMiriam   PostV1TextToSpeechJSONBody6Voice0PresetId = "Miriam"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdMonster  PostV1TextToSpeechJSONBody6Voice0PresetId = "Monster"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdMyrna    PostV1TextToSpeechJSONBody6Voice0PresetId = "Myrna"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdNiki     PostV1TextToSpeechJSONBody6Voice0PresetId = "Niki"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdNoah     PostV1TextToSpeechJSONBody6Voice0PresetId = "Noah"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdPaula    PostV1TextToSpeechJSONBody6Voice0PresetId = "Paula"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdPip      PostV1TextToSpeechJSONBody6Voice0PresetId = "Pip"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdRachel   PostV1TextToSpeechJSONBody6Voice0PresetId = "Rachel"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdRagnar   PostV1TextToSpeechJSONBody6Voice0PresetId = "Ragnar"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdRina     PostV1TextToSpeechJSONBody6Voice0PresetId = "Rina"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdRusty    PostV1TextToSpeechJSONBody6Voice0PresetId = "Rusty"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdSandra   PostV1TextToSpeechJSONBody6Voice0PresetId = "Sandra"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdSerene   PostV1TextToSpeechJSONBody6Voice0PresetId = "Serene"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdTom      PostV1TextToSpeechJSONBody6Voice0PresetId = "Tom"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdVincent  PostV1TextToSpeechJSONBody6Voice0PresetId = "Vincent"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdWanda    PostV1TextToSpeechJSONBody6Voice0PresetId = "Wanda"
+	PostV1TextToSpeechJSONBody6Voice0PresetIdXylar    PostV1TextToSpeechJSONBody6Voice0PresetId = "Xylar"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToSpeechJSONBody6Voice0PresetId enum.
+func (e PostV1TextToSpeechJSONBody6Voice0PresetId) Valid() bool {
+	switch e {
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdArjun:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdBenjamin:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdBernard:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdBilly:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdBrodie:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdChad:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdClaudia:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdClint:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdEleanor:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdElias:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdElla:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdElliot:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdFrank:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdGrungle:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdJack:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdJames:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdKatie:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdKendrick:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdKiana:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdKirk:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdKylie:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdLara:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdLeslie:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdLisa:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdMabel:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdMaggie:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdMalachi:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdMariah:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdMark:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdMarlene:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdMartin:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdMaya:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdMiriam:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdMonster:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdMyrna:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdNiki:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdNoah:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdPaula:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdPip:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdRachel:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdRagnar:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdRina:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdRusty:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdSandra:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdSerene:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdTom:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdVincent:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdWanda:
+		return true
+	case PostV1TextToSpeechJSONBody6Voice0PresetIdXylar:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToSpeechJSONBody6Voice0Type.
+const (
+	PostV1TextToSpeechJSONBody6Voice0TypeRunwayPreset PostV1TextToSpeechJSONBody6Voice0Type = "runway-preset"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToSpeechJSONBody6Voice0Type enum.
+func (e PostV1TextToSpeechJSONBody6Voice0Type) Valid() bool {
+	switch e {
+	case PostV1TextToSpeechJSONBody6Voice0TypeRunwayPreset:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToSpeechJSONBody6Voice1Type.
+const (
+	PostV1TextToSpeechJSONBody6Voice1TypeCustom PostV1TextToSpeechJSONBody6Voice1Type = "custom"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToSpeechJSONBody6Voice1Type enum.
+func (e PostV1TextToSpeechJSONBody6Voice1Type) Valid() bool {
+	switch e {
+	case PostV1TextToSpeechJSONBody6Voice1TypeCustom:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1TextToSpeech400JSONResponseBodyReason1.
 const (
 	PostV1TextToSpeech400JSONResponseBodyReason1SAFETYINPUTPUBLICFIGURE PostV1TextToSpeech400JSONResponseBodyReason1 = "SAFETY.INPUT.PUBLIC_FIGURE"
@@ -20367,6 +23442,69 @@ const (
 func (e PostV1TextToSpeech400JSONResponseBodyReason29) Valid() bool {
 	switch e {
 	case PostV1TextToSpeech400JSONResponseBodyReason29UNKNOWN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToSpeech400JSONResponseBodyReason30.
+const (
+	PostV1TextToSpeech400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE PostV1TextToSpeech400JSONResponseBodyReason30 = "SAFETY.INPUT.PUBLIC_FIGURE_VOICE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToSpeech400JSONResponseBodyReason30 enum.
+func (e PostV1TextToSpeech400JSONResponseBodyReason30) Valid() bool {
+	switch e {
+	case PostV1TextToSpeech400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToSpeech400JSONResponseBodyReason31.
+const (
+	PostV1TextToSpeech400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID PostV1TextToSpeech400JSONResponseBodyReason31 = "INTERNAL.OUTPUT_MEDIA_INVALID"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToSpeech400JSONResponseBodyReason31 enum.
+func (e PostV1TextToSpeech400JSONResponseBodyReason31) Valid() bool {
+	switch e {
+	case PostV1TextToSpeech400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToSpeech400JSONResponseBodyReasonCode.
+const (
+	PostV1TextToSpeech400JSONResponseBodyReasonCodeAdminDisabled     PostV1TextToSpeech400JSONResponseBodyReasonCode = "admin_disabled"
+	PostV1TextToSpeech400JSONResponseBodyReasonCodeCapabilityMissing PostV1TextToSpeech400JSONResponseBodyReasonCode = "capability_missing"
+	PostV1TextToSpeech400JSONResponseBodyReasonCodeNotPurchased      PostV1TextToSpeech400JSONResponseBodyReasonCode = "not_purchased"
+	PostV1TextToSpeech400JSONResponseBodyReasonCodeRegionRestricted  PostV1TextToSpeech400JSONResponseBodyReasonCode = "region_restricted"
+	PostV1TextToSpeech400JSONResponseBodyReasonCodeRunwayDisabled    PostV1TextToSpeech400JSONResponseBodyReasonCode = "runway_disabled"
+	PostV1TextToSpeech400JSONResponseBodyReasonCodeSunset            PostV1TextToSpeech400JSONResponseBodyReasonCode = "sunset"
+	PostV1TextToSpeech400JSONResponseBodyReasonCodeUpgrade           PostV1TextToSpeech400JSONResponseBodyReasonCode = "upgrade"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToSpeech400JSONResponseBodyReasonCode enum.
+func (e PostV1TextToSpeech400JSONResponseBodyReasonCode) Valid() bool {
+	switch e {
+	case PostV1TextToSpeech400JSONResponseBodyReasonCodeAdminDisabled:
+		return true
+	case PostV1TextToSpeech400JSONResponseBodyReasonCodeCapabilityMissing:
+		return true
+	case PostV1TextToSpeech400JSONResponseBodyReasonCodeNotPurchased:
+		return true
+	case PostV1TextToSpeech400JSONResponseBodyReasonCodeRegionRestricted:
+		return true
+	case PostV1TextToSpeech400JSONResponseBodyReasonCodeRunwayDisabled:
+		return true
+	case PostV1TextToSpeech400JSONResponseBodyReasonCodeSunset:
+		return true
+	case PostV1TextToSpeech400JSONResponseBodyReasonCodeUpgrade:
 		return true
 	default:
 		return false
@@ -22311,13 +25449,18 @@ func (e PostV1TextToVideoJSONBody23Model) Valid() bool {
 // Defines values for PostV1TextToVideoJSONBody23Ratio.
 const (
 	PostV1TextToVideoJSONBody23RatioAuto1080p PostV1TextToVideoJSONBody23Ratio = "auto_1080p"
+	PostV1TextToVideoJSONBody23RatioAuto4k    PostV1TextToVideoJSONBody23Ratio = "auto_4k"
 	PostV1TextToVideoJSONBody23RatioAuto720p  PostV1TextToVideoJSONBody23Ratio = "auto_720p"
 	PostV1TextToVideoJSONBody23RatioN10801920 PostV1TextToVideoJSONBody23Ratio = "1080:1920"
 	PostV1TextToVideoJSONBody23RatioN1280720  PostV1TextToVideoJSONBody23Ratio = "1280:720"
 	PostV1TextToVideoJSONBody23RatioN14401440 PostV1TextToVideoJSONBody23Ratio = "1440:1440"
 	PostV1TextToVideoJSONBody23RatioN1460624  PostV1TextToVideoJSONBody23Ratio = "1460:624"
 	PostV1TextToVideoJSONBody23RatioN19201080 PostV1TextToVideoJSONBody23Ratio = "1920:1080"
+	PostV1TextToVideoJSONBody23RatioN21603840 PostV1TextToVideoJSONBody23Ratio = "2160:3840"
 	PostV1TextToVideoJSONBody23RatioN2200940  PostV1TextToVideoJSONBody23Ratio = "2200:940"
+	PostV1TextToVideoJSONBody23RatioN28802880 PostV1TextToVideoJSONBody23Ratio = "2880:2880"
+	PostV1TextToVideoJSONBody23RatioN38402160 PostV1TextToVideoJSONBody23Ratio = "3840:2160"
+	PostV1TextToVideoJSONBody23RatioN43961884 PostV1TextToVideoJSONBody23Ratio = "4396:1884"
 	PostV1TextToVideoJSONBody23RatioN7201280  PostV1TextToVideoJSONBody23Ratio = "720:1280"
 	PostV1TextToVideoJSONBody23RatioN940940   PostV1TextToVideoJSONBody23Ratio = "940:940"
 )
@@ -22326,6 +25469,8 @@ const (
 func (e PostV1TextToVideoJSONBody23Ratio) Valid() bool {
 	switch e {
 	case PostV1TextToVideoJSONBody23RatioAuto1080p:
+		return true
+	case PostV1TextToVideoJSONBody23RatioAuto4k:
 		return true
 	case PostV1TextToVideoJSONBody23RatioAuto720p:
 		return true
@@ -22339,7 +25484,15 @@ func (e PostV1TextToVideoJSONBody23Ratio) Valid() bool {
 		return true
 	case PostV1TextToVideoJSONBody23RatioN19201080:
 		return true
+	case PostV1TextToVideoJSONBody23RatioN21603840:
+		return true
 	case PostV1TextToVideoJSONBody23RatioN2200940:
+		return true
+	case PostV1TextToVideoJSONBody23RatioN28802880:
+		return true
+	case PostV1TextToVideoJSONBody23RatioN38402160:
+		return true
+	case PostV1TextToVideoJSONBody23RatioN43961884:
 		return true
 	case PostV1TextToVideoJSONBody23RatioN7201280:
 		return true
@@ -23169,6 +26322,69 @@ func (e PostV1TextToVideo400JSONResponseBodyReason29) Valid() bool {
 	}
 }
 
+// Defines values for PostV1TextToVideo400JSONResponseBodyReason30.
+const (
+	PostV1TextToVideo400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE PostV1TextToVideo400JSONResponseBodyReason30 = "SAFETY.INPUT.PUBLIC_FIGURE_VOICE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToVideo400JSONResponseBodyReason30 enum.
+func (e PostV1TextToVideo400JSONResponseBodyReason30) Valid() bool {
+	switch e {
+	case PostV1TextToVideo400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToVideo400JSONResponseBodyReason31.
+const (
+	PostV1TextToVideo400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID PostV1TextToVideo400JSONResponseBodyReason31 = "INTERNAL.OUTPUT_MEDIA_INVALID"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToVideo400JSONResponseBodyReason31 enum.
+func (e PostV1TextToVideo400JSONResponseBodyReason31) Valid() bool {
+	switch e {
+	case PostV1TextToVideo400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToVideo400JSONResponseBodyReasonCode.
+const (
+	PostV1TextToVideo400JSONResponseBodyReasonCodeAdminDisabled     PostV1TextToVideo400JSONResponseBodyReasonCode = "admin_disabled"
+	PostV1TextToVideo400JSONResponseBodyReasonCodeCapabilityMissing PostV1TextToVideo400JSONResponseBodyReasonCode = "capability_missing"
+	PostV1TextToVideo400JSONResponseBodyReasonCodeNotPurchased      PostV1TextToVideo400JSONResponseBodyReasonCode = "not_purchased"
+	PostV1TextToVideo400JSONResponseBodyReasonCodeRegionRestricted  PostV1TextToVideo400JSONResponseBodyReasonCode = "region_restricted"
+	PostV1TextToVideo400JSONResponseBodyReasonCodeRunwayDisabled    PostV1TextToVideo400JSONResponseBodyReasonCode = "runway_disabled"
+	PostV1TextToVideo400JSONResponseBodyReasonCodeSunset            PostV1TextToVideo400JSONResponseBodyReasonCode = "sunset"
+	PostV1TextToVideo400JSONResponseBodyReasonCodeUpgrade           PostV1TextToVideo400JSONResponseBodyReasonCode = "upgrade"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToVideo400JSONResponseBodyReasonCode enum.
+func (e PostV1TextToVideo400JSONResponseBodyReasonCode) Valid() bool {
+	switch e {
+	case PostV1TextToVideo400JSONResponseBodyReasonCodeAdminDisabled:
+		return true
+	case PostV1TextToVideo400JSONResponseBodyReasonCodeCapabilityMissing:
+		return true
+	case PostV1TextToVideo400JSONResponseBodyReasonCodeNotPurchased:
+		return true
+	case PostV1TextToVideo400JSONResponseBodyReasonCodeRegionRestricted:
+		return true
+	case PostV1TextToVideo400JSONResponseBodyReasonCodeRunwayDisabled:
+		return true
+	case PostV1TextToVideo400JSONResponseBodyReasonCodeSunset:
+		return true
+	case PostV1TextToVideo400JSONResponseBodyReasonCodeUpgrade:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1UploadsJSONBodyType.
 const (
 	PostV1UploadsJSONBodyTypeEphemeral PostV1UploadsJSONBodyType = "ephemeral"
@@ -23604,6 +26820,69 @@ const (
 func (e PostV1VideoToAudio400JSONResponseBodyReason29) Valid() bool {
 	switch e {
 	case PostV1VideoToAudio400JSONResponseBodyReason29UNKNOWN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1VideoToAudio400JSONResponseBodyReason30.
+const (
+	PostV1VideoToAudio400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE PostV1VideoToAudio400JSONResponseBodyReason30 = "SAFETY.INPUT.PUBLIC_FIGURE_VOICE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1VideoToAudio400JSONResponseBodyReason30 enum.
+func (e PostV1VideoToAudio400JSONResponseBodyReason30) Valid() bool {
+	switch e {
+	case PostV1VideoToAudio400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1VideoToAudio400JSONResponseBodyReason31.
+const (
+	PostV1VideoToAudio400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID PostV1VideoToAudio400JSONResponseBodyReason31 = "INTERNAL.OUTPUT_MEDIA_INVALID"
+)
+
+// Valid indicates whether the value is a known member of the PostV1VideoToAudio400JSONResponseBodyReason31 enum.
+func (e PostV1VideoToAudio400JSONResponseBodyReason31) Valid() bool {
+	switch e {
+	case PostV1VideoToAudio400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1VideoToAudio400JSONResponseBodyReasonCode.
+const (
+	PostV1VideoToAudio400JSONResponseBodyReasonCodeAdminDisabled     PostV1VideoToAudio400JSONResponseBodyReasonCode = "admin_disabled"
+	PostV1VideoToAudio400JSONResponseBodyReasonCodeCapabilityMissing PostV1VideoToAudio400JSONResponseBodyReasonCode = "capability_missing"
+	PostV1VideoToAudio400JSONResponseBodyReasonCodeNotPurchased      PostV1VideoToAudio400JSONResponseBodyReasonCode = "not_purchased"
+	PostV1VideoToAudio400JSONResponseBodyReasonCodeRegionRestricted  PostV1VideoToAudio400JSONResponseBodyReasonCode = "region_restricted"
+	PostV1VideoToAudio400JSONResponseBodyReasonCodeRunwayDisabled    PostV1VideoToAudio400JSONResponseBodyReasonCode = "runway_disabled"
+	PostV1VideoToAudio400JSONResponseBodyReasonCodeSunset            PostV1VideoToAudio400JSONResponseBodyReasonCode = "sunset"
+	PostV1VideoToAudio400JSONResponseBodyReasonCodeUpgrade           PostV1VideoToAudio400JSONResponseBodyReasonCode = "upgrade"
+)
+
+// Valid indicates whether the value is a known member of the PostV1VideoToAudio400JSONResponseBodyReasonCode enum.
+func (e PostV1VideoToAudio400JSONResponseBodyReasonCode) Valid() bool {
+	switch e {
+	case PostV1VideoToAudio400JSONResponseBodyReasonCodeAdminDisabled:
+		return true
+	case PostV1VideoToAudio400JSONResponseBodyReasonCodeCapabilityMissing:
+		return true
+	case PostV1VideoToAudio400JSONResponseBodyReasonCodeNotPurchased:
+		return true
+	case PostV1VideoToAudio400JSONResponseBodyReasonCodeRegionRestricted:
+		return true
+	case PostV1VideoToAudio400JSONResponseBodyReasonCodeRunwayDisabled:
+		return true
+	case PostV1VideoToAudio400JSONResponseBodyReasonCodeSunset:
+		return true
+	case PostV1VideoToAudio400JSONResponseBodyReasonCodeUpgrade:
 		return true
 	default:
 		return false
@@ -24060,6 +27339,69 @@ const (
 func (e PostV1VideoToHdr400JSONResponseBodyReason29) Valid() bool {
 	switch e {
 	case PostV1VideoToHdr400JSONResponseBodyReason29UNKNOWN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1VideoToHdr400JSONResponseBodyReason30.
+const (
+	PostV1VideoToHdr400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE PostV1VideoToHdr400JSONResponseBodyReason30 = "SAFETY.INPUT.PUBLIC_FIGURE_VOICE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1VideoToHdr400JSONResponseBodyReason30 enum.
+func (e PostV1VideoToHdr400JSONResponseBodyReason30) Valid() bool {
+	switch e {
+	case PostV1VideoToHdr400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1VideoToHdr400JSONResponseBodyReason31.
+const (
+	PostV1VideoToHdr400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID PostV1VideoToHdr400JSONResponseBodyReason31 = "INTERNAL.OUTPUT_MEDIA_INVALID"
+)
+
+// Valid indicates whether the value is a known member of the PostV1VideoToHdr400JSONResponseBodyReason31 enum.
+func (e PostV1VideoToHdr400JSONResponseBodyReason31) Valid() bool {
+	switch e {
+	case PostV1VideoToHdr400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1VideoToHdr400JSONResponseBodyReasonCode.
+const (
+	PostV1VideoToHdr400JSONResponseBodyReasonCodeAdminDisabled     PostV1VideoToHdr400JSONResponseBodyReasonCode = "admin_disabled"
+	PostV1VideoToHdr400JSONResponseBodyReasonCodeCapabilityMissing PostV1VideoToHdr400JSONResponseBodyReasonCode = "capability_missing"
+	PostV1VideoToHdr400JSONResponseBodyReasonCodeNotPurchased      PostV1VideoToHdr400JSONResponseBodyReasonCode = "not_purchased"
+	PostV1VideoToHdr400JSONResponseBodyReasonCodeRegionRestricted  PostV1VideoToHdr400JSONResponseBodyReasonCode = "region_restricted"
+	PostV1VideoToHdr400JSONResponseBodyReasonCodeRunwayDisabled    PostV1VideoToHdr400JSONResponseBodyReasonCode = "runway_disabled"
+	PostV1VideoToHdr400JSONResponseBodyReasonCodeSunset            PostV1VideoToHdr400JSONResponseBodyReasonCode = "sunset"
+	PostV1VideoToHdr400JSONResponseBodyReasonCodeUpgrade           PostV1VideoToHdr400JSONResponseBodyReasonCode = "upgrade"
+)
+
+// Valid indicates whether the value is a known member of the PostV1VideoToHdr400JSONResponseBodyReasonCode enum.
+func (e PostV1VideoToHdr400JSONResponseBodyReasonCode) Valid() bool {
+	switch e {
+	case PostV1VideoToHdr400JSONResponseBodyReasonCodeAdminDisabled:
+		return true
+	case PostV1VideoToHdr400JSONResponseBodyReasonCodeCapabilityMissing:
+		return true
+	case PostV1VideoToHdr400JSONResponseBodyReasonCodeNotPurchased:
+		return true
+	case PostV1VideoToHdr400JSONResponseBodyReasonCodeRegionRestricted:
+		return true
+	case PostV1VideoToHdr400JSONResponseBodyReasonCodeRunwayDisabled:
+		return true
+	case PostV1VideoToHdr400JSONResponseBodyReasonCodeSunset:
+		return true
+	case PostV1VideoToHdr400JSONResponseBodyReasonCodeUpgrade:
 		return true
 	default:
 		return false
@@ -25161,13 +28503,18 @@ func (e PostV1VideoToVideoJSONBody11Model) Valid() bool {
 // Defines values for PostV1VideoToVideoJSONBody11Ratio.
 const (
 	PostV1VideoToVideoJSONBody11RatioAuto1080p PostV1VideoToVideoJSONBody11Ratio = "auto_1080p"
+	PostV1VideoToVideoJSONBody11RatioAuto4k    PostV1VideoToVideoJSONBody11Ratio = "auto_4k"
 	PostV1VideoToVideoJSONBody11RatioAuto720p  PostV1VideoToVideoJSONBody11Ratio = "auto_720p"
 	PostV1VideoToVideoJSONBody11RatioN10801920 PostV1VideoToVideoJSONBody11Ratio = "1080:1920"
 	PostV1VideoToVideoJSONBody11RatioN1280720  PostV1VideoToVideoJSONBody11Ratio = "1280:720"
 	PostV1VideoToVideoJSONBody11RatioN14401440 PostV1VideoToVideoJSONBody11Ratio = "1440:1440"
 	PostV1VideoToVideoJSONBody11RatioN1460624  PostV1VideoToVideoJSONBody11Ratio = "1460:624"
 	PostV1VideoToVideoJSONBody11RatioN19201080 PostV1VideoToVideoJSONBody11Ratio = "1920:1080"
+	PostV1VideoToVideoJSONBody11RatioN21603840 PostV1VideoToVideoJSONBody11Ratio = "2160:3840"
 	PostV1VideoToVideoJSONBody11RatioN2200940  PostV1VideoToVideoJSONBody11Ratio = "2200:940"
+	PostV1VideoToVideoJSONBody11RatioN28802880 PostV1VideoToVideoJSONBody11Ratio = "2880:2880"
+	PostV1VideoToVideoJSONBody11RatioN38402160 PostV1VideoToVideoJSONBody11Ratio = "3840:2160"
+	PostV1VideoToVideoJSONBody11RatioN43961884 PostV1VideoToVideoJSONBody11Ratio = "4396:1884"
 	PostV1VideoToVideoJSONBody11RatioN7201280  PostV1VideoToVideoJSONBody11Ratio = "720:1280"
 	PostV1VideoToVideoJSONBody11RatioN940940   PostV1VideoToVideoJSONBody11Ratio = "940:940"
 )
@@ -25176,6 +28523,8 @@ const (
 func (e PostV1VideoToVideoJSONBody11Ratio) Valid() bool {
 	switch e {
 	case PostV1VideoToVideoJSONBody11RatioAuto1080p:
+		return true
+	case PostV1VideoToVideoJSONBody11RatioAuto4k:
 		return true
 	case PostV1VideoToVideoJSONBody11RatioAuto720p:
 		return true
@@ -25189,7 +28538,15 @@ func (e PostV1VideoToVideoJSONBody11Ratio) Valid() bool {
 		return true
 	case PostV1VideoToVideoJSONBody11RatioN19201080:
 		return true
+	case PostV1VideoToVideoJSONBody11RatioN21603840:
+		return true
 	case PostV1VideoToVideoJSONBody11RatioN2200940:
+		return true
+	case PostV1VideoToVideoJSONBody11RatioN28802880:
+		return true
+	case PostV1VideoToVideoJSONBody11RatioN38402160:
+		return true
+	case PostV1VideoToVideoJSONBody11RatioN43961884:
 		return true
 	case PostV1VideoToVideoJSONBody11RatioN7201280:
 		return true
@@ -26085,6 +29442,69 @@ func (e PostV1VideoToVideo400JSONResponseBodyReason29) Valid() bool {
 	}
 }
 
+// Defines values for PostV1VideoToVideo400JSONResponseBodyReason30.
+const (
+	PostV1VideoToVideo400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE PostV1VideoToVideo400JSONResponseBodyReason30 = "SAFETY.INPUT.PUBLIC_FIGURE_VOICE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1VideoToVideo400JSONResponseBodyReason30 enum.
+func (e PostV1VideoToVideo400JSONResponseBodyReason30) Valid() bool {
+	switch e {
+	case PostV1VideoToVideo400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1VideoToVideo400JSONResponseBodyReason31.
+const (
+	PostV1VideoToVideo400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID PostV1VideoToVideo400JSONResponseBodyReason31 = "INTERNAL.OUTPUT_MEDIA_INVALID"
+)
+
+// Valid indicates whether the value is a known member of the PostV1VideoToVideo400JSONResponseBodyReason31 enum.
+func (e PostV1VideoToVideo400JSONResponseBodyReason31) Valid() bool {
+	switch e {
+	case PostV1VideoToVideo400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1VideoToVideo400JSONResponseBodyReasonCode.
+const (
+	PostV1VideoToVideo400JSONResponseBodyReasonCodeAdminDisabled     PostV1VideoToVideo400JSONResponseBodyReasonCode = "admin_disabled"
+	PostV1VideoToVideo400JSONResponseBodyReasonCodeCapabilityMissing PostV1VideoToVideo400JSONResponseBodyReasonCode = "capability_missing"
+	PostV1VideoToVideo400JSONResponseBodyReasonCodeNotPurchased      PostV1VideoToVideo400JSONResponseBodyReasonCode = "not_purchased"
+	PostV1VideoToVideo400JSONResponseBodyReasonCodeRegionRestricted  PostV1VideoToVideo400JSONResponseBodyReasonCode = "region_restricted"
+	PostV1VideoToVideo400JSONResponseBodyReasonCodeRunwayDisabled    PostV1VideoToVideo400JSONResponseBodyReasonCode = "runway_disabled"
+	PostV1VideoToVideo400JSONResponseBodyReasonCodeSunset            PostV1VideoToVideo400JSONResponseBodyReasonCode = "sunset"
+	PostV1VideoToVideo400JSONResponseBodyReasonCodeUpgrade           PostV1VideoToVideo400JSONResponseBodyReasonCode = "upgrade"
+)
+
+// Valid indicates whether the value is a known member of the PostV1VideoToVideo400JSONResponseBodyReasonCode enum.
+func (e PostV1VideoToVideo400JSONResponseBodyReasonCode) Valid() bool {
+	switch e {
+	case PostV1VideoToVideo400JSONResponseBodyReasonCodeAdminDisabled:
+		return true
+	case PostV1VideoToVideo400JSONResponseBodyReasonCodeCapabilityMissing:
+		return true
+	case PostV1VideoToVideo400JSONResponseBodyReasonCodeNotPurchased:
+		return true
+	case PostV1VideoToVideo400JSONResponseBodyReasonCodeRegionRestricted:
+		return true
+	case PostV1VideoToVideo400JSONResponseBodyReasonCodeRunwayDisabled:
+		return true
+	case PostV1VideoToVideo400JSONResponseBodyReasonCodeSunset:
+		return true
+	case PostV1VideoToVideo400JSONResponseBodyReasonCodeUpgrade:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1VideoUpscaleJSONBody0Flavor.
 const (
 	PostV1VideoUpscaleJSONBody0FlavorNatural PostV1VideoUpscaleJSONBody0Flavor = "natural"
@@ -26583,6 +30003,69 @@ const (
 func (e PostV1VideoUpscale400JSONResponseBodyReason29) Valid() bool {
 	switch e {
 	case PostV1VideoUpscale400JSONResponseBodyReason29UNKNOWN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1VideoUpscale400JSONResponseBodyReason30.
+const (
+	PostV1VideoUpscale400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE PostV1VideoUpscale400JSONResponseBodyReason30 = "SAFETY.INPUT.PUBLIC_FIGURE_VOICE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1VideoUpscale400JSONResponseBodyReason30 enum.
+func (e PostV1VideoUpscale400JSONResponseBodyReason30) Valid() bool {
+	switch e {
+	case PostV1VideoUpscale400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1VideoUpscale400JSONResponseBodyReason31.
+const (
+	PostV1VideoUpscale400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID PostV1VideoUpscale400JSONResponseBodyReason31 = "INTERNAL.OUTPUT_MEDIA_INVALID"
+)
+
+// Valid indicates whether the value is a known member of the PostV1VideoUpscale400JSONResponseBodyReason31 enum.
+func (e PostV1VideoUpscale400JSONResponseBodyReason31) Valid() bool {
+	switch e {
+	case PostV1VideoUpscale400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1VideoUpscale400JSONResponseBodyReasonCode.
+const (
+	PostV1VideoUpscale400JSONResponseBodyReasonCodeAdminDisabled     PostV1VideoUpscale400JSONResponseBodyReasonCode = "admin_disabled"
+	PostV1VideoUpscale400JSONResponseBodyReasonCodeCapabilityMissing PostV1VideoUpscale400JSONResponseBodyReasonCode = "capability_missing"
+	PostV1VideoUpscale400JSONResponseBodyReasonCodeNotPurchased      PostV1VideoUpscale400JSONResponseBodyReasonCode = "not_purchased"
+	PostV1VideoUpscale400JSONResponseBodyReasonCodeRegionRestricted  PostV1VideoUpscale400JSONResponseBodyReasonCode = "region_restricted"
+	PostV1VideoUpscale400JSONResponseBodyReasonCodeRunwayDisabled    PostV1VideoUpscale400JSONResponseBodyReasonCode = "runway_disabled"
+	PostV1VideoUpscale400JSONResponseBodyReasonCodeSunset            PostV1VideoUpscale400JSONResponseBodyReasonCode = "sunset"
+	PostV1VideoUpscale400JSONResponseBodyReasonCodeUpgrade           PostV1VideoUpscale400JSONResponseBodyReasonCode = "upgrade"
+)
+
+// Valid indicates whether the value is a known member of the PostV1VideoUpscale400JSONResponseBodyReasonCode enum.
+func (e PostV1VideoUpscale400JSONResponseBodyReasonCode) Valid() bool {
+	switch e {
+	case PostV1VideoUpscale400JSONResponseBodyReasonCodeAdminDisabled:
+		return true
+	case PostV1VideoUpscale400JSONResponseBodyReasonCodeCapabilityMissing:
+		return true
+	case PostV1VideoUpscale400JSONResponseBodyReasonCodeNotPurchased:
+		return true
+	case PostV1VideoUpscale400JSONResponseBodyReasonCodeRegionRestricted:
+		return true
+	case PostV1VideoUpscale400JSONResponseBodyReasonCodeRunwayDisabled:
+		return true
+	case PostV1VideoUpscale400JSONResponseBodyReasonCodeSunset:
+		return true
+	case PostV1VideoUpscale400JSONResponseBodyReasonCodeUpgrade:
 		return true
 	default:
 		return false
@@ -27093,6 +30576,69 @@ func (e PostV1VoiceDubbing400JSONResponseBodyReason29) Valid() bool {
 	}
 }
 
+// Defines values for PostV1VoiceDubbing400JSONResponseBodyReason30.
+const (
+	PostV1VoiceDubbing400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE PostV1VoiceDubbing400JSONResponseBodyReason30 = "SAFETY.INPUT.PUBLIC_FIGURE_VOICE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1VoiceDubbing400JSONResponseBodyReason30 enum.
+func (e PostV1VoiceDubbing400JSONResponseBodyReason30) Valid() bool {
+	switch e {
+	case PostV1VoiceDubbing400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1VoiceDubbing400JSONResponseBodyReason31.
+const (
+	PostV1VoiceDubbing400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID PostV1VoiceDubbing400JSONResponseBodyReason31 = "INTERNAL.OUTPUT_MEDIA_INVALID"
+)
+
+// Valid indicates whether the value is a known member of the PostV1VoiceDubbing400JSONResponseBodyReason31 enum.
+func (e PostV1VoiceDubbing400JSONResponseBodyReason31) Valid() bool {
+	switch e {
+	case PostV1VoiceDubbing400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1VoiceDubbing400JSONResponseBodyReasonCode.
+const (
+	PostV1VoiceDubbing400JSONResponseBodyReasonCodeAdminDisabled     PostV1VoiceDubbing400JSONResponseBodyReasonCode = "admin_disabled"
+	PostV1VoiceDubbing400JSONResponseBodyReasonCodeCapabilityMissing PostV1VoiceDubbing400JSONResponseBodyReasonCode = "capability_missing"
+	PostV1VoiceDubbing400JSONResponseBodyReasonCodeNotPurchased      PostV1VoiceDubbing400JSONResponseBodyReasonCode = "not_purchased"
+	PostV1VoiceDubbing400JSONResponseBodyReasonCodeRegionRestricted  PostV1VoiceDubbing400JSONResponseBodyReasonCode = "region_restricted"
+	PostV1VoiceDubbing400JSONResponseBodyReasonCodeRunwayDisabled    PostV1VoiceDubbing400JSONResponseBodyReasonCode = "runway_disabled"
+	PostV1VoiceDubbing400JSONResponseBodyReasonCodeSunset            PostV1VoiceDubbing400JSONResponseBodyReasonCode = "sunset"
+	PostV1VoiceDubbing400JSONResponseBodyReasonCodeUpgrade           PostV1VoiceDubbing400JSONResponseBodyReasonCode = "upgrade"
+)
+
+// Valid indicates whether the value is a known member of the PostV1VoiceDubbing400JSONResponseBodyReasonCode enum.
+func (e PostV1VoiceDubbing400JSONResponseBodyReasonCode) Valid() bool {
+	switch e {
+	case PostV1VoiceDubbing400JSONResponseBodyReasonCodeAdminDisabled:
+		return true
+	case PostV1VoiceDubbing400JSONResponseBodyReasonCodeCapabilityMissing:
+		return true
+	case PostV1VoiceDubbing400JSONResponseBodyReasonCodeNotPurchased:
+		return true
+	case PostV1VoiceDubbing400JSONResponseBodyReasonCodeRegionRestricted:
+		return true
+	case PostV1VoiceDubbing400JSONResponseBodyReasonCodeRunwayDisabled:
+		return true
+	case PostV1VoiceDubbing400JSONResponseBodyReasonCodeSunset:
+		return true
+	case PostV1VoiceDubbing400JSONResponseBodyReasonCodeUpgrade:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1VoiceIsolationJSONBody0Model.
 const (
 	PostV1VoiceIsolationJSONBody0ModelElevenVoiceIsolation PostV1VoiceIsolationJSONBody0Model = "eleven_voice_isolation"
@@ -27492,6 +31038,69 @@ const (
 func (e PostV1VoiceIsolation400JSONResponseBodyReason29) Valid() bool {
 	switch e {
 	case PostV1VoiceIsolation400JSONResponseBodyReason29UNKNOWN:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1VoiceIsolation400JSONResponseBodyReason30.
+const (
+	PostV1VoiceIsolation400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE PostV1VoiceIsolation400JSONResponseBodyReason30 = "SAFETY.INPUT.PUBLIC_FIGURE_VOICE"
+)
+
+// Valid indicates whether the value is a known member of the PostV1VoiceIsolation400JSONResponseBodyReason30 enum.
+func (e PostV1VoiceIsolation400JSONResponseBodyReason30) Valid() bool {
+	switch e {
+	case PostV1VoiceIsolation400JSONResponseBodyReason30SAFETYINPUTPUBLICFIGUREVOICE:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1VoiceIsolation400JSONResponseBodyReason31.
+const (
+	PostV1VoiceIsolation400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID PostV1VoiceIsolation400JSONResponseBodyReason31 = "INTERNAL.OUTPUT_MEDIA_INVALID"
+)
+
+// Valid indicates whether the value is a known member of the PostV1VoiceIsolation400JSONResponseBodyReason31 enum.
+func (e PostV1VoiceIsolation400JSONResponseBodyReason31) Valid() bool {
+	switch e {
+	case PostV1VoiceIsolation400JSONResponseBodyReason31INTERNALOUTPUTMEDIAINVALID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1VoiceIsolation400JSONResponseBodyReasonCode.
+const (
+	PostV1VoiceIsolation400JSONResponseBodyReasonCodeAdminDisabled     PostV1VoiceIsolation400JSONResponseBodyReasonCode = "admin_disabled"
+	PostV1VoiceIsolation400JSONResponseBodyReasonCodeCapabilityMissing PostV1VoiceIsolation400JSONResponseBodyReasonCode = "capability_missing"
+	PostV1VoiceIsolation400JSONResponseBodyReasonCodeNotPurchased      PostV1VoiceIsolation400JSONResponseBodyReasonCode = "not_purchased"
+	PostV1VoiceIsolation400JSONResponseBodyReasonCodeRegionRestricted  PostV1VoiceIsolation400JSONResponseBodyReasonCode = "region_restricted"
+	PostV1VoiceIsolation400JSONResponseBodyReasonCodeRunwayDisabled    PostV1VoiceIsolation400JSONResponseBodyReasonCode = "runway_disabled"
+	PostV1VoiceIsolation400JSONResponseBodyReasonCodeSunset            PostV1VoiceIsolation400JSONResponseBodyReasonCode = "sunset"
+	PostV1VoiceIsolation400JSONResponseBodyReasonCodeUpgrade           PostV1VoiceIsolation400JSONResponseBodyReasonCode = "upgrade"
+)
+
+// Valid indicates whether the value is a known member of the PostV1VoiceIsolation400JSONResponseBodyReasonCode enum.
+func (e PostV1VoiceIsolation400JSONResponseBodyReasonCode) Valid() bool {
+	switch e {
+	case PostV1VoiceIsolation400JSONResponseBodyReasonCodeAdminDisabled:
+		return true
+	case PostV1VoiceIsolation400JSONResponseBodyReasonCodeCapabilityMissing:
+		return true
+	case PostV1VoiceIsolation400JSONResponseBodyReasonCodeNotPurchased:
+		return true
+	case PostV1VoiceIsolation400JSONResponseBodyReasonCodeRegionRestricted:
+		return true
+	case PostV1VoiceIsolation400JSONResponseBodyReasonCodeRunwayDisabled:
+		return true
+	case PostV1VoiceIsolation400JSONResponseBodyReasonCodeSunset:
+		return true
+	case PostV1VoiceIsolation400JSONResponseBodyReasonCodeUpgrade:
 		return true
 	default:
 		return false
@@ -29822,10 +33431,19 @@ type PostV1CharacterPerformance400JSONResponseBodyReason28 string
 // PostV1CharacterPerformance400JSONResponseBodyReason29 defines parameters for PostV1CharacterPerformance.
 type PostV1CharacterPerformance400JSONResponseBodyReason29 string
 
+// PostV1CharacterPerformance400JSONResponseBodyReason30 defines parameters for PostV1CharacterPerformance.
+type PostV1CharacterPerformance400JSONResponseBodyReason30 string
+
+// PostV1CharacterPerformance400JSONResponseBodyReason31 defines parameters for PostV1CharacterPerformance.
+type PostV1CharacterPerformance400JSONResponseBodyReason31 string
+
 // PostV1CharacterPerformance400JSONResponseBody_Reason defines parameters for PostV1CharacterPerformance.
 type PostV1CharacterPerformance400JSONResponseBody_Reason struct {
 	union json.RawMessage
 }
+
+// PostV1CharacterPerformance400JSONResponseBodyReasonCode defines parameters for PostV1CharacterPerformance.
+type PostV1CharacterPerformance400JSONResponseBodyReasonCode string
 
 // GetV1DocumentsParams defines parameters for GetV1Documents.
 type GetV1DocumentsParams struct {
@@ -30189,7 +33807,7 @@ type PostV1GenerateImageJSONBody struct {
 		// Resolution Desired megapixel tier. Models that do not support the requested tier are excluded.
 		Resolution *PostV1GenerateImageJSONBodyInputResolution `json:"resolution,omitempty"`
 
-		// Seed A seed for reproducible generation. Only gen4_image and gen4_image_turbo accept this field.
+		// Seed A seed for reproducible generation. Models that do not accept a seed, or whose seed range does not include this value, are excluded.
 		Seed *int `json:"seed,omitempty"`
 	} `json:"input"`
 }
@@ -30399,6 +34017,277 @@ type PostV1GenerateImage400JSONResponseBody struct {
 // PostV1GenerateImage404JSONResponseBodyCode defines parameters for PostV1GenerateImage.
 type PostV1GenerateImage404JSONResponseBodyCode string
 
+// PostV1GenerateMeshJSONBody defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMeshJSONBody struct {
+	// ConfigId The slug of a saved Model Router config to route this request with.
+	ConfigId string `json:"configId"`
+
+	// DryRun When true, run the full routing pipeline and return the decision and estimated cost without generating. No task is created, nothing is billed, and no asset is produced.
+	DryRun *bool `json:"dryRun,omitempty"`
+
+	// Input Generate a GLB mesh from either text or views of the same object, not both.
+	Input PostV1GenerateMeshJSONBody_Input `json:"input"`
+}
+
+// PostV1GenerateMeshParams defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMeshParams struct {
+	// XRunwayTags Comma-separated tags to attribute this generation's credit usage to, so you can filter and break down usage with `POST /v1/organization/usage`. Each tag is a plain label (`campaign-q4`) or a `key:value` pair (`team:growth`), split at the first colon. Tags are case-insensitive and stored lowercase. Up to 10 tags, each up to 64 characters of letters, numbers, and `_ - . / :`. An invalid tag rejects the request with a 400. Workflow runs pass their tags on to every generation they start.
+	//
+	// **Tags appear in usage reports. Do not put end-user PII (like names or emails) in them.**
+	XRunwayTags *XRunwayTags `json:"X-Runway-Tags,omitempty"`
+}
+
+// PostV1GenerateMeshJSONBodyInput0 defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMeshJSONBodyInput0 struct {
+	AutoSize *bool `json:"autoSize,omitempty"`
+
+	// FaceLimit Maximum face count: 1,500,000 with standard geometry or 2,000,000 with detailed geometry.
+	FaceLimit        *int                                              `json:"faceLimit,omitempty"`
+	GeometryQuality  *PostV1GenerateMeshJSONBodyInput0GeometryQuality  `json:"geometryQuality,omitempty"`
+	ImageSeed        *int                                              `json:"imageSeed,omitempty"`
+	ModelSeed        *int                                              `json:"modelSeed,omitempty"`
+	Orientation      *PostV1GenerateMeshJSONBodyInput0Orientation      `json:"orientation,omitempty"`
+	Pbr              *bool                                             `json:"pbr,omitempty"`
+	PromptText       string                                            `json:"promptText"`
+	ReferenceImages  interface{}                                       `json:"referenceImages,omitempty"`
+	Texture          *bool                                             `json:"texture,omitempty"`
+	TextureAlignment *PostV1GenerateMeshJSONBodyInput0TextureAlignment `json:"textureAlignment,omitempty"`
+	TextureQuality   *PostV1GenerateMeshJSONBodyInput0TextureQuality   `json:"textureQuality,omitempty"`
+	TextureSeed      *int                                              `json:"textureSeed,omitempty"`
+}
+
+// PostV1GenerateMeshJSONBodyInput0GeometryQuality defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMeshJSONBodyInput0GeometryQuality string
+
+// PostV1GenerateMeshJSONBodyInput0Orientation defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMeshJSONBodyInput0Orientation string
+
+// PostV1GenerateMeshJSONBodyInput0TextureAlignment defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMeshJSONBodyInput0TextureAlignment string
+
+// PostV1GenerateMeshJSONBodyInput0TextureQuality defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMeshJSONBodyInput0TextureQuality string
+
+// PostV1GenerateMeshJSONBodyInput1 defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMeshJSONBodyInput1 struct {
+	AutoSize *bool `json:"autoSize,omitempty"`
+
+	// FaceLimit Maximum face count: 1,500,000 with standard geometry or 2,000,000 with detailed geometry.
+	FaceLimit       *int                                             `json:"faceLimit,omitempty"`
+	GeometryQuality *PostV1GenerateMeshJSONBodyInput1GeometryQuality `json:"geometryQuality,omitempty"`
+	ImageSeed       *int                                             `json:"imageSeed,omitempty"`
+	ModelSeed       *int                                             `json:"modelSeed,omitempty"`
+	Orientation     *PostV1GenerateMeshJSONBodyInput1Orientation     `json:"orientation,omitempty"`
+	Pbr             *bool                                            `json:"pbr,omitempty"`
+	PromptText      interface{}                                      `json:"promptText,omitempty"`
+	ReferenceImages []struct {
+		Type *PostV1GenerateMeshJSONBodyInput1ReferenceImagesType `json:"type,omitempty"`
+
+		// Uri A HTTPS URL, Runway or data URI containing an encoded image. See [our docs](/assets/inputs#images) on image inputs for more information.
+		Uri PostV1GenerateMeshJSONBody_Input_1_ReferenceImages_Uri `json:"uri"`
+	} `json:"referenceImages"`
+	Texture          *bool                                             `json:"texture,omitempty"`
+	TextureAlignment *PostV1GenerateMeshJSONBodyInput1TextureAlignment `json:"textureAlignment,omitempty"`
+	TextureQuality   *PostV1GenerateMeshJSONBodyInput1TextureQuality   `json:"textureQuality,omitempty"`
+	TextureSeed      *int                                              `json:"textureSeed,omitempty"`
+}
+
+// PostV1GenerateMeshJSONBodyInput1GeometryQuality defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMeshJSONBodyInput1GeometryQuality string
+
+// PostV1GenerateMeshJSONBodyInput1Orientation defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMeshJSONBodyInput1Orientation string
+
+// PostV1GenerateMeshJSONBodyInput1ReferenceImagesType defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMeshJSONBodyInput1ReferenceImagesType string
+
+// PostV1GenerateMeshJSONBodyInput1ReferenceImagesUri0 defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMeshJSONBodyInput1ReferenceImagesUri0 = string
+
+// PostV1GenerateMeshJSONBodyInput1ReferenceImagesUri1 defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMeshJSONBodyInput1ReferenceImagesUri1 = string
+
+// PostV1GenerateMeshJSONBodyInput1ReferenceImagesUri2 defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMeshJSONBodyInput1ReferenceImagesUri2 = string
+
+// PostV1GenerateMeshJSONBody_Input_1_ReferenceImages_Uri defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMeshJSONBody_Input_1_ReferenceImages_Uri struct {
+	union json.RawMessage
+}
+
+// PostV1GenerateMeshJSONBodyInput1TextureAlignment defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMeshJSONBodyInput1TextureAlignment string
+
+// PostV1GenerateMeshJSONBodyInput1TextureQuality defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMeshJSONBodyInput1TextureQuality string
+
+// PostV1GenerateMeshJSONBody_Input defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMeshJSONBody_Input struct {
+	union json.RawMessage
+}
+
+// PostV1GenerateMesh200JSONResponseBody0 defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMesh200JSONResponseBody0 struct {
+	DryRun PostV1GenerateMesh200JSONResponseBody0DryRun `json:"dryRun"`
+
+	// Id The ID of the created task. Poll GET /v1/tasks/:id for the result.
+	Id openapi_types.UUID `json:"id"`
+
+	// Routing Metadata describing which model the router selected and why.
+	Routing struct {
+		// CapacityFallback Present only when the config enables fallback.onCapacity and capacity affected this request.
+		CapacityFallback *struct {
+			// AllExhausted True when every eligible model was at its concurrency limit, so the best-ranked model was used and the task will queue.
+			AllExhausted bool `json:"allExhausted"`
+
+			// Skipped Eligible models that were considered for this request but not selected because this account is at its concurrency limit for them.
+			Skipped []string `json:"skipped"`
+		} `json:"capacityFallback,omitempty"`
+
+		// ConfigId The slug of the router config that was applied to this request.
+		ConfigId string `json:"configId"`
+
+		// EstimatedCost Estimated cost, computed against current pricing.
+		EstimatedCost struct {
+			// Credits Estimated cost of the generation in credits.
+			Credits float64 `json:"credits"`
+		} `json:"estimatedCost"`
+
+		// Model The public name of the model the router selected.
+		Model string `json:"model"`
+
+		// Provider The provider of the selected model.
+		Provider      string `json:"provider"`
+		ResolvedInput struct {
+			OutputFormat PostV1GenerateMesh200JSONResponseBody0RoutingResolvedInputOutputFormat `json:"outputFormat"`
+		} `json:"resolvedInput"`
+
+		// ResolvedSettings The resolved config settings the router used for this request.
+		ResolvedSettings struct {
+			// OptimizeFor The single optimization preference the config selected, used as the soft weighting when scoring eligible models.
+			OptimizeFor PostV1GenerateMesh200JSONResponseBody0RoutingResolvedSettingsOptimizeFor `json:"optimizeFor"`
+
+			// PriceCeiling The applied maximum credits per generation for this request's modality, or null if the config sets no ceiling.
+			PriceCeiling *float64 `json:"priceCeiling"`
+		} `json:"resolvedSettings"`
+	} `json:"routing"`
+}
+
+// PostV1GenerateMesh200JSONResponseBody0DryRun defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMesh200JSONResponseBody0DryRun bool
+
+// PostV1GenerateMesh200JSONResponseBody0RoutingResolvedInputOutputFormat defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMesh200JSONResponseBody0RoutingResolvedInputOutputFormat string
+
+// PostV1GenerateMesh200JSONResponseBody0RoutingResolvedSettingsOptimizeFor defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMesh200JSONResponseBody0RoutingResolvedSettingsOptimizeFor string
+
+// PostV1GenerateMesh200JSONResponseBody1 defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMesh200JSONResponseBody1 struct {
+	DryRun PostV1GenerateMesh200JSONResponseBody1DryRun `json:"dryRun"`
+
+	// Routing Metadata describing which model the router selected and why.
+	Routing struct {
+		// CapacityFallback Present only when the config enables fallback.onCapacity and capacity affected this request.
+		CapacityFallback *struct {
+			// AllExhausted True when every eligible model was at its concurrency limit, so the best-ranked model was used and the task will queue.
+			AllExhausted bool `json:"allExhausted"`
+
+			// Skipped Eligible models that were considered for this request but not selected because this account is at its concurrency limit for them.
+			Skipped []string `json:"skipped"`
+		} `json:"capacityFallback,omitempty"`
+
+		// ConfigId The slug of the router config that was applied to this request.
+		ConfigId string `json:"configId"`
+
+		// EstimatedCost Estimated cost, computed against current pricing.
+		EstimatedCost struct {
+			// Credits Estimated cost of the generation in credits.
+			Credits float64 `json:"credits"`
+		} `json:"estimatedCost"`
+
+		// Model The public name of the model the router selected.
+		Model string `json:"model"`
+
+		// Provider The provider of the selected model.
+		Provider      string `json:"provider"`
+		ResolvedInput struct {
+			OutputFormat PostV1GenerateMesh200JSONResponseBody1RoutingResolvedInputOutputFormat `json:"outputFormat"`
+		} `json:"resolvedInput"`
+
+		// ResolvedSettings The resolved config settings the router used for this request.
+		ResolvedSettings struct {
+			// OptimizeFor The single optimization preference the config selected, used as the soft weighting when scoring eligible models.
+			OptimizeFor PostV1GenerateMesh200JSONResponseBody1RoutingResolvedSettingsOptimizeFor `json:"optimizeFor"`
+
+			// PriceCeiling The applied maximum credits per generation for this request's modality, or null if the config sets no ceiling.
+			PriceCeiling *float64 `json:"priceCeiling"`
+		} `json:"resolvedSettings"`
+	} `json:"routing"`
+}
+
+// PostV1GenerateMesh200JSONResponseBody1DryRun defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMesh200JSONResponseBody1DryRun bool
+
+// PostV1GenerateMesh200JSONResponseBody1RoutingResolvedInputOutputFormat defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMesh200JSONResponseBody1RoutingResolvedInputOutputFormat string
+
+// PostV1GenerateMesh200JSONResponseBody1RoutingResolvedSettingsOptimizeFor defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMesh200JSONResponseBody1RoutingResolvedSettingsOptimizeFor string
+
+// PostV1GenerateMesh200JSONResponseBody defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMesh200JSONResponseBody struct {
+	union json.RawMessage
+}
+
+// PostV1GenerateMesh400JSONResponseBody0 defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMesh400JSONResponseBody0 struct {
+	Code PostV1GenerateMesh400JSONResponseBody0Code `json:"code"`
+
+	// EmptiedBy The filter(s) that reduced the eligible pool to zero.
+	EmptiedBy []PostV1GenerateMesh400JSONResponseBody0EmptiedBy `json:"emptiedBy"`
+	Error     string                                            `json:"error"`
+
+	// Pipeline The hard-filter pipeline in execution order with surviving model ids at each stage.
+	Pipeline []struct {
+		// Filter Hard-filter stage that ran: capability (modality/feature fit), prompt_length (prompt within model limits), input_support (requested inputs/assets), allow_deny (router model allowlist/denylist), or price (credit ceiling).
+		Filter PostV1GenerateMesh400JSONResponseBody0PipelineFilter `json:"filter"`
+
+		// Models Model IDs of the models that remained eligible after this filter stage.
+		Models []string                                           `json:"models"`
+		Type   PostV1GenerateMesh400JSONResponseBody0PipelineType `json:"type"`
+	} `json:"pipeline"`
+}
+
+// PostV1GenerateMesh400JSONResponseBody0Code defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMesh400JSONResponseBody0Code string
+
+// PostV1GenerateMesh400JSONResponseBody0EmptiedBy defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMesh400JSONResponseBody0EmptiedBy string
+
+// PostV1GenerateMesh400JSONResponseBody0PipelineFilter defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMesh400JSONResponseBody0PipelineFilter string
+
+// PostV1GenerateMesh400JSONResponseBody0PipelineType defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMesh400JSONResponseBody0PipelineType string
+
+// PostV1GenerateMesh400JSONResponseBody1 defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMesh400JSONResponseBody1 struct {
+	// Error A message describing why the request was rejected.
+	Error string `json:"error"`
+
+	// Issues Field-level validation issues, when available.
+	Issues *[]map[string]json.RawMessage `json:"issues,omitempty"`
+}
+
+// PostV1GenerateMesh400JSONResponseBody defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMesh400JSONResponseBody struct {
+	union json.RawMessage
+}
+
+// PostV1GenerateMesh404JSONResponseBodyCode defines parameters for PostV1GenerateMesh.
+type PostV1GenerateMesh404JSONResponseBodyCode string
+
 // PostV1GenerateVideoJSONBody defines parameters for PostV1GenerateVideo.
 type PostV1GenerateVideoJSONBody struct {
 	// ConfigId The slug of a saved Model Router config to route this request with.
@@ -30423,6 +34312,9 @@ type PostV1GenerateVideoJSONBody struct {
 
 		// Duration Desired duration of the output video, in seconds. Unsupported values exclude models; with a source video, V2V duration support applies.
 		Duration *int `json:"duration,omitempty"`
+
+		// Hdr Request 10-bit HDR output. Only HDR-capable models are eligible; use 1080p or 4k resolution. Additional charges apply.
+		Hdr *bool `json:"hdr,omitempty"`
 
 		// Keyframes Timed guidance images for video restyle. Requires a source video; unsupported models are excluded.
 		Keyframes *[]PostV1GenerateVideoJSONBody_Input_Keyframes_Item `json:"keyframes,omitempty"`
@@ -30761,6 +34653,285 @@ type PostV1GenerateVideo400JSONResponseBody struct {
 // PostV1GenerateVideo404JSONResponseBodyCode defines parameters for PostV1GenerateVideo.
 type PostV1GenerateVideo404JSONResponseBodyCode string
 
+// PostV1ImageToMeshJSONBody defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMeshJSONBody struct {
+	union json.RawMessage
+}
+
+// PostV1ImageToMeshParams defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMeshParams struct {
+	// XRunwayTags Comma-separated tags to attribute this generation's credit usage to, so you can filter and break down usage with `POST /v1/organization/usage`. Each tag is a plain label (`campaign-q4`) or a `key:value` pair (`team:growth`), split at the first colon. Tags are case-insensitive and stored lowercase. Up to 10 tags, each up to 64 characters of letters, numbers, and `_ - . / :`. An invalid tag rejects the request with a 400. Workflow runs pass their tags on to every generation they start.
+	//
+	// **Tags appear in usage reports. Do not put end-user PII (like names or emails) in them.**
+	XRunwayTags *XRunwayTags `json:"X-Runway-Tags,omitempty"`
+}
+
+// PostV1ImageToMeshJSONBody0 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMeshJSONBody0 struct {
+	// AutoSize Estimate the physical size of the object.
+	AutoSize *bool `json:"autoSize,omitempty"`
+
+	// FaceLimit The maximum number of faces in the generated mesh.
+	FaceLimit       *int                                       `json:"faceLimit,omitempty"`
+	GeometryQuality *PostV1ImageToMeshJSONBody0GeometryQuality `json:"geometryQuality,omitempty"`
+	Model           PostV1ImageToMeshJSONBody0Model            `json:"model"`
+	ModelSeed       *int                                       `json:"modelSeed,omitempty"`
+	Orientation     *PostV1ImageToMeshJSONBody0Orientation     `json:"orientation,omitempty"`
+
+	// Pbr Generate physically based materials for the mesh.
+	Pbr             *bool `json:"pbr,omitempty"`
+	ReferenceImages []struct {
+		Type *PostV1ImageToMeshJSONBody0ReferenceImagesType `json:"type,omitempty"`
+
+		// Uri A HTTPS URL, Runway or data URI containing an encoded image. See [our docs](/assets/inputs#images) on image inputs for more information.
+		Uri PostV1ImageToMeshJSONBody_0_ReferenceImages_Uri `json:"uri"`
+	} `json:"referenceImages"`
+
+	// Texture Generate textures for the mesh. PBR also enables textures.
+	Texture          *bool                                       `json:"texture,omitempty"`
+	TextureAlignment *PostV1ImageToMeshJSONBody0TextureAlignment `json:"textureAlignment,omitempty"`
+	TextureQuality   *PostV1ImageToMeshJSONBody0TextureQuality   `json:"textureQuality,omitempty"`
+	TextureSeed      *int                                        `json:"textureSeed,omitempty"`
+}
+
+// PostV1ImageToMeshJSONBody0GeometryQuality defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMeshJSONBody0GeometryQuality string
+
+// PostV1ImageToMeshJSONBody0Model defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMeshJSONBody0Model string
+
+// PostV1ImageToMeshJSONBody0Orientation defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMeshJSONBody0Orientation string
+
+// PostV1ImageToMeshJSONBody0ReferenceImagesType defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMeshJSONBody0ReferenceImagesType string
+
+// PostV1ImageToMeshJSONBody0ReferenceImagesUri0 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMeshJSONBody0ReferenceImagesUri0 = string
+
+// PostV1ImageToMeshJSONBody0ReferenceImagesUri1 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMeshJSONBody0ReferenceImagesUri1 = string
+
+// PostV1ImageToMeshJSONBody0ReferenceImagesUri2 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMeshJSONBody0ReferenceImagesUri2 = string
+
+// PostV1ImageToMeshJSONBody_0_ReferenceImages_Uri defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMeshJSONBody_0_ReferenceImages_Uri struct {
+	union json.RawMessage
+}
+
+// PostV1ImageToMeshJSONBody0TextureAlignment defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMeshJSONBody0TextureAlignment string
+
+// PostV1ImageToMeshJSONBody0TextureQuality defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMeshJSONBody0TextureQuality string
+
+// PostV1ImageToMeshJSONBody1 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMeshJSONBody1 struct {
+	// EnablePbr Generate physically based materials for a textured model.
+	EnablePbr *bool `json:"enablePbr,omitempty"`
+
+	// FaceCount The target number of faces in the generated mesh.
+	FaceCount *int `json:"faceCount,omitempty"`
+
+	// GenerateType Generate a textured model or geometry without textures.
+	GenerateType    *PostV1ImageToMeshJSONBody1GenerateType `json:"generateType,omitempty"`
+	Model           PostV1ImageToMeshJSONBody1Model         `json:"model"`
+	ReferenceImages []struct {
+		Type *PostV1ImageToMeshJSONBody1ReferenceImagesType `json:"type,omitempty"`
+
+		// Uri A HTTPS URL, Runway or data URI containing an encoded image. See [our docs](/assets/inputs#images) on image inputs for more information.
+		Uri PostV1ImageToMeshJSONBody_1_ReferenceImages_Uri `json:"uri"`
+	} `json:"referenceImages"`
+}
+
+// PostV1ImageToMeshJSONBody1GenerateType defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMeshJSONBody1GenerateType string
+
+// PostV1ImageToMeshJSONBody1Model defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMeshJSONBody1Model string
+
+// PostV1ImageToMeshJSONBody1ReferenceImagesType defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMeshJSONBody1ReferenceImagesType string
+
+// PostV1ImageToMeshJSONBody1ReferenceImagesUri0 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMeshJSONBody1ReferenceImagesUri0 = string
+
+// PostV1ImageToMeshJSONBody1ReferenceImagesUri1 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMeshJSONBody1ReferenceImagesUri1 = string
+
+// PostV1ImageToMeshJSONBody1ReferenceImagesUri2 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMeshJSONBody1ReferenceImagesUri2 = string
+
+// PostV1ImageToMeshJSONBody_1_ReferenceImages_Uri defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMeshJSONBody_1_ReferenceImages_Uri struct {
+	union json.RawMessage
+}
+
+// PostV1ImageToMeshJSONBody2 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMeshJSONBody2 struct {
+	DecimationTarget *int `json:"decimationTarget,omitempty"`
+
+	// ImageUri The source image to convert to a textured 3D mesh.
+	ImageUri    PostV1ImageToMeshJSONBody_2_ImageUri   `json:"imageUri"`
+	Model       PostV1ImageToMeshJSONBody2Model        `json:"model"`
+	Remesh      *bool                                  `json:"remesh,omitempty"`
+	Resolution  *PostV1ImageToMeshJSONBody2Resolution  `json:"resolution,omitempty"`
+	Seed        *int                                   `json:"seed,omitempty"`
+	TextureSize *PostV1ImageToMeshJSONBody2TextureSize `json:"textureSize,omitempty"`
+}
+
+// PostV1ImageToMeshJSONBody2ImageUri0 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMeshJSONBody2ImageUri0 = string
+
+// PostV1ImageToMeshJSONBody2ImageUri1 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMeshJSONBody2ImageUri1 = string
+
+// PostV1ImageToMeshJSONBody2ImageUri2 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMeshJSONBody2ImageUri2 = string
+
+// PostV1ImageToMeshJSONBody_2_ImageUri defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMeshJSONBody_2_ImageUri struct {
+	union json.RawMessage
+}
+
+// PostV1ImageToMeshJSONBody2Model defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMeshJSONBody2Model string
+
+// PostV1ImageToMeshJSONBody2Resolution defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMeshJSONBody2Resolution float64
+
+// PostV1ImageToMeshJSONBody2TextureSize defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMeshJSONBody2TextureSize float64
+
+// PostV1ImageToMesh400JSONResponseBodyIssuesPath0 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyIssuesPath0 = string
+
+// PostV1ImageToMesh400JSONResponseBodyIssuesPath1 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyIssuesPath1 = float64
+
+// PostV1ImageToMesh400JSONResponseBody_Issues_Path_Item defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBody_Issues_Path_Item struct {
+	union json.RawMessage
+}
+
+// PostV1ImageToMesh400JSONResponseBody_Issues_Item defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBody_Issues_Item struct {
+	// Code A machine-readable issue code from request validation.
+	Code string `json:"code"`
+
+	// Message A human-readable description of the issue.
+	Message string `json:"message"`
+
+	// Path The path to the invalid field in the request body or query.
+	Path                 []PostV1ImageToMesh400JSONResponseBody_Issues_Path_Item `json:"path"`
+	AdditionalProperties map[string]json.RawMessage                              `json:"-"`
+}
+
+// PostV1ImageToMesh400JSONResponseBodyReason0 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason0 = string
+
+// PostV1ImageToMesh400JSONResponseBodyReason1 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason1 string
+
+// PostV1ImageToMesh400JSONResponseBodyReason2 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason2 string
+
+// PostV1ImageToMesh400JSONResponseBodyReason3 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason3 string
+
+// PostV1ImageToMesh400JSONResponseBodyReason4 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason4 string
+
+// PostV1ImageToMesh400JSONResponseBodyReason5 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason5 string
+
+// PostV1ImageToMesh400JSONResponseBodyReason6 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason6 string
+
+// PostV1ImageToMesh400JSONResponseBodyReason7 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason7 string
+
+// PostV1ImageToMesh400JSONResponseBodyReason8 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason8 string
+
+// PostV1ImageToMesh400JSONResponseBodyReason9 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason9 string
+
+// PostV1ImageToMesh400JSONResponseBodyReason10 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason10 = string
+
+// PostV1ImageToMesh400JSONResponseBodyReason11 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason11 = string
+
+// PostV1ImageToMesh400JSONResponseBodyReason12 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason12 string
+
+// PostV1ImageToMesh400JSONResponseBodyReason13 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason13 string
+
+// PostV1ImageToMesh400JSONResponseBodyReason14 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason14 string
+
+// PostV1ImageToMesh400JSONResponseBodyReason15 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason15 string
+
+// PostV1ImageToMesh400JSONResponseBodyReason16 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason16 string
+
+// PostV1ImageToMesh400JSONResponseBodyReason17 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason17 string
+
+// PostV1ImageToMesh400JSONResponseBodyReason18 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason18 string
+
+// PostV1ImageToMesh400JSONResponseBodyReason19 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason19 string
+
+// PostV1ImageToMesh400JSONResponseBodyReason20 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason20 string
+
+// PostV1ImageToMesh400JSONResponseBodyReason21 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason21 string
+
+// PostV1ImageToMesh400JSONResponseBodyReason22 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason22 string
+
+// PostV1ImageToMesh400JSONResponseBodyReason23 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason23 string
+
+// PostV1ImageToMesh400JSONResponseBodyReason24 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason24 string
+
+// PostV1ImageToMesh400JSONResponseBodyReason25 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason25 = string
+
+// PostV1ImageToMesh400JSONResponseBodyReason26 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason26 string
+
+// PostV1ImageToMesh400JSONResponseBodyReason27 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason27 string
+
+// PostV1ImageToMesh400JSONResponseBodyReason28 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason28 string
+
+// PostV1ImageToMesh400JSONResponseBodyReason29 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason29 string
+
+// PostV1ImageToMesh400JSONResponseBodyReason30 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason30 string
+
+// PostV1ImageToMesh400JSONResponseBodyReason31 defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReason31 string
+
+// PostV1ImageToMesh400JSONResponseBody_Reason defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBody_Reason struct {
+	union json.RawMessage
+}
+
+// PostV1ImageToMesh400JSONResponseBodyReasonCode defines parameters for PostV1ImageToMesh.
+type PostV1ImageToMesh400JSONResponseBodyReasonCode string
+
 // PostV1ImageToVectorJSONBody defines parameters for PostV1ImageToVector.
 type PostV1ImageToVectorJSONBody struct {
 	union json.RawMessage
@@ -30918,10 +35089,19 @@ type PostV1ImageToVector400JSONResponseBodyReason28 string
 // PostV1ImageToVector400JSONResponseBodyReason29 defines parameters for PostV1ImageToVector.
 type PostV1ImageToVector400JSONResponseBodyReason29 string
 
+// PostV1ImageToVector400JSONResponseBodyReason30 defines parameters for PostV1ImageToVector.
+type PostV1ImageToVector400JSONResponseBodyReason30 string
+
+// PostV1ImageToVector400JSONResponseBodyReason31 defines parameters for PostV1ImageToVector.
+type PostV1ImageToVector400JSONResponseBodyReason31 string
+
 // PostV1ImageToVector400JSONResponseBody_Reason defines parameters for PostV1ImageToVector.
 type PostV1ImageToVector400JSONResponseBody_Reason struct {
 	union json.RawMessage
 }
+
+// PostV1ImageToVector400JSONResponseBodyReasonCode defines parameters for PostV1ImageToVector.
+type PostV1ImageToVector400JSONResponseBodyReasonCode string
 
 // PostV1ImageToVideoJSONBody defines parameters for PostV1ImageToVideo.
 type PostV1ImageToVideoJSONBody struct {
@@ -33163,8 +37343,11 @@ type PostV1ImageToVideoJSONBody23Ratio string
 // PostV1ImageToVideoJSONBody24 defines parameters for PostV1ImageToVideo.
 type PostV1ImageToVideoJSONBody24 struct {
 	// Duration The duration of the output video in seconds.
-	Duration *int                              `json:"duration,omitempty"`
-	Model    PostV1ImageToVideoJSONBody24Model `json:"model"`
+	Duration *int `json:"duration,omitempty"`
+
+	// Hdr Generate 10-bit HDR output. Requires a 1080p or 4K ratio. Additional charges apply per output second. Defaults to false.
+	Hdr   *bool                             `json:"hdr,omitempty"`
+	Model PostV1ImageToVideoJSONBody24Model `json:"model"`
 
 	// PromptImage The first frame of the video, or an array with a first frame and optional middle and last frames. The video follows the first frame’s aspect ratio.
 	PromptImage PostV1ImageToVideoJSONBody_24_PromptImage `json:"promptImage"`
@@ -33896,10 +38079,19 @@ type PostV1ImageToVideo400JSONResponseBodyReason28 string
 // PostV1ImageToVideo400JSONResponseBodyReason29 defines parameters for PostV1ImageToVideo.
 type PostV1ImageToVideo400JSONResponseBodyReason29 string
 
+// PostV1ImageToVideo400JSONResponseBodyReason30 defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideo400JSONResponseBodyReason30 string
+
+// PostV1ImageToVideo400JSONResponseBodyReason31 defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideo400JSONResponseBodyReason31 string
+
 // PostV1ImageToVideo400JSONResponseBody_Reason defines parameters for PostV1ImageToVideo.
 type PostV1ImageToVideo400JSONResponseBody_Reason struct {
 	union json.RawMessage
 }
+
+// PostV1ImageToVideo400JSONResponseBodyReasonCode defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideo400JSONResponseBodyReasonCode string
 
 // PostV1ImageUpscaleJSONBody defines parameters for PostV1ImageUpscale.
 type PostV1ImageUpscaleJSONBody struct {
@@ -34073,10 +38265,31 @@ type PostV1ImageUpscale400JSONResponseBodyReason28 string
 // PostV1ImageUpscale400JSONResponseBodyReason29 defines parameters for PostV1ImageUpscale.
 type PostV1ImageUpscale400JSONResponseBodyReason29 string
 
+// PostV1ImageUpscale400JSONResponseBodyReason30 defines parameters for PostV1ImageUpscale.
+type PostV1ImageUpscale400JSONResponseBodyReason30 string
+
+// PostV1ImageUpscale400JSONResponseBodyReason31 defines parameters for PostV1ImageUpscale.
+type PostV1ImageUpscale400JSONResponseBodyReason31 string
+
 // PostV1ImageUpscale400JSONResponseBody_Reason defines parameters for PostV1ImageUpscale.
 type PostV1ImageUpscale400JSONResponseBody_Reason struct {
 	union json.RawMessage
 }
+
+// PostV1ImageUpscale400JSONResponseBodyReasonCode defines parameters for PostV1ImageUpscale.
+type PostV1ImageUpscale400JSONResponseBodyReasonCode string
+
+// GetV1ModelCatalog200JSONResponseBodyModelsEntriesState defines parameters for GetV1ModelCatalog.
+type GetV1ModelCatalog200JSONResponseBodyModelsEntriesState string
+
+// GetV1ModelCatalog200JSONResponseBodyModelsMedium defines parameters for GetV1ModelCatalog.
+type GetV1ModelCatalog200JSONResponseBodyModelsMedium string
+
+// GetV1ModelCatalog200JSONResponseBodySchemaVersion defines parameters for GetV1ModelCatalog.
+type GetV1ModelCatalog200JSONResponseBodySchemaVersion float64
+
+// GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesState defines parameters for GetV1ModelCatalog.
+type GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesState string
 
 // PostV1OrganizationUsageJSONBody defines parameters for PostV1OrganizationUsage.
 type PostV1OrganizationUsageJSONBody struct {
@@ -34113,7 +38326,7 @@ type GetV1OrganizationWebappAuditLogsParams struct {
 	// WorkspaceIds Restrict results to these workspace IDs, as a comma-separated list of up to 50 IDs. Defaults to every workspace you administer in the organization.
 	WorkspaceIds *string `form:"workspaceIds,omitempty" json:"workspaceIds,omitempty"`
 
-	// Actions Restrict results to these audit log actions, as a comma-separated list of up to 50 actions. Allowed values: `AgentArtifactCommentCreated`, `AgentArtifactCreated`, `AgentArtifactVersionSaved`, `AgentArtifactSessionAttached`, `AgentArtifactSessionDetached`, `UserLogin`, `PasswordChanged`, `EmailChangeRequested`, `EmailChanged`, `UserRegistered`, `UserAccountDeleted`, `WorkspaceCreated`, `WorkspaceDeleted`, `MemberInvited`, `MemberInviteReminderSent`, `MemberRemoved`, `MemberRoleChanged`, `InviteAccepted`, `MemberJoinedViaDomain`, `TeamSettingsUpdated`, `InviteLinkToggled`, `UserGroupCreated`, `UserGroupUpdated`, `UserGroupDeleted`, `UserGroupArchived`, `UserGroupRestored`, `UserGroupMemberAdded`, `UserGroupMemberRemoved`, `UserGroupCreditCapUpdated`, `UserGroupVisibilityUpdated`, `SSOLogin`, `SSOUserProvisioned`, `SSOConfigCreated`, `SSOUserAutoAddedToTeam`, `SSODomainRegistrationCloned`, `AssetCreated`, `AssetUpdated`, `AssetDeleted`, `AssetDownloaded`, `AssetShared`, `AssetUnshared`, `CommentCreated`, `CommentEdited`, `CommentDeleted`, `CommentAgentCallRun`, `CommentRemovedByModerator`, `CommentRestoredByModerator`, `CommentRemovalReasonChanged`, `PermissionGranted`, `PermissionUpdated`, `PermissionRevoked`, `PermissionAccepted`, `SubscriptionCancelled`, `SubscriptionReactivatedWithOffer`, `SubscriptionPlanSwitched`, `CreditsTransferred`, `SeatsTransferred`, `SessionShared`, `SessionUnshared`, `SessionMadePrivateByAdmin`, `VideoProjectShared`, `VideoProjectUnshared`, `BrandKitShared`, `BrandKitUnshared`, `AgentCustomSkillCreated`, `AgentCustomSkillDeleted`, `AgentCustomSkillShared`, `AgentCustomSkillUnshared`, `AgentSessionShared`, `AgentSessionUnshared`, `AgentConnectorLinkTokenCreated`, `AgentConnectorConnected`, `AgentConnectorDisconnected`, `AgentConnectorAssetExported`, `AgentConnectorSessionEnabled`, `AgentConnectorSessionDisabled`, `GenerationCreated`, `StudioSessionOpened`, `AppStudioAiRunOpened`, `AppStudioAppCreated`, `AppStudioAppPublished`, `AppStudioAppVisibilityChanged`, `AppStudioAppRenamed`, `AppStudioAppDeleted`, `AppStudioAppCoOwnerChanged`, `AppStudioAppSecretChanged`, `AppStudioAppRunwayAccessGranted`, `AppStudioAppRunwayAccessRevoked`, `AppStudioConnectorConnected`, `AppStudioConnectorDisconnected`, `AppStudioConnectorAppGranted`, `AppStudioConnectorAppRevoked`, `AppStudioConnectorPolicyChanged`, `AppStudioConnectorToolCalled`, `AccountLinkCreated`, `AccountLinkDeleted`, `AdConnectionAuthorizationStarted`, `AdConnectionConnected`, `AdAccountSelectionUpdated`, `AdAccountSyncRequested`, `AdConnectionDisconnected`, `AdWorkspaceOnboardingUpdated`, `AdCreativeReviewSubmitted`, `AdCreativeReviewCancelled`, `AdCreativeReviewDecided`, `AdCreativeApprovalRevoked`, `AdCreativeArchived`, `AdCreativeUnarchived`, `AdPublishBatchQueued`, `AdPublishBatchCancelled`, `AdPublishBatchRetried`, `AdStatusChanged`, `AdCampaignSetupDrafted`, `AdCampaignSetupDiscarded`, `AdCampaignSetupConfirmed`, `AdCampaignSetupCancelled`, `AdCampaignSetupRetried`, `OrganizationSettingsUpdated`, `OrganizationDisabledModelsUpdated`, `OrganizationAgentSandboxUpdated`, `OrganizationApiAccountReleased`, `OrganizationApiAccountMemberInvited`, `OrganizationApiAccountMemberRoleChanged`, `OrganizationApiAccountMemberRemoved`, `WorkspaceCountryLockUpdated`, `WorkspaceTagCreated`, `WorkspaceTagUpdated`, `WorkspaceTagDeleted`, `WorkspaceTagAssigned`, `WorkspaceTagUnassigned`, `MeteredBillingConfigUpdated`, `MeteredBillingRefillTriggered`, `MeteredBillingRetryTriggered`, `EnterpriseSpendCapEnforcementUpdated`, `OnboardingBonusGranted`, `PromotionCreditsGranted`, `AwsMarketplaceEnterpriseSubscriptionLinked`.
+	// Actions Restrict results to these audit log actions, as a comma-separated list of up to 50 actions. Allowed values: `AgentArtifactCommentCreated`, `AgentArtifactCommentDeleted`, `AgentArtifactCreated`, `AgentArtifactVersionSaved`, `AgentArtifactSessionAttached`, `AgentArtifactSessionDetached`, `UserLogin`, `PasswordChanged`, `EmailChangeRequested`, `EmailChanged`, `UserRegistered`, `UserAccountDeleted`, `WorkspaceCreated`, `WorkspaceDeleted`, `MemberInvited`, `MemberInviteReminderSent`, `MemberRemoved`, `MemberRoleChanged`, `InviteAccepted`, `MemberJoinedViaDomain`, `TeamSettingsUpdated`, `InviteLinkToggled`, `UserGroupCreated`, `UserGroupUpdated`, `UserGroupDeleted`, `UserGroupArchived`, `UserGroupRestored`, `UserGroupMemberAdded`, `UserGroupMemberRemoved`, `UserGroupCreditCapUpdated`, `UserGroupVisibilityUpdated`, `SSOLogin`, `SSOUserProvisioned`, `SSOConfigCreated`, `SSOUserAutoAddedToTeam`, `SSODomainRegistrationCloned`, `AssetCreated`, `AssetUpdated`, `AssetDeleted`, `AssetDownloaded`, `AssetShared`, `AssetUnshared`, `CommentCreated`, `CommentEdited`, `CommentDeleted`, `CommentAgentCallRun`, `CommentRemovedByModerator`, `CommentRestoredByModerator`, `CommentRemovalReasonChanged`, `PermissionGranted`, `PermissionUpdated`, `PermissionRevoked`, `PermissionAccepted`, `SubscriptionCancelled`, `SubscriptionReactivatedWithOffer`, `SubscriptionPlanSwitched`, `CreditsTransferred`, `SeatsTransferred`, `SessionShared`, `SessionUnshared`, `SessionMadePrivateByAdmin`, `VideoProjectShared`, `VideoProjectUnshared`, `BrandKitShared`, `BrandKitUnshared`, `AgentCustomSkillCreated`, `AgentCustomSkillDeleted`, `AgentCustomSkillShared`, `AgentCustomSkillUnshared`, `AgentSessionShared`, `AgentSessionUnshared`, `AgentConnectorLinkTokenCreated`, `AgentConnectorConnected`, `AgentConnectorDisconnected`, `AgentConnectorAssetExported`, `AgentConnectorSessionEnabled`, `AgentConnectorSessionDisabled`, `GenerationCreated`, `StudioSessionOpened`, `AppStudioAiRunOpened`, `AppStudioAppCreated`, `AppStudioAppPublished`, `AppStudioAppVisibilityChanged`, `AppStudioAppRenamed`, `AppStudioAppDeleted`, `AppStudioAppCoOwnerChanged`, `AppStudioAppSecretChanged`, `AppStudioAppRunwayAccessGranted`, `AppStudioAppRunwayAccessRevoked`, `AppStudioConnectorConnected`, `AppStudioConnectorDisconnected`, `AppStudioConnectorAppGranted`, `AppStudioConnectorAppRevoked`, `AppStudioConnectorPolicyChanged`, `AppStudioConnectorToolCalled`, `AccountLinkCreated`, `AccountLinkDeleted`, `AdConnectionAuthorizationStarted`, `AdConnectionConnected`, `AdAccountSelectionUpdated`, `AdAccountSyncRequested`, `AdConnectionDisconnected`, `AdWorkspaceOnboardingUpdated`, `AdCreativeReviewSubmitted`, `AdCreativeReviewCancelled`, `AdCreativeReviewDecided`, `AdCreativeApprovalRevoked`, `AdCreativeArchived`, `AdCreativeUnarchived`, `AdCreativeCopyUpdated`, `AdPublishBatchQueued`, `AdPublishBatchCancelled`, `AdPublishBatchRetried`, `AdStatusChanged`, `AdCampaignSetupDrafted`, `AdCampaignSetupDiscarded`, `AdCampaignSetupConfirmed`, `AdCampaignSetupCancelled`, `AdCampaignSetupRetried`, `OrganizationSettingsUpdated`, `OrganizationDisabledModelsUpdated`, `OrganizationAgentSandboxUpdated`, `OrganizationApiAccountReleased`, `OrganizationApiAccountMemberInvited`, `OrganizationApiAccountMemberRoleChanged`, `OrganizationApiAccountMemberRemoved`, `WorkspaceCountryLockUpdated`, `WorkspaceTagCreated`, `WorkspaceTagUpdated`, `WorkspaceTagDeleted`, `WorkspaceTagAssigned`, `WorkspaceTagUnassigned`, `MeteredBillingConfigUpdated`, `MeteredBillingRefillTriggered`, `MeteredBillingRetryTriggered`, `EnterpriseSpendCapEnforcementUpdated`, `OnboardingBonusGranted`, `PromotionCreditsGranted`, `CreditsGranted`, `SpendCapAmountChanged`, `AwsMarketplaceEnterpriseSubscriptionLinked`.
 	Actions *string `form:"actions,omitempty" json:"actions,omitempty"`
 
 	// ActorEmails Restrict results to entries performed by the users with these emails, as a comma-separated list of up to 50 emails.
@@ -34923,10 +39136,19 @@ type PostV1RecipesAdLocalization400JSONResponseBodyReason28 string
 // PostV1RecipesAdLocalization400JSONResponseBodyReason29 defines parameters for PostV1RecipesAdLocalization.
 type PostV1RecipesAdLocalization400JSONResponseBodyReason29 string
 
+// PostV1RecipesAdLocalization400JSONResponseBodyReason30 defines parameters for PostV1RecipesAdLocalization.
+type PostV1RecipesAdLocalization400JSONResponseBodyReason30 string
+
+// PostV1RecipesAdLocalization400JSONResponseBodyReason31 defines parameters for PostV1RecipesAdLocalization.
+type PostV1RecipesAdLocalization400JSONResponseBodyReason31 string
+
 // PostV1RecipesAdLocalization400JSONResponseBody_Reason defines parameters for PostV1RecipesAdLocalization.
 type PostV1RecipesAdLocalization400JSONResponseBody_Reason struct {
 	union json.RawMessage
 }
+
+// PostV1RecipesAdLocalization400JSONResponseBodyReasonCode defines parameters for PostV1RecipesAdLocalization.
+type PostV1RecipesAdLocalization400JSONResponseBodyReasonCode string
 
 // PostV1RecipesMarketingStockImageJSONBody defines parameters for PostV1RecipesMarketingStockImage.
 type PostV1RecipesMarketingStockImageJSONBody struct {
@@ -35091,10 +39313,19 @@ type PostV1RecipesMarketingStockImage400JSONResponseBodyReason28 string
 // PostV1RecipesMarketingStockImage400JSONResponseBodyReason29 defines parameters for PostV1RecipesMarketingStockImage.
 type PostV1RecipesMarketingStockImage400JSONResponseBodyReason29 string
 
+// PostV1RecipesMarketingStockImage400JSONResponseBodyReason30 defines parameters for PostV1RecipesMarketingStockImage.
+type PostV1RecipesMarketingStockImage400JSONResponseBodyReason30 string
+
+// PostV1RecipesMarketingStockImage400JSONResponseBodyReason31 defines parameters for PostV1RecipesMarketingStockImage.
+type PostV1RecipesMarketingStockImage400JSONResponseBodyReason31 string
+
 // PostV1RecipesMarketingStockImage400JSONResponseBody_Reason defines parameters for PostV1RecipesMarketingStockImage.
 type PostV1RecipesMarketingStockImage400JSONResponseBody_Reason struct {
 	union json.RawMessage
 }
+
+// PostV1RecipesMarketingStockImage400JSONResponseBodyReasonCode defines parameters for PostV1RecipesMarketingStockImage.
+type PostV1RecipesMarketingStockImage400JSONResponseBodyReasonCode string
 
 // PostV1RecipesMultiShotVideoJSONBody defines parameters for PostV1RecipesMultiShotVideo.
 type PostV1RecipesMultiShotVideoJSONBody struct {
@@ -35335,10 +39566,19 @@ type PostV1RecipesMultiShotVideo400JSONResponseBodyReason28 string
 // PostV1RecipesMultiShotVideo400JSONResponseBodyReason29 defines parameters for PostV1RecipesMultiShotVideo.
 type PostV1RecipesMultiShotVideo400JSONResponseBodyReason29 string
 
+// PostV1RecipesMultiShotVideo400JSONResponseBodyReason30 defines parameters for PostV1RecipesMultiShotVideo.
+type PostV1RecipesMultiShotVideo400JSONResponseBodyReason30 string
+
+// PostV1RecipesMultiShotVideo400JSONResponseBodyReason31 defines parameters for PostV1RecipesMultiShotVideo.
+type PostV1RecipesMultiShotVideo400JSONResponseBodyReason31 string
+
 // PostV1RecipesMultiShotVideo400JSONResponseBody_Reason defines parameters for PostV1RecipesMultiShotVideo.
 type PostV1RecipesMultiShotVideo400JSONResponseBody_Reason struct {
 	union json.RawMessage
 }
+
+// PostV1RecipesMultiShotVideo400JSONResponseBodyReasonCode defines parameters for PostV1RecipesMultiShotVideo.
+type PostV1RecipesMultiShotVideo400JSONResponseBodyReasonCode string
 
 // PostV1RecipesProductAdJSONBody defines parameters for PostV1RecipesProductAd.
 type PostV1RecipesProductAdJSONBody struct {
@@ -35529,10 +39769,19 @@ type PostV1RecipesProductAd400JSONResponseBodyReason28 string
 // PostV1RecipesProductAd400JSONResponseBodyReason29 defines parameters for PostV1RecipesProductAd.
 type PostV1RecipesProductAd400JSONResponseBodyReason29 string
 
+// PostV1RecipesProductAd400JSONResponseBodyReason30 defines parameters for PostV1RecipesProductAd.
+type PostV1RecipesProductAd400JSONResponseBodyReason30 string
+
+// PostV1RecipesProductAd400JSONResponseBodyReason31 defines parameters for PostV1RecipesProductAd.
+type PostV1RecipesProductAd400JSONResponseBodyReason31 string
+
 // PostV1RecipesProductAd400JSONResponseBody_Reason defines parameters for PostV1RecipesProductAd.
 type PostV1RecipesProductAd400JSONResponseBody_Reason struct {
 	union json.RawMessage
 }
+
+// PostV1RecipesProductAd400JSONResponseBodyReasonCode defines parameters for PostV1RecipesProductAd.
+type PostV1RecipesProductAd400JSONResponseBodyReasonCode string
 
 // PostV1RecipesProductCampaignImageJSONBody defines parameters for PostV1RecipesProductCampaignImage.
 type PostV1RecipesProductCampaignImageJSONBody struct {
@@ -35688,10 +39937,19 @@ type PostV1RecipesProductCampaignImage400JSONResponseBodyReason28 string
 // PostV1RecipesProductCampaignImage400JSONResponseBodyReason29 defines parameters for PostV1RecipesProductCampaignImage.
 type PostV1RecipesProductCampaignImage400JSONResponseBodyReason29 string
 
+// PostV1RecipesProductCampaignImage400JSONResponseBodyReason30 defines parameters for PostV1RecipesProductCampaignImage.
+type PostV1RecipesProductCampaignImage400JSONResponseBodyReason30 string
+
+// PostV1RecipesProductCampaignImage400JSONResponseBodyReason31 defines parameters for PostV1RecipesProductCampaignImage.
+type PostV1RecipesProductCampaignImage400JSONResponseBodyReason31 string
+
 // PostV1RecipesProductCampaignImage400JSONResponseBody_Reason defines parameters for PostV1RecipesProductCampaignImage.
 type PostV1RecipesProductCampaignImage400JSONResponseBody_Reason struct {
 	union json.RawMessage
 }
+
+// PostV1RecipesProductCampaignImage400JSONResponseBodyReasonCode defines parameters for PostV1RecipesProductCampaignImage.
+type PostV1RecipesProductCampaignImage400JSONResponseBodyReasonCode string
 
 // PostV1RecipesProductSwapJSONBody defines parameters for PostV1RecipesProductSwap.
 type PostV1RecipesProductSwapJSONBody struct {
@@ -35902,10 +40160,19 @@ type PostV1RecipesProductSwap400JSONResponseBodyReason28 string
 // PostV1RecipesProductSwap400JSONResponseBodyReason29 defines parameters for PostV1RecipesProductSwap.
 type PostV1RecipesProductSwap400JSONResponseBodyReason29 string
 
+// PostV1RecipesProductSwap400JSONResponseBodyReason30 defines parameters for PostV1RecipesProductSwap.
+type PostV1RecipesProductSwap400JSONResponseBodyReason30 string
+
+// PostV1RecipesProductSwap400JSONResponseBodyReason31 defines parameters for PostV1RecipesProductSwap.
+type PostV1RecipesProductSwap400JSONResponseBodyReason31 string
+
 // PostV1RecipesProductSwap400JSONResponseBody_Reason defines parameters for PostV1RecipesProductSwap.
 type PostV1RecipesProductSwap400JSONResponseBody_Reason struct {
 	union json.RawMessage
 }
+
+// PostV1RecipesProductSwap400JSONResponseBodyReasonCode defines parameters for PostV1RecipesProductSwap.
+type PostV1RecipesProductSwap400JSONResponseBodyReasonCode string
 
 // PostV1RecipesProductUgcJSONBody defines parameters for PostV1RecipesProductUgc.
 type PostV1RecipesProductUgcJSONBody struct {
@@ -36096,10 +40363,19 @@ type PostV1RecipesProductUgc400JSONResponseBodyReason28 string
 // PostV1RecipesProductUgc400JSONResponseBodyReason29 defines parameters for PostV1RecipesProductUgc.
 type PostV1RecipesProductUgc400JSONResponseBodyReason29 string
 
+// PostV1RecipesProductUgc400JSONResponseBodyReason30 defines parameters for PostV1RecipesProductUgc.
+type PostV1RecipesProductUgc400JSONResponseBodyReason30 string
+
+// PostV1RecipesProductUgc400JSONResponseBodyReason31 defines parameters for PostV1RecipesProductUgc.
+type PostV1RecipesProductUgc400JSONResponseBodyReason31 string
+
 // PostV1RecipesProductUgc400JSONResponseBody_Reason defines parameters for PostV1RecipesProductUgc.
 type PostV1RecipesProductUgc400JSONResponseBody_Reason struct {
 	union json.RawMessage
 }
+
+// PostV1RecipesProductUgc400JSONResponseBodyReasonCode defines parameters for PostV1RecipesProductUgc.
+type PostV1RecipesProductUgc400JSONResponseBodyReasonCode string
 
 // GetV1RoutersParams defines parameters for GetV1Routers.
 type GetV1RoutersParams struct {
@@ -36526,10 +40802,19 @@ type PostV1SoundEffect400JSONResponseBodyReason28 string
 // PostV1SoundEffect400JSONResponseBodyReason29 defines parameters for PostV1SoundEffect.
 type PostV1SoundEffect400JSONResponseBodyReason29 string
 
+// PostV1SoundEffect400JSONResponseBodyReason30 defines parameters for PostV1SoundEffect.
+type PostV1SoundEffect400JSONResponseBodyReason30 string
+
+// PostV1SoundEffect400JSONResponseBodyReason31 defines parameters for PostV1SoundEffect.
+type PostV1SoundEffect400JSONResponseBodyReason31 string
+
 // PostV1SoundEffect400JSONResponseBody_Reason defines parameters for PostV1SoundEffect.
 type PostV1SoundEffect400JSONResponseBody_Reason struct {
 	union json.RawMessage
 }
+
+// PostV1SoundEffect400JSONResponseBodyReasonCode defines parameters for PostV1SoundEffect.
+type PostV1SoundEffect400JSONResponseBodyReasonCode string
 
 // PostV1SpeechToSpeechJSONBody defines parameters for PostV1SpeechToSpeech.
 type PostV1SpeechToSpeechJSONBody struct {
@@ -36746,10 +41031,19 @@ type PostV1SpeechToSpeech400JSONResponseBodyReason28 string
 // PostV1SpeechToSpeech400JSONResponseBodyReason29 defines parameters for PostV1SpeechToSpeech.
 type PostV1SpeechToSpeech400JSONResponseBodyReason29 string
 
+// PostV1SpeechToSpeech400JSONResponseBodyReason30 defines parameters for PostV1SpeechToSpeech.
+type PostV1SpeechToSpeech400JSONResponseBodyReason30 string
+
+// PostV1SpeechToSpeech400JSONResponseBodyReason31 defines parameters for PostV1SpeechToSpeech.
+type PostV1SpeechToSpeech400JSONResponseBodyReason31 string
+
 // PostV1SpeechToSpeech400JSONResponseBody_Reason defines parameters for PostV1SpeechToSpeech.
 type PostV1SpeechToSpeech400JSONResponseBody_Reason struct {
 	union json.RawMessage
 }
+
+// PostV1SpeechToSpeech400JSONResponseBodyReasonCode defines parameters for PostV1SpeechToSpeech.
+type PostV1SpeechToSpeech400JSONResponseBodyReasonCode string
 
 // GetV1TasksId200JSONResponseBody0 defines parameters for GetV1TasksId.
 type GetV1TasksId200JSONResponseBody0 struct {
@@ -36855,6 +41149,23 @@ type GetV1TasksId200JSONResponseBody4Status string
 
 // GetV1TasksId200JSONResponseBody5 defines parameters for GetV1TasksId.
 type GetV1TasksId200JSONResponseBody5 struct {
+	// Ads The ads an ad generation task made. Each URI matches the output URL at the same index.
+	Ads *[]struct {
+		DurationSeconds *float64 `json:"durationSeconds,omitempty"`
+		Height          *float64 `json:"height,omitempty"`
+
+		// Label Which version this is, such as "9:16, Spanish".
+		Label     string                                       `json:"label"`
+		MediaType GetV1TasksId200JSONResponseBody5AdsMediaType `json:"mediaType"`
+
+		// PostText The post copy to run with the ad, when there is any.
+		PostText *string `json:"postText,omitempty"`
+
+		// Uri An ephemeral URL for this ad, matching output at the same index.
+		Uri   string   `json:"uri"`
+		Width *float64 `json:"width,omitempty"`
+	} `json:"ads,omitempty"`
+
 	// Cost Final cost in credits for a terminal task. Fully refunded tasks report 0; tasks that later returned unused prepaid credits report what remains charged.
 	Cost struct {
 		// Credits Credits charged for this task.
@@ -36867,7 +41178,7 @@ type GetV1TasksId200JSONResponseBody5 struct {
 	// Id The ID of the task being returned.
 	Id openapi_types.UUID `json:"id"`
 
-	// Layers Layer details for successful Seedream layer decomposition tasks. Each URI matches the output URL at the same index.
+	// Layers Layer details for successful layer decomposition tasks. Each URI matches the output URL at the same index.
 	Layers *[]struct {
 		// BoundingBox The layer bounds in absolute and normalized coordinates, when returned by the model provider.
 		BoundingBox *struct {
@@ -36889,6 +41200,9 @@ type GetV1TasksId200JSONResponseBody5 struct {
 	Output []string                               `json:"output"`
 	Status GetV1TasksId200JSONResponseBody5Status `json:"status"`
 }
+
+// GetV1TasksId200JSONResponseBody5AdsMediaType defines parameters for GetV1TasksId.
+type GetV1TasksId200JSONResponseBody5AdsMediaType string
 
 // GetV1TasksId200JSONResponseBody5Status defines parameters for GetV1TasksId.
 type GetV1TasksId200JSONResponseBody5Status string
@@ -38133,7 +42447,7 @@ type PostV1TextToImageJSONBody24 struct {
 	// PromptText A description of the image you want to generate.
 	PromptText string `json:"promptText"`
 
-	// Ratio The resolution of the output image, expressed as `<width>:<height>`. Use `auto_1k`, `auto_1.5k` or `auto_2k` to let the model pick the aspect ratio at a fixed resolution tier.
+	// Ratio The resolution of the output image, expressed as `<width>:<height>`. Use `auto_1k`, `auto_1.5k`, `auto_2k` or `auto_4k` to let the model pick the aspect ratio at a fixed resolution tier. With `auto_4k`, the output takes the 4K aspect ratio nearest to the first reference image, or 1:1 without reference images.
 	Ratio PostV1TextToImageJSONBody24Ratio `json:"ratio"`
 
 	// ReferenceImages Images to edit or combine. Refer to them in the prompt by upload order (Figure 1, Figure 2, and so on).
@@ -38296,6 +42610,89 @@ type PostV1TextToImageJSONBody_27_ReferenceImages_Uri struct {
 	union json.RawMessage
 }
 
+// PostV1TextToImageJSONBody28 defines parameters for PostV1TextToImage.
+type PostV1TextToImageJSONBody28 struct {
+	// Background Use `transparent` to return a PNG with an alpha channel, or `opaque` for a solid background. Omit it to let the model decide. Not available with `maskUri` or `preciseEdit`.
+	Background *PostV1TextToImageJSONBody28Background `json:"background,omitempty"`
+
+	// ContextWindow Precise-edit region: `none`, `auto` (requires `maskUri`), or `top,left,bottom,right` in original-image pixels, with exclusive maximum edges. A manual region preserves full resolution and all pixels outside it. All masked edit pixels must lie inside a manual region. Requires edit-window access.
+	ContextWindow *string `json:"contextWindow,omitempty"`
+
+	// MagicPrompt Whether Ideogram rewrites the prompt to add detail before generating. Defaults to `auto`. Only `auto` is available with reference images.
+	MagicPrompt *PostV1TextToImageJSONBody28MagicPrompt `json:"magicPrompt,omitempty"`
+
+	// MaskUri A black-and-white mask the same size as the first reference image. Black areas are edited and white areas are preserved. Implies `preciseEdit`. Supports up to 3 additional reference images.
+	MaskUri *PostV1TextToImageJSONBody_28_MaskUri `json:"maskUri,omitempty"`
+	Model   PostV1TextToImageJSONBody28Model      `json:"model"`
+
+	// OutputCount The number of images to generate. Increasing this number will affect the number of credits consumed by the generation.
+	OutputCount *int `json:"outputCount,omitempty"`
+
+	// PreciseEdit When true, change part of the first reference image and keep its size. Requires at least one reference image, which may be up to 64 megapixels. Whole-image edits above 4,194,304 pixels are scaled down. Set `contextWindow` to edit a region at full source resolution.
+	PreciseEdit *bool `json:"preciseEdit,omitempty"`
+
+	// PromptText Describe the image to generate, or the changes to make to the first reference image.
+	PromptText string `json:"promptText"`
+
+	// Quality How much rendering effort the model spends on each image. Defaults to `medium`. Credits per image at 2K / 4K: `very_low` 1 (2K only), `low` 3 / 6, `medium` 6 / 12, `high` 10 / 20. With reference images or `preciseEdit`: `medium` 6 / 20, `high` 22 / 60. Edits that keep the source size are billed at 4K when the source is larger than 2048×2048 pixels.
+	Quality *PostV1TextToImageJSONBody28Quality `json:"quality,omitempty"`
+
+	// Ratio The resolution of the output image, expressed as `<width>:<height>`. Omit it or use `auto` to let the model choose a size around 2K. `4096:4096`, `4096:2304`, `2304:4096`, `4096:3072`, `3072:4096`, `3840:2560`, `2560:3840`, `3840:3072`, `3072:3840`, `4096:2048`, `2048:4096` are 4K and billed at the 4K price. Not available with `maskUri` or `preciseEdit`, which keep the size of the first reference image.
+	Ratio *PostV1TextToImageJSONBody28Ratio `json:"ratio,omitempty"`
+
+	// ReferenceImages Up to 5 images. The first image is the one being edited and the rest are references.
+	ReferenceImages *[]struct {
+		// Uri A HTTPS URL, Runway or data URI containing an encoded image. See [our docs](/assets/inputs#images) on image inputs for more information.
+		Uri PostV1TextToImageJSONBody_28_ReferenceImages_Uri `json:"uri"`
+	} `json:"referenceImages,omitempty"`
+
+	// Seed A fixed seed reproduces the same result for the same request. Omit it for a random seed.
+	Seed *int `json:"seed,omitempty"`
+}
+
+// PostV1TextToImageJSONBody28Background defines parameters for PostV1TextToImage.
+type PostV1TextToImageJSONBody28Background string
+
+// PostV1TextToImageJSONBody28MagicPrompt defines parameters for PostV1TextToImage.
+type PostV1TextToImageJSONBody28MagicPrompt string
+
+// PostV1TextToImageJSONBody28MaskUri0 defines parameters for PostV1TextToImage.
+type PostV1TextToImageJSONBody28MaskUri0 = string
+
+// PostV1TextToImageJSONBody28MaskUri1 defines parameters for PostV1TextToImage.
+type PostV1TextToImageJSONBody28MaskUri1 = string
+
+// PostV1TextToImageJSONBody28MaskUri2 defines parameters for PostV1TextToImage.
+type PostV1TextToImageJSONBody28MaskUri2 = string
+
+// PostV1TextToImageJSONBody_28_MaskUri defines parameters for PostV1TextToImage.
+type PostV1TextToImageJSONBody_28_MaskUri struct {
+	union json.RawMessage
+}
+
+// PostV1TextToImageJSONBody28Model defines parameters for PostV1TextToImage.
+type PostV1TextToImageJSONBody28Model string
+
+// PostV1TextToImageJSONBody28Quality defines parameters for PostV1TextToImage.
+type PostV1TextToImageJSONBody28Quality string
+
+// PostV1TextToImageJSONBody28Ratio defines parameters for PostV1TextToImage.
+type PostV1TextToImageJSONBody28Ratio string
+
+// PostV1TextToImageJSONBody28ReferenceImagesUri0 defines parameters for PostV1TextToImage.
+type PostV1TextToImageJSONBody28ReferenceImagesUri0 = string
+
+// PostV1TextToImageJSONBody28ReferenceImagesUri1 defines parameters for PostV1TextToImage.
+type PostV1TextToImageJSONBody28ReferenceImagesUri1 = string
+
+// PostV1TextToImageJSONBody28ReferenceImagesUri2 defines parameters for PostV1TextToImage.
+type PostV1TextToImageJSONBody28ReferenceImagesUri2 = string
+
+// PostV1TextToImageJSONBody_28_ReferenceImages_Uri defines parameters for PostV1TextToImage.
+type PostV1TextToImageJSONBody_28_ReferenceImages_Uri struct {
+	union json.RawMessage
+}
+
 // PostV1TextToImage400JSONResponseBodyIssuesPath0 defines parameters for PostV1TextToImage.
 type PostV1TextToImage400JSONResponseBodyIssuesPath0 = string
 
@@ -38410,10 +42807,211 @@ type PostV1TextToImage400JSONResponseBodyReason28 string
 // PostV1TextToImage400JSONResponseBodyReason29 defines parameters for PostV1TextToImage.
 type PostV1TextToImage400JSONResponseBodyReason29 string
 
+// PostV1TextToImage400JSONResponseBodyReason30 defines parameters for PostV1TextToImage.
+type PostV1TextToImage400JSONResponseBodyReason30 string
+
+// PostV1TextToImage400JSONResponseBodyReason31 defines parameters for PostV1TextToImage.
+type PostV1TextToImage400JSONResponseBodyReason31 string
+
 // PostV1TextToImage400JSONResponseBody_Reason defines parameters for PostV1TextToImage.
 type PostV1TextToImage400JSONResponseBody_Reason struct {
 	union json.RawMessage
 }
+
+// PostV1TextToImage400JSONResponseBodyReasonCode defines parameters for PostV1TextToImage.
+type PostV1TextToImage400JSONResponseBodyReasonCode string
+
+// PostV1TextToMeshJSONBody defines parameters for PostV1TextToMesh.
+type PostV1TextToMeshJSONBody struct {
+	union json.RawMessage
+}
+
+// PostV1TextToMeshParams defines parameters for PostV1TextToMesh.
+type PostV1TextToMeshParams struct {
+	// XRunwayTags Comma-separated tags to attribute this generation's credit usage to, so you can filter and break down usage with `POST /v1/organization/usage`. Each tag is a plain label (`campaign-q4`) or a `key:value` pair (`team:growth`), split at the first colon. Tags are case-insensitive and stored lowercase. Up to 10 tags, each up to 64 characters of letters, numbers, and `_ - . / :`. An invalid tag rejects the request with a 400. Workflow runs pass their tags on to every generation they start.
+	//
+	// **Tags appear in usage reports. Do not put end-user PII (like names or emails) in them.**
+	XRunwayTags *XRunwayTags `json:"X-Runway-Tags,omitempty"`
+}
+
+// PostV1TextToMeshJSONBody0 defines parameters for PostV1TextToMesh.
+type PostV1TextToMeshJSONBody0 struct {
+	// AutoSize Estimate the physical size of the object.
+	AutoSize *bool `json:"autoSize,omitempty"`
+
+	// FaceLimit The maximum number of faces in the generated mesh.
+	FaceLimit       *int                                      `json:"faceLimit,omitempty"`
+	GeometryQuality *PostV1TextToMeshJSONBody0GeometryQuality `json:"geometryQuality,omitempty"`
+	ImageSeed       *int                                      `json:"imageSeed,omitempty"`
+	Model           PostV1TextToMeshJSONBody0Model            `json:"model"`
+	ModelSeed       *int                                      `json:"modelSeed,omitempty"`
+
+	// Pbr Generate physically based materials for the mesh.
+	Pbr        *bool  `json:"pbr,omitempty"`
+	PromptText string `json:"promptText"`
+
+	// Texture Generate textures for the mesh. PBR also enables textures.
+	Texture        *bool                                    `json:"texture,omitempty"`
+	TextureQuality *PostV1TextToMeshJSONBody0TextureQuality `json:"textureQuality,omitempty"`
+	TextureSeed    *int                                     `json:"textureSeed,omitempty"`
+}
+
+// PostV1TextToMeshJSONBody0GeometryQuality defines parameters for PostV1TextToMesh.
+type PostV1TextToMeshJSONBody0GeometryQuality string
+
+// PostV1TextToMeshJSONBody0Model defines parameters for PostV1TextToMesh.
+type PostV1TextToMeshJSONBody0Model string
+
+// PostV1TextToMeshJSONBody0TextureQuality defines parameters for PostV1TextToMesh.
+type PostV1TextToMeshJSONBody0TextureQuality string
+
+// PostV1TextToMeshJSONBody1 defines parameters for PostV1TextToMesh.
+type PostV1TextToMeshJSONBody1 struct {
+	// EnablePbr Generate physically based materials for a textured model.
+	EnablePbr *bool `json:"enablePbr,omitempty"`
+
+	// FaceCount The target number of faces in the generated mesh.
+	FaceCount *int `json:"faceCount,omitempty"`
+
+	// GenerateType Generate a textured model or geometry without textures.
+	GenerateType *PostV1TextToMeshJSONBody1GenerateType `json:"generateType,omitempty"`
+	Model        PostV1TextToMeshJSONBody1Model         `json:"model"`
+	PromptText   string                                 `json:"promptText"`
+}
+
+// PostV1TextToMeshJSONBody1GenerateType defines parameters for PostV1TextToMesh.
+type PostV1TextToMeshJSONBody1GenerateType string
+
+// PostV1TextToMeshJSONBody1Model defines parameters for PostV1TextToMesh.
+type PostV1TextToMeshJSONBody1Model string
+
+// PostV1TextToMesh400JSONResponseBodyIssuesPath0 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyIssuesPath0 = string
+
+// PostV1TextToMesh400JSONResponseBodyIssuesPath1 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyIssuesPath1 = float64
+
+// PostV1TextToMesh400JSONResponseBody_Issues_Path_Item defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBody_Issues_Path_Item struct {
+	union json.RawMessage
+}
+
+// PostV1TextToMesh400JSONResponseBody_Issues_Item defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBody_Issues_Item struct {
+	// Code A machine-readable issue code from request validation.
+	Code string `json:"code"`
+
+	// Message A human-readable description of the issue.
+	Message string `json:"message"`
+
+	// Path The path to the invalid field in the request body or query.
+	Path                 []PostV1TextToMesh400JSONResponseBody_Issues_Path_Item `json:"path"`
+	AdditionalProperties map[string]json.RawMessage                             `json:"-"`
+}
+
+// PostV1TextToMesh400JSONResponseBodyReason0 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason0 = string
+
+// PostV1TextToMesh400JSONResponseBodyReason1 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason1 string
+
+// PostV1TextToMesh400JSONResponseBodyReason2 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason2 string
+
+// PostV1TextToMesh400JSONResponseBodyReason3 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason3 string
+
+// PostV1TextToMesh400JSONResponseBodyReason4 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason4 string
+
+// PostV1TextToMesh400JSONResponseBodyReason5 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason5 string
+
+// PostV1TextToMesh400JSONResponseBodyReason6 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason6 string
+
+// PostV1TextToMesh400JSONResponseBodyReason7 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason7 string
+
+// PostV1TextToMesh400JSONResponseBodyReason8 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason8 string
+
+// PostV1TextToMesh400JSONResponseBodyReason9 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason9 string
+
+// PostV1TextToMesh400JSONResponseBodyReason10 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason10 = string
+
+// PostV1TextToMesh400JSONResponseBodyReason11 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason11 = string
+
+// PostV1TextToMesh400JSONResponseBodyReason12 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason12 string
+
+// PostV1TextToMesh400JSONResponseBodyReason13 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason13 string
+
+// PostV1TextToMesh400JSONResponseBodyReason14 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason14 string
+
+// PostV1TextToMesh400JSONResponseBodyReason15 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason15 string
+
+// PostV1TextToMesh400JSONResponseBodyReason16 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason16 string
+
+// PostV1TextToMesh400JSONResponseBodyReason17 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason17 string
+
+// PostV1TextToMesh400JSONResponseBodyReason18 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason18 string
+
+// PostV1TextToMesh400JSONResponseBodyReason19 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason19 string
+
+// PostV1TextToMesh400JSONResponseBodyReason20 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason20 string
+
+// PostV1TextToMesh400JSONResponseBodyReason21 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason21 string
+
+// PostV1TextToMesh400JSONResponseBodyReason22 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason22 string
+
+// PostV1TextToMesh400JSONResponseBodyReason23 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason23 string
+
+// PostV1TextToMesh400JSONResponseBodyReason24 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason24 string
+
+// PostV1TextToMesh400JSONResponseBodyReason25 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason25 = string
+
+// PostV1TextToMesh400JSONResponseBodyReason26 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason26 string
+
+// PostV1TextToMesh400JSONResponseBodyReason27 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason27 string
+
+// PostV1TextToMesh400JSONResponseBodyReason28 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason28 string
+
+// PostV1TextToMesh400JSONResponseBodyReason29 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason29 string
+
+// PostV1TextToMesh400JSONResponseBodyReason30 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason30 string
+
+// PostV1TextToMesh400JSONResponseBodyReason31 defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReason31 string
+
+// PostV1TextToMesh400JSONResponseBody_Reason defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBody_Reason struct {
+	union json.RawMessage
+}
+
+// PostV1TextToMesh400JSONResponseBodyReasonCode defines parameters for PostV1TextToMesh.
+type PostV1TextToMesh400JSONResponseBodyReasonCode string
 
 // PostV1TextToMusicJSONBody defines parameters for PostV1TextToMusic.
 type PostV1TextToMusicJSONBody struct {
@@ -38558,10 +43156,19 @@ type PostV1TextToMusic400JSONResponseBodyReason28 string
 // PostV1TextToMusic400JSONResponseBodyReason29 defines parameters for PostV1TextToMusic.
 type PostV1TextToMusic400JSONResponseBodyReason29 string
 
+// PostV1TextToMusic400JSONResponseBodyReason30 defines parameters for PostV1TextToMusic.
+type PostV1TextToMusic400JSONResponseBodyReason30 string
+
+// PostV1TextToMusic400JSONResponseBodyReason31 defines parameters for PostV1TextToMusic.
+type PostV1TextToMusic400JSONResponseBodyReason31 string
+
 // PostV1TextToMusic400JSONResponseBody_Reason defines parameters for PostV1TextToMusic.
 type PostV1TextToMusic400JSONResponseBody_Reason struct {
 	union json.RawMessage
 }
+
+// PostV1TextToMusic400JSONResponseBodyReasonCode defines parameters for PostV1TextToMusic.
+type PostV1TextToMusic400JSONResponseBodyReasonCode string
 
 // PostV1TextToSpeechJSONBody defines parameters for PostV1TextToSpeech.
 type PostV1TextToSpeechJSONBody struct {
@@ -38859,6 +43466,74 @@ type PostV1TextToSpeechJSONBody_5_Voice struct {
 	union json.RawMessage
 }
 
+// PostV1TextToSpeechJSONBody6 defines parameters for PostV1TextToSpeech.
+type PostV1TextToSpeechJSONBody6 struct {
+	// LanguageCode Language code to enforce pronunciation, such as "en" or "pt". A regional code such as "pt-BR" is read as its language.
+	LanguageCode *string                          `json:"languageCode,omitempty"`
+	Model        PostV1TextToSpeechJSONBody6Model `json:"model"`
+
+	// NextText Text that comes after this request, so the speech can lead into a later generation.
+	NextText *string `json:"nextText,omitempty"`
+
+	// PreviousText Text that comes before this request, so the speech can continue from an earlier generation.
+	PreviousText *string `json:"previousText,omitempty"`
+
+	// PromptText The text to convert to speech. You can include expressive audio tags like [laughs], [whispers], or [pause] in the script.
+	PromptText string `json:"promptText"`
+
+	// Seed Optional seed for more consistent output. The same seed and settings tend to sound alike, but it is not guaranteed.
+	Seed *int `json:"seed,omitempty"`
+
+	// SimilarityBoost How closely the output tracks the original speaker.
+	SimilarityBoost *float64 `json:"similarityBoost,omitempty"`
+
+	// Speed Speech speed multiplier. Values below 1 slow the speech down, and values above 1 speed it up.
+	Speed *float64 `json:"speed,omitempty"`
+
+	// Stability Voice stability. Lower values allow broader emotional range; higher values are steadier.
+	Stability *float64 `json:"stability,omitempty"`
+
+	// Style Style exaggeration. Higher values amplify the speaker style.
+	Style *float64 `json:"style,omitempty"`
+
+	// UseSpeakerBoost Boost similarity to the original speaker at a small latency cost.
+	UseSpeakerBoost *bool `json:"useSpeakerBoost,omitempty"`
+
+	// Voice The voice to use for the generated speech.
+	Voice PostV1TextToSpeechJSONBody_6_Voice `json:"voice"`
+}
+
+// PostV1TextToSpeechJSONBody6Model defines parameters for PostV1TextToSpeech.
+type PostV1TextToSpeechJSONBody6Model string
+
+// PostV1TextToSpeechJSONBody6Voice0 defines parameters for PostV1TextToSpeech.
+type PostV1TextToSpeechJSONBody6Voice0 struct {
+	// PresetId The preset voice ID to use for the generated speech.
+	PresetId PostV1TextToSpeechJSONBody6Voice0PresetId `json:"presetId"`
+	Type     PostV1TextToSpeechJSONBody6Voice0Type     `json:"type"`
+}
+
+// PostV1TextToSpeechJSONBody6Voice0PresetId defines parameters for PostV1TextToSpeech.
+type PostV1TextToSpeechJSONBody6Voice0PresetId string
+
+// PostV1TextToSpeechJSONBody6Voice0Type defines parameters for PostV1TextToSpeech.
+type PostV1TextToSpeechJSONBody6Voice0Type string
+
+// PostV1TextToSpeechJSONBody6Voice1 defines parameters for PostV1TextToSpeech.
+type PostV1TextToSpeechJSONBody6Voice1 struct {
+	// Id The ID of a custom voice created via the Voices API.
+	Id   openapi_types.UUID                    `json:"id"`
+	Type PostV1TextToSpeechJSONBody6Voice1Type `json:"type"`
+}
+
+// PostV1TextToSpeechJSONBody6Voice1Type defines parameters for PostV1TextToSpeech.
+type PostV1TextToSpeechJSONBody6Voice1Type string
+
+// PostV1TextToSpeechJSONBody_6_Voice defines parameters for PostV1TextToSpeech.
+type PostV1TextToSpeechJSONBody_6_Voice struct {
+	union json.RawMessage
+}
+
 // PostV1TextToSpeech400JSONResponseBodyIssuesPath0 defines parameters for PostV1TextToSpeech.
 type PostV1TextToSpeech400JSONResponseBodyIssuesPath0 = string
 
@@ -38973,10 +43648,19 @@ type PostV1TextToSpeech400JSONResponseBodyReason28 string
 // PostV1TextToSpeech400JSONResponseBodyReason29 defines parameters for PostV1TextToSpeech.
 type PostV1TextToSpeech400JSONResponseBodyReason29 string
 
+// PostV1TextToSpeech400JSONResponseBodyReason30 defines parameters for PostV1TextToSpeech.
+type PostV1TextToSpeech400JSONResponseBodyReason30 string
+
+// PostV1TextToSpeech400JSONResponseBodyReason31 defines parameters for PostV1TextToSpeech.
+type PostV1TextToSpeech400JSONResponseBodyReason31 string
+
 // PostV1TextToSpeech400JSONResponseBody_Reason defines parameters for PostV1TextToSpeech.
 type PostV1TextToSpeech400JSONResponseBody_Reason struct {
 	union json.RawMessage
 }
+
+// PostV1TextToSpeech400JSONResponseBodyReasonCode defines parameters for PostV1TextToSpeech.
+type PostV1TextToSpeech400JSONResponseBodyReasonCode string
 
 // PostV1TextToVideoJSONBody defines parameters for PostV1TextToVideo.
 type PostV1TextToVideoJSONBody struct {
@@ -40325,13 +45009,16 @@ type PostV1TextToVideoJSONBody22Ratio string
 // PostV1TextToVideoJSONBody23 defines parameters for PostV1TextToVideo.
 type PostV1TextToVideoJSONBody23 struct {
 	// Duration The duration of the output video in seconds.
-	Duration *int                             `json:"duration,omitempty"`
-	Model    PostV1TextToVideoJSONBody23Model `json:"model"`
+	Duration *int `json:"duration,omitempty"`
+
+	// Hdr Generate 10-bit HDR output. Requires a 1080p or 4K ratio. Additional charges apply per output second. Defaults to false.
+	Hdr   *bool                            `json:"hdr,omitempty"`
+	Model PostV1TextToVideoJSONBody23Model `json:"model"`
 
 	// PromptText A text prompt describing what should happen in the video.
 	PromptText string `json:"promptText"`
 
-	// Ratio The target output size. Use a pixel ratio such as `1280:720` or `auto_720p` / `auto_1080p` for adaptive framing.
+	// Ratio The target output size. Use a pixel ratio such as `1280:720` or `auto_720p` / `auto_1080p` / `auto_4k` for adaptive framing.
 	Ratio *PostV1TextToVideoJSONBody23Ratio `json:"ratio,omitempty"`
 
 	// ReferenceVideos Up to 5 videos whose style, motion or camera work should guide the output, together at most 30 seconds long.
@@ -40883,10 +45570,19 @@ type PostV1TextToVideo400JSONResponseBodyReason28 string
 // PostV1TextToVideo400JSONResponseBodyReason29 defines parameters for PostV1TextToVideo.
 type PostV1TextToVideo400JSONResponseBodyReason29 string
 
+// PostV1TextToVideo400JSONResponseBodyReason30 defines parameters for PostV1TextToVideo.
+type PostV1TextToVideo400JSONResponseBodyReason30 string
+
+// PostV1TextToVideo400JSONResponseBodyReason31 defines parameters for PostV1TextToVideo.
+type PostV1TextToVideo400JSONResponseBodyReason31 string
+
 // PostV1TextToVideo400JSONResponseBody_Reason defines parameters for PostV1TextToVideo.
 type PostV1TextToVideo400JSONResponseBody_Reason struct {
 	union json.RawMessage
 }
+
+// PostV1TextToVideo400JSONResponseBodyReasonCode defines parameters for PostV1TextToVideo.
+type PostV1TextToVideo400JSONResponseBodyReasonCode string
 
 // PostV1UploadsJSONBody defines parameters for PostV1Uploads.
 type PostV1UploadsJSONBody struct {
@@ -41074,10 +45770,19 @@ type PostV1VideoToAudio400JSONResponseBodyReason28 string
 // PostV1VideoToAudio400JSONResponseBodyReason29 defines parameters for PostV1VideoToAudio.
 type PostV1VideoToAudio400JSONResponseBodyReason29 string
 
+// PostV1VideoToAudio400JSONResponseBodyReason30 defines parameters for PostV1VideoToAudio.
+type PostV1VideoToAudio400JSONResponseBodyReason30 string
+
+// PostV1VideoToAudio400JSONResponseBodyReason31 defines parameters for PostV1VideoToAudio.
+type PostV1VideoToAudio400JSONResponseBodyReason31 string
+
 // PostV1VideoToAudio400JSONResponseBody_Reason defines parameters for PostV1VideoToAudio.
 type PostV1VideoToAudio400JSONResponseBody_Reason struct {
 	union json.RawMessage
 }
+
+// PostV1VideoToAudio400JSONResponseBodyReasonCode defines parameters for PostV1VideoToAudio.
+type PostV1VideoToAudio400JSONResponseBodyReasonCode string
 
 // PostV1VideoToHdrJSONBody defines parameters for PostV1VideoToHdr.
 type PostV1VideoToHdrJSONBody struct {
@@ -41102,7 +45807,7 @@ type PostV1VideoToHdrJSONBody0 struct {
 	// ProresProfile The ProRes tier of the `hdr_prores` mezzanine. Only valid when `outputFormat` is `hdr_prores`. Defaults to `422 HQ`. A source with an alpha channel is always delivered as `4444`, the only tier with an alpha plane, whatever tier is requested.
 	ProresProfile *PostV1VideoToHdrJSONBody0ProresProfile `json:"proresProfile,omitempty"`
 
-	// VideoUri The SDR input video to upconvert. Must be 30 seconds or shorter.
+	// VideoUri The SDR input video to upconvert. Must be 30 seconds or shorter, and at most 8000px on each side and at most 16,777,216 pixels per frame (e.g. 4096x4096).
 	VideoUri PostV1VideoToHdrJSONBody_0_VideoUri `json:"videoUri"`
 }
 
@@ -41243,10 +45948,19 @@ type PostV1VideoToHdr400JSONResponseBodyReason28 string
 // PostV1VideoToHdr400JSONResponseBodyReason29 defines parameters for PostV1VideoToHdr.
 type PostV1VideoToHdr400JSONResponseBodyReason29 string
 
+// PostV1VideoToHdr400JSONResponseBodyReason30 defines parameters for PostV1VideoToHdr.
+type PostV1VideoToHdr400JSONResponseBodyReason30 string
+
+// PostV1VideoToHdr400JSONResponseBodyReason31 defines parameters for PostV1VideoToHdr.
+type PostV1VideoToHdr400JSONResponseBodyReason31 string
+
 // PostV1VideoToHdr400JSONResponseBody_Reason defines parameters for PostV1VideoToHdr.
 type PostV1VideoToHdr400JSONResponseBody_Reason struct {
 	union json.RawMessage
 }
+
+// PostV1VideoToHdr400JSONResponseBodyReasonCode defines parameters for PostV1VideoToHdr.
+type PostV1VideoToHdr400JSONResponseBodyReasonCode string
 
 // PostV1VideoToVideoJSONBody defines parameters for PostV1VideoToVideo.
 type PostV1VideoToVideoJSONBody struct {
@@ -42444,8 +47158,11 @@ type PostV1VideoToVideoJSONBody_10_References_Uri struct {
 // PostV1VideoToVideoJSONBody11 defines parameters for PostV1VideoToVideo.
 type PostV1VideoToVideoJSONBody11 struct {
 	// Duration The duration of the edited video in seconds.
-	Duration *int                              `json:"duration,omitempty"`
-	Model    PostV1VideoToVideoJSONBody11Model `json:"model"`
+	Duration *int `json:"duration,omitempty"`
+
+	// Hdr Generate 10-bit HDR output. Requires a 1080p or 4K ratio. Additional charges apply per output second. Defaults to false.
+	Hdr   *bool                             `json:"hdr,omitempty"`
+	Model PostV1VideoToVideoJSONBody11Model `json:"model"`
 
 	// PromptImage Optional first, middle, and last frames guiding the edit. Middle or last frames can be provided without a first frame.
 	PromptImage *PostV1VideoToVideoJSONBody_11_PromptImage `json:"promptImage,omitempty"`
@@ -42453,7 +47170,7 @@ type PostV1VideoToVideoJSONBody11 struct {
 	// PromptText A text prompt describing how to edit the video.
 	PromptText string `json:"promptText"`
 
-	// Ratio The target output size. Use a pixel ratio such as `1280:720` or `auto_720p` / `auto_1080p` for adaptive framing.
+	// Ratio The target output size. Use a pixel ratio such as `1280:720` or `auto_720p` / `auto_1080p` / `auto_4k` for adaptive framing.
 	Ratio *PostV1VideoToVideoJSONBody11Ratio `json:"ratio,omitempty"`
 
 	// ReferenceVideos Up to 4 videos whose style, motion or camera work should guide the output, together at most 30 seconds long.
@@ -43131,10 +47848,19 @@ type PostV1VideoToVideo400JSONResponseBodyReason28 string
 // PostV1VideoToVideo400JSONResponseBodyReason29 defines parameters for PostV1VideoToVideo.
 type PostV1VideoToVideo400JSONResponseBodyReason29 string
 
+// PostV1VideoToVideo400JSONResponseBodyReason30 defines parameters for PostV1VideoToVideo.
+type PostV1VideoToVideo400JSONResponseBodyReason30 string
+
+// PostV1VideoToVideo400JSONResponseBodyReason31 defines parameters for PostV1VideoToVideo.
+type PostV1VideoToVideo400JSONResponseBodyReason31 string
+
 // PostV1VideoToVideo400JSONResponseBody_Reason defines parameters for PostV1VideoToVideo.
 type PostV1VideoToVideo400JSONResponseBody_Reason struct {
 	union json.RawMessage
 }
+
+// PostV1VideoToVideo400JSONResponseBodyReasonCode defines parameters for PostV1VideoToVideo.
+type PostV1VideoToVideo400JSONResponseBodyReasonCode string
 
 // PostV1VideoUpscaleJSONBody defines parameters for PostV1VideoUpscale.
 type PostV1VideoUpscaleJSONBody struct {
@@ -43342,10 +48068,19 @@ type PostV1VideoUpscale400JSONResponseBodyReason28 string
 // PostV1VideoUpscale400JSONResponseBodyReason29 defines parameters for PostV1VideoUpscale.
 type PostV1VideoUpscale400JSONResponseBodyReason29 string
 
+// PostV1VideoUpscale400JSONResponseBodyReason30 defines parameters for PostV1VideoUpscale.
+type PostV1VideoUpscale400JSONResponseBodyReason30 string
+
+// PostV1VideoUpscale400JSONResponseBodyReason31 defines parameters for PostV1VideoUpscale.
+type PostV1VideoUpscale400JSONResponseBodyReason31 string
+
 // PostV1VideoUpscale400JSONResponseBody_Reason defines parameters for PostV1VideoUpscale.
 type PostV1VideoUpscale400JSONResponseBody_Reason struct {
 	union json.RawMessage
 }
+
+// PostV1VideoUpscale400JSONResponseBodyReasonCode defines parameters for PostV1VideoUpscale.
+type PostV1VideoUpscale400JSONResponseBodyReasonCode string
 
 // PostV1VoiceDubbingJSONBody defines parameters for PostV1VoiceDubbing.
 type PostV1VoiceDubbingJSONBody struct {
@@ -43513,10 +48248,19 @@ type PostV1VoiceDubbing400JSONResponseBodyReason28 string
 // PostV1VoiceDubbing400JSONResponseBodyReason29 defines parameters for PostV1VoiceDubbing.
 type PostV1VoiceDubbing400JSONResponseBodyReason29 string
 
+// PostV1VoiceDubbing400JSONResponseBodyReason30 defines parameters for PostV1VoiceDubbing.
+type PostV1VoiceDubbing400JSONResponseBodyReason30 string
+
+// PostV1VoiceDubbing400JSONResponseBodyReason31 defines parameters for PostV1VoiceDubbing.
+type PostV1VoiceDubbing400JSONResponseBodyReason31 string
+
 // PostV1VoiceDubbing400JSONResponseBody_Reason defines parameters for PostV1VoiceDubbing.
 type PostV1VoiceDubbing400JSONResponseBody_Reason struct {
 	union json.RawMessage
 }
+
+// PostV1VoiceDubbing400JSONResponseBodyReasonCode defines parameters for PostV1VoiceDubbing.
+type PostV1VoiceDubbing400JSONResponseBodyReasonCode string
 
 // PostV1VoiceIsolationJSONBody defines parameters for PostV1VoiceIsolation.
 type PostV1VoiceIsolationJSONBody struct {
@@ -43669,10 +48413,19 @@ type PostV1VoiceIsolation400JSONResponseBodyReason28 string
 // PostV1VoiceIsolation400JSONResponseBodyReason29 defines parameters for PostV1VoiceIsolation.
 type PostV1VoiceIsolation400JSONResponseBodyReason29 string
 
+// PostV1VoiceIsolation400JSONResponseBodyReason30 defines parameters for PostV1VoiceIsolation.
+type PostV1VoiceIsolation400JSONResponseBodyReason30 string
+
+// PostV1VoiceIsolation400JSONResponseBodyReason31 defines parameters for PostV1VoiceIsolation.
+type PostV1VoiceIsolation400JSONResponseBodyReason31 string
+
 // PostV1VoiceIsolation400JSONResponseBody_Reason defines parameters for PostV1VoiceIsolation.
 type PostV1VoiceIsolation400JSONResponseBody_Reason struct {
 	union json.RawMessage
 }
+
+// PostV1VoiceIsolation400JSONResponseBodyReasonCode defines parameters for PostV1VoiceIsolation.
+type PostV1VoiceIsolation400JSONResponseBodyReasonCode string
 
 // GetV1VoicesParams defines parameters for GetV1Voices.
 type GetV1VoicesParams struct {
@@ -44258,8 +49011,14 @@ type PostV1GenerateAudioJSONRequestBody PostV1GenerateAudioJSONBody
 // PostV1GenerateImageJSONRequestBody defines body for PostV1GenerateImage for application/json ContentType.
 type PostV1GenerateImageJSONRequestBody PostV1GenerateImageJSONBody
 
+// PostV1GenerateMeshJSONRequestBody defines body for PostV1GenerateMesh for application/json ContentType.
+type PostV1GenerateMeshJSONRequestBody PostV1GenerateMeshJSONBody
+
 // PostV1GenerateVideoJSONRequestBody defines body for PostV1GenerateVideo for application/json ContentType.
 type PostV1GenerateVideoJSONRequestBody PostV1GenerateVideoJSONBody
+
+// PostV1ImageToMeshJSONRequestBody defines body for PostV1ImageToMesh for application/json ContentType.
+type PostV1ImageToMeshJSONRequestBody PostV1ImageToMeshJSONBody
 
 // PostV1ImageToVectorJSONRequestBody defines body for PostV1ImageToVector for application/json ContentType.
 type PostV1ImageToVectorJSONRequestBody PostV1ImageToVectorJSONBody
@@ -44311,6 +49070,9 @@ type PostV1SpeechToSpeechJSONRequestBody PostV1SpeechToSpeechJSONBody
 
 // PostV1TextToImageJSONRequestBody defines body for PostV1TextToImage for application/json ContentType.
 type PostV1TextToImageJSONRequestBody PostV1TextToImageJSONBody
+
+// PostV1TextToMeshJSONRequestBody defines body for PostV1TextToMesh for application/json ContentType.
+type PostV1TextToMeshJSONRequestBody PostV1TextToMeshJSONBody
 
 // PostV1TextToMusicJSONRequestBody defines body for PostV1TextToMusic for application/json ContentType.
 type PostV1TextToMusicJSONRequestBody PostV1TextToMusicJSONBody
@@ -44419,6 +49181,100 @@ func (a *PostV1CharacterPerformance400JSONResponseBody_Issues_Item) UnmarshalJSO
 
 // Override default JSON handling for PostV1CharacterPerformance400JSONResponseBody_Issues_Item to handle AdditionalProperties
 func (a PostV1CharacterPerformance400JSONResponseBody_Issues_Item) MarshalJSON() ([]byte, error) {
+	var err error
+	object := make(map[string]json.RawMessage)
+
+	object["code"], err = json.Marshal(a.Code)
+	if err != nil {
+		return nil, fmt.Errorf("error marshaling 'code': %w", err)
+	}
+
+	object["message"], err = json.Marshal(a.Message)
+	if err != nil {
+		return nil, fmt.Errorf("error marshaling 'message': %w", err)
+	}
+
+	if a.Path != nil {
+		object["path"], err = json.Marshal(a.Path)
+		if err != nil {
+			return nil, fmt.Errorf("error marshaling 'path': %w", err)
+		}
+	}
+
+	for fieldName, field := range a.AdditionalProperties {
+		object[fieldName], err = json.Marshal(field)
+		if err != nil {
+			return nil, fmt.Errorf("error marshaling '%s': %w", fieldName, err)
+		}
+	}
+	return json.Marshal(object)
+}
+
+// Getter for additional properties for PostV1ImageToMesh400JSONResponseBody_Issues_Item. Returns the specified
+// element and whether it was found
+func (a PostV1ImageToMesh400JSONResponseBody_Issues_Item) Get(fieldName string) (value json.RawMessage, found bool) {
+	if a.AdditionalProperties != nil {
+		value, found = a.AdditionalProperties[fieldName]
+	}
+	return
+}
+
+// Setter for additional properties for PostV1ImageToMesh400JSONResponseBody_Issues_Item
+func (a *PostV1ImageToMesh400JSONResponseBody_Issues_Item) Set(fieldName string, value json.RawMessage) {
+	if a.AdditionalProperties == nil {
+		a.AdditionalProperties = make(map[string]json.RawMessage)
+	}
+	a.AdditionalProperties[fieldName] = value
+}
+
+// Override default JSON handling for PostV1ImageToMesh400JSONResponseBody_Issues_Item to handle AdditionalProperties
+func (a *PostV1ImageToMesh400JSONResponseBody_Issues_Item) UnmarshalJSON(b []byte) error {
+	object := make(map[string]json.RawMessage)
+	err := json.Unmarshal(b, &object)
+	if err != nil {
+		return err
+	}
+
+	if raw, found := object["code"]; found {
+		err = json.Unmarshal(raw, &a.Code)
+		if err != nil {
+			return fmt.Errorf("error reading 'code': %w", err)
+		}
+		delete(object, "code")
+	}
+
+	if raw, found := object["message"]; found {
+		err = json.Unmarshal(raw, &a.Message)
+		if err != nil {
+			return fmt.Errorf("error reading 'message': %w", err)
+		}
+		delete(object, "message")
+	}
+
+	if raw, found := object["path"]; found {
+		err = json.Unmarshal(raw, &a.Path)
+		if err != nil {
+			return fmt.Errorf("error reading 'path': %w", err)
+		}
+		delete(object, "path")
+	}
+
+	if len(object) != 0 {
+		a.AdditionalProperties = make(map[string]json.RawMessage)
+		for fieldName, fieldBuf := range object {
+			var fieldVal json.RawMessage
+			err := json.Unmarshal(fieldBuf, &fieldVal)
+			if err != nil {
+				return fmt.Errorf("error unmarshaling field %s: %w", fieldName, err)
+			}
+			a.AdditionalProperties[fieldName] = fieldVal
+		}
+	}
+	return nil
+}
+
+// Override default JSON handling for PostV1ImageToMesh400JSONResponseBody_Issues_Item to handle AdditionalProperties
+func (a PostV1ImageToMesh400JSONResponseBody_Issues_Item) MarshalJSON() ([]byte, error) {
 	var err error
 	object := make(map[string]json.RawMessage)
 
@@ -45641,6 +50497,100 @@ func (a *PostV1TextToImage400JSONResponseBody_Issues_Item) UnmarshalJSON(b []byt
 
 // Override default JSON handling for PostV1TextToImage400JSONResponseBody_Issues_Item to handle AdditionalProperties
 func (a PostV1TextToImage400JSONResponseBody_Issues_Item) MarshalJSON() ([]byte, error) {
+	var err error
+	object := make(map[string]json.RawMessage)
+
+	object["code"], err = json.Marshal(a.Code)
+	if err != nil {
+		return nil, fmt.Errorf("error marshaling 'code': %w", err)
+	}
+
+	object["message"], err = json.Marshal(a.Message)
+	if err != nil {
+		return nil, fmt.Errorf("error marshaling 'message': %w", err)
+	}
+
+	if a.Path != nil {
+		object["path"], err = json.Marshal(a.Path)
+		if err != nil {
+			return nil, fmt.Errorf("error marshaling 'path': %w", err)
+		}
+	}
+
+	for fieldName, field := range a.AdditionalProperties {
+		object[fieldName], err = json.Marshal(field)
+		if err != nil {
+			return nil, fmt.Errorf("error marshaling '%s': %w", fieldName, err)
+		}
+	}
+	return json.Marshal(object)
+}
+
+// Getter for additional properties for PostV1TextToMesh400JSONResponseBody_Issues_Item. Returns the specified
+// element and whether it was found
+func (a PostV1TextToMesh400JSONResponseBody_Issues_Item) Get(fieldName string) (value json.RawMessage, found bool) {
+	if a.AdditionalProperties != nil {
+		value, found = a.AdditionalProperties[fieldName]
+	}
+	return
+}
+
+// Setter for additional properties for PostV1TextToMesh400JSONResponseBody_Issues_Item
+func (a *PostV1TextToMesh400JSONResponseBody_Issues_Item) Set(fieldName string, value json.RawMessage) {
+	if a.AdditionalProperties == nil {
+		a.AdditionalProperties = make(map[string]json.RawMessage)
+	}
+	a.AdditionalProperties[fieldName] = value
+}
+
+// Override default JSON handling for PostV1TextToMesh400JSONResponseBody_Issues_Item to handle AdditionalProperties
+func (a *PostV1TextToMesh400JSONResponseBody_Issues_Item) UnmarshalJSON(b []byte) error {
+	object := make(map[string]json.RawMessage)
+	err := json.Unmarshal(b, &object)
+	if err != nil {
+		return err
+	}
+
+	if raw, found := object["code"]; found {
+		err = json.Unmarshal(raw, &a.Code)
+		if err != nil {
+			return fmt.Errorf("error reading 'code': %w", err)
+		}
+		delete(object, "code")
+	}
+
+	if raw, found := object["message"]; found {
+		err = json.Unmarshal(raw, &a.Message)
+		if err != nil {
+			return fmt.Errorf("error reading 'message': %w", err)
+		}
+		delete(object, "message")
+	}
+
+	if raw, found := object["path"]; found {
+		err = json.Unmarshal(raw, &a.Path)
+		if err != nil {
+			return fmt.Errorf("error reading 'path': %w", err)
+		}
+		delete(object, "path")
+	}
+
+	if len(object) != 0 {
+		a.AdditionalProperties = make(map[string]json.RawMessage)
+		for fieldName, fieldBuf := range object {
+			var fieldVal json.RawMessage
+			err := json.Unmarshal(fieldBuf, &fieldVal)
+			if err != nil {
+				return fmt.Errorf("error unmarshaling field %s: %w", fieldName, err)
+			}
+			a.AdditionalProperties[fieldName] = fieldVal
+		}
+	}
+	return nil
+}
+
+// Override default JSON handling for PostV1TextToMesh400JSONResponseBody_Issues_Item to handle AdditionalProperties
+func (a PostV1TextToMesh400JSONResponseBody_Issues_Item) MarshalJSON() ([]byte, error) {
 	var err error
 	object := make(map[string]json.RawMessage)
 
@@ -49700,6 +54650,58 @@ func (t *PostV1CharacterPerformance400JSONResponseBody_Reason) MergePostV1Charac
 	return err
 }
 
+// AsPostV1CharacterPerformance400JSONResponseBodyReason30 returns the union data inside the PostV1CharacterPerformance400JSONResponseBody_Reason as a PostV1CharacterPerformance400JSONResponseBodyReason30
+func (t PostV1CharacterPerformance400JSONResponseBody_Reason) AsPostV1CharacterPerformance400JSONResponseBodyReason30() (PostV1CharacterPerformance400JSONResponseBodyReason30, error) {
+	var body PostV1CharacterPerformance400JSONResponseBodyReason30
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1CharacterPerformance400JSONResponseBodyReason30 overwrites any union data inside the PostV1CharacterPerformance400JSONResponseBody_Reason as the provided PostV1CharacterPerformance400JSONResponseBodyReason30
+func (t *PostV1CharacterPerformance400JSONResponseBody_Reason) FromPostV1CharacterPerformance400JSONResponseBodyReason30(v PostV1CharacterPerformance400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1CharacterPerformance400JSONResponseBodyReason30 performs a merge with any union data inside the PostV1CharacterPerformance400JSONResponseBody_Reason, using the provided PostV1CharacterPerformance400JSONResponseBodyReason30
+func (t *PostV1CharacterPerformance400JSONResponseBody_Reason) MergePostV1CharacterPerformance400JSONResponseBodyReason30(v PostV1CharacterPerformance400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1CharacterPerformance400JSONResponseBodyReason31 returns the union data inside the PostV1CharacterPerformance400JSONResponseBody_Reason as a PostV1CharacterPerformance400JSONResponseBodyReason31
+func (t PostV1CharacterPerformance400JSONResponseBody_Reason) AsPostV1CharacterPerformance400JSONResponseBodyReason31() (PostV1CharacterPerformance400JSONResponseBodyReason31, error) {
+	var body PostV1CharacterPerformance400JSONResponseBodyReason31
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1CharacterPerformance400JSONResponseBodyReason31 overwrites any union data inside the PostV1CharacterPerformance400JSONResponseBody_Reason as the provided PostV1CharacterPerformance400JSONResponseBodyReason31
+func (t *PostV1CharacterPerformance400JSONResponseBody_Reason) FromPostV1CharacterPerformance400JSONResponseBodyReason31(v PostV1CharacterPerformance400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1CharacterPerformance400JSONResponseBodyReason31 performs a merge with any union data inside the PostV1CharacterPerformance400JSONResponseBody_Reason, using the provided PostV1CharacterPerformance400JSONResponseBodyReason31
+func (t *PostV1CharacterPerformance400JSONResponseBody_Reason) MergePostV1CharacterPerformance400JSONResponseBodyReason31(v PostV1CharacterPerformance400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
 func (t PostV1CharacterPerformance400JSONResponseBody_Reason) MarshalJSON() ([]byte, error) {
 	b, err := t.union.MarshalJSON()
 	return b, err
@@ -50280,6 +55282,280 @@ func (t PostV1GenerateImage400JSONResponseBody) MarshalJSON() ([]byte, error) {
 }
 
 func (t *PostV1GenerateImage400JSONResponseBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1GenerateMeshJSONBodyInput1ReferenceImagesUri0 returns the union data inside the PostV1GenerateMeshJSONBody_Input_1_ReferenceImages_Uri as a PostV1GenerateMeshJSONBodyInput1ReferenceImagesUri0
+func (t PostV1GenerateMeshJSONBody_Input_1_ReferenceImages_Uri) AsPostV1GenerateMeshJSONBodyInput1ReferenceImagesUri0() (PostV1GenerateMeshJSONBodyInput1ReferenceImagesUri0, error) {
+	var body PostV1GenerateMeshJSONBodyInput1ReferenceImagesUri0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1GenerateMeshJSONBodyInput1ReferenceImagesUri0 overwrites any union data inside the PostV1GenerateMeshJSONBody_Input_1_ReferenceImages_Uri as the provided PostV1GenerateMeshJSONBodyInput1ReferenceImagesUri0
+func (t *PostV1GenerateMeshJSONBody_Input_1_ReferenceImages_Uri) FromPostV1GenerateMeshJSONBodyInput1ReferenceImagesUri0(v PostV1GenerateMeshJSONBodyInput1ReferenceImagesUri0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1GenerateMeshJSONBodyInput1ReferenceImagesUri0 performs a merge with any union data inside the PostV1GenerateMeshJSONBody_Input_1_ReferenceImages_Uri, using the provided PostV1GenerateMeshJSONBodyInput1ReferenceImagesUri0
+func (t *PostV1GenerateMeshJSONBody_Input_1_ReferenceImages_Uri) MergePostV1GenerateMeshJSONBodyInput1ReferenceImagesUri0(v PostV1GenerateMeshJSONBodyInput1ReferenceImagesUri0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1GenerateMeshJSONBodyInput1ReferenceImagesUri1 returns the union data inside the PostV1GenerateMeshJSONBody_Input_1_ReferenceImages_Uri as a PostV1GenerateMeshJSONBodyInput1ReferenceImagesUri1
+func (t PostV1GenerateMeshJSONBody_Input_1_ReferenceImages_Uri) AsPostV1GenerateMeshJSONBodyInput1ReferenceImagesUri1() (PostV1GenerateMeshJSONBodyInput1ReferenceImagesUri1, error) {
+	var body PostV1GenerateMeshJSONBodyInput1ReferenceImagesUri1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1GenerateMeshJSONBodyInput1ReferenceImagesUri1 overwrites any union data inside the PostV1GenerateMeshJSONBody_Input_1_ReferenceImages_Uri as the provided PostV1GenerateMeshJSONBodyInput1ReferenceImagesUri1
+func (t *PostV1GenerateMeshJSONBody_Input_1_ReferenceImages_Uri) FromPostV1GenerateMeshJSONBodyInput1ReferenceImagesUri1(v PostV1GenerateMeshJSONBodyInput1ReferenceImagesUri1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1GenerateMeshJSONBodyInput1ReferenceImagesUri1 performs a merge with any union data inside the PostV1GenerateMeshJSONBody_Input_1_ReferenceImages_Uri, using the provided PostV1GenerateMeshJSONBodyInput1ReferenceImagesUri1
+func (t *PostV1GenerateMeshJSONBody_Input_1_ReferenceImages_Uri) MergePostV1GenerateMeshJSONBodyInput1ReferenceImagesUri1(v PostV1GenerateMeshJSONBodyInput1ReferenceImagesUri1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1GenerateMeshJSONBodyInput1ReferenceImagesUri2 returns the union data inside the PostV1GenerateMeshJSONBody_Input_1_ReferenceImages_Uri as a PostV1GenerateMeshJSONBodyInput1ReferenceImagesUri2
+func (t PostV1GenerateMeshJSONBody_Input_1_ReferenceImages_Uri) AsPostV1GenerateMeshJSONBodyInput1ReferenceImagesUri2() (PostV1GenerateMeshJSONBodyInput1ReferenceImagesUri2, error) {
+	var body PostV1GenerateMeshJSONBodyInput1ReferenceImagesUri2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1GenerateMeshJSONBodyInput1ReferenceImagesUri2 overwrites any union data inside the PostV1GenerateMeshJSONBody_Input_1_ReferenceImages_Uri as the provided PostV1GenerateMeshJSONBodyInput1ReferenceImagesUri2
+func (t *PostV1GenerateMeshJSONBody_Input_1_ReferenceImages_Uri) FromPostV1GenerateMeshJSONBodyInput1ReferenceImagesUri2(v PostV1GenerateMeshJSONBodyInput1ReferenceImagesUri2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1GenerateMeshJSONBodyInput1ReferenceImagesUri2 performs a merge with any union data inside the PostV1GenerateMeshJSONBody_Input_1_ReferenceImages_Uri, using the provided PostV1GenerateMeshJSONBodyInput1ReferenceImagesUri2
+func (t *PostV1GenerateMeshJSONBody_Input_1_ReferenceImages_Uri) MergePostV1GenerateMeshJSONBodyInput1ReferenceImagesUri2(v PostV1GenerateMeshJSONBodyInput1ReferenceImagesUri2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1GenerateMeshJSONBody_Input_1_ReferenceImages_Uri) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1GenerateMeshJSONBody_Input_1_ReferenceImages_Uri) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1GenerateMeshJSONBodyInput0 returns the union data inside the PostV1GenerateMeshJSONBody_Input as a PostV1GenerateMeshJSONBodyInput0
+func (t PostV1GenerateMeshJSONBody_Input) AsPostV1GenerateMeshJSONBodyInput0() (PostV1GenerateMeshJSONBodyInput0, error) {
+	var body PostV1GenerateMeshJSONBodyInput0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1GenerateMeshJSONBodyInput0 overwrites any union data inside the PostV1GenerateMeshJSONBody_Input as the provided PostV1GenerateMeshJSONBodyInput0
+func (t *PostV1GenerateMeshJSONBody_Input) FromPostV1GenerateMeshJSONBodyInput0(v PostV1GenerateMeshJSONBodyInput0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1GenerateMeshJSONBodyInput0 performs a merge with any union data inside the PostV1GenerateMeshJSONBody_Input, using the provided PostV1GenerateMeshJSONBodyInput0
+func (t *PostV1GenerateMeshJSONBody_Input) MergePostV1GenerateMeshJSONBodyInput0(v PostV1GenerateMeshJSONBodyInput0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1GenerateMeshJSONBodyInput1 returns the union data inside the PostV1GenerateMeshJSONBody_Input as a PostV1GenerateMeshJSONBodyInput1
+func (t PostV1GenerateMeshJSONBody_Input) AsPostV1GenerateMeshJSONBodyInput1() (PostV1GenerateMeshJSONBodyInput1, error) {
+	var body PostV1GenerateMeshJSONBodyInput1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1GenerateMeshJSONBodyInput1 overwrites any union data inside the PostV1GenerateMeshJSONBody_Input as the provided PostV1GenerateMeshJSONBodyInput1
+func (t *PostV1GenerateMeshJSONBody_Input) FromPostV1GenerateMeshJSONBodyInput1(v PostV1GenerateMeshJSONBodyInput1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1GenerateMeshJSONBodyInput1 performs a merge with any union data inside the PostV1GenerateMeshJSONBody_Input, using the provided PostV1GenerateMeshJSONBodyInput1
+func (t *PostV1GenerateMeshJSONBody_Input) MergePostV1GenerateMeshJSONBodyInput1(v PostV1GenerateMeshJSONBodyInput1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1GenerateMeshJSONBody_Input) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1GenerateMeshJSONBody_Input) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1GenerateMesh200JSONResponseBody0 returns the union data inside the PostV1GenerateMesh200JSONResponseBody as a PostV1GenerateMesh200JSONResponseBody0
+func (t PostV1GenerateMesh200JSONResponseBody) AsPostV1GenerateMesh200JSONResponseBody0() (PostV1GenerateMesh200JSONResponseBody0, error) {
+	var body PostV1GenerateMesh200JSONResponseBody0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1GenerateMesh200JSONResponseBody0 overwrites any union data inside the PostV1GenerateMesh200JSONResponseBody as the provided PostV1GenerateMesh200JSONResponseBody0
+func (t *PostV1GenerateMesh200JSONResponseBody) FromPostV1GenerateMesh200JSONResponseBody0(v PostV1GenerateMesh200JSONResponseBody0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1GenerateMesh200JSONResponseBody0 performs a merge with any union data inside the PostV1GenerateMesh200JSONResponseBody, using the provided PostV1GenerateMesh200JSONResponseBody0
+func (t *PostV1GenerateMesh200JSONResponseBody) MergePostV1GenerateMesh200JSONResponseBody0(v PostV1GenerateMesh200JSONResponseBody0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1GenerateMesh200JSONResponseBody1 returns the union data inside the PostV1GenerateMesh200JSONResponseBody as a PostV1GenerateMesh200JSONResponseBody1
+func (t PostV1GenerateMesh200JSONResponseBody) AsPostV1GenerateMesh200JSONResponseBody1() (PostV1GenerateMesh200JSONResponseBody1, error) {
+	var body PostV1GenerateMesh200JSONResponseBody1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1GenerateMesh200JSONResponseBody1 overwrites any union data inside the PostV1GenerateMesh200JSONResponseBody as the provided PostV1GenerateMesh200JSONResponseBody1
+func (t *PostV1GenerateMesh200JSONResponseBody) FromPostV1GenerateMesh200JSONResponseBody1(v PostV1GenerateMesh200JSONResponseBody1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1GenerateMesh200JSONResponseBody1 performs a merge with any union data inside the PostV1GenerateMesh200JSONResponseBody, using the provided PostV1GenerateMesh200JSONResponseBody1
+func (t *PostV1GenerateMesh200JSONResponseBody) MergePostV1GenerateMesh200JSONResponseBody1(v PostV1GenerateMesh200JSONResponseBody1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1GenerateMesh200JSONResponseBody) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1GenerateMesh200JSONResponseBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1GenerateMesh400JSONResponseBody0 returns the union data inside the PostV1GenerateMesh400JSONResponseBody as a PostV1GenerateMesh400JSONResponseBody0
+func (t PostV1GenerateMesh400JSONResponseBody) AsPostV1GenerateMesh400JSONResponseBody0() (PostV1GenerateMesh400JSONResponseBody0, error) {
+	var body PostV1GenerateMesh400JSONResponseBody0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1GenerateMesh400JSONResponseBody0 overwrites any union data inside the PostV1GenerateMesh400JSONResponseBody as the provided PostV1GenerateMesh400JSONResponseBody0
+func (t *PostV1GenerateMesh400JSONResponseBody) FromPostV1GenerateMesh400JSONResponseBody0(v PostV1GenerateMesh400JSONResponseBody0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1GenerateMesh400JSONResponseBody0 performs a merge with any union data inside the PostV1GenerateMesh400JSONResponseBody, using the provided PostV1GenerateMesh400JSONResponseBody0
+func (t *PostV1GenerateMesh400JSONResponseBody) MergePostV1GenerateMesh400JSONResponseBody0(v PostV1GenerateMesh400JSONResponseBody0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1GenerateMesh400JSONResponseBody1 returns the union data inside the PostV1GenerateMesh400JSONResponseBody as a PostV1GenerateMesh400JSONResponseBody1
+func (t PostV1GenerateMesh400JSONResponseBody) AsPostV1GenerateMesh400JSONResponseBody1() (PostV1GenerateMesh400JSONResponseBody1, error) {
+	var body PostV1GenerateMesh400JSONResponseBody1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1GenerateMesh400JSONResponseBody1 overwrites any union data inside the PostV1GenerateMesh400JSONResponseBody as the provided PostV1GenerateMesh400JSONResponseBody1
+func (t *PostV1GenerateMesh400JSONResponseBody) FromPostV1GenerateMesh400JSONResponseBody1(v PostV1GenerateMesh400JSONResponseBody1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1GenerateMesh400JSONResponseBody1 performs a merge with any union data inside the PostV1GenerateMesh400JSONResponseBody, using the provided PostV1GenerateMesh400JSONResponseBody1
+func (t *PostV1GenerateMesh400JSONResponseBody) MergePostV1GenerateMesh400JSONResponseBody1(v PostV1GenerateMesh400JSONResponseBody1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1GenerateMesh400JSONResponseBody) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1GenerateMesh400JSONResponseBody) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -50906,6 +56182,1262 @@ func (t PostV1GenerateVideo400JSONResponseBody) MarshalJSON() ([]byte, error) {
 }
 
 func (t *PostV1GenerateVideo400JSONResponseBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1ImageToMeshJSONBody0 returns the union data inside the PostV1ImageToMeshJSONBody as a PostV1ImageToMeshJSONBody0
+func (t PostV1ImageToMeshJSONBody) AsPostV1ImageToMeshJSONBody0() (PostV1ImageToMeshJSONBody0, error) {
+	var body PostV1ImageToMeshJSONBody0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMeshJSONBody0 overwrites any union data inside the PostV1ImageToMeshJSONBody as the provided PostV1ImageToMeshJSONBody0
+func (t *PostV1ImageToMeshJSONBody) FromPostV1ImageToMeshJSONBody0(v PostV1ImageToMeshJSONBody0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMeshJSONBody0 performs a merge with any union data inside the PostV1ImageToMeshJSONBody, using the provided PostV1ImageToMeshJSONBody0
+func (t *PostV1ImageToMeshJSONBody) MergePostV1ImageToMeshJSONBody0(v PostV1ImageToMeshJSONBody0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMeshJSONBody1 returns the union data inside the PostV1ImageToMeshJSONBody as a PostV1ImageToMeshJSONBody1
+func (t PostV1ImageToMeshJSONBody) AsPostV1ImageToMeshJSONBody1() (PostV1ImageToMeshJSONBody1, error) {
+	var body PostV1ImageToMeshJSONBody1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMeshJSONBody1 overwrites any union data inside the PostV1ImageToMeshJSONBody as the provided PostV1ImageToMeshJSONBody1
+func (t *PostV1ImageToMeshJSONBody) FromPostV1ImageToMeshJSONBody1(v PostV1ImageToMeshJSONBody1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMeshJSONBody1 performs a merge with any union data inside the PostV1ImageToMeshJSONBody, using the provided PostV1ImageToMeshJSONBody1
+func (t *PostV1ImageToMeshJSONBody) MergePostV1ImageToMeshJSONBody1(v PostV1ImageToMeshJSONBody1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMeshJSONBody2 returns the union data inside the PostV1ImageToMeshJSONBody as a PostV1ImageToMeshJSONBody2
+func (t PostV1ImageToMeshJSONBody) AsPostV1ImageToMeshJSONBody2() (PostV1ImageToMeshJSONBody2, error) {
+	var body PostV1ImageToMeshJSONBody2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMeshJSONBody2 overwrites any union data inside the PostV1ImageToMeshJSONBody as the provided PostV1ImageToMeshJSONBody2
+func (t *PostV1ImageToMeshJSONBody) FromPostV1ImageToMeshJSONBody2(v PostV1ImageToMeshJSONBody2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMeshJSONBody2 performs a merge with any union data inside the PostV1ImageToMeshJSONBody, using the provided PostV1ImageToMeshJSONBody2
+func (t *PostV1ImageToMeshJSONBody) MergePostV1ImageToMeshJSONBody2(v PostV1ImageToMeshJSONBody2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1ImageToMeshJSONBody) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1ImageToMeshJSONBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1ImageToMeshJSONBody0ReferenceImagesUri0 returns the union data inside the PostV1ImageToMeshJSONBody_0_ReferenceImages_Uri as a PostV1ImageToMeshJSONBody0ReferenceImagesUri0
+func (t PostV1ImageToMeshJSONBody_0_ReferenceImages_Uri) AsPostV1ImageToMeshJSONBody0ReferenceImagesUri0() (PostV1ImageToMeshJSONBody0ReferenceImagesUri0, error) {
+	var body PostV1ImageToMeshJSONBody0ReferenceImagesUri0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMeshJSONBody0ReferenceImagesUri0 overwrites any union data inside the PostV1ImageToMeshJSONBody_0_ReferenceImages_Uri as the provided PostV1ImageToMeshJSONBody0ReferenceImagesUri0
+func (t *PostV1ImageToMeshJSONBody_0_ReferenceImages_Uri) FromPostV1ImageToMeshJSONBody0ReferenceImagesUri0(v PostV1ImageToMeshJSONBody0ReferenceImagesUri0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMeshJSONBody0ReferenceImagesUri0 performs a merge with any union data inside the PostV1ImageToMeshJSONBody_0_ReferenceImages_Uri, using the provided PostV1ImageToMeshJSONBody0ReferenceImagesUri0
+func (t *PostV1ImageToMeshJSONBody_0_ReferenceImages_Uri) MergePostV1ImageToMeshJSONBody0ReferenceImagesUri0(v PostV1ImageToMeshJSONBody0ReferenceImagesUri0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMeshJSONBody0ReferenceImagesUri1 returns the union data inside the PostV1ImageToMeshJSONBody_0_ReferenceImages_Uri as a PostV1ImageToMeshJSONBody0ReferenceImagesUri1
+func (t PostV1ImageToMeshJSONBody_0_ReferenceImages_Uri) AsPostV1ImageToMeshJSONBody0ReferenceImagesUri1() (PostV1ImageToMeshJSONBody0ReferenceImagesUri1, error) {
+	var body PostV1ImageToMeshJSONBody0ReferenceImagesUri1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMeshJSONBody0ReferenceImagesUri1 overwrites any union data inside the PostV1ImageToMeshJSONBody_0_ReferenceImages_Uri as the provided PostV1ImageToMeshJSONBody0ReferenceImagesUri1
+func (t *PostV1ImageToMeshJSONBody_0_ReferenceImages_Uri) FromPostV1ImageToMeshJSONBody0ReferenceImagesUri1(v PostV1ImageToMeshJSONBody0ReferenceImagesUri1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMeshJSONBody0ReferenceImagesUri1 performs a merge with any union data inside the PostV1ImageToMeshJSONBody_0_ReferenceImages_Uri, using the provided PostV1ImageToMeshJSONBody0ReferenceImagesUri1
+func (t *PostV1ImageToMeshJSONBody_0_ReferenceImages_Uri) MergePostV1ImageToMeshJSONBody0ReferenceImagesUri1(v PostV1ImageToMeshJSONBody0ReferenceImagesUri1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMeshJSONBody0ReferenceImagesUri2 returns the union data inside the PostV1ImageToMeshJSONBody_0_ReferenceImages_Uri as a PostV1ImageToMeshJSONBody0ReferenceImagesUri2
+func (t PostV1ImageToMeshJSONBody_0_ReferenceImages_Uri) AsPostV1ImageToMeshJSONBody0ReferenceImagesUri2() (PostV1ImageToMeshJSONBody0ReferenceImagesUri2, error) {
+	var body PostV1ImageToMeshJSONBody0ReferenceImagesUri2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMeshJSONBody0ReferenceImagesUri2 overwrites any union data inside the PostV1ImageToMeshJSONBody_0_ReferenceImages_Uri as the provided PostV1ImageToMeshJSONBody0ReferenceImagesUri2
+func (t *PostV1ImageToMeshJSONBody_0_ReferenceImages_Uri) FromPostV1ImageToMeshJSONBody0ReferenceImagesUri2(v PostV1ImageToMeshJSONBody0ReferenceImagesUri2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMeshJSONBody0ReferenceImagesUri2 performs a merge with any union data inside the PostV1ImageToMeshJSONBody_0_ReferenceImages_Uri, using the provided PostV1ImageToMeshJSONBody0ReferenceImagesUri2
+func (t *PostV1ImageToMeshJSONBody_0_ReferenceImages_Uri) MergePostV1ImageToMeshJSONBody0ReferenceImagesUri2(v PostV1ImageToMeshJSONBody0ReferenceImagesUri2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1ImageToMeshJSONBody_0_ReferenceImages_Uri) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1ImageToMeshJSONBody_0_ReferenceImages_Uri) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1ImageToMeshJSONBody1ReferenceImagesUri0 returns the union data inside the PostV1ImageToMeshJSONBody_1_ReferenceImages_Uri as a PostV1ImageToMeshJSONBody1ReferenceImagesUri0
+func (t PostV1ImageToMeshJSONBody_1_ReferenceImages_Uri) AsPostV1ImageToMeshJSONBody1ReferenceImagesUri0() (PostV1ImageToMeshJSONBody1ReferenceImagesUri0, error) {
+	var body PostV1ImageToMeshJSONBody1ReferenceImagesUri0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMeshJSONBody1ReferenceImagesUri0 overwrites any union data inside the PostV1ImageToMeshJSONBody_1_ReferenceImages_Uri as the provided PostV1ImageToMeshJSONBody1ReferenceImagesUri0
+func (t *PostV1ImageToMeshJSONBody_1_ReferenceImages_Uri) FromPostV1ImageToMeshJSONBody1ReferenceImagesUri0(v PostV1ImageToMeshJSONBody1ReferenceImagesUri0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMeshJSONBody1ReferenceImagesUri0 performs a merge with any union data inside the PostV1ImageToMeshJSONBody_1_ReferenceImages_Uri, using the provided PostV1ImageToMeshJSONBody1ReferenceImagesUri0
+func (t *PostV1ImageToMeshJSONBody_1_ReferenceImages_Uri) MergePostV1ImageToMeshJSONBody1ReferenceImagesUri0(v PostV1ImageToMeshJSONBody1ReferenceImagesUri0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMeshJSONBody1ReferenceImagesUri1 returns the union data inside the PostV1ImageToMeshJSONBody_1_ReferenceImages_Uri as a PostV1ImageToMeshJSONBody1ReferenceImagesUri1
+func (t PostV1ImageToMeshJSONBody_1_ReferenceImages_Uri) AsPostV1ImageToMeshJSONBody1ReferenceImagesUri1() (PostV1ImageToMeshJSONBody1ReferenceImagesUri1, error) {
+	var body PostV1ImageToMeshJSONBody1ReferenceImagesUri1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMeshJSONBody1ReferenceImagesUri1 overwrites any union data inside the PostV1ImageToMeshJSONBody_1_ReferenceImages_Uri as the provided PostV1ImageToMeshJSONBody1ReferenceImagesUri1
+func (t *PostV1ImageToMeshJSONBody_1_ReferenceImages_Uri) FromPostV1ImageToMeshJSONBody1ReferenceImagesUri1(v PostV1ImageToMeshJSONBody1ReferenceImagesUri1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMeshJSONBody1ReferenceImagesUri1 performs a merge with any union data inside the PostV1ImageToMeshJSONBody_1_ReferenceImages_Uri, using the provided PostV1ImageToMeshJSONBody1ReferenceImagesUri1
+func (t *PostV1ImageToMeshJSONBody_1_ReferenceImages_Uri) MergePostV1ImageToMeshJSONBody1ReferenceImagesUri1(v PostV1ImageToMeshJSONBody1ReferenceImagesUri1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMeshJSONBody1ReferenceImagesUri2 returns the union data inside the PostV1ImageToMeshJSONBody_1_ReferenceImages_Uri as a PostV1ImageToMeshJSONBody1ReferenceImagesUri2
+func (t PostV1ImageToMeshJSONBody_1_ReferenceImages_Uri) AsPostV1ImageToMeshJSONBody1ReferenceImagesUri2() (PostV1ImageToMeshJSONBody1ReferenceImagesUri2, error) {
+	var body PostV1ImageToMeshJSONBody1ReferenceImagesUri2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMeshJSONBody1ReferenceImagesUri2 overwrites any union data inside the PostV1ImageToMeshJSONBody_1_ReferenceImages_Uri as the provided PostV1ImageToMeshJSONBody1ReferenceImagesUri2
+func (t *PostV1ImageToMeshJSONBody_1_ReferenceImages_Uri) FromPostV1ImageToMeshJSONBody1ReferenceImagesUri2(v PostV1ImageToMeshJSONBody1ReferenceImagesUri2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMeshJSONBody1ReferenceImagesUri2 performs a merge with any union data inside the PostV1ImageToMeshJSONBody_1_ReferenceImages_Uri, using the provided PostV1ImageToMeshJSONBody1ReferenceImagesUri2
+func (t *PostV1ImageToMeshJSONBody_1_ReferenceImages_Uri) MergePostV1ImageToMeshJSONBody1ReferenceImagesUri2(v PostV1ImageToMeshJSONBody1ReferenceImagesUri2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1ImageToMeshJSONBody_1_ReferenceImages_Uri) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1ImageToMeshJSONBody_1_ReferenceImages_Uri) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1ImageToMeshJSONBody2ImageUri0 returns the union data inside the PostV1ImageToMeshJSONBody_2_ImageUri as a PostV1ImageToMeshJSONBody2ImageUri0
+func (t PostV1ImageToMeshJSONBody_2_ImageUri) AsPostV1ImageToMeshJSONBody2ImageUri0() (PostV1ImageToMeshJSONBody2ImageUri0, error) {
+	var body PostV1ImageToMeshJSONBody2ImageUri0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMeshJSONBody2ImageUri0 overwrites any union data inside the PostV1ImageToMeshJSONBody_2_ImageUri as the provided PostV1ImageToMeshJSONBody2ImageUri0
+func (t *PostV1ImageToMeshJSONBody_2_ImageUri) FromPostV1ImageToMeshJSONBody2ImageUri0(v PostV1ImageToMeshJSONBody2ImageUri0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMeshJSONBody2ImageUri0 performs a merge with any union data inside the PostV1ImageToMeshJSONBody_2_ImageUri, using the provided PostV1ImageToMeshJSONBody2ImageUri0
+func (t *PostV1ImageToMeshJSONBody_2_ImageUri) MergePostV1ImageToMeshJSONBody2ImageUri0(v PostV1ImageToMeshJSONBody2ImageUri0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMeshJSONBody2ImageUri1 returns the union data inside the PostV1ImageToMeshJSONBody_2_ImageUri as a PostV1ImageToMeshJSONBody2ImageUri1
+func (t PostV1ImageToMeshJSONBody_2_ImageUri) AsPostV1ImageToMeshJSONBody2ImageUri1() (PostV1ImageToMeshJSONBody2ImageUri1, error) {
+	var body PostV1ImageToMeshJSONBody2ImageUri1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMeshJSONBody2ImageUri1 overwrites any union data inside the PostV1ImageToMeshJSONBody_2_ImageUri as the provided PostV1ImageToMeshJSONBody2ImageUri1
+func (t *PostV1ImageToMeshJSONBody_2_ImageUri) FromPostV1ImageToMeshJSONBody2ImageUri1(v PostV1ImageToMeshJSONBody2ImageUri1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMeshJSONBody2ImageUri1 performs a merge with any union data inside the PostV1ImageToMeshJSONBody_2_ImageUri, using the provided PostV1ImageToMeshJSONBody2ImageUri1
+func (t *PostV1ImageToMeshJSONBody_2_ImageUri) MergePostV1ImageToMeshJSONBody2ImageUri1(v PostV1ImageToMeshJSONBody2ImageUri1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMeshJSONBody2ImageUri2 returns the union data inside the PostV1ImageToMeshJSONBody_2_ImageUri as a PostV1ImageToMeshJSONBody2ImageUri2
+func (t PostV1ImageToMeshJSONBody_2_ImageUri) AsPostV1ImageToMeshJSONBody2ImageUri2() (PostV1ImageToMeshJSONBody2ImageUri2, error) {
+	var body PostV1ImageToMeshJSONBody2ImageUri2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMeshJSONBody2ImageUri2 overwrites any union data inside the PostV1ImageToMeshJSONBody_2_ImageUri as the provided PostV1ImageToMeshJSONBody2ImageUri2
+func (t *PostV1ImageToMeshJSONBody_2_ImageUri) FromPostV1ImageToMeshJSONBody2ImageUri2(v PostV1ImageToMeshJSONBody2ImageUri2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMeshJSONBody2ImageUri2 performs a merge with any union data inside the PostV1ImageToMeshJSONBody_2_ImageUri, using the provided PostV1ImageToMeshJSONBody2ImageUri2
+func (t *PostV1ImageToMeshJSONBody_2_ImageUri) MergePostV1ImageToMeshJSONBody2ImageUri2(v PostV1ImageToMeshJSONBody2ImageUri2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1ImageToMeshJSONBody_2_ImageUri) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1ImageToMeshJSONBody_2_ImageUri) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyIssuesPath0 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Issues_Path_Item as a PostV1ImageToMesh400JSONResponseBodyIssuesPath0
+func (t PostV1ImageToMesh400JSONResponseBody_Issues_Path_Item) AsPostV1ImageToMesh400JSONResponseBodyIssuesPath0() (PostV1ImageToMesh400JSONResponseBodyIssuesPath0, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyIssuesPath0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyIssuesPath0 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Issues_Path_Item as the provided PostV1ImageToMesh400JSONResponseBodyIssuesPath0
+func (t *PostV1ImageToMesh400JSONResponseBody_Issues_Path_Item) FromPostV1ImageToMesh400JSONResponseBodyIssuesPath0(v PostV1ImageToMesh400JSONResponseBodyIssuesPath0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyIssuesPath0 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Issues_Path_Item, using the provided PostV1ImageToMesh400JSONResponseBodyIssuesPath0
+func (t *PostV1ImageToMesh400JSONResponseBody_Issues_Path_Item) MergePostV1ImageToMesh400JSONResponseBodyIssuesPath0(v PostV1ImageToMesh400JSONResponseBodyIssuesPath0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyIssuesPath1 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Issues_Path_Item as a PostV1ImageToMesh400JSONResponseBodyIssuesPath1
+func (t PostV1ImageToMesh400JSONResponseBody_Issues_Path_Item) AsPostV1ImageToMesh400JSONResponseBodyIssuesPath1() (PostV1ImageToMesh400JSONResponseBodyIssuesPath1, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyIssuesPath1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyIssuesPath1 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Issues_Path_Item as the provided PostV1ImageToMesh400JSONResponseBodyIssuesPath1
+func (t *PostV1ImageToMesh400JSONResponseBody_Issues_Path_Item) FromPostV1ImageToMesh400JSONResponseBodyIssuesPath1(v PostV1ImageToMesh400JSONResponseBodyIssuesPath1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyIssuesPath1 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Issues_Path_Item, using the provided PostV1ImageToMesh400JSONResponseBodyIssuesPath1
+func (t *PostV1ImageToMesh400JSONResponseBody_Issues_Path_Item) MergePostV1ImageToMesh400JSONResponseBodyIssuesPath1(v PostV1ImageToMesh400JSONResponseBodyIssuesPath1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1ImageToMesh400JSONResponseBody_Issues_Path_Item) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1ImageToMesh400JSONResponseBody_Issues_Path_Item) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason0 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason0
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason0() (PostV1ImageToMesh400JSONResponseBodyReason0, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason0 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason0
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason0(v PostV1ImageToMesh400JSONResponseBodyReason0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason0 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason0
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason0(v PostV1ImageToMesh400JSONResponseBodyReason0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason1 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason1
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason1() (PostV1ImageToMesh400JSONResponseBodyReason1, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason1 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason1
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason1(v PostV1ImageToMesh400JSONResponseBodyReason1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason1 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason1
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason1(v PostV1ImageToMesh400JSONResponseBodyReason1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason2 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason2
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason2() (PostV1ImageToMesh400JSONResponseBodyReason2, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason2 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason2
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason2(v PostV1ImageToMesh400JSONResponseBodyReason2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason2 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason2
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason2(v PostV1ImageToMesh400JSONResponseBodyReason2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason3 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason3
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason3() (PostV1ImageToMesh400JSONResponseBodyReason3, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason3
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason3 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason3
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason3(v PostV1ImageToMesh400JSONResponseBodyReason3) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason3 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason3
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason3(v PostV1ImageToMesh400JSONResponseBodyReason3) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason4 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason4
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason4() (PostV1ImageToMesh400JSONResponseBodyReason4, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason4
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason4 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason4
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason4(v PostV1ImageToMesh400JSONResponseBodyReason4) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason4 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason4
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason4(v PostV1ImageToMesh400JSONResponseBodyReason4) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason5 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason5
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason5() (PostV1ImageToMesh400JSONResponseBodyReason5, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason5
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason5 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason5
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason5(v PostV1ImageToMesh400JSONResponseBodyReason5) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason5 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason5
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason5(v PostV1ImageToMesh400JSONResponseBodyReason5) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason6 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason6
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason6() (PostV1ImageToMesh400JSONResponseBodyReason6, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason6
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason6 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason6
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason6(v PostV1ImageToMesh400JSONResponseBodyReason6) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason6 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason6
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason6(v PostV1ImageToMesh400JSONResponseBodyReason6) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason7 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason7
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason7() (PostV1ImageToMesh400JSONResponseBodyReason7, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason7
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason7 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason7
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason7(v PostV1ImageToMesh400JSONResponseBodyReason7) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason7 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason7
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason7(v PostV1ImageToMesh400JSONResponseBodyReason7) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason8 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason8
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason8() (PostV1ImageToMesh400JSONResponseBodyReason8, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason8
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason8 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason8
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason8(v PostV1ImageToMesh400JSONResponseBodyReason8) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason8 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason8
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason8(v PostV1ImageToMesh400JSONResponseBodyReason8) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason9 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason9
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason9() (PostV1ImageToMesh400JSONResponseBodyReason9, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason9
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason9 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason9
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason9(v PostV1ImageToMesh400JSONResponseBodyReason9) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason9 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason9
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason9(v PostV1ImageToMesh400JSONResponseBodyReason9) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason10 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason10
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason10() (PostV1ImageToMesh400JSONResponseBodyReason10, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason10
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason10 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason10
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason10(v PostV1ImageToMesh400JSONResponseBodyReason10) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason10 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason10
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason10(v PostV1ImageToMesh400JSONResponseBodyReason10) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason11 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason11
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason11() (PostV1ImageToMesh400JSONResponseBodyReason11, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason11
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason11 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason11
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason11(v PostV1ImageToMesh400JSONResponseBodyReason11) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason11 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason11
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason11(v PostV1ImageToMesh400JSONResponseBodyReason11) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason12 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason12
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason12() (PostV1ImageToMesh400JSONResponseBodyReason12, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason12
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason12 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason12
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason12(v PostV1ImageToMesh400JSONResponseBodyReason12) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason12 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason12
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason12(v PostV1ImageToMesh400JSONResponseBodyReason12) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason13 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason13
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason13() (PostV1ImageToMesh400JSONResponseBodyReason13, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason13
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason13 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason13
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason13(v PostV1ImageToMesh400JSONResponseBodyReason13) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason13 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason13
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason13(v PostV1ImageToMesh400JSONResponseBodyReason13) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason14 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason14
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason14() (PostV1ImageToMesh400JSONResponseBodyReason14, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason14
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason14 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason14
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason14(v PostV1ImageToMesh400JSONResponseBodyReason14) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason14 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason14
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason14(v PostV1ImageToMesh400JSONResponseBodyReason14) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason15 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason15
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason15() (PostV1ImageToMesh400JSONResponseBodyReason15, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason15
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason15 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason15
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason15(v PostV1ImageToMesh400JSONResponseBodyReason15) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason15 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason15
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason15(v PostV1ImageToMesh400JSONResponseBodyReason15) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason16 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason16
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason16() (PostV1ImageToMesh400JSONResponseBodyReason16, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason16
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason16 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason16
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason16(v PostV1ImageToMesh400JSONResponseBodyReason16) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason16 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason16
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason16(v PostV1ImageToMesh400JSONResponseBodyReason16) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason17 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason17
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason17() (PostV1ImageToMesh400JSONResponseBodyReason17, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason17
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason17 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason17
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason17(v PostV1ImageToMesh400JSONResponseBodyReason17) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason17 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason17
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason17(v PostV1ImageToMesh400JSONResponseBodyReason17) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason18 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason18
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason18() (PostV1ImageToMesh400JSONResponseBodyReason18, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason18
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason18 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason18
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason18(v PostV1ImageToMesh400JSONResponseBodyReason18) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason18 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason18
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason18(v PostV1ImageToMesh400JSONResponseBodyReason18) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason19 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason19
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason19() (PostV1ImageToMesh400JSONResponseBodyReason19, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason19
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason19 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason19
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason19(v PostV1ImageToMesh400JSONResponseBodyReason19) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason19 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason19
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason19(v PostV1ImageToMesh400JSONResponseBodyReason19) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason20 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason20
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason20() (PostV1ImageToMesh400JSONResponseBodyReason20, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason20
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason20 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason20
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason20(v PostV1ImageToMesh400JSONResponseBodyReason20) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason20 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason20
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason20(v PostV1ImageToMesh400JSONResponseBodyReason20) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason21 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason21
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason21() (PostV1ImageToMesh400JSONResponseBodyReason21, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason21
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason21 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason21
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason21(v PostV1ImageToMesh400JSONResponseBodyReason21) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason21 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason21
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason21(v PostV1ImageToMesh400JSONResponseBodyReason21) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason22 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason22
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason22() (PostV1ImageToMesh400JSONResponseBodyReason22, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason22
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason22 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason22
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason22(v PostV1ImageToMesh400JSONResponseBodyReason22) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason22 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason22
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason22(v PostV1ImageToMesh400JSONResponseBodyReason22) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason23 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason23
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason23() (PostV1ImageToMesh400JSONResponseBodyReason23, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason23
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason23 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason23
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason23(v PostV1ImageToMesh400JSONResponseBodyReason23) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason23 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason23
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason23(v PostV1ImageToMesh400JSONResponseBodyReason23) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason24 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason24
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason24() (PostV1ImageToMesh400JSONResponseBodyReason24, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason24
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason24 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason24
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason24(v PostV1ImageToMesh400JSONResponseBodyReason24) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason24 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason24
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason24(v PostV1ImageToMesh400JSONResponseBodyReason24) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason25 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason25
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason25() (PostV1ImageToMesh400JSONResponseBodyReason25, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason25
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason25 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason25
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason25(v PostV1ImageToMesh400JSONResponseBodyReason25) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason25 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason25
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason25(v PostV1ImageToMesh400JSONResponseBodyReason25) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason26 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason26
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason26() (PostV1ImageToMesh400JSONResponseBodyReason26, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason26
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason26 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason26
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason26(v PostV1ImageToMesh400JSONResponseBodyReason26) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason26 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason26
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason26(v PostV1ImageToMesh400JSONResponseBodyReason26) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason27 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason27
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason27() (PostV1ImageToMesh400JSONResponseBodyReason27, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason27
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason27 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason27
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason27(v PostV1ImageToMesh400JSONResponseBodyReason27) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason27 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason27
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason27(v PostV1ImageToMesh400JSONResponseBodyReason27) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason28 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason28
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason28() (PostV1ImageToMesh400JSONResponseBodyReason28, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason28
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason28 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason28
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason28(v PostV1ImageToMesh400JSONResponseBodyReason28) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason28 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason28
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason28(v PostV1ImageToMesh400JSONResponseBodyReason28) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason29 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason29
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason29() (PostV1ImageToMesh400JSONResponseBodyReason29, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason29
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason29 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason29
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason29(v PostV1ImageToMesh400JSONResponseBodyReason29) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason29 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason29
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason29(v PostV1ImageToMesh400JSONResponseBodyReason29) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason30 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason30
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason30() (PostV1ImageToMesh400JSONResponseBodyReason30, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason30
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason30 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason30
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason30(v PostV1ImageToMesh400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason30 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason30
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason30(v PostV1ImageToMesh400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToMesh400JSONResponseBodyReason31 returns the union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as a PostV1ImageToMesh400JSONResponseBodyReason31
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) AsPostV1ImageToMesh400JSONResponseBodyReason31() (PostV1ImageToMesh400JSONResponseBodyReason31, error) {
+	var body PostV1ImageToMesh400JSONResponseBodyReason31
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToMesh400JSONResponseBodyReason31 overwrites any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason as the provided PostV1ImageToMesh400JSONResponseBodyReason31
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) FromPostV1ImageToMesh400JSONResponseBodyReason31(v PostV1ImageToMesh400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToMesh400JSONResponseBodyReason31 performs a merge with any union data inside the PostV1ImageToMesh400JSONResponseBody_Reason, using the provided PostV1ImageToMesh400JSONResponseBodyReason31
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) MergePostV1ImageToMesh400JSONResponseBodyReason31(v PostV1ImageToMesh400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1ImageToMesh400JSONResponseBody_Reason) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1ImageToMesh400JSONResponseBody_Reason) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -51866,6 +58398,58 @@ func (t *PostV1ImageToVector400JSONResponseBody_Reason) FromPostV1ImageToVector4
 
 // MergePostV1ImageToVector400JSONResponseBodyReason29 performs a merge with any union data inside the PostV1ImageToVector400JSONResponseBody_Reason, using the provided PostV1ImageToVector400JSONResponseBodyReason29
 func (t *PostV1ImageToVector400JSONResponseBody_Reason) MergePostV1ImageToVector400JSONResponseBodyReason29(v PostV1ImageToVector400JSONResponseBodyReason29) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToVector400JSONResponseBodyReason30 returns the union data inside the PostV1ImageToVector400JSONResponseBody_Reason as a PostV1ImageToVector400JSONResponseBodyReason30
+func (t PostV1ImageToVector400JSONResponseBody_Reason) AsPostV1ImageToVector400JSONResponseBodyReason30() (PostV1ImageToVector400JSONResponseBodyReason30, error) {
+	var body PostV1ImageToVector400JSONResponseBodyReason30
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToVector400JSONResponseBodyReason30 overwrites any union data inside the PostV1ImageToVector400JSONResponseBody_Reason as the provided PostV1ImageToVector400JSONResponseBodyReason30
+func (t *PostV1ImageToVector400JSONResponseBody_Reason) FromPostV1ImageToVector400JSONResponseBodyReason30(v PostV1ImageToVector400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToVector400JSONResponseBodyReason30 performs a merge with any union data inside the PostV1ImageToVector400JSONResponseBody_Reason, using the provided PostV1ImageToVector400JSONResponseBodyReason30
+func (t *PostV1ImageToVector400JSONResponseBody_Reason) MergePostV1ImageToVector400JSONResponseBodyReason30(v PostV1ImageToVector400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToVector400JSONResponseBodyReason31 returns the union data inside the PostV1ImageToVector400JSONResponseBody_Reason as a PostV1ImageToVector400JSONResponseBodyReason31
+func (t PostV1ImageToVector400JSONResponseBody_Reason) AsPostV1ImageToVector400JSONResponseBodyReason31() (PostV1ImageToVector400JSONResponseBodyReason31, error) {
+	var body PostV1ImageToVector400JSONResponseBodyReason31
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToVector400JSONResponseBodyReason31 overwrites any union data inside the PostV1ImageToVector400JSONResponseBody_Reason as the provided PostV1ImageToVector400JSONResponseBodyReason31
+func (t *PostV1ImageToVector400JSONResponseBody_Reason) FromPostV1ImageToVector400JSONResponseBodyReason31(v PostV1ImageToVector400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToVector400JSONResponseBodyReason31 performs a merge with any union data inside the PostV1ImageToVector400JSONResponseBody_Reason, using the provided PostV1ImageToVector400JSONResponseBodyReason31
+func (t *PostV1ImageToVector400JSONResponseBody_Reason) MergePostV1ImageToVector400JSONResponseBodyReason31(v PostV1ImageToVector400JSONResponseBodyReason31) error {
 	b, err := json.Marshal(v)
 	if err != nil {
 		return err
@@ -63126,6 +69710,58 @@ func (t *PostV1ImageToVideo400JSONResponseBody_Reason) MergePostV1ImageToVideo40
 	return err
 }
 
+// AsPostV1ImageToVideo400JSONResponseBodyReason30 returns the union data inside the PostV1ImageToVideo400JSONResponseBody_Reason as a PostV1ImageToVideo400JSONResponseBodyReason30
+func (t PostV1ImageToVideo400JSONResponseBody_Reason) AsPostV1ImageToVideo400JSONResponseBodyReason30() (PostV1ImageToVideo400JSONResponseBodyReason30, error) {
+	var body PostV1ImageToVideo400JSONResponseBodyReason30
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToVideo400JSONResponseBodyReason30 overwrites any union data inside the PostV1ImageToVideo400JSONResponseBody_Reason as the provided PostV1ImageToVideo400JSONResponseBodyReason30
+func (t *PostV1ImageToVideo400JSONResponseBody_Reason) FromPostV1ImageToVideo400JSONResponseBodyReason30(v PostV1ImageToVideo400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToVideo400JSONResponseBodyReason30 performs a merge with any union data inside the PostV1ImageToVideo400JSONResponseBody_Reason, using the provided PostV1ImageToVideo400JSONResponseBodyReason30
+func (t *PostV1ImageToVideo400JSONResponseBody_Reason) MergePostV1ImageToVideo400JSONResponseBodyReason30(v PostV1ImageToVideo400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToVideo400JSONResponseBodyReason31 returns the union data inside the PostV1ImageToVideo400JSONResponseBody_Reason as a PostV1ImageToVideo400JSONResponseBodyReason31
+func (t PostV1ImageToVideo400JSONResponseBody_Reason) AsPostV1ImageToVideo400JSONResponseBodyReason31() (PostV1ImageToVideo400JSONResponseBodyReason31, error) {
+	var body PostV1ImageToVideo400JSONResponseBodyReason31
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToVideo400JSONResponseBodyReason31 overwrites any union data inside the PostV1ImageToVideo400JSONResponseBody_Reason as the provided PostV1ImageToVideo400JSONResponseBodyReason31
+func (t *PostV1ImageToVideo400JSONResponseBody_Reason) FromPostV1ImageToVideo400JSONResponseBodyReason31(v PostV1ImageToVideo400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToVideo400JSONResponseBodyReason31 performs a merge with any union data inside the PostV1ImageToVideo400JSONResponseBody_Reason, using the provided PostV1ImageToVideo400JSONResponseBodyReason31
+func (t *PostV1ImageToVideo400JSONResponseBody_Reason) MergePostV1ImageToVideo400JSONResponseBodyReason31(v PostV1ImageToVideo400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
 func (t PostV1ImageToVideo400JSONResponseBody_Reason) MarshalJSON() ([]byte, error) {
 	b, err := t.union.MarshalJSON()
 	return b, err
@@ -64092,6 +70728,58 @@ func (t *PostV1ImageUpscale400JSONResponseBody_Reason) FromPostV1ImageUpscale400
 
 // MergePostV1ImageUpscale400JSONResponseBodyReason29 performs a merge with any union data inside the PostV1ImageUpscale400JSONResponseBody_Reason, using the provided PostV1ImageUpscale400JSONResponseBodyReason29
 func (t *PostV1ImageUpscale400JSONResponseBody_Reason) MergePostV1ImageUpscale400JSONResponseBodyReason29(v PostV1ImageUpscale400JSONResponseBodyReason29) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageUpscale400JSONResponseBodyReason30 returns the union data inside the PostV1ImageUpscale400JSONResponseBody_Reason as a PostV1ImageUpscale400JSONResponseBodyReason30
+func (t PostV1ImageUpscale400JSONResponseBody_Reason) AsPostV1ImageUpscale400JSONResponseBodyReason30() (PostV1ImageUpscale400JSONResponseBodyReason30, error) {
+	var body PostV1ImageUpscale400JSONResponseBodyReason30
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageUpscale400JSONResponseBodyReason30 overwrites any union data inside the PostV1ImageUpscale400JSONResponseBody_Reason as the provided PostV1ImageUpscale400JSONResponseBodyReason30
+func (t *PostV1ImageUpscale400JSONResponseBody_Reason) FromPostV1ImageUpscale400JSONResponseBodyReason30(v PostV1ImageUpscale400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageUpscale400JSONResponseBodyReason30 performs a merge with any union data inside the PostV1ImageUpscale400JSONResponseBody_Reason, using the provided PostV1ImageUpscale400JSONResponseBodyReason30
+func (t *PostV1ImageUpscale400JSONResponseBody_Reason) MergePostV1ImageUpscale400JSONResponseBodyReason30(v PostV1ImageUpscale400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageUpscale400JSONResponseBodyReason31 returns the union data inside the PostV1ImageUpscale400JSONResponseBody_Reason as a PostV1ImageUpscale400JSONResponseBodyReason31
+func (t PostV1ImageUpscale400JSONResponseBody_Reason) AsPostV1ImageUpscale400JSONResponseBodyReason31() (PostV1ImageUpscale400JSONResponseBodyReason31, error) {
+	var body PostV1ImageUpscale400JSONResponseBodyReason31
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageUpscale400JSONResponseBodyReason31 overwrites any union data inside the PostV1ImageUpscale400JSONResponseBody_Reason as the provided PostV1ImageUpscale400JSONResponseBodyReason31
+func (t *PostV1ImageUpscale400JSONResponseBody_Reason) FromPostV1ImageUpscale400JSONResponseBodyReason31(v PostV1ImageUpscale400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageUpscale400JSONResponseBodyReason31 performs a merge with any union data inside the PostV1ImageUpscale400JSONResponseBody_Reason, using the provided PostV1ImageUpscale400JSONResponseBodyReason31
+func (t *PostV1ImageUpscale400JSONResponseBody_Reason) MergePostV1ImageUpscale400JSONResponseBodyReason31(v PostV1ImageUpscale400JSONResponseBodyReason31) error {
 	b, err := json.Marshal(v)
 	if err != nil {
 		return err
@@ -66218,6 +72906,58 @@ func (t *PostV1RecipesAdLocalization400JSONResponseBody_Reason) MergePostV1Recip
 	return err
 }
 
+// AsPostV1RecipesAdLocalization400JSONResponseBodyReason30 returns the union data inside the PostV1RecipesAdLocalization400JSONResponseBody_Reason as a PostV1RecipesAdLocalization400JSONResponseBodyReason30
+func (t PostV1RecipesAdLocalization400JSONResponseBody_Reason) AsPostV1RecipesAdLocalization400JSONResponseBodyReason30() (PostV1RecipesAdLocalization400JSONResponseBodyReason30, error) {
+	var body PostV1RecipesAdLocalization400JSONResponseBodyReason30
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1RecipesAdLocalization400JSONResponseBodyReason30 overwrites any union data inside the PostV1RecipesAdLocalization400JSONResponseBody_Reason as the provided PostV1RecipesAdLocalization400JSONResponseBodyReason30
+func (t *PostV1RecipesAdLocalization400JSONResponseBody_Reason) FromPostV1RecipesAdLocalization400JSONResponseBodyReason30(v PostV1RecipesAdLocalization400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1RecipesAdLocalization400JSONResponseBodyReason30 performs a merge with any union data inside the PostV1RecipesAdLocalization400JSONResponseBody_Reason, using the provided PostV1RecipesAdLocalization400JSONResponseBodyReason30
+func (t *PostV1RecipesAdLocalization400JSONResponseBody_Reason) MergePostV1RecipesAdLocalization400JSONResponseBodyReason30(v PostV1RecipesAdLocalization400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1RecipesAdLocalization400JSONResponseBodyReason31 returns the union data inside the PostV1RecipesAdLocalization400JSONResponseBody_Reason as a PostV1RecipesAdLocalization400JSONResponseBodyReason31
+func (t PostV1RecipesAdLocalization400JSONResponseBody_Reason) AsPostV1RecipesAdLocalization400JSONResponseBodyReason31() (PostV1RecipesAdLocalization400JSONResponseBodyReason31, error) {
+	var body PostV1RecipesAdLocalization400JSONResponseBodyReason31
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1RecipesAdLocalization400JSONResponseBodyReason31 overwrites any union data inside the PostV1RecipesAdLocalization400JSONResponseBody_Reason as the provided PostV1RecipesAdLocalization400JSONResponseBodyReason31
+func (t *PostV1RecipesAdLocalization400JSONResponseBody_Reason) FromPostV1RecipesAdLocalization400JSONResponseBodyReason31(v PostV1RecipesAdLocalization400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1RecipesAdLocalization400JSONResponseBodyReason31 performs a merge with any union data inside the PostV1RecipesAdLocalization400JSONResponseBody_Reason, using the provided PostV1RecipesAdLocalization400JSONResponseBodyReason31
+func (t *PostV1RecipesAdLocalization400JSONResponseBody_Reason) MergePostV1RecipesAdLocalization400JSONResponseBodyReason31(v PostV1RecipesAdLocalization400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
 func (t PostV1RecipesAdLocalization400JSONResponseBody_Reason) MarshalJSON() ([]byte, error) {
 	b, err := t.union.MarshalJSON()
 	return b, err
@@ -67148,6 +73888,58 @@ func (t *PostV1RecipesMarketingStockImage400JSONResponseBody_Reason) FromPostV1R
 
 // MergePostV1RecipesMarketingStockImage400JSONResponseBodyReason29 performs a merge with any union data inside the PostV1RecipesMarketingStockImage400JSONResponseBody_Reason, using the provided PostV1RecipesMarketingStockImage400JSONResponseBodyReason29
 func (t *PostV1RecipesMarketingStockImage400JSONResponseBody_Reason) MergePostV1RecipesMarketingStockImage400JSONResponseBodyReason29(v PostV1RecipesMarketingStockImage400JSONResponseBodyReason29) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1RecipesMarketingStockImage400JSONResponseBodyReason30 returns the union data inside the PostV1RecipesMarketingStockImage400JSONResponseBody_Reason as a PostV1RecipesMarketingStockImage400JSONResponseBodyReason30
+func (t PostV1RecipesMarketingStockImage400JSONResponseBody_Reason) AsPostV1RecipesMarketingStockImage400JSONResponseBodyReason30() (PostV1RecipesMarketingStockImage400JSONResponseBodyReason30, error) {
+	var body PostV1RecipesMarketingStockImage400JSONResponseBodyReason30
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1RecipesMarketingStockImage400JSONResponseBodyReason30 overwrites any union data inside the PostV1RecipesMarketingStockImage400JSONResponseBody_Reason as the provided PostV1RecipesMarketingStockImage400JSONResponseBodyReason30
+func (t *PostV1RecipesMarketingStockImage400JSONResponseBody_Reason) FromPostV1RecipesMarketingStockImage400JSONResponseBodyReason30(v PostV1RecipesMarketingStockImage400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1RecipesMarketingStockImage400JSONResponseBodyReason30 performs a merge with any union data inside the PostV1RecipesMarketingStockImage400JSONResponseBody_Reason, using the provided PostV1RecipesMarketingStockImage400JSONResponseBodyReason30
+func (t *PostV1RecipesMarketingStockImage400JSONResponseBody_Reason) MergePostV1RecipesMarketingStockImage400JSONResponseBodyReason30(v PostV1RecipesMarketingStockImage400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1RecipesMarketingStockImage400JSONResponseBodyReason31 returns the union data inside the PostV1RecipesMarketingStockImage400JSONResponseBody_Reason as a PostV1RecipesMarketingStockImage400JSONResponseBodyReason31
+func (t PostV1RecipesMarketingStockImage400JSONResponseBody_Reason) AsPostV1RecipesMarketingStockImage400JSONResponseBodyReason31() (PostV1RecipesMarketingStockImage400JSONResponseBodyReason31, error) {
+	var body PostV1RecipesMarketingStockImage400JSONResponseBodyReason31
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1RecipesMarketingStockImage400JSONResponseBodyReason31 overwrites any union data inside the PostV1RecipesMarketingStockImage400JSONResponseBody_Reason as the provided PostV1RecipesMarketingStockImage400JSONResponseBodyReason31
+func (t *PostV1RecipesMarketingStockImage400JSONResponseBody_Reason) FromPostV1RecipesMarketingStockImage400JSONResponseBodyReason31(v PostV1RecipesMarketingStockImage400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1RecipesMarketingStockImage400JSONResponseBodyReason31 performs a merge with any union data inside the PostV1RecipesMarketingStockImage400JSONResponseBody_Reason, using the provided PostV1RecipesMarketingStockImage400JSONResponseBodyReason31
+func (t *PostV1RecipesMarketingStockImage400JSONResponseBody_Reason) MergePostV1RecipesMarketingStockImage400JSONResponseBodyReason31(v PostV1RecipesMarketingStockImage400JSONResponseBodyReason31) error {
 	b, err := json.Marshal(v)
 	if err != nil {
 		return err
@@ -68248,6 +75040,58 @@ func (t *PostV1RecipesMultiShotVideo400JSONResponseBody_Reason) MergePostV1Recip
 	return err
 }
 
+// AsPostV1RecipesMultiShotVideo400JSONResponseBodyReason30 returns the union data inside the PostV1RecipesMultiShotVideo400JSONResponseBody_Reason as a PostV1RecipesMultiShotVideo400JSONResponseBodyReason30
+func (t PostV1RecipesMultiShotVideo400JSONResponseBody_Reason) AsPostV1RecipesMultiShotVideo400JSONResponseBodyReason30() (PostV1RecipesMultiShotVideo400JSONResponseBodyReason30, error) {
+	var body PostV1RecipesMultiShotVideo400JSONResponseBodyReason30
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1RecipesMultiShotVideo400JSONResponseBodyReason30 overwrites any union data inside the PostV1RecipesMultiShotVideo400JSONResponseBody_Reason as the provided PostV1RecipesMultiShotVideo400JSONResponseBodyReason30
+func (t *PostV1RecipesMultiShotVideo400JSONResponseBody_Reason) FromPostV1RecipesMultiShotVideo400JSONResponseBodyReason30(v PostV1RecipesMultiShotVideo400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1RecipesMultiShotVideo400JSONResponseBodyReason30 performs a merge with any union data inside the PostV1RecipesMultiShotVideo400JSONResponseBody_Reason, using the provided PostV1RecipesMultiShotVideo400JSONResponseBodyReason30
+func (t *PostV1RecipesMultiShotVideo400JSONResponseBody_Reason) MergePostV1RecipesMultiShotVideo400JSONResponseBodyReason30(v PostV1RecipesMultiShotVideo400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1RecipesMultiShotVideo400JSONResponseBodyReason31 returns the union data inside the PostV1RecipesMultiShotVideo400JSONResponseBody_Reason as a PostV1RecipesMultiShotVideo400JSONResponseBodyReason31
+func (t PostV1RecipesMultiShotVideo400JSONResponseBody_Reason) AsPostV1RecipesMultiShotVideo400JSONResponseBodyReason31() (PostV1RecipesMultiShotVideo400JSONResponseBodyReason31, error) {
+	var body PostV1RecipesMultiShotVideo400JSONResponseBodyReason31
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1RecipesMultiShotVideo400JSONResponseBodyReason31 overwrites any union data inside the PostV1RecipesMultiShotVideo400JSONResponseBody_Reason as the provided PostV1RecipesMultiShotVideo400JSONResponseBodyReason31
+func (t *PostV1RecipesMultiShotVideo400JSONResponseBody_Reason) FromPostV1RecipesMultiShotVideo400JSONResponseBodyReason31(v PostV1RecipesMultiShotVideo400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1RecipesMultiShotVideo400JSONResponseBodyReason31 performs a merge with any union data inside the PostV1RecipesMultiShotVideo400JSONResponseBody_Reason, using the provided PostV1RecipesMultiShotVideo400JSONResponseBodyReason31
+func (t *PostV1RecipesMultiShotVideo400JSONResponseBody_Reason) MergePostV1RecipesMultiShotVideo400JSONResponseBodyReason31(v PostV1RecipesMultiShotVideo400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
 func (t PostV1RecipesMultiShotVideo400JSONResponseBody_Reason) MarshalJSON() ([]byte, error) {
 	b, err := t.union.MarshalJSON()
 	return b, err
@@ -69276,6 +76120,58 @@ func (t *PostV1RecipesProductAd400JSONResponseBody_Reason) MergePostV1RecipesPro
 	return err
 }
 
+// AsPostV1RecipesProductAd400JSONResponseBodyReason30 returns the union data inside the PostV1RecipesProductAd400JSONResponseBody_Reason as a PostV1RecipesProductAd400JSONResponseBodyReason30
+func (t PostV1RecipesProductAd400JSONResponseBody_Reason) AsPostV1RecipesProductAd400JSONResponseBodyReason30() (PostV1RecipesProductAd400JSONResponseBodyReason30, error) {
+	var body PostV1RecipesProductAd400JSONResponseBodyReason30
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1RecipesProductAd400JSONResponseBodyReason30 overwrites any union data inside the PostV1RecipesProductAd400JSONResponseBody_Reason as the provided PostV1RecipesProductAd400JSONResponseBodyReason30
+func (t *PostV1RecipesProductAd400JSONResponseBody_Reason) FromPostV1RecipesProductAd400JSONResponseBodyReason30(v PostV1RecipesProductAd400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1RecipesProductAd400JSONResponseBodyReason30 performs a merge with any union data inside the PostV1RecipesProductAd400JSONResponseBody_Reason, using the provided PostV1RecipesProductAd400JSONResponseBodyReason30
+func (t *PostV1RecipesProductAd400JSONResponseBody_Reason) MergePostV1RecipesProductAd400JSONResponseBodyReason30(v PostV1RecipesProductAd400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1RecipesProductAd400JSONResponseBodyReason31 returns the union data inside the PostV1RecipesProductAd400JSONResponseBody_Reason as a PostV1RecipesProductAd400JSONResponseBodyReason31
+func (t PostV1RecipesProductAd400JSONResponseBody_Reason) AsPostV1RecipesProductAd400JSONResponseBodyReason31() (PostV1RecipesProductAd400JSONResponseBodyReason31, error) {
+	var body PostV1RecipesProductAd400JSONResponseBodyReason31
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1RecipesProductAd400JSONResponseBodyReason31 overwrites any union data inside the PostV1RecipesProductAd400JSONResponseBody_Reason as the provided PostV1RecipesProductAd400JSONResponseBodyReason31
+func (t *PostV1RecipesProductAd400JSONResponseBody_Reason) FromPostV1RecipesProductAd400JSONResponseBodyReason31(v PostV1RecipesProductAd400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1RecipesProductAd400JSONResponseBodyReason31 performs a merge with any union data inside the PostV1RecipesProductAd400JSONResponseBody_Reason, using the provided PostV1RecipesProductAd400JSONResponseBodyReason31
+func (t *PostV1RecipesProductAd400JSONResponseBody_Reason) MergePostV1RecipesProductAd400JSONResponseBodyReason31(v PostV1RecipesProductAd400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
 func (t PostV1RecipesProductAd400JSONResponseBody_Reason) MarshalJSON() ([]byte, error) {
 	b, err := t.union.MarshalJSON()
 	return b, err
@@ -70206,6 +77102,58 @@ func (t *PostV1RecipesProductCampaignImage400JSONResponseBody_Reason) FromPostV1
 
 // MergePostV1RecipesProductCampaignImage400JSONResponseBodyReason29 performs a merge with any union data inside the PostV1RecipesProductCampaignImage400JSONResponseBody_Reason, using the provided PostV1RecipesProductCampaignImage400JSONResponseBodyReason29
 func (t *PostV1RecipesProductCampaignImage400JSONResponseBody_Reason) MergePostV1RecipesProductCampaignImage400JSONResponseBodyReason29(v PostV1RecipesProductCampaignImage400JSONResponseBodyReason29) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1RecipesProductCampaignImage400JSONResponseBodyReason30 returns the union data inside the PostV1RecipesProductCampaignImage400JSONResponseBody_Reason as a PostV1RecipesProductCampaignImage400JSONResponseBodyReason30
+func (t PostV1RecipesProductCampaignImage400JSONResponseBody_Reason) AsPostV1RecipesProductCampaignImage400JSONResponseBodyReason30() (PostV1RecipesProductCampaignImage400JSONResponseBodyReason30, error) {
+	var body PostV1RecipesProductCampaignImage400JSONResponseBodyReason30
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1RecipesProductCampaignImage400JSONResponseBodyReason30 overwrites any union data inside the PostV1RecipesProductCampaignImage400JSONResponseBody_Reason as the provided PostV1RecipesProductCampaignImage400JSONResponseBodyReason30
+func (t *PostV1RecipesProductCampaignImage400JSONResponseBody_Reason) FromPostV1RecipesProductCampaignImage400JSONResponseBodyReason30(v PostV1RecipesProductCampaignImage400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1RecipesProductCampaignImage400JSONResponseBodyReason30 performs a merge with any union data inside the PostV1RecipesProductCampaignImage400JSONResponseBody_Reason, using the provided PostV1RecipesProductCampaignImage400JSONResponseBodyReason30
+func (t *PostV1RecipesProductCampaignImage400JSONResponseBody_Reason) MergePostV1RecipesProductCampaignImage400JSONResponseBodyReason30(v PostV1RecipesProductCampaignImage400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1RecipesProductCampaignImage400JSONResponseBodyReason31 returns the union data inside the PostV1RecipesProductCampaignImage400JSONResponseBody_Reason as a PostV1RecipesProductCampaignImage400JSONResponseBodyReason31
+func (t PostV1RecipesProductCampaignImage400JSONResponseBody_Reason) AsPostV1RecipesProductCampaignImage400JSONResponseBodyReason31() (PostV1RecipesProductCampaignImage400JSONResponseBodyReason31, error) {
+	var body PostV1RecipesProductCampaignImage400JSONResponseBodyReason31
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1RecipesProductCampaignImage400JSONResponseBodyReason31 overwrites any union data inside the PostV1RecipesProductCampaignImage400JSONResponseBody_Reason as the provided PostV1RecipesProductCampaignImage400JSONResponseBodyReason31
+func (t *PostV1RecipesProductCampaignImage400JSONResponseBody_Reason) FromPostV1RecipesProductCampaignImage400JSONResponseBodyReason31(v PostV1RecipesProductCampaignImage400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1RecipesProductCampaignImage400JSONResponseBodyReason31 performs a merge with any union data inside the PostV1RecipesProductCampaignImage400JSONResponseBody_Reason, using the provided PostV1RecipesProductCampaignImage400JSONResponseBodyReason31
+func (t *PostV1RecipesProductCampaignImage400JSONResponseBody_Reason) MergePostV1RecipesProductCampaignImage400JSONResponseBodyReason31(v PostV1RecipesProductCampaignImage400JSONResponseBodyReason31) error {
 	b, err := json.Marshal(v)
 	if err != nil {
 		return err
@@ -71332,6 +78280,58 @@ func (t *PostV1RecipesProductSwap400JSONResponseBody_Reason) MergePostV1RecipesP
 	return err
 }
 
+// AsPostV1RecipesProductSwap400JSONResponseBodyReason30 returns the union data inside the PostV1RecipesProductSwap400JSONResponseBody_Reason as a PostV1RecipesProductSwap400JSONResponseBodyReason30
+func (t PostV1RecipesProductSwap400JSONResponseBody_Reason) AsPostV1RecipesProductSwap400JSONResponseBodyReason30() (PostV1RecipesProductSwap400JSONResponseBodyReason30, error) {
+	var body PostV1RecipesProductSwap400JSONResponseBodyReason30
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1RecipesProductSwap400JSONResponseBodyReason30 overwrites any union data inside the PostV1RecipesProductSwap400JSONResponseBody_Reason as the provided PostV1RecipesProductSwap400JSONResponseBodyReason30
+func (t *PostV1RecipesProductSwap400JSONResponseBody_Reason) FromPostV1RecipesProductSwap400JSONResponseBodyReason30(v PostV1RecipesProductSwap400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1RecipesProductSwap400JSONResponseBodyReason30 performs a merge with any union data inside the PostV1RecipesProductSwap400JSONResponseBody_Reason, using the provided PostV1RecipesProductSwap400JSONResponseBodyReason30
+func (t *PostV1RecipesProductSwap400JSONResponseBody_Reason) MergePostV1RecipesProductSwap400JSONResponseBodyReason30(v PostV1RecipesProductSwap400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1RecipesProductSwap400JSONResponseBodyReason31 returns the union data inside the PostV1RecipesProductSwap400JSONResponseBody_Reason as a PostV1RecipesProductSwap400JSONResponseBodyReason31
+func (t PostV1RecipesProductSwap400JSONResponseBody_Reason) AsPostV1RecipesProductSwap400JSONResponseBodyReason31() (PostV1RecipesProductSwap400JSONResponseBodyReason31, error) {
+	var body PostV1RecipesProductSwap400JSONResponseBodyReason31
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1RecipesProductSwap400JSONResponseBodyReason31 overwrites any union data inside the PostV1RecipesProductSwap400JSONResponseBody_Reason as the provided PostV1RecipesProductSwap400JSONResponseBodyReason31
+func (t *PostV1RecipesProductSwap400JSONResponseBody_Reason) FromPostV1RecipesProductSwap400JSONResponseBodyReason31(v PostV1RecipesProductSwap400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1RecipesProductSwap400JSONResponseBodyReason31 performs a merge with any union data inside the PostV1RecipesProductSwap400JSONResponseBody_Reason, using the provided PostV1RecipesProductSwap400JSONResponseBodyReason31
+func (t *PostV1RecipesProductSwap400JSONResponseBody_Reason) MergePostV1RecipesProductSwap400JSONResponseBodyReason31(v PostV1RecipesProductSwap400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
 func (t PostV1RecipesProductSwap400JSONResponseBody_Reason) MarshalJSON() ([]byte, error) {
 	b, err := t.union.MarshalJSON()
 	return b, err
@@ -72350,6 +79350,58 @@ func (t *PostV1RecipesProductUgc400JSONResponseBody_Reason) FromPostV1RecipesPro
 
 // MergePostV1RecipesProductUgc400JSONResponseBodyReason29 performs a merge with any union data inside the PostV1RecipesProductUgc400JSONResponseBody_Reason, using the provided PostV1RecipesProductUgc400JSONResponseBodyReason29
 func (t *PostV1RecipesProductUgc400JSONResponseBody_Reason) MergePostV1RecipesProductUgc400JSONResponseBodyReason29(v PostV1RecipesProductUgc400JSONResponseBodyReason29) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1RecipesProductUgc400JSONResponseBodyReason30 returns the union data inside the PostV1RecipesProductUgc400JSONResponseBody_Reason as a PostV1RecipesProductUgc400JSONResponseBodyReason30
+func (t PostV1RecipesProductUgc400JSONResponseBody_Reason) AsPostV1RecipesProductUgc400JSONResponseBodyReason30() (PostV1RecipesProductUgc400JSONResponseBodyReason30, error) {
+	var body PostV1RecipesProductUgc400JSONResponseBodyReason30
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1RecipesProductUgc400JSONResponseBodyReason30 overwrites any union data inside the PostV1RecipesProductUgc400JSONResponseBody_Reason as the provided PostV1RecipesProductUgc400JSONResponseBodyReason30
+func (t *PostV1RecipesProductUgc400JSONResponseBody_Reason) FromPostV1RecipesProductUgc400JSONResponseBodyReason30(v PostV1RecipesProductUgc400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1RecipesProductUgc400JSONResponseBodyReason30 performs a merge with any union data inside the PostV1RecipesProductUgc400JSONResponseBody_Reason, using the provided PostV1RecipesProductUgc400JSONResponseBodyReason30
+func (t *PostV1RecipesProductUgc400JSONResponseBody_Reason) MergePostV1RecipesProductUgc400JSONResponseBodyReason30(v PostV1RecipesProductUgc400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1RecipesProductUgc400JSONResponseBodyReason31 returns the union data inside the PostV1RecipesProductUgc400JSONResponseBody_Reason as a PostV1RecipesProductUgc400JSONResponseBodyReason31
+func (t PostV1RecipesProductUgc400JSONResponseBody_Reason) AsPostV1RecipesProductUgc400JSONResponseBodyReason31() (PostV1RecipesProductUgc400JSONResponseBodyReason31, error) {
+	var body PostV1RecipesProductUgc400JSONResponseBodyReason31
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1RecipesProductUgc400JSONResponseBodyReason31 overwrites any union data inside the PostV1RecipesProductUgc400JSONResponseBody_Reason as the provided PostV1RecipesProductUgc400JSONResponseBodyReason31
+func (t *PostV1RecipesProductUgc400JSONResponseBody_Reason) FromPostV1RecipesProductUgc400JSONResponseBodyReason31(v PostV1RecipesProductUgc400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1RecipesProductUgc400JSONResponseBodyReason31 performs a merge with any union data inside the PostV1RecipesProductUgc400JSONResponseBody_Reason, using the provided PostV1RecipesProductUgc400JSONResponseBodyReason31
+func (t *PostV1RecipesProductUgc400JSONResponseBody_Reason) MergePostV1RecipesProductUgc400JSONResponseBodyReason31(v PostV1RecipesProductUgc400JSONResponseBodyReason31) error {
 	b, err := json.Marshal(v)
 	if err != nil {
 		return err
@@ -73466,6 +80518,58 @@ func (t *PostV1SoundEffect400JSONResponseBody_Reason) FromPostV1SoundEffect400JS
 
 // MergePostV1SoundEffect400JSONResponseBodyReason29 performs a merge with any union data inside the PostV1SoundEffect400JSONResponseBody_Reason, using the provided PostV1SoundEffect400JSONResponseBodyReason29
 func (t *PostV1SoundEffect400JSONResponseBody_Reason) MergePostV1SoundEffect400JSONResponseBodyReason29(v PostV1SoundEffect400JSONResponseBodyReason29) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1SoundEffect400JSONResponseBodyReason30 returns the union data inside the PostV1SoundEffect400JSONResponseBody_Reason as a PostV1SoundEffect400JSONResponseBodyReason30
+func (t PostV1SoundEffect400JSONResponseBody_Reason) AsPostV1SoundEffect400JSONResponseBodyReason30() (PostV1SoundEffect400JSONResponseBodyReason30, error) {
+	var body PostV1SoundEffect400JSONResponseBodyReason30
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1SoundEffect400JSONResponseBodyReason30 overwrites any union data inside the PostV1SoundEffect400JSONResponseBody_Reason as the provided PostV1SoundEffect400JSONResponseBodyReason30
+func (t *PostV1SoundEffect400JSONResponseBody_Reason) FromPostV1SoundEffect400JSONResponseBodyReason30(v PostV1SoundEffect400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1SoundEffect400JSONResponseBodyReason30 performs a merge with any union data inside the PostV1SoundEffect400JSONResponseBody_Reason, using the provided PostV1SoundEffect400JSONResponseBodyReason30
+func (t *PostV1SoundEffect400JSONResponseBody_Reason) MergePostV1SoundEffect400JSONResponseBodyReason30(v PostV1SoundEffect400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1SoundEffect400JSONResponseBodyReason31 returns the union data inside the PostV1SoundEffect400JSONResponseBody_Reason as a PostV1SoundEffect400JSONResponseBodyReason31
+func (t PostV1SoundEffect400JSONResponseBody_Reason) AsPostV1SoundEffect400JSONResponseBodyReason31() (PostV1SoundEffect400JSONResponseBodyReason31, error) {
+	var body PostV1SoundEffect400JSONResponseBodyReason31
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1SoundEffect400JSONResponseBodyReason31 overwrites any union data inside the PostV1SoundEffect400JSONResponseBody_Reason as the provided PostV1SoundEffect400JSONResponseBodyReason31
+func (t *PostV1SoundEffect400JSONResponseBody_Reason) FromPostV1SoundEffect400JSONResponseBodyReason31(v PostV1SoundEffect400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1SoundEffect400JSONResponseBodyReason31 performs a merge with any union data inside the PostV1SoundEffect400JSONResponseBody_Reason, using the provided PostV1SoundEffect400JSONResponseBodyReason31
+func (t *PostV1SoundEffect400JSONResponseBody_Reason) MergePostV1SoundEffect400JSONResponseBodyReason31(v PostV1SoundEffect400JSONResponseBodyReason31) error {
 	b, err := json.Marshal(v)
 	if err != nil {
 		return err
@@ -74638,6 +81742,58 @@ func (t *PostV1SpeechToSpeech400JSONResponseBody_Reason) MergePostV1SpeechToSpee
 	return err
 }
 
+// AsPostV1SpeechToSpeech400JSONResponseBodyReason30 returns the union data inside the PostV1SpeechToSpeech400JSONResponseBody_Reason as a PostV1SpeechToSpeech400JSONResponseBodyReason30
+func (t PostV1SpeechToSpeech400JSONResponseBody_Reason) AsPostV1SpeechToSpeech400JSONResponseBodyReason30() (PostV1SpeechToSpeech400JSONResponseBodyReason30, error) {
+	var body PostV1SpeechToSpeech400JSONResponseBodyReason30
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1SpeechToSpeech400JSONResponseBodyReason30 overwrites any union data inside the PostV1SpeechToSpeech400JSONResponseBody_Reason as the provided PostV1SpeechToSpeech400JSONResponseBodyReason30
+func (t *PostV1SpeechToSpeech400JSONResponseBody_Reason) FromPostV1SpeechToSpeech400JSONResponseBodyReason30(v PostV1SpeechToSpeech400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1SpeechToSpeech400JSONResponseBodyReason30 performs a merge with any union data inside the PostV1SpeechToSpeech400JSONResponseBody_Reason, using the provided PostV1SpeechToSpeech400JSONResponseBodyReason30
+func (t *PostV1SpeechToSpeech400JSONResponseBody_Reason) MergePostV1SpeechToSpeech400JSONResponseBodyReason30(v PostV1SpeechToSpeech400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1SpeechToSpeech400JSONResponseBodyReason31 returns the union data inside the PostV1SpeechToSpeech400JSONResponseBody_Reason as a PostV1SpeechToSpeech400JSONResponseBodyReason31
+func (t PostV1SpeechToSpeech400JSONResponseBody_Reason) AsPostV1SpeechToSpeech400JSONResponseBodyReason31() (PostV1SpeechToSpeech400JSONResponseBodyReason31, error) {
+	var body PostV1SpeechToSpeech400JSONResponseBodyReason31
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1SpeechToSpeech400JSONResponseBodyReason31 overwrites any union data inside the PostV1SpeechToSpeech400JSONResponseBody_Reason as the provided PostV1SpeechToSpeech400JSONResponseBodyReason31
+func (t *PostV1SpeechToSpeech400JSONResponseBody_Reason) FromPostV1SpeechToSpeech400JSONResponseBodyReason31(v PostV1SpeechToSpeech400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1SpeechToSpeech400JSONResponseBodyReason31 performs a merge with any union data inside the PostV1SpeechToSpeech400JSONResponseBody_Reason, using the provided PostV1SpeechToSpeech400JSONResponseBodyReason31
+func (t *PostV1SpeechToSpeech400JSONResponseBody_Reason) MergePostV1SpeechToSpeech400JSONResponseBodyReason31(v PostV1SpeechToSpeech400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
 func (t PostV1SpeechToSpeech400JSONResponseBody_Reason) MarshalJSON() ([]byte, error) {
 	b, err := t.union.MarshalJSON()
 	return b, err
@@ -75532,6 +82688,32 @@ func (t *PostV1TextToImageJSONBody) FromPostV1TextToImageJSONBody27(v PostV1Text
 
 // MergePostV1TextToImageJSONBody27 performs a merge with any union data inside the PostV1TextToImageJSONBody, using the provided PostV1TextToImageJSONBody27
 func (t *PostV1TextToImageJSONBody) MergePostV1TextToImageJSONBody27(v PostV1TextToImageJSONBody27) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToImageJSONBody28 returns the union data inside the PostV1TextToImageJSONBody as a PostV1TextToImageJSONBody28
+func (t PostV1TextToImageJSONBody) AsPostV1TextToImageJSONBody28() (PostV1TextToImageJSONBody28, error) {
+	var body PostV1TextToImageJSONBody28
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToImageJSONBody28 overwrites any union data inside the PostV1TextToImageJSONBody as the provided PostV1TextToImageJSONBody28
+func (t *PostV1TextToImageJSONBody) FromPostV1TextToImageJSONBody28(v PostV1TextToImageJSONBody28) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToImageJSONBody28 performs a merge with any union data inside the PostV1TextToImageJSONBody, using the provided PostV1TextToImageJSONBody28
+func (t *PostV1TextToImageJSONBody) MergePostV1TextToImageJSONBody28(v PostV1TextToImageJSONBody28) error {
 	b, err := json.Marshal(v)
 	if err != nil {
 		return err
@@ -77990,6 +85172,182 @@ func (t *PostV1TextToImageJSONBody_27_ReferenceImages_Uri) UnmarshalJSON(b []byt
 	return err
 }
 
+// AsPostV1TextToImageJSONBody28MaskUri0 returns the union data inside the PostV1TextToImageJSONBody_28_MaskUri as a PostV1TextToImageJSONBody28MaskUri0
+func (t PostV1TextToImageJSONBody_28_MaskUri) AsPostV1TextToImageJSONBody28MaskUri0() (PostV1TextToImageJSONBody28MaskUri0, error) {
+	var body PostV1TextToImageJSONBody28MaskUri0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToImageJSONBody28MaskUri0 overwrites any union data inside the PostV1TextToImageJSONBody_28_MaskUri as the provided PostV1TextToImageJSONBody28MaskUri0
+func (t *PostV1TextToImageJSONBody_28_MaskUri) FromPostV1TextToImageJSONBody28MaskUri0(v PostV1TextToImageJSONBody28MaskUri0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToImageJSONBody28MaskUri0 performs a merge with any union data inside the PostV1TextToImageJSONBody_28_MaskUri, using the provided PostV1TextToImageJSONBody28MaskUri0
+func (t *PostV1TextToImageJSONBody_28_MaskUri) MergePostV1TextToImageJSONBody28MaskUri0(v PostV1TextToImageJSONBody28MaskUri0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToImageJSONBody28MaskUri1 returns the union data inside the PostV1TextToImageJSONBody_28_MaskUri as a PostV1TextToImageJSONBody28MaskUri1
+func (t PostV1TextToImageJSONBody_28_MaskUri) AsPostV1TextToImageJSONBody28MaskUri1() (PostV1TextToImageJSONBody28MaskUri1, error) {
+	var body PostV1TextToImageJSONBody28MaskUri1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToImageJSONBody28MaskUri1 overwrites any union data inside the PostV1TextToImageJSONBody_28_MaskUri as the provided PostV1TextToImageJSONBody28MaskUri1
+func (t *PostV1TextToImageJSONBody_28_MaskUri) FromPostV1TextToImageJSONBody28MaskUri1(v PostV1TextToImageJSONBody28MaskUri1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToImageJSONBody28MaskUri1 performs a merge with any union data inside the PostV1TextToImageJSONBody_28_MaskUri, using the provided PostV1TextToImageJSONBody28MaskUri1
+func (t *PostV1TextToImageJSONBody_28_MaskUri) MergePostV1TextToImageJSONBody28MaskUri1(v PostV1TextToImageJSONBody28MaskUri1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToImageJSONBody28MaskUri2 returns the union data inside the PostV1TextToImageJSONBody_28_MaskUri as a PostV1TextToImageJSONBody28MaskUri2
+func (t PostV1TextToImageJSONBody_28_MaskUri) AsPostV1TextToImageJSONBody28MaskUri2() (PostV1TextToImageJSONBody28MaskUri2, error) {
+	var body PostV1TextToImageJSONBody28MaskUri2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToImageJSONBody28MaskUri2 overwrites any union data inside the PostV1TextToImageJSONBody_28_MaskUri as the provided PostV1TextToImageJSONBody28MaskUri2
+func (t *PostV1TextToImageJSONBody_28_MaskUri) FromPostV1TextToImageJSONBody28MaskUri2(v PostV1TextToImageJSONBody28MaskUri2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToImageJSONBody28MaskUri2 performs a merge with any union data inside the PostV1TextToImageJSONBody_28_MaskUri, using the provided PostV1TextToImageJSONBody28MaskUri2
+func (t *PostV1TextToImageJSONBody_28_MaskUri) MergePostV1TextToImageJSONBody28MaskUri2(v PostV1TextToImageJSONBody28MaskUri2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1TextToImageJSONBody_28_MaskUri) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1TextToImageJSONBody_28_MaskUri) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1TextToImageJSONBody28ReferenceImagesUri0 returns the union data inside the PostV1TextToImageJSONBody_28_ReferenceImages_Uri as a PostV1TextToImageJSONBody28ReferenceImagesUri0
+func (t PostV1TextToImageJSONBody_28_ReferenceImages_Uri) AsPostV1TextToImageJSONBody28ReferenceImagesUri0() (PostV1TextToImageJSONBody28ReferenceImagesUri0, error) {
+	var body PostV1TextToImageJSONBody28ReferenceImagesUri0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToImageJSONBody28ReferenceImagesUri0 overwrites any union data inside the PostV1TextToImageJSONBody_28_ReferenceImages_Uri as the provided PostV1TextToImageJSONBody28ReferenceImagesUri0
+func (t *PostV1TextToImageJSONBody_28_ReferenceImages_Uri) FromPostV1TextToImageJSONBody28ReferenceImagesUri0(v PostV1TextToImageJSONBody28ReferenceImagesUri0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToImageJSONBody28ReferenceImagesUri0 performs a merge with any union data inside the PostV1TextToImageJSONBody_28_ReferenceImages_Uri, using the provided PostV1TextToImageJSONBody28ReferenceImagesUri0
+func (t *PostV1TextToImageJSONBody_28_ReferenceImages_Uri) MergePostV1TextToImageJSONBody28ReferenceImagesUri0(v PostV1TextToImageJSONBody28ReferenceImagesUri0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToImageJSONBody28ReferenceImagesUri1 returns the union data inside the PostV1TextToImageJSONBody_28_ReferenceImages_Uri as a PostV1TextToImageJSONBody28ReferenceImagesUri1
+func (t PostV1TextToImageJSONBody_28_ReferenceImages_Uri) AsPostV1TextToImageJSONBody28ReferenceImagesUri1() (PostV1TextToImageJSONBody28ReferenceImagesUri1, error) {
+	var body PostV1TextToImageJSONBody28ReferenceImagesUri1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToImageJSONBody28ReferenceImagesUri1 overwrites any union data inside the PostV1TextToImageJSONBody_28_ReferenceImages_Uri as the provided PostV1TextToImageJSONBody28ReferenceImagesUri1
+func (t *PostV1TextToImageJSONBody_28_ReferenceImages_Uri) FromPostV1TextToImageJSONBody28ReferenceImagesUri1(v PostV1TextToImageJSONBody28ReferenceImagesUri1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToImageJSONBody28ReferenceImagesUri1 performs a merge with any union data inside the PostV1TextToImageJSONBody_28_ReferenceImages_Uri, using the provided PostV1TextToImageJSONBody28ReferenceImagesUri1
+func (t *PostV1TextToImageJSONBody_28_ReferenceImages_Uri) MergePostV1TextToImageJSONBody28ReferenceImagesUri1(v PostV1TextToImageJSONBody28ReferenceImagesUri1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToImageJSONBody28ReferenceImagesUri2 returns the union data inside the PostV1TextToImageJSONBody_28_ReferenceImages_Uri as a PostV1TextToImageJSONBody28ReferenceImagesUri2
+func (t PostV1TextToImageJSONBody_28_ReferenceImages_Uri) AsPostV1TextToImageJSONBody28ReferenceImagesUri2() (PostV1TextToImageJSONBody28ReferenceImagesUri2, error) {
+	var body PostV1TextToImageJSONBody28ReferenceImagesUri2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToImageJSONBody28ReferenceImagesUri2 overwrites any union data inside the PostV1TextToImageJSONBody_28_ReferenceImages_Uri as the provided PostV1TextToImageJSONBody28ReferenceImagesUri2
+func (t *PostV1TextToImageJSONBody_28_ReferenceImages_Uri) FromPostV1TextToImageJSONBody28ReferenceImagesUri2(v PostV1TextToImageJSONBody28ReferenceImagesUri2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToImageJSONBody28ReferenceImagesUri2 performs a merge with any union data inside the PostV1TextToImageJSONBody_28_ReferenceImages_Uri, using the provided PostV1TextToImageJSONBody28ReferenceImagesUri2
+func (t *PostV1TextToImageJSONBody_28_ReferenceImages_Uri) MergePostV1TextToImageJSONBody28ReferenceImagesUri2(v PostV1TextToImageJSONBody28ReferenceImagesUri2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1TextToImageJSONBody_28_ReferenceImages_Uri) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1TextToImageJSONBody_28_ReferenceImages_Uri) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsPostV1TextToImage400JSONResponseBodyIssuesPath0 returns the union data inside the PostV1TextToImage400JSONResponseBody_Issues_Path_Item as a PostV1TextToImage400JSONResponseBodyIssuesPath0
 func (t PostV1TextToImage400JSONResponseBody_Issues_Path_Item) AsPostV1TextToImage400JSONResponseBodyIssuesPath0() (PostV1TextToImage400JSONResponseBodyIssuesPath0, error) {
 	var body PostV1TextToImage400JSONResponseBodyIssuesPath0
@@ -78832,12 +86190,1030 @@ func (t *PostV1TextToImage400JSONResponseBody_Reason) MergePostV1TextToImage400J
 	return err
 }
 
+// AsPostV1TextToImage400JSONResponseBodyReason30 returns the union data inside the PostV1TextToImage400JSONResponseBody_Reason as a PostV1TextToImage400JSONResponseBodyReason30
+func (t PostV1TextToImage400JSONResponseBody_Reason) AsPostV1TextToImage400JSONResponseBodyReason30() (PostV1TextToImage400JSONResponseBodyReason30, error) {
+	var body PostV1TextToImage400JSONResponseBodyReason30
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToImage400JSONResponseBodyReason30 overwrites any union data inside the PostV1TextToImage400JSONResponseBody_Reason as the provided PostV1TextToImage400JSONResponseBodyReason30
+func (t *PostV1TextToImage400JSONResponseBody_Reason) FromPostV1TextToImage400JSONResponseBodyReason30(v PostV1TextToImage400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToImage400JSONResponseBodyReason30 performs a merge with any union data inside the PostV1TextToImage400JSONResponseBody_Reason, using the provided PostV1TextToImage400JSONResponseBodyReason30
+func (t *PostV1TextToImage400JSONResponseBody_Reason) MergePostV1TextToImage400JSONResponseBodyReason30(v PostV1TextToImage400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToImage400JSONResponseBodyReason31 returns the union data inside the PostV1TextToImage400JSONResponseBody_Reason as a PostV1TextToImage400JSONResponseBodyReason31
+func (t PostV1TextToImage400JSONResponseBody_Reason) AsPostV1TextToImage400JSONResponseBodyReason31() (PostV1TextToImage400JSONResponseBodyReason31, error) {
+	var body PostV1TextToImage400JSONResponseBodyReason31
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToImage400JSONResponseBodyReason31 overwrites any union data inside the PostV1TextToImage400JSONResponseBody_Reason as the provided PostV1TextToImage400JSONResponseBodyReason31
+func (t *PostV1TextToImage400JSONResponseBody_Reason) FromPostV1TextToImage400JSONResponseBodyReason31(v PostV1TextToImage400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToImage400JSONResponseBodyReason31 performs a merge with any union data inside the PostV1TextToImage400JSONResponseBody_Reason, using the provided PostV1TextToImage400JSONResponseBodyReason31
+func (t *PostV1TextToImage400JSONResponseBody_Reason) MergePostV1TextToImage400JSONResponseBodyReason31(v PostV1TextToImage400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
 func (t PostV1TextToImage400JSONResponseBody_Reason) MarshalJSON() ([]byte, error) {
 	b, err := t.union.MarshalJSON()
 	return b, err
 }
 
 func (t *PostV1TextToImage400JSONResponseBody_Reason) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1TextToMeshJSONBody0 returns the union data inside the PostV1TextToMeshJSONBody as a PostV1TextToMeshJSONBody0
+func (t PostV1TextToMeshJSONBody) AsPostV1TextToMeshJSONBody0() (PostV1TextToMeshJSONBody0, error) {
+	var body PostV1TextToMeshJSONBody0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMeshJSONBody0 overwrites any union data inside the PostV1TextToMeshJSONBody as the provided PostV1TextToMeshJSONBody0
+func (t *PostV1TextToMeshJSONBody) FromPostV1TextToMeshJSONBody0(v PostV1TextToMeshJSONBody0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMeshJSONBody0 performs a merge with any union data inside the PostV1TextToMeshJSONBody, using the provided PostV1TextToMeshJSONBody0
+func (t *PostV1TextToMeshJSONBody) MergePostV1TextToMeshJSONBody0(v PostV1TextToMeshJSONBody0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMeshJSONBody1 returns the union data inside the PostV1TextToMeshJSONBody as a PostV1TextToMeshJSONBody1
+func (t PostV1TextToMeshJSONBody) AsPostV1TextToMeshJSONBody1() (PostV1TextToMeshJSONBody1, error) {
+	var body PostV1TextToMeshJSONBody1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMeshJSONBody1 overwrites any union data inside the PostV1TextToMeshJSONBody as the provided PostV1TextToMeshJSONBody1
+func (t *PostV1TextToMeshJSONBody) FromPostV1TextToMeshJSONBody1(v PostV1TextToMeshJSONBody1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMeshJSONBody1 performs a merge with any union data inside the PostV1TextToMeshJSONBody, using the provided PostV1TextToMeshJSONBody1
+func (t *PostV1TextToMeshJSONBody) MergePostV1TextToMeshJSONBody1(v PostV1TextToMeshJSONBody1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1TextToMeshJSONBody) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1TextToMeshJSONBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyIssuesPath0 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Issues_Path_Item as a PostV1TextToMesh400JSONResponseBodyIssuesPath0
+func (t PostV1TextToMesh400JSONResponseBody_Issues_Path_Item) AsPostV1TextToMesh400JSONResponseBodyIssuesPath0() (PostV1TextToMesh400JSONResponseBodyIssuesPath0, error) {
+	var body PostV1TextToMesh400JSONResponseBodyIssuesPath0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyIssuesPath0 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Issues_Path_Item as the provided PostV1TextToMesh400JSONResponseBodyIssuesPath0
+func (t *PostV1TextToMesh400JSONResponseBody_Issues_Path_Item) FromPostV1TextToMesh400JSONResponseBodyIssuesPath0(v PostV1TextToMesh400JSONResponseBodyIssuesPath0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyIssuesPath0 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Issues_Path_Item, using the provided PostV1TextToMesh400JSONResponseBodyIssuesPath0
+func (t *PostV1TextToMesh400JSONResponseBody_Issues_Path_Item) MergePostV1TextToMesh400JSONResponseBodyIssuesPath0(v PostV1TextToMesh400JSONResponseBodyIssuesPath0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyIssuesPath1 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Issues_Path_Item as a PostV1TextToMesh400JSONResponseBodyIssuesPath1
+func (t PostV1TextToMesh400JSONResponseBody_Issues_Path_Item) AsPostV1TextToMesh400JSONResponseBodyIssuesPath1() (PostV1TextToMesh400JSONResponseBodyIssuesPath1, error) {
+	var body PostV1TextToMesh400JSONResponseBodyIssuesPath1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyIssuesPath1 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Issues_Path_Item as the provided PostV1TextToMesh400JSONResponseBodyIssuesPath1
+func (t *PostV1TextToMesh400JSONResponseBody_Issues_Path_Item) FromPostV1TextToMesh400JSONResponseBodyIssuesPath1(v PostV1TextToMesh400JSONResponseBodyIssuesPath1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyIssuesPath1 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Issues_Path_Item, using the provided PostV1TextToMesh400JSONResponseBodyIssuesPath1
+func (t *PostV1TextToMesh400JSONResponseBody_Issues_Path_Item) MergePostV1TextToMesh400JSONResponseBodyIssuesPath1(v PostV1TextToMesh400JSONResponseBodyIssuesPath1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1TextToMesh400JSONResponseBody_Issues_Path_Item) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1TextToMesh400JSONResponseBody_Issues_Path_Item) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason0 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason0
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason0() (PostV1TextToMesh400JSONResponseBodyReason0, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason0 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason0
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason0(v PostV1TextToMesh400JSONResponseBodyReason0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason0 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason0
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason0(v PostV1TextToMesh400JSONResponseBodyReason0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason1 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason1
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason1() (PostV1TextToMesh400JSONResponseBodyReason1, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason1 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason1
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason1(v PostV1TextToMesh400JSONResponseBodyReason1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason1 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason1
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason1(v PostV1TextToMesh400JSONResponseBodyReason1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason2 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason2
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason2() (PostV1TextToMesh400JSONResponseBodyReason2, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason2 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason2
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason2(v PostV1TextToMesh400JSONResponseBodyReason2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason2 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason2
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason2(v PostV1TextToMesh400JSONResponseBodyReason2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason3 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason3
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason3() (PostV1TextToMesh400JSONResponseBodyReason3, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason3
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason3 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason3
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason3(v PostV1TextToMesh400JSONResponseBodyReason3) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason3 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason3
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason3(v PostV1TextToMesh400JSONResponseBodyReason3) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason4 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason4
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason4() (PostV1TextToMesh400JSONResponseBodyReason4, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason4
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason4 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason4
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason4(v PostV1TextToMesh400JSONResponseBodyReason4) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason4 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason4
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason4(v PostV1TextToMesh400JSONResponseBodyReason4) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason5 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason5
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason5() (PostV1TextToMesh400JSONResponseBodyReason5, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason5
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason5 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason5
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason5(v PostV1TextToMesh400JSONResponseBodyReason5) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason5 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason5
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason5(v PostV1TextToMesh400JSONResponseBodyReason5) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason6 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason6
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason6() (PostV1TextToMesh400JSONResponseBodyReason6, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason6
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason6 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason6
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason6(v PostV1TextToMesh400JSONResponseBodyReason6) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason6 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason6
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason6(v PostV1TextToMesh400JSONResponseBodyReason6) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason7 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason7
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason7() (PostV1TextToMesh400JSONResponseBodyReason7, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason7
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason7 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason7
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason7(v PostV1TextToMesh400JSONResponseBodyReason7) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason7 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason7
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason7(v PostV1TextToMesh400JSONResponseBodyReason7) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason8 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason8
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason8() (PostV1TextToMesh400JSONResponseBodyReason8, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason8
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason8 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason8
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason8(v PostV1TextToMesh400JSONResponseBodyReason8) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason8 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason8
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason8(v PostV1TextToMesh400JSONResponseBodyReason8) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason9 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason9
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason9() (PostV1TextToMesh400JSONResponseBodyReason9, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason9
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason9 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason9
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason9(v PostV1TextToMesh400JSONResponseBodyReason9) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason9 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason9
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason9(v PostV1TextToMesh400JSONResponseBodyReason9) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason10 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason10
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason10() (PostV1TextToMesh400JSONResponseBodyReason10, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason10
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason10 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason10
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason10(v PostV1TextToMesh400JSONResponseBodyReason10) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason10 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason10
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason10(v PostV1TextToMesh400JSONResponseBodyReason10) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason11 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason11
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason11() (PostV1TextToMesh400JSONResponseBodyReason11, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason11
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason11 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason11
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason11(v PostV1TextToMesh400JSONResponseBodyReason11) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason11 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason11
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason11(v PostV1TextToMesh400JSONResponseBodyReason11) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason12 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason12
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason12() (PostV1TextToMesh400JSONResponseBodyReason12, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason12
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason12 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason12
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason12(v PostV1TextToMesh400JSONResponseBodyReason12) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason12 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason12
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason12(v PostV1TextToMesh400JSONResponseBodyReason12) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason13 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason13
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason13() (PostV1TextToMesh400JSONResponseBodyReason13, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason13
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason13 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason13
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason13(v PostV1TextToMesh400JSONResponseBodyReason13) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason13 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason13
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason13(v PostV1TextToMesh400JSONResponseBodyReason13) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason14 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason14
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason14() (PostV1TextToMesh400JSONResponseBodyReason14, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason14
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason14 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason14
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason14(v PostV1TextToMesh400JSONResponseBodyReason14) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason14 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason14
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason14(v PostV1TextToMesh400JSONResponseBodyReason14) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason15 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason15
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason15() (PostV1TextToMesh400JSONResponseBodyReason15, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason15
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason15 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason15
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason15(v PostV1TextToMesh400JSONResponseBodyReason15) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason15 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason15
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason15(v PostV1TextToMesh400JSONResponseBodyReason15) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason16 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason16
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason16() (PostV1TextToMesh400JSONResponseBodyReason16, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason16
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason16 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason16
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason16(v PostV1TextToMesh400JSONResponseBodyReason16) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason16 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason16
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason16(v PostV1TextToMesh400JSONResponseBodyReason16) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason17 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason17
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason17() (PostV1TextToMesh400JSONResponseBodyReason17, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason17
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason17 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason17
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason17(v PostV1TextToMesh400JSONResponseBodyReason17) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason17 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason17
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason17(v PostV1TextToMesh400JSONResponseBodyReason17) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason18 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason18
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason18() (PostV1TextToMesh400JSONResponseBodyReason18, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason18
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason18 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason18
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason18(v PostV1TextToMesh400JSONResponseBodyReason18) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason18 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason18
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason18(v PostV1TextToMesh400JSONResponseBodyReason18) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason19 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason19
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason19() (PostV1TextToMesh400JSONResponseBodyReason19, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason19
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason19 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason19
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason19(v PostV1TextToMesh400JSONResponseBodyReason19) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason19 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason19
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason19(v PostV1TextToMesh400JSONResponseBodyReason19) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason20 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason20
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason20() (PostV1TextToMesh400JSONResponseBodyReason20, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason20
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason20 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason20
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason20(v PostV1TextToMesh400JSONResponseBodyReason20) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason20 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason20
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason20(v PostV1TextToMesh400JSONResponseBodyReason20) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason21 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason21
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason21() (PostV1TextToMesh400JSONResponseBodyReason21, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason21
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason21 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason21
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason21(v PostV1TextToMesh400JSONResponseBodyReason21) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason21 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason21
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason21(v PostV1TextToMesh400JSONResponseBodyReason21) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason22 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason22
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason22() (PostV1TextToMesh400JSONResponseBodyReason22, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason22
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason22 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason22
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason22(v PostV1TextToMesh400JSONResponseBodyReason22) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason22 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason22
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason22(v PostV1TextToMesh400JSONResponseBodyReason22) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason23 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason23
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason23() (PostV1TextToMesh400JSONResponseBodyReason23, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason23
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason23 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason23
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason23(v PostV1TextToMesh400JSONResponseBodyReason23) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason23 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason23
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason23(v PostV1TextToMesh400JSONResponseBodyReason23) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason24 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason24
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason24() (PostV1TextToMesh400JSONResponseBodyReason24, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason24
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason24 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason24
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason24(v PostV1TextToMesh400JSONResponseBodyReason24) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason24 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason24
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason24(v PostV1TextToMesh400JSONResponseBodyReason24) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason25 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason25
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason25() (PostV1TextToMesh400JSONResponseBodyReason25, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason25
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason25 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason25
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason25(v PostV1TextToMesh400JSONResponseBodyReason25) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason25 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason25
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason25(v PostV1TextToMesh400JSONResponseBodyReason25) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason26 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason26
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason26() (PostV1TextToMesh400JSONResponseBodyReason26, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason26
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason26 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason26
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason26(v PostV1TextToMesh400JSONResponseBodyReason26) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason26 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason26
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason26(v PostV1TextToMesh400JSONResponseBodyReason26) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason27 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason27
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason27() (PostV1TextToMesh400JSONResponseBodyReason27, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason27
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason27 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason27
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason27(v PostV1TextToMesh400JSONResponseBodyReason27) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason27 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason27
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason27(v PostV1TextToMesh400JSONResponseBodyReason27) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason28 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason28
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason28() (PostV1TextToMesh400JSONResponseBodyReason28, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason28
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason28 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason28
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason28(v PostV1TextToMesh400JSONResponseBodyReason28) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason28 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason28
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason28(v PostV1TextToMesh400JSONResponseBodyReason28) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason29 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason29
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason29() (PostV1TextToMesh400JSONResponseBodyReason29, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason29
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason29 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason29
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason29(v PostV1TextToMesh400JSONResponseBodyReason29) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason29 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason29
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason29(v PostV1TextToMesh400JSONResponseBodyReason29) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason30 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason30
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason30() (PostV1TextToMesh400JSONResponseBodyReason30, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason30
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason30 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason30
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason30(v PostV1TextToMesh400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason30 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason30
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason30(v PostV1TextToMesh400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMesh400JSONResponseBodyReason31 returns the union data inside the PostV1TextToMesh400JSONResponseBody_Reason as a PostV1TextToMesh400JSONResponseBodyReason31
+func (t PostV1TextToMesh400JSONResponseBody_Reason) AsPostV1TextToMesh400JSONResponseBodyReason31() (PostV1TextToMesh400JSONResponseBodyReason31, error) {
+	var body PostV1TextToMesh400JSONResponseBodyReason31
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMesh400JSONResponseBodyReason31 overwrites any union data inside the PostV1TextToMesh400JSONResponseBody_Reason as the provided PostV1TextToMesh400JSONResponseBodyReason31
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) FromPostV1TextToMesh400JSONResponseBodyReason31(v PostV1TextToMesh400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMesh400JSONResponseBodyReason31 performs a merge with any union data inside the PostV1TextToMesh400JSONResponseBody_Reason, using the provided PostV1TextToMesh400JSONResponseBodyReason31
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) MergePostV1TextToMesh400JSONResponseBodyReason31(v PostV1TextToMesh400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1TextToMesh400JSONResponseBody_Reason) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1TextToMesh400JSONResponseBody_Reason) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -79720,6 +88096,58 @@ func (t *PostV1TextToMusic400JSONResponseBody_Reason) MergePostV1TextToMusic400J
 	return err
 }
 
+// AsPostV1TextToMusic400JSONResponseBodyReason30 returns the union data inside the PostV1TextToMusic400JSONResponseBody_Reason as a PostV1TextToMusic400JSONResponseBodyReason30
+func (t PostV1TextToMusic400JSONResponseBody_Reason) AsPostV1TextToMusic400JSONResponseBodyReason30() (PostV1TextToMusic400JSONResponseBodyReason30, error) {
+	var body PostV1TextToMusic400JSONResponseBodyReason30
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMusic400JSONResponseBodyReason30 overwrites any union data inside the PostV1TextToMusic400JSONResponseBody_Reason as the provided PostV1TextToMusic400JSONResponseBodyReason30
+func (t *PostV1TextToMusic400JSONResponseBody_Reason) FromPostV1TextToMusic400JSONResponseBodyReason30(v PostV1TextToMusic400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMusic400JSONResponseBodyReason30 performs a merge with any union data inside the PostV1TextToMusic400JSONResponseBody_Reason, using the provided PostV1TextToMusic400JSONResponseBodyReason30
+func (t *PostV1TextToMusic400JSONResponseBody_Reason) MergePostV1TextToMusic400JSONResponseBodyReason30(v PostV1TextToMusic400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToMusic400JSONResponseBodyReason31 returns the union data inside the PostV1TextToMusic400JSONResponseBody_Reason as a PostV1TextToMusic400JSONResponseBodyReason31
+func (t PostV1TextToMusic400JSONResponseBody_Reason) AsPostV1TextToMusic400JSONResponseBodyReason31() (PostV1TextToMusic400JSONResponseBodyReason31, error) {
+	var body PostV1TextToMusic400JSONResponseBodyReason31
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToMusic400JSONResponseBodyReason31 overwrites any union data inside the PostV1TextToMusic400JSONResponseBody_Reason as the provided PostV1TextToMusic400JSONResponseBodyReason31
+func (t *PostV1TextToMusic400JSONResponseBody_Reason) FromPostV1TextToMusic400JSONResponseBodyReason31(v PostV1TextToMusic400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToMusic400JSONResponseBodyReason31 performs a merge with any union data inside the PostV1TextToMusic400JSONResponseBody_Reason, using the provided PostV1TextToMusic400JSONResponseBodyReason31
+func (t *PostV1TextToMusic400JSONResponseBody_Reason) MergePostV1TextToMusic400JSONResponseBodyReason31(v PostV1TextToMusic400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
 func (t PostV1TextToMusic400JSONResponseBody_Reason) MarshalJSON() ([]byte, error) {
 	b, err := t.union.MarshalJSON()
 	return b, err
@@ -79876,6 +88304,32 @@ func (t *PostV1TextToSpeechJSONBody) FromPostV1TextToSpeechJSONBody5(v PostV1Tex
 
 // MergePostV1TextToSpeechJSONBody5 performs a merge with any union data inside the PostV1TextToSpeechJSONBody, using the provided PostV1TextToSpeechJSONBody5
 func (t *PostV1TextToSpeechJSONBody) MergePostV1TextToSpeechJSONBody5(v PostV1TextToSpeechJSONBody5) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToSpeechJSONBody6 returns the union data inside the PostV1TextToSpeechJSONBody as a PostV1TextToSpeechJSONBody6
+func (t PostV1TextToSpeechJSONBody) AsPostV1TextToSpeechJSONBody6() (PostV1TextToSpeechJSONBody6, error) {
+	var body PostV1TextToSpeechJSONBody6
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToSpeechJSONBody6 overwrites any union data inside the PostV1TextToSpeechJSONBody as the provided PostV1TextToSpeechJSONBody6
+func (t *PostV1TextToSpeechJSONBody) FromPostV1TextToSpeechJSONBody6(v PostV1TextToSpeechJSONBody6) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToSpeechJSONBody6 performs a merge with any union data inside the PostV1TextToSpeechJSONBody, using the provided PostV1TextToSpeechJSONBody6
+func (t *PostV1TextToSpeechJSONBody) MergePostV1TextToSpeechJSONBody6(v PostV1TextToSpeechJSONBody6) error {
 	b, err := json.Marshal(v)
 	if err != nil {
 		return err
@@ -80166,6 +88620,68 @@ func (t PostV1TextToSpeechJSONBody_5_Voice) MarshalJSON() ([]byte, error) {
 }
 
 func (t *PostV1TextToSpeechJSONBody_5_Voice) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1TextToSpeechJSONBody6Voice0 returns the union data inside the PostV1TextToSpeechJSONBody_6_Voice as a PostV1TextToSpeechJSONBody6Voice0
+func (t PostV1TextToSpeechJSONBody_6_Voice) AsPostV1TextToSpeechJSONBody6Voice0() (PostV1TextToSpeechJSONBody6Voice0, error) {
+	var body PostV1TextToSpeechJSONBody6Voice0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToSpeechJSONBody6Voice0 overwrites any union data inside the PostV1TextToSpeechJSONBody_6_Voice as the provided PostV1TextToSpeechJSONBody6Voice0
+func (t *PostV1TextToSpeechJSONBody_6_Voice) FromPostV1TextToSpeechJSONBody6Voice0(v PostV1TextToSpeechJSONBody6Voice0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToSpeechJSONBody6Voice0 performs a merge with any union data inside the PostV1TextToSpeechJSONBody_6_Voice, using the provided PostV1TextToSpeechJSONBody6Voice0
+func (t *PostV1TextToSpeechJSONBody_6_Voice) MergePostV1TextToSpeechJSONBody6Voice0(v PostV1TextToSpeechJSONBody6Voice0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToSpeechJSONBody6Voice1 returns the union data inside the PostV1TextToSpeechJSONBody_6_Voice as a PostV1TextToSpeechJSONBody6Voice1
+func (t PostV1TextToSpeechJSONBody_6_Voice) AsPostV1TextToSpeechJSONBody6Voice1() (PostV1TextToSpeechJSONBody6Voice1, error) {
+	var body PostV1TextToSpeechJSONBody6Voice1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToSpeechJSONBody6Voice1 overwrites any union data inside the PostV1TextToSpeechJSONBody_6_Voice as the provided PostV1TextToSpeechJSONBody6Voice1
+func (t *PostV1TextToSpeechJSONBody_6_Voice) FromPostV1TextToSpeechJSONBody6Voice1(v PostV1TextToSpeechJSONBody6Voice1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToSpeechJSONBody6Voice1 performs a merge with any union data inside the PostV1TextToSpeechJSONBody_6_Voice, using the provided PostV1TextToSpeechJSONBody6Voice1
+func (t *PostV1TextToSpeechJSONBody_6_Voice) MergePostV1TextToSpeechJSONBody6Voice1(v PostV1TextToSpeechJSONBody6Voice1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1TextToSpeechJSONBody_6_Voice) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1TextToSpeechJSONBody_6_Voice) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -81002,6 +89518,58 @@ func (t *PostV1TextToSpeech400JSONResponseBody_Reason) FromPostV1TextToSpeech400
 
 // MergePostV1TextToSpeech400JSONResponseBodyReason29 performs a merge with any union data inside the PostV1TextToSpeech400JSONResponseBody_Reason, using the provided PostV1TextToSpeech400JSONResponseBodyReason29
 func (t *PostV1TextToSpeech400JSONResponseBody_Reason) MergePostV1TextToSpeech400JSONResponseBodyReason29(v PostV1TextToSpeech400JSONResponseBodyReason29) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToSpeech400JSONResponseBodyReason30 returns the union data inside the PostV1TextToSpeech400JSONResponseBody_Reason as a PostV1TextToSpeech400JSONResponseBodyReason30
+func (t PostV1TextToSpeech400JSONResponseBody_Reason) AsPostV1TextToSpeech400JSONResponseBodyReason30() (PostV1TextToSpeech400JSONResponseBodyReason30, error) {
+	var body PostV1TextToSpeech400JSONResponseBodyReason30
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToSpeech400JSONResponseBodyReason30 overwrites any union data inside the PostV1TextToSpeech400JSONResponseBody_Reason as the provided PostV1TextToSpeech400JSONResponseBodyReason30
+func (t *PostV1TextToSpeech400JSONResponseBody_Reason) FromPostV1TextToSpeech400JSONResponseBodyReason30(v PostV1TextToSpeech400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToSpeech400JSONResponseBodyReason30 performs a merge with any union data inside the PostV1TextToSpeech400JSONResponseBody_Reason, using the provided PostV1TextToSpeech400JSONResponseBodyReason30
+func (t *PostV1TextToSpeech400JSONResponseBody_Reason) MergePostV1TextToSpeech400JSONResponseBodyReason30(v PostV1TextToSpeech400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToSpeech400JSONResponseBodyReason31 returns the union data inside the PostV1TextToSpeech400JSONResponseBody_Reason as a PostV1TextToSpeech400JSONResponseBodyReason31
+func (t PostV1TextToSpeech400JSONResponseBody_Reason) AsPostV1TextToSpeech400JSONResponseBodyReason31() (PostV1TextToSpeech400JSONResponseBodyReason31, error) {
+	var body PostV1TextToSpeech400JSONResponseBodyReason31
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToSpeech400JSONResponseBodyReason31 overwrites any union data inside the PostV1TextToSpeech400JSONResponseBody_Reason as the provided PostV1TextToSpeech400JSONResponseBodyReason31
+func (t *PostV1TextToSpeech400JSONResponseBody_Reason) FromPostV1TextToSpeech400JSONResponseBodyReason31(v PostV1TextToSpeech400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToSpeech400JSONResponseBodyReason31 performs a merge with any union data inside the PostV1TextToSpeech400JSONResponseBody_Reason, using the provided PostV1TextToSpeech400JSONResponseBodyReason31
+func (t *PostV1TextToSpeech400JSONResponseBody_Reason) MergePostV1TextToSpeech400JSONResponseBodyReason31(v PostV1TextToSpeech400JSONResponseBodyReason31) error {
 	b, err := json.Marshal(v)
 	if err != nil {
 		return err
@@ -86494,6 +95062,58 @@ func (t *PostV1TextToVideo400JSONResponseBody_Reason) MergePostV1TextToVideo400J
 	return err
 }
 
+// AsPostV1TextToVideo400JSONResponseBodyReason30 returns the union data inside the PostV1TextToVideo400JSONResponseBody_Reason as a PostV1TextToVideo400JSONResponseBodyReason30
+func (t PostV1TextToVideo400JSONResponseBody_Reason) AsPostV1TextToVideo400JSONResponseBodyReason30() (PostV1TextToVideo400JSONResponseBodyReason30, error) {
+	var body PostV1TextToVideo400JSONResponseBodyReason30
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToVideo400JSONResponseBodyReason30 overwrites any union data inside the PostV1TextToVideo400JSONResponseBody_Reason as the provided PostV1TextToVideo400JSONResponseBodyReason30
+func (t *PostV1TextToVideo400JSONResponseBody_Reason) FromPostV1TextToVideo400JSONResponseBodyReason30(v PostV1TextToVideo400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToVideo400JSONResponseBodyReason30 performs a merge with any union data inside the PostV1TextToVideo400JSONResponseBody_Reason, using the provided PostV1TextToVideo400JSONResponseBodyReason30
+func (t *PostV1TextToVideo400JSONResponseBody_Reason) MergePostV1TextToVideo400JSONResponseBodyReason30(v PostV1TextToVideo400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToVideo400JSONResponseBodyReason31 returns the union data inside the PostV1TextToVideo400JSONResponseBody_Reason as a PostV1TextToVideo400JSONResponseBodyReason31
+func (t PostV1TextToVideo400JSONResponseBody_Reason) AsPostV1TextToVideo400JSONResponseBodyReason31() (PostV1TextToVideo400JSONResponseBodyReason31, error) {
+	var body PostV1TextToVideo400JSONResponseBodyReason31
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToVideo400JSONResponseBodyReason31 overwrites any union data inside the PostV1TextToVideo400JSONResponseBody_Reason as the provided PostV1TextToVideo400JSONResponseBodyReason31
+func (t *PostV1TextToVideo400JSONResponseBody_Reason) FromPostV1TextToVideo400JSONResponseBodyReason31(v PostV1TextToVideo400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToVideo400JSONResponseBodyReason31 performs a merge with any union data inside the PostV1TextToVideo400JSONResponseBody_Reason, using the provided PostV1TextToVideo400JSONResponseBodyReason31
+func (t *PostV1TextToVideo400JSONResponseBody_Reason) MergePostV1TextToVideo400JSONResponseBodyReason31(v PostV1TextToVideo400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
 func (t PostV1TextToVideo400JSONResponseBody_Reason) MarshalJSON() ([]byte, error) {
 	b, err := t.union.MarshalJSON()
 	return b, err
@@ -87470,6 +96090,58 @@ func (t *PostV1VideoToAudio400JSONResponseBody_Reason) MergePostV1VideoToAudio40
 	return err
 }
 
+// AsPostV1VideoToAudio400JSONResponseBodyReason30 returns the union data inside the PostV1VideoToAudio400JSONResponseBody_Reason as a PostV1VideoToAudio400JSONResponseBodyReason30
+func (t PostV1VideoToAudio400JSONResponseBody_Reason) AsPostV1VideoToAudio400JSONResponseBodyReason30() (PostV1VideoToAudio400JSONResponseBodyReason30, error) {
+	var body PostV1VideoToAudio400JSONResponseBodyReason30
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1VideoToAudio400JSONResponseBodyReason30 overwrites any union data inside the PostV1VideoToAudio400JSONResponseBody_Reason as the provided PostV1VideoToAudio400JSONResponseBodyReason30
+func (t *PostV1VideoToAudio400JSONResponseBody_Reason) FromPostV1VideoToAudio400JSONResponseBodyReason30(v PostV1VideoToAudio400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1VideoToAudio400JSONResponseBodyReason30 performs a merge with any union data inside the PostV1VideoToAudio400JSONResponseBody_Reason, using the provided PostV1VideoToAudio400JSONResponseBodyReason30
+func (t *PostV1VideoToAudio400JSONResponseBody_Reason) MergePostV1VideoToAudio400JSONResponseBodyReason30(v PostV1VideoToAudio400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1VideoToAudio400JSONResponseBodyReason31 returns the union data inside the PostV1VideoToAudio400JSONResponseBody_Reason as a PostV1VideoToAudio400JSONResponseBodyReason31
+func (t PostV1VideoToAudio400JSONResponseBody_Reason) AsPostV1VideoToAudio400JSONResponseBodyReason31() (PostV1VideoToAudio400JSONResponseBodyReason31, error) {
+	var body PostV1VideoToAudio400JSONResponseBodyReason31
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1VideoToAudio400JSONResponseBodyReason31 overwrites any union data inside the PostV1VideoToAudio400JSONResponseBody_Reason as the provided PostV1VideoToAudio400JSONResponseBodyReason31
+func (t *PostV1VideoToAudio400JSONResponseBody_Reason) FromPostV1VideoToAudio400JSONResponseBodyReason31(v PostV1VideoToAudio400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1VideoToAudio400JSONResponseBodyReason31 performs a merge with any union data inside the PostV1VideoToAudio400JSONResponseBody_Reason, using the provided PostV1VideoToAudio400JSONResponseBodyReason31
+func (t *PostV1VideoToAudio400JSONResponseBody_Reason) MergePostV1VideoToAudio400JSONResponseBodyReason31(v PostV1VideoToAudio400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
 func (t PostV1VideoToAudio400JSONResponseBody_Reason) MarshalJSON() ([]byte, error) {
 	b, err := t.union.MarshalJSON()
 	return b, err
@@ -88436,6 +97108,58 @@ func (t *PostV1VideoToHdr400JSONResponseBody_Reason) FromPostV1VideoToHdr400JSON
 
 // MergePostV1VideoToHdr400JSONResponseBodyReason29 performs a merge with any union data inside the PostV1VideoToHdr400JSONResponseBody_Reason, using the provided PostV1VideoToHdr400JSONResponseBodyReason29
 func (t *PostV1VideoToHdr400JSONResponseBody_Reason) MergePostV1VideoToHdr400JSONResponseBodyReason29(v PostV1VideoToHdr400JSONResponseBodyReason29) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1VideoToHdr400JSONResponseBodyReason30 returns the union data inside the PostV1VideoToHdr400JSONResponseBody_Reason as a PostV1VideoToHdr400JSONResponseBodyReason30
+func (t PostV1VideoToHdr400JSONResponseBody_Reason) AsPostV1VideoToHdr400JSONResponseBodyReason30() (PostV1VideoToHdr400JSONResponseBodyReason30, error) {
+	var body PostV1VideoToHdr400JSONResponseBodyReason30
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1VideoToHdr400JSONResponseBodyReason30 overwrites any union data inside the PostV1VideoToHdr400JSONResponseBody_Reason as the provided PostV1VideoToHdr400JSONResponseBodyReason30
+func (t *PostV1VideoToHdr400JSONResponseBody_Reason) FromPostV1VideoToHdr400JSONResponseBodyReason30(v PostV1VideoToHdr400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1VideoToHdr400JSONResponseBodyReason30 performs a merge with any union data inside the PostV1VideoToHdr400JSONResponseBody_Reason, using the provided PostV1VideoToHdr400JSONResponseBodyReason30
+func (t *PostV1VideoToHdr400JSONResponseBody_Reason) MergePostV1VideoToHdr400JSONResponseBodyReason30(v PostV1VideoToHdr400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1VideoToHdr400JSONResponseBodyReason31 returns the union data inside the PostV1VideoToHdr400JSONResponseBody_Reason as a PostV1VideoToHdr400JSONResponseBodyReason31
+func (t PostV1VideoToHdr400JSONResponseBody_Reason) AsPostV1VideoToHdr400JSONResponseBodyReason31() (PostV1VideoToHdr400JSONResponseBodyReason31, error) {
+	var body PostV1VideoToHdr400JSONResponseBodyReason31
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1VideoToHdr400JSONResponseBodyReason31 overwrites any union data inside the PostV1VideoToHdr400JSONResponseBody_Reason as the provided PostV1VideoToHdr400JSONResponseBodyReason31
+func (t *PostV1VideoToHdr400JSONResponseBody_Reason) FromPostV1VideoToHdr400JSONResponseBodyReason31(v PostV1VideoToHdr400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1VideoToHdr400JSONResponseBodyReason31 performs a merge with any union data inside the PostV1VideoToHdr400JSONResponseBody_Reason, using the provided PostV1VideoToHdr400JSONResponseBodyReason31
+func (t *PostV1VideoToHdr400JSONResponseBody_Reason) MergePostV1VideoToHdr400JSONResponseBodyReason31(v PostV1VideoToHdr400JSONResponseBodyReason31) error {
 	b, err := json.Marshal(v)
 	if err != nil {
 		return err
@@ -95422,6 +104146,58 @@ func (t *PostV1VideoToVideo400JSONResponseBody_Reason) MergePostV1VideoToVideo40
 	return err
 }
 
+// AsPostV1VideoToVideo400JSONResponseBodyReason30 returns the union data inside the PostV1VideoToVideo400JSONResponseBody_Reason as a PostV1VideoToVideo400JSONResponseBodyReason30
+func (t PostV1VideoToVideo400JSONResponseBody_Reason) AsPostV1VideoToVideo400JSONResponseBodyReason30() (PostV1VideoToVideo400JSONResponseBodyReason30, error) {
+	var body PostV1VideoToVideo400JSONResponseBodyReason30
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1VideoToVideo400JSONResponseBodyReason30 overwrites any union data inside the PostV1VideoToVideo400JSONResponseBody_Reason as the provided PostV1VideoToVideo400JSONResponseBodyReason30
+func (t *PostV1VideoToVideo400JSONResponseBody_Reason) FromPostV1VideoToVideo400JSONResponseBodyReason30(v PostV1VideoToVideo400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1VideoToVideo400JSONResponseBodyReason30 performs a merge with any union data inside the PostV1VideoToVideo400JSONResponseBody_Reason, using the provided PostV1VideoToVideo400JSONResponseBodyReason30
+func (t *PostV1VideoToVideo400JSONResponseBody_Reason) MergePostV1VideoToVideo400JSONResponseBodyReason30(v PostV1VideoToVideo400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1VideoToVideo400JSONResponseBodyReason31 returns the union data inside the PostV1VideoToVideo400JSONResponseBody_Reason as a PostV1VideoToVideo400JSONResponseBodyReason31
+func (t PostV1VideoToVideo400JSONResponseBody_Reason) AsPostV1VideoToVideo400JSONResponseBodyReason31() (PostV1VideoToVideo400JSONResponseBodyReason31, error) {
+	var body PostV1VideoToVideo400JSONResponseBodyReason31
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1VideoToVideo400JSONResponseBodyReason31 overwrites any union data inside the PostV1VideoToVideo400JSONResponseBody_Reason as the provided PostV1VideoToVideo400JSONResponseBodyReason31
+func (t *PostV1VideoToVideo400JSONResponseBody_Reason) FromPostV1VideoToVideo400JSONResponseBodyReason31(v PostV1VideoToVideo400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1VideoToVideo400JSONResponseBodyReason31 performs a merge with any union data inside the PostV1VideoToVideo400JSONResponseBody_Reason, using the provided PostV1VideoToVideo400JSONResponseBodyReason31
+func (t *PostV1VideoToVideo400JSONResponseBody_Reason) MergePostV1VideoToVideo400JSONResponseBodyReason31(v PostV1VideoToVideo400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
 func (t PostV1VideoToVideo400JSONResponseBody_Reason) MarshalJSON() ([]byte, error) {
 	b, err := t.union.MarshalJSON()
 	return b, err
@@ -96512,6 +105288,58 @@ func (t *PostV1VideoUpscale400JSONResponseBody_Reason) MergePostV1VideoUpscale40
 	return err
 }
 
+// AsPostV1VideoUpscale400JSONResponseBodyReason30 returns the union data inside the PostV1VideoUpscale400JSONResponseBody_Reason as a PostV1VideoUpscale400JSONResponseBodyReason30
+func (t PostV1VideoUpscale400JSONResponseBody_Reason) AsPostV1VideoUpscale400JSONResponseBodyReason30() (PostV1VideoUpscale400JSONResponseBodyReason30, error) {
+	var body PostV1VideoUpscale400JSONResponseBodyReason30
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1VideoUpscale400JSONResponseBodyReason30 overwrites any union data inside the PostV1VideoUpscale400JSONResponseBody_Reason as the provided PostV1VideoUpscale400JSONResponseBodyReason30
+func (t *PostV1VideoUpscale400JSONResponseBody_Reason) FromPostV1VideoUpscale400JSONResponseBodyReason30(v PostV1VideoUpscale400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1VideoUpscale400JSONResponseBodyReason30 performs a merge with any union data inside the PostV1VideoUpscale400JSONResponseBody_Reason, using the provided PostV1VideoUpscale400JSONResponseBodyReason30
+func (t *PostV1VideoUpscale400JSONResponseBody_Reason) MergePostV1VideoUpscale400JSONResponseBodyReason30(v PostV1VideoUpscale400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1VideoUpscale400JSONResponseBodyReason31 returns the union data inside the PostV1VideoUpscale400JSONResponseBody_Reason as a PostV1VideoUpscale400JSONResponseBodyReason31
+func (t PostV1VideoUpscale400JSONResponseBody_Reason) AsPostV1VideoUpscale400JSONResponseBodyReason31() (PostV1VideoUpscale400JSONResponseBodyReason31, error) {
+	var body PostV1VideoUpscale400JSONResponseBodyReason31
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1VideoUpscale400JSONResponseBodyReason31 overwrites any union data inside the PostV1VideoUpscale400JSONResponseBody_Reason as the provided PostV1VideoUpscale400JSONResponseBodyReason31
+func (t *PostV1VideoUpscale400JSONResponseBody_Reason) FromPostV1VideoUpscale400JSONResponseBodyReason31(v PostV1VideoUpscale400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1VideoUpscale400JSONResponseBodyReason31 performs a merge with any union data inside the PostV1VideoUpscale400JSONResponseBody_Reason, using the provided PostV1VideoUpscale400JSONResponseBodyReason31
+func (t *PostV1VideoUpscale400JSONResponseBody_Reason) MergePostV1VideoUpscale400JSONResponseBodyReason31(v PostV1VideoUpscale400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
 func (t PostV1VideoUpscale400JSONResponseBody_Reason) MarshalJSON() ([]byte, error) {
 	b, err := t.union.MarshalJSON()
 	return b, err
@@ -97488,6 +106316,58 @@ func (t *PostV1VoiceDubbing400JSONResponseBody_Reason) MergePostV1VoiceDubbing40
 	return err
 }
 
+// AsPostV1VoiceDubbing400JSONResponseBodyReason30 returns the union data inside the PostV1VoiceDubbing400JSONResponseBody_Reason as a PostV1VoiceDubbing400JSONResponseBodyReason30
+func (t PostV1VoiceDubbing400JSONResponseBody_Reason) AsPostV1VoiceDubbing400JSONResponseBodyReason30() (PostV1VoiceDubbing400JSONResponseBodyReason30, error) {
+	var body PostV1VoiceDubbing400JSONResponseBodyReason30
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1VoiceDubbing400JSONResponseBodyReason30 overwrites any union data inside the PostV1VoiceDubbing400JSONResponseBody_Reason as the provided PostV1VoiceDubbing400JSONResponseBodyReason30
+func (t *PostV1VoiceDubbing400JSONResponseBody_Reason) FromPostV1VoiceDubbing400JSONResponseBodyReason30(v PostV1VoiceDubbing400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1VoiceDubbing400JSONResponseBodyReason30 performs a merge with any union data inside the PostV1VoiceDubbing400JSONResponseBody_Reason, using the provided PostV1VoiceDubbing400JSONResponseBodyReason30
+func (t *PostV1VoiceDubbing400JSONResponseBody_Reason) MergePostV1VoiceDubbing400JSONResponseBodyReason30(v PostV1VoiceDubbing400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1VoiceDubbing400JSONResponseBodyReason31 returns the union data inside the PostV1VoiceDubbing400JSONResponseBody_Reason as a PostV1VoiceDubbing400JSONResponseBodyReason31
+func (t PostV1VoiceDubbing400JSONResponseBody_Reason) AsPostV1VoiceDubbing400JSONResponseBodyReason31() (PostV1VoiceDubbing400JSONResponseBodyReason31, error) {
+	var body PostV1VoiceDubbing400JSONResponseBodyReason31
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1VoiceDubbing400JSONResponseBodyReason31 overwrites any union data inside the PostV1VoiceDubbing400JSONResponseBody_Reason as the provided PostV1VoiceDubbing400JSONResponseBodyReason31
+func (t *PostV1VoiceDubbing400JSONResponseBody_Reason) FromPostV1VoiceDubbing400JSONResponseBodyReason31(v PostV1VoiceDubbing400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1VoiceDubbing400JSONResponseBodyReason31 performs a merge with any union data inside the PostV1VoiceDubbing400JSONResponseBody_Reason, using the provided PostV1VoiceDubbing400JSONResponseBodyReason31
+func (t *PostV1VoiceDubbing400JSONResponseBody_Reason) MergePostV1VoiceDubbing400JSONResponseBodyReason31(v PostV1VoiceDubbing400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
 func (t PostV1VoiceDubbing400JSONResponseBody_Reason) MarshalJSON() ([]byte, error) {
 	b, err := t.union.MarshalJSON()
 	return b, err
@@ -98454,6 +107334,58 @@ func (t *PostV1VoiceIsolation400JSONResponseBody_Reason) FromPostV1VoiceIsolatio
 
 // MergePostV1VoiceIsolation400JSONResponseBodyReason29 performs a merge with any union data inside the PostV1VoiceIsolation400JSONResponseBody_Reason, using the provided PostV1VoiceIsolation400JSONResponseBodyReason29
 func (t *PostV1VoiceIsolation400JSONResponseBody_Reason) MergePostV1VoiceIsolation400JSONResponseBodyReason29(v PostV1VoiceIsolation400JSONResponseBodyReason29) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1VoiceIsolation400JSONResponseBodyReason30 returns the union data inside the PostV1VoiceIsolation400JSONResponseBody_Reason as a PostV1VoiceIsolation400JSONResponseBodyReason30
+func (t PostV1VoiceIsolation400JSONResponseBody_Reason) AsPostV1VoiceIsolation400JSONResponseBodyReason30() (PostV1VoiceIsolation400JSONResponseBodyReason30, error) {
+	var body PostV1VoiceIsolation400JSONResponseBodyReason30
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1VoiceIsolation400JSONResponseBodyReason30 overwrites any union data inside the PostV1VoiceIsolation400JSONResponseBody_Reason as the provided PostV1VoiceIsolation400JSONResponseBodyReason30
+func (t *PostV1VoiceIsolation400JSONResponseBody_Reason) FromPostV1VoiceIsolation400JSONResponseBodyReason30(v PostV1VoiceIsolation400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1VoiceIsolation400JSONResponseBodyReason30 performs a merge with any union data inside the PostV1VoiceIsolation400JSONResponseBody_Reason, using the provided PostV1VoiceIsolation400JSONResponseBodyReason30
+func (t *PostV1VoiceIsolation400JSONResponseBody_Reason) MergePostV1VoiceIsolation400JSONResponseBodyReason30(v PostV1VoiceIsolation400JSONResponseBodyReason30) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1VoiceIsolation400JSONResponseBodyReason31 returns the union data inside the PostV1VoiceIsolation400JSONResponseBody_Reason as a PostV1VoiceIsolation400JSONResponseBodyReason31
+func (t PostV1VoiceIsolation400JSONResponseBody_Reason) AsPostV1VoiceIsolation400JSONResponseBodyReason31() (PostV1VoiceIsolation400JSONResponseBodyReason31, error) {
+	var body PostV1VoiceIsolation400JSONResponseBodyReason31
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1VoiceIsolation400JSONResponseBodyReason31 overwrites any union data inside the PostV1VoiceIsolation400JSONResponseBody_Reason as the provided PostV1VoiceIsolation400JSONResponseBodyReason31
+func (t *PostV1VoiceIsolation400JSONResponseBody_Reason) FromPostV1VoiceIsolation400JSONResponseBodyReason31(v PostV1VoiceIsolation400JSONResponseBodyReason31) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1VoiceIsolation400JSONResponseBodyReason31 performs a merge with any union data inside the PostV1VoiceIsolation400JSONResponseBody_Reason, using the provided PostV1VoiceIsolation400JSONResponseBodyReason31
+func (t *PostV1VoiceIsolation400JSONResponseBody_Reason) MergePostV1VoiceIsolation400JSONResponseBodyReason31(v PostV1VoiceIsolation400JSONResponseBodyReason31) error {
 	b, err := json.Marshal(v)
 	if err != nil {
 		return err

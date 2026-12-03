@@ -306,6 +306,24 @@ type ClientInterface interface {
 	// Corresponds with POST /v1/generate/image (the `PostV1GenerateImage` operationId).
 	PostV1GenerateImage(ctx context.Context, params *PostV1GenerateImageParams, body PostV1GenerateImageJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// PostV1GenerateMeshWithBody Routed 3D mesh generation
+	//
+	// Generate a GLB mesh using a saved Model Router config.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/generate/mesh (the `PostV1GenerateMesh` operationId).
+	PostV1GenerateMeshWithBody(ctx context.Context, params *PostV1GenerateMeshParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1GenerateMesh Routed 3D mesh generation
+	//
+	// Generate a GLB mesh using a saved Model Router config.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/generate/mesh (the `PostV1GenerateMesh` operationId).
+	PostV1GenerateMesh(ctx context.Context, params *PostV1GenerateMeshParams, body PostV1GenerateMeshJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// PostV1GenerateVideoWithBody Routed video generation
 	//
 	// Start a video generation task using a saved Model Router config instead of naming a model.
@@ -323,6 +341,24 @@ type ClientInterface interface {
 	//
 	// Corresponds with POST /v1/generate/video (the `PostV1GenerateVideo` operationId).
 	PostV1GenerateVideo(ctx context.Context, params *PostV1GenerateVideoParams, body PostV1GenerateVideoJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1ImageToMeshWithBody Generate a mesh from images
+	//
+	// Generate a GLB mesh from one image or ordered views of the same object.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/image_to_mesh (the `PostV1ImageToMesh` operationId).
+	PostV1ImageToMeshWithBody(ctx context.Context, params *PostV1ImageToMeshParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1ImageToMesh Generate a mesh from images
+	//
+	// Generate a GLB mesh from one image or ordered views of the same object.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/image_to_mesh (the `PostV1ImageToMesh` operationId).
+	PostV1ImageToMesh(ctx context.Context, params *PostV1ImageToMeshParams, body PostV1ImageToMeshJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// PostV1ImageToVectorWithBody Image to vector
 	//
@@ -377,6 +413,13 @@ type ClientInterface interface {
 	//
 	// Corresponds with POST /v1/image_upscale (the `PostV1ImageUpscale` operationId).
 	PostV1ImageUpscale(ctx context.Context, params *PostV1ImageUpscaleParams, body PostV1ImageUpscaleJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// GetV1ModelCatalog List available models
+	//
+	// List the endpoints and `model` values the organization associated with the API key has access to, grouped by model. An entry is `available` when model admission, the check a request makes on its `model` value before reading the body, accepts that value on that endpoint for the organization now, and `gated` with a reason when admission refuses it for a workspace policy or because the task it runs has been retired. A `model` value admission refuses for any other reason, such as no access or a release that has not reached the organization, has no entry. Deprecated and retired `model` values have no entry, and a request for a retired one is refused with a sunset error. A `model` value not yet announced has an entry only when admission accepts it, listed in `ungroupedEntries` and never `gated`. Checks that depend on the caller, the request or the moment run afterwards, at submission, and refuse with their own errors: the caller's region, the organization's country lock, daily task limits, credits, and provider outages.
+	//
+	// Corresponds with GET /v1/model_catalog (the `GetV1ModelCatalog` operationId).
+	GetV1ModelCatalog(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1Organization Get organization information
 	//
@@ -724,6 +767,24 @@ type ClientInterface interface {
 	//
 	// Corresponds with POST /v1/text_to_image (the `PostV1TextToImage` operationId).
 	PostV1TextToImage(ctx context.Context, params *PostV1TextToImageParams, body PostV1TextToImageJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1TextToMeshWithBody Generate a mesh from text
+	//
+	// Generate a GLB mesh from a text description.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/text_to_mesh (the `PostV1TextToMesh` operationId).
+	PostV1TextToMeshWithBody(ctx context.Context, params *PostV1TextToMeshParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1TextToMesh Generate a mesh from text
+	//
+	// Generate a GLB mesh from a text description.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/text_to_mesh (the `PostV1TextToMesh` operationId).
+	PostV1TextToMesh(ctx context.Context, params *PostV1TextToMeshParams, body PostV1TextToMeshJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// PostV1TextToMusicWithBody Generate music
 	//
@@ -1494,6 +1555,44 @@ func (c *Client) PostV1GenerateImage(ctx context.Context, params *PostV1Generate
 	return c.Client.Do(req)
 }
 
+// PostV1GenerateMeshWithBody Routed 3D mesh generation
+//
+// Generate a GLB mesh using a saved Model Router config.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/generate/mesh (the `PostV1GenerateMesh` operationId).
+func (c *Client) PostV1GenerateMeshWithBody(ctx context.Context, params *PostV1GenerateMeshParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1GenerateMeshRequestWithBody(c.Server, params, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1GenerateMesh Routed 3D mesh generation
+//
+// Generate a GLB mesh using a saved Model Router config.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/generate/mesh (the `PostV1GenerateMesh` operationId).
+func (c *Client) PostV1GenerateMesh(ctx context.Context, params *PostV1GenerateMeshParams, body PostV1GenerateMeshJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1GenerateMeshRequest(c.Server, params, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 // PostV1GenerateVideoWithBody Routed video generation
 //
 // Start a video generation task using a saved Model Router config instead of naming a model.
@@ -1522,6 +1621,44 @@ func (c *Client) PostV1GenerateVideoWithBody(ctx context.Context, params *PostV1
 // Corresponds with POST /v1/generate/video (the `PostV1GenerateVideo` operationId).
 func (c *Client) PostV1GenerateVideo(ctx context.Context, params *PostV1GenerateVideoParams, body PostV1GenerateVideoJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPostV1GenerateVideoRequest(c.Server, params, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1ImageToMeshWithBody Generate a mesh from images
+//
+// Generate a GLB mesh from one image or ordered views of the same object.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/image_to_mesh (the `PostV1ImageToMesh` operationId).
+func (c *Client) PostV1ImageToMeshWithBody(ctx context.Context, params *PostV1ImageToMeshParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1ImageToMeshRequestWithBody(c.Server, params, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1ImageToMesh Generate a mesh from images
+//
+// Generate a GLB mesh from one image or ordered views of the same object.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/image_to_mesh (the `PostV1ImageToMesh` operationId).
+func (c *Client) PostV1ImageToMesh(ctx context.Context, params *PostV1ImageToMeshParams, body PostV1ImageToMeshJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1ImageToMeshRequest(c.Server, params, body)
 	if err != nil {
 		return nil, err
 	}
@@ -1636,6 +1773,23 @@ func (c *Client) PostV1ImageUpscaleWithBody(ctx context.Context, params *PostV1I
 // Corresponds with POST /v1/image_upscale (the `PostV1ImageUpscale` operationId).
 func (c *Client) PostV1ImageUpscale(ctx context.Context, params *PostV1ImageUpscaleParams, body PostV1ImageUpscaleJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPostV1ImageUpscaleRequest(c.Server, params, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// GetV1ModelCatalog List available models
+//
+// List the endpoints and `model` values the organization associated with the API key has access to, grouped by model. An entry is `available` when model admission, the check a request makes on its `model` value before reading the body, accepts that value on that endpoint for the organization now, and `gated` with a reason when admission refuses it for a workspace policy or because the task it runs has been retired. A `model` value admission refuses for any other reason, such as no access or a release that has not reached the organization, has no entry. Deprecated and retired `model` values have no entry, and a request for a retired one is refused with a sunset error. A `model` value not yet announced has an entry only when admission accepts it, listed in `ungroupedEntries` and never `gated`. Checks that depend on the caller, the request or the moment run afterwards, at submission, and refuse with their own errors: the caller's region, the organization's country lock, daily task limits, credits, and provider outages.
+//
+// Corresponds with GET /v1/model_catalog (the `GetV1ModelCatalog` operationId).
+func (c *Client) GetV1ModelCatalog(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV1ModelCatalogRequest(c.Server)
 	if err != nil {
 		return nil, err
 	}
@@ -2393,6 +2547,44 @@ func (c *Client) PostV1TextToImageWithBody(ctx context.Context, params *PostV1Te
 // Corresponds with POST /v1/text_to_image (the `PostV1TextToImage` operationId).
 func (c *Client) PostV1TextToImage(ctx context.Context, params *PostV1TextToImageParams, body PostV1TextToImageJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPostV1TextToImageRequest(c.Server, params, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1TextToMeshWithBody Generate a mesh from text
+//
+// Generate a GLB mesh from a text description.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/text_to_mesh (the `PostV1TextToMesh` operationId).
+func (c *Client) PostV1TextToMeshWithBody(ctx context.Context, params *PostV1TextToMeshParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1TextToMeshRequestWithBody(c.Server, params, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1TextToMesh Generate a mesh from text
+//
+// Generate a GLB mesh from a text description.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/text_to_mesh (the `PostV1TextToMesh` operationId).
+func (c *Client) PostV1TextToMesh(ctx context.Context, params *PostV1TextToMeshParams, body PostV1TextToMeshJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1TextToMeshRequest(c.Server, params, body)
 	if err != nil {
 		return nil, err
 	}
@@ -3951,6 +4143,61 @@ func NewPostV1GenerateImageRequestWithBody(server string, params *PostV1Generate
 	return req, nil
 }
 
+// NewPostV1GenerateMeshRequest calls the generic PostV1GenerateMesh builder with application/json body
+func NewPostV1GenerateMeshRequest(server string, params *PostV1GenerateMeshParams, body PostV1GenerateMeshJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewPostV1GenerateMeshRequestWithBody(server, params, "application/json", bodyReader)
+}
+
+// NewPostV1GenerateMeshRequestWithBody constructs an http.Request for the PostV1GenerateMesh method, with any body, and a specified content type
+func NewPostV1GenerateMeshRequestWithBody(server string, params *PostV1GenerateMeshParams, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/generate/mesh")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	if params != nil {
+
+		if params.XRunwayTags != nil {
+			var headerParam0 string
+
+			headerParam0, err = runtime.StyleParamWithOptions("simple", false, "X-Runway-Tags", *params.XRunwayTags, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Runway-Tags", headerParam0)
+		}
+
+	}
+
+	return req, nil
+}
+
 // NewPostV1GenerateVideoRequest calls the generic PostV1GenerateVideo builder with application/json body
 func NewPostV1GenerateVideoRequest(server string, params *PostV1GenerateVideoParams, body PostV1GenerateVideoJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
@@ -3972,6 +4219,61 @@ func NewPostV1GenerateVideoRequestWithBody(server string, params *PostV1Generate
 	}
 
 	operationPath := fmt.Sprintf("/v1/generate/video")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	if params != nil {
+
+		if params.XRunwayTags != nil {
+			var headerParam0 string
+
+			headerParam0, err = runtime.StyleParamWithOptions("simple", false, "X-Runway-Tags", *params.XRunwayTags, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Runway-Tags", headerParam0)
+		}
+
+	}
+
+	return req, nil
+}
+
+// NewPostV1ImageToMeshRequest calls the generic PostV1ImageToMesh builder with application/json body
+func NewPostV1ImageToMeshRequest(server string, params *PostV1ImageToMeshParams, body PostV1ImageToMeshJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewPostV1ImageToMeshRequestWithBody(server, params, "application/json", bodyReader)
+}
+
+// NewPostV1ImageToMeshRequestWithBody constructs an http.Request for the PostV1ImageToMesh method, with any body, and a specified content type
+func NewPostV1ImageToMeshRequestWithBody(server string, params *PostV1ImageToMeshParams, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/image_to_mesh")
 	if operationPath[0] == '/' {
 		operationPath = "." + operationPath
 	}
@@ -4166,6 +4468,33 @@ func NewPostV1ImageUpscaleRequestWithBody(server string, params *PostV1ImageUpsc
 			req.Header.Set("X-Runway-Tags", headerParam0)
 		}
 
+	}
+
+	return req, nil
+}
+
+// NewGetV1ModelCatalogRequest constructs an http.Request for the GetV1ModelCatalog method
+func NewGetV1ModelCatalogRequest(server string) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/model_catalog")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
 	}
 
 	return req, nil
@@ -5668,6 +5997,61 @@ func NewPostV1TextToImageRequestWithBody(server string, params *PostV1TextToImag
 	return req, nil
 }
 
+// NewPostV1TextToMeshRequest calls the generic PostV1TextToMesh builder with application/json body
+func NewPostV1TextToMeshRequest(server string, params *PostV1TextToMeshParams, body PostV1TextToMeshJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewPostV1TextToMeshRequestWithBody(server, params, "application/json", bodyReader)
+}
+
+// NewPostV1TextToMeshRequestWithBody constructs an http.Request for the PostV1TextToMesh method, with any body, and a specified content type
+func NewPostV1TextToMeshRequestWithBody(server string, params *PostV1TextToMeshParams, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/text_to_mesh")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	if params != nil {
+
+		if params.XRunwayTags != nil {
+			var headerParam0 string
+
+			headerParam0, err = runtime.StyleParamWithOptions("simple", false, "X-Runway-Tags", *params.XRunwayTags, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Runway-Tags", headerParam0)
+		}
+
+	}
+
+	return req, nil
+}
+
 // NewPostV1TextToMusicRequest calls the generic PostV1TextToMusic builder with application/json body
 func NewPostV1TextToMusicRequest(server string, params *PostV1TextToMusicParams, body PostV1TextToMusicJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
@@ -6914,6 +7298,24 @@ type ClientWithResponsesInterface interface {
 	// Corresponds with POST /v1/generate/image (the `PostV1GenerateImage` operationId).
 	PostV1GenerateImageWithResponse(ctx context.Context, params *PostV1GenerateImageParams, body PostV1GenerateImageJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1GenerateImageResponse, error)
 
+	// PostV1GenerateMeshWithBodyWithResponse Routed 3D mesh generation
+	//
+	// Generate a GLB mesh using a saved Model Router config.
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/generate/mesh (the `PostV1GenerateMesh` operationId).
+	PostV1GenerateMeshWithBodyWithResponse(ctx context.Context, params *PostV1GenerateMeshParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1GenerateMeshResponse, error)
+
+	// PostV1GenerateMeshWithResponse Routed 3D mesh generation
+	//
+	// Generate a GLB mesh using a saved Model Router config.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/generate/mesh (the `PostV1GenerateMesh` operationId).
+	PostV1GenerateMeshWithResponse(ctx context.Context, params *PostV1GenerateMeshParams, body PostV1GenerateMeshJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1GenerateMeshResponse, error)
+
 	// PostV1GenerateVideoWithBodyWithResponse Routed video generation
 	//
 	// Start a video generation task using a saved Model Router config instead of naming a model.
@@ -6931,6 +7333,24 @@ type ClientWithResponsesInterface interface {
 	//
 	// Corresponds with POST /v1/generate/video (the `PostV1GenerateVideo` operationId).
 	PostV1GenerateVideoWithResponse(ctx context.Context, params *PostV1GenerateVideoParams, body PostV1GenerateVideoJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1GenerateVideoResponse, error)
+
+	// PostV1ImageToMeshWithBodyWithResponse Generate a mesh from images
+	//
+	// Generate a GLB mesh from one image or ordered views of the same object.
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/image_to_mesh (the `PostV1ImageToMesh` operationId).
+	PostV1ImageToMeshWithBodyWithResponse(ctx context.Context, params *PostV1ImageToMeshParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1ImageToMeshResponse, error)
+
+	// PostV1ImageToMeshWithResponse Generate a mesh from images
+	//
+	// Generate a GLB mesh from one image or ordered views of the same object.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/image_to_mesh (the `PostV1ImageToMesh` operationId).
+	PostV1ImageToMeshWithResponse(ctx context.Context, params *PostV1ImageToMeshParams, body PostV1ImageToMeshJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1ImageToMeshResponse, error)
 
 	// PostV1ImageToVectorWithBodyWithResponse Image to vector
 	//
@@ -6985,6 +7405,15 @@ type ClientWithResponsesInterface interface {
 	//
 	// Corresponds with POST /v1/image_upscale (the `PostV1ImageUpscale` operationId).
 	PostV1ImageUpscaleWithResponse(ctx context.Context, params *PostV1ImageUpscaleParams, body PostV1ImageUpscaleJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1ImageUpscaleResponse, error)
+
+	// GetV1ModelCatalogWithResponse List available models
+	//
+	// List the endpoints and `model` values the organization associated with the API key has access to, grouped by model. An entry is `available` when model admission, the check a request makes on its `model` value before reading the body, accepts that value on that endpoint for the organization now, and `gated` with a reason when admission refuses it for a workspace policy or because the task it runs has been retired. A `model` value admission refuses for any other reason, such as no access or a release that has not reached the organization, has no entry. Deprecated and retired `model` values have no entry, and a request for a retired one is refused with a sunset error. A `model` value not yet announced has an entry only when admission accepts it, listed in `ungroupedEntries` and never `gated`. Checks that depend on the caller, the request or the moment run afterwards, at submission, and refuse with their own errors: the caller's region, the organization's country lock, daily task limits, credits, and provider outages.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v1/model_catalog (the `GetV1ModelCatalog` operationId).
+	GetV1ModelCatalogWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetV1ModelCatalogResponse, error)
 
 	// GetV1OrganizationWithResponse Get organization information
 	//
@@ -7358,6 +7787,24 @@ type ClientWithResponsesInterface interface {
 	//
 	// Corresponds with POST /v1/text_to_image (the `PostV1TextToImage` operationId).
 	PostV1TextToImageWithResponse(ctx context.Context, params *PostV1TextToImageParams, body PostV1TextToImageJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1TextToImageResponse, error)
+
+	// PostV1TextToMeshWithBodyWithResponse Generate a mesh from text
+	//
+	// Generate a GLB mesh from a text description.
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/text_to_mesh (the `PostV1TextToMesh` operationId).
+	PostV1TextToMeshWithBodyWithResponse(ctx context.Context, params *PostV1TextToMeshParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1TextToMeshResponse, error)
+
+	// PostV1TextToMeshWithResponse Generate a mesh from text
+	//
+	// Generate a GLB mesh from a text description.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/text_to_mesh (the `PostV1TextToMesh` operationId).
+	PostV1TextToMeshWithResponse(ctx context.Context, params *PostV1TextToMeshParams, body PostV1TextToMeshJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1TextToMeshResponse, error)
 
 	// PostV1TextToMusicWithBodyWithResponse Generate music
 	//
@@ -8232,6 +8679,9 @@ type PostV1CharacterPerformanceResponse struct {
 
 		// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 		Reason *PostV1CharacterPerformance400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+		// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+		ReasonCode *PostV1CharacterPerformance400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 	}
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *struct {
@@ -8266,6 +8716,9 @@ func (r PostV1CharacterPerformanceResponse) GetJSON400() *struct {
 
 	// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 	Reason *PostV1CharacterPerformance400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+	// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+	ReasonCode *PostV1CharacterPerformance400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 } {
 	return r.JSON400
 }
@@ -8833,6 +9286,78 @@ func (r PostV1GenerateImageResponse) ContentType() string {
 	return ""
 }
 
+type PostV1GenerateMeshResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *PostV1GenerateMesh200JSONResponseBody
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *PostV1GenerateMesh400JSONResponseBody
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *struct {
+		Code  PostV1GenerateMesh404JSONResponseBodyCode `json:"code"`
+		Error string                                    `json:"error"`
+	}
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *struct {
+		Error string `json:"error"`
+	}
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PostV1GenerateMeshResponse) GetJSON200() *PostV1GenerateMesh200JSONResponseBody {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PostV1GenerateMeshResponse) GetJSON400() *PostV1GenerateMesh400JSONResponseBody {
+	return r.JSON400
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PostV1GenerateMeshResponse) GetJSON404() *struct {
+	Code  PostV1GenerateMesh404JSONResponseBodyCode `json:"code"`
+	Error string                                    `json:"error"`
+} {
+	return r.JSON404
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r PostV1GenerateMeshResponse) GetJSON429() *struct {
+	Error string `json:"error"`
+} {
+	return r.JSON429
+}
+
+// GetBody returns the raw response body bytes
+func (r PostV1GenerateMeshResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PostV1GenerateMeshResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PostV1GenerateMeshResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PostV1GenerateMeshResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
 type PostV1GenerateVideoResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -8905,6 +9430,113 @@ func (r PostV1GenerateVideoResponse) ContentType() string {
 	return ""
 }
 
+type PostV1ImageToMeshResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// EstimatedCost The maximum credits this task may charge. The final amount may be lower after the task completes.
+		EstimatedCost struct {
+			// Credits Estimated cost of the generation in credits.
+			Credits float64 `json:"credits"`
+		} `json:"estimatedCost"`
+
+		// Id The ID of the task that was created. Use this to retrieve the task later.
+		Id openapi_types.UUID `json:"id"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *struct {
+		// DocUrl A link to the public API documentation.
+		DocUrl *string `json:"docUrl,omitempty"`
+
+		// Error A message describing why the request was rejected.
+		Error string `json:"error"`
+
+		// Issues Field-level validation issues when the request failed Zod body/query validation. Omitted for other 400s.
+		Issues *[]PostV1ImageToMesh400JSONResponseBody_Issues_Item `json:"issues,omitempty"`
+
+		// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
+		Reason *PostV1ImageToMesh400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+		// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+		ReasonCode *PostV1ImageToMesh400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
+	}
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *struct {
+		Error string `json:"error"`
+	}
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PostV1ImageToMeshResponse) GetJSON200() *struct {
+	// EstimatedCost The maximum credits this task may charge. The final amount may be lower after the task completes.
+	EstimatedCost struct {
+		// Credits Estimated cost of the generation in credits.
+		Credits float64 `json:"credits"`
+	} `json:"estimatedCost"`
+
+	// Id The ID of the task that was created. Use this to retrieve the task later.
+	Id openapi_types.UUID `json:"id"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PostV1ImageToMeshResponse) GetJSON400() *struct {
+	// DocUrl A link to the public API documentation.
+	DocUrl *string `json:"docUrl,omitempty"`
+
+	// Error A message describing why the request was rejected.
+	Error string `json:"error"`
+
+	// Issues Field-level validation issues when the request failed Zod body/query validation. Omitted for other 400s.
+	Issues *[]PostV1ImageToMesh400JSONResponseBody_Issues_Item `json:"issues,omitempty"`
+
+	// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
+	Reason *PostV1ImageToMesh400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+	// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+	ReasonCode *PostV1ImageToMesh400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
+} {
+	return r.JSON400
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r PostV1ImageToMeshResponse) GetJSON429() *struct {
+	Error string `json:"error"`
+} {
+	return r.JSON429
+}
+
+// GetBody returns the raw response body bytes
+func (r PostV1ImageToMeshResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PostV1ImageToMeshResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PostV1ImageToMeshResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PostV1ImageToMeshResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
 type PostV1ImageToVectorResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -8932,6 +9564,9 @@ type PostV1ImageToVectorResponse struct {
 
 		// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 		Reason *PostV1ImageToVector400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+		// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+		ReasonCode *PostV1ImageToVector400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 	}
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *struct {
@@ -8966,6 +9601,9 @@ func (r PostV1ImageToVectorResponse) GetJSON400() *struct {
 
 	// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 	Reason *PostV1ImageToVector400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+	// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+	ReasonCode *PostV1ImageToVector400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 } {
 	return r.JSON400
 }
@@ -9033,6 +9671,9 @@ type PostV1ImageToVideoResponse struct {
 
 		// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 		Reason *PostV1ImageToVideo400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+		// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+		ReasonCode *PostV1ImageToVideo400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 	}
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *struct {
@@ -9067,6 +9708,9 @@ func (r PostV1ImageToVideoResponse) GetJSON400() *struct {
 
 	// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 	Reason *PostV1ImageToVideo400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+	// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+	ReasonCode *PostV1ImageToVideo400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 } {
 	return r.JSON400
 }
@@ -9134,6 +9778,9 @@ type PostV1ImageUpscaleResponse struct {
 
 		// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 		Reason *PostV1ImageUpscale400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+		// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+		ReasonCode *PostV1ImageUpscale400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 	}
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *struct {
@@ -9168,6 +9815,9 @@ func (r PostV1ImageUpscaleResponse) GetJSON400() *struct {
 
 	// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 	Reason *PostV1ImageUpscale400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+	// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+	ReasonCode *PostV1ImageUpscale400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 } {
 	return r.JSON400
 }
@@ -9202,6 +9852,145 @@ func (r PostV1ImageUpscaleResponse) StatusCode() int {
 
 // ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
 func (r PostV1ImageUpscaleResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type GetV1ModelCatalogResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// Models The models the organization has access to, with an entry per endpoint and `model` value. A `model` value admission refuses on an endpoint for a reason other than a workspace policy or a retired task, such as no access, has no entry. Deprecated and retired `model` values have no entry, and neither does a `model` value not yet announced that admission refuses.
+		Models *[]struct {
+			// Entries Each endpoint and `model` value for this model, each answered on its own.
+			Entries *[]struct {
+				// Path The endpoint path that accepts this `model` value.
+				Path string `json:"path"`
+
+				// Reason Why a request for a gated model would be refused.
+				Reason *string `json:"reason,omitempty"`
+
+				// ReasonCode A stable code for `reason` on a gated entry, for clients that write their own message. Known codes: `sunset` when admission refuses because the task it runs has been retired; `admin_disabled`, `runway_disabled`, `not_purchased` or `region_restricted` when a workspace policy refuses it (`runway_disabled` when Runway turned the model off for the workspace and its admins cannot turn it on). New codes may be added; treat a code you do not recognize as absent and show `reason`.
+				ReasonCode *string `json:"reasonCode,omitempty"`
+
+				// RequestName The value to send as `model` in a request to `path`.
+				RequestName string `json:"requestName"`
+
+				// State `available` when model admission accepts this `model` value on this endpoint for the organization now. `gated` when admission refuses it for a workspace policy or because the task it runs has been retired, explained in `reason`; a `model` value not yet announced is never `gated`. Admission does not cover the checks a request meets later at submission, which refuse with their own errors.
+				State GetV1ModelCatalog200JSONResponseBodyModelsEntriesState `json:"state"`
+			} `json:"entries,omitempty"`
+
+			// Id The model's catalog identifier.
+			Id string `json:"id"`
+
+			// Medium The kind of media the model produces.
+			Medium GetV1ModelCatalog200JSONResponseBodyModelsMedium `json:"medium"`
+
+			// Name The model's display name.
+			Name string `json:"name"`
+		} `json:"models,omitempty"`
+		SchemaVersion GetV1ModelCatalog200JSONResponseBodySchemaVersion `json:"schemaVersion"`
+
+		// UngroupedEntries Entries for `model` values that belong to no model listed in `models`, including every `model` value not yet announced.
+		UngroupedEntries *[]struct {
+			// Path The endpoint path that accepts this `model` value.
+			Path string `json:"path"`
+
+			// Reason Why a request for a gated model would be refused.
+			Reason *string `json:"reason,omitempty"`
+
+			// ReasonCode A stable code for `reason` on a gated entry, for clients that write their own message. Known codes: `sunset` when admission refuses because the task it runs has been retired; `admin_disabled`, `runway_disabled`, `not_purchased` or `region_restricted` when a workspace policy refuses it (`runway_disabled` when Runway turned the model off for the workspace and its admins cannot turn it on). New codes may be added; treat a code you do not recognize as absent and show `reason`.
+			ReasonCode *string `json:"reasonCode,omitempty"`
+
+			// RequestName The value to send as `model` in a request to `path`.
+			RequestName string `json:"requestName"`
+
+			// State `available` when model admission accepts this `model` value on this endpoint for the organization now. `gated` when admission refuses it for a workspace policy or because the task it runs has been retired, explained in `reason`; a `model` value not yet announced is never `gated`. Admission does not cover the checks a request meets later at submission, which refuse with their own errors.
+			State GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesState `json:"state"`
+		} `json:"ungroupedEntries,omitempty"`
+	}
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r GetV1ModelCatalogResponse) GetJSON200() *struct {
+	// Models The models the organization has access to, with an entry per endpoint and `model` value. A `model` value admission refuses on an endpoint for a reason other than a workspace policy or a retired task, such as no access, has no entry. Deprecated and retired `model` values have no entry, and neither does a `model` value not yet announced that admission refuses.
+	Models *[]struct {
+		// Entries Each endpoint and `model` value for this model, each answered on its own.
+		Entries *[]struct {
+			// Path The endpoint path that accepts this `model` value.
+			Path string `json:"path"`
+
+			// Reason Why a request for a gated model would be refused.
+			Reason *string `json:"reason,omitempty"`
+
+			// ReasonCode A stable code for `reason` on a gated entry, for clients that write their own message. Known codes: `sunset` when admission refuses because the task it runs has been retired; `admin_disabled`, `runway_disabled`, `not_purchased` or `region_restricted` when a workspace policy refuses it (`runway_disabled` when Runway turned the model off for the workspace and its admins cannot turn it on). New codes may be added; treat a code you do not recognize as absent and show `reason`.
+			ReasonCode *string `json:"reasonCode,omitempty"`
+
+			// RequestName The value to send as `model` in a request to `path`.
+			RequestName string `json:"requestName"`
+
+			// State `available` when model admission accepts this `model` value on this endpoint for the organization now. `gated` when admission refuses it for a workspace policy or because the task it runs has been retired, explained in `reason`; a `model` value not yet announced is never `gated`. Admission does not cover the checks a request meets later at submission, which refuse with their own errors.
+			State GetV1ModelCatalog200JSONResponseBodyModelsEntriesState `json:"state"`
+		} `json:"entries,omitempty"`
+
+		// Id The model's catalog identifier.
+		Id string `json:"id"`
+
+		// Medium The kind of media the model produces.
+		Medium GetV1ModelCatalog200JSONResponseBodyModelsMedium `json:"medium"`
+
+		// Name The model's display name.
+		Name string `json:"name"`
+	} `json:"models,omitempty"`
+	SchemaVersion GetV1ModelCatalog200JSONResponseBodySchemaVersion `json:"schemaVersion"`
+
+	// UngroupedEntries Entries for `model` values that belong to no model listed in `models`, including every `model` value not yet announced.
+	UngroupedEntries *[]struct {
+		// Path The endpoint path that accepts this `model` value.
+		Path string `json:"path"`
+
+		// Reason Why a request for a gated model would be refused.
+		Reason *string `json:"reason,omitempty"`
+
+		// ReasonCode A stable code for `reason` on a gated entry, for clients that write their own message. Known codes: `sunset` when admission refuses because the task it runs has been retired; `admin_disabled`, `runway_disabled`, `not_purchased` or `region_restricted` when a workspace policy refuses it (`runway_disabled` when Runway turned the model off for the workspace and its admins cannot turn it on). New codes may be added; treat a code you do not recognize as absent and show `reason`.
+		ReasonCode *string `json:"reasonCode,omitempty"`
+
+		// RequestName The value to send as `model` in a request to `path`.
+		RequestName string `json:"requestName"`
+
+		// State `available` when model admission accepts this `model` value on this endpoint for the organization now. `gated` when admission refuses it for a workspace policy or because the task it runs has been retired, explained in `reason`; a `model` value not yet announced is never `gated`. Admission does not cover the checks a request meets later at submission, which refuse with their own errors.
+		State GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesState `json:"state"`
+	} `json:"ungroupedEntries,omitempty"`
+} {
+	return r.JSON200
+}
+
+// GetBody returns the raw response body bytes
+func (r GetV1ModelCatalogResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r GetV1ModelCatalogResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetV1ModelCatalogResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetV1ModelCatalogResponse) ContentType() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Header.Get("Content-Type")
 	}
@@ -9468,6 +10257,8 @@ type GetV1OrganizationWebappAuditLogsResponse struct {
 				AdPublishBatchID              *string                                                                          `json:"Ad publish batch ID,omitempty"`
 				AdReviewBatchID               *string                                                                          `json:"Ad review batch ID,omitempty"`
 				AdReviewRequestID             *string                                                                          `json:"Ad review request ID,omitempty"`
+				AdRevisionID                  *string                                                                          `json:"Ad revision ID,omitempty"`
+				AdRevisionNumber              *string                                                                          `json:"Ad revision number,omitempty"`
 				AdSyncEndDate                 *string                                                                          `json:"Ad sync end date,omitempty"`
 				AdSyncRunID                   *string                                                                          `json:"Ad sync run ID,omitempty"`
 				AdSyncStartDate               *string                                                                          `json:"Ad sync start date,omitempty"`
@@ -9499,6 +10290,8 @@ type GetV1OrganizationWebappAuditLogsResponse struct {
 				CommentTargetType             *string                                                                          `json:"Comment target type,omitempty"`
 				CommentText                   *string                                                                          `json:"Comment text,omitempty"`
 				Connector                     *string                                                                          `json:"Connector,omitempty"`
+				ContractEnd                   *string                                                                          `json:"Contract end,omitempty"`
+				ContractStart                 *string                                                                          `json:"Contract start,omitempty"`
 				CreativesCancelled            *float64                                                                         `json:"Creatives cancelled,omitempty"`
 				CreativesQueued               *float64                                                                         `json:"Creatives queued,omitempty"`
 				CreativesRetried              *float64                                                                         `json:"Creatives retried,omitempty"`
@@ -9513,6 +10306,7 @@ type GetV1OrganizationWebappAuditLogsResponse struct {
 				ErrorCode                     *string                                                                          `json:"Error code,omitempty"`
 				Filename                      *string                                                                          `json:"Filename,omitempty"`
 				FilesMoved                    *float64                                                                         `json:"Files moved,omitempty"`
+				FromWorkspace                 *string                                                                          `json:"From workspace,omitempty"`
 				FromWorkspaceID               *float64                                                                         `json:"From workspace ID,omitempty"`
 				GroupName                     *string                                                                          `json:"Group name,omitempty"`
 				HardSpendCap                  *bool                                                                            `json:"Hard spend cap,omitempty"`
@@ -9527,6 +10321,7 @@ type GetV1OrganizationWebappAuditLogsResponse struct {
 				Mentions                      *float64                                                                         `json:"Mentions,omitempty"`
 				Method                        *string                                                                          `json:"Method,omitempty"`
 				Model                         *string                                                                          `json:"Model,omitempty"`
+				ModelsChanged                 *[]string                                                                        `json:"Models changed,omitempty"`
 				NewUser                       *bool                                                                            `json:"New User,omitempty"`
 				NewEmail                      *string                                                                          `json:"New email,omitempty"`
 				NewRole                       *string                                                                          `json:"New role,omitempty"`
@@ -9542,6 +10337,7 @@ type GetV1OrganizationWebappAuditLogsResponse struct {
 				PreviousEmail                 *string                                                                          `json:"Previous email,omitempty"`
 				PreviousProjectCreditCap      *float64                                                                         `json:"Previous project credit cap,omitempty"`
 				PreviousRole                  *string                                                                          `json:"Previous role,omitempty"`
+				PreviousSpendCap              *float64                                                                         `json:"Previous spend cap,omitempty"`
 				PreviousText                  *string                                                                          `json:"Previous text,omitempty"`
 				PreviousValue                 *GetV1OrganizationWebappAuditLogs200JSONResponseBody_Data_Metadata_PreviousValue `json:"Previous value,omitempty"`
 				PreviouslySharedInProject     *string                                                                          `json:"Previously shared in project,omitempty"`
@@ -9573,6 +10369,7 @@ type GetV1OrganizationWebappAuditLogsResponse struct {
 				SpendCap                      *float64                                                                         `json:"Spend cap,omitempty"`
 				SpendCapUSDCents              *float64                                                                         `json:"Spend cap (USD cents),omitempty"`
 				SpendCapChange                *float64                                                                         `json:"Spend cap change,omitempty"`
+				SpendCapUsed                  *float64                                                                         `json:"Spend cap used,omitempty"`
 				StatusAfter                   *string                                                                          `json:"Status after,omitempty"`
 				StatusBefore                  *string                                                                          `json:"Status before,omitempty"`
 				SubmittedVia                  *string                                                                          `json:"Submitted via,omitempty"`
@@ -9580,6 +10377,7 @@ type GetV1OrganizationWebappAuditLogsResponse struct {
 				TagName                       *string                                                                          `json:"Tag name,omitempty"`
 				TargetMember                  *string                                                                          `json:"Target member,omitempty"`
 				TaskID                        *string                                                                          `json:"Task ID,omitempty"`
+				ToWorkspace                   *string                                                                          `json:"To workspace,omitempty"`
 				ToWorkspaceID                 *float64                                                                         `json:"To workspace ID,omitempty"`
 				Tool                          *string                                                                          `json:"Tool,omitempty"`
 				UpdatedFields                 *[]string                                                                        `json:"Updated fields,omitempty"`
@@ -9641,6 +10439,8 @@ func (r GetV1OrganizationWebappAuditLogsResponse) GetJSON200() *struct {
 			AdPublishBatchID              *string                                                                          `json:"Ad publish batch ID,omitempty"`
 			AdReviewBatchID               *string                                                                          `json:"Ad review batch ID,omitempty"`
 			AdReviewRequestID             *string                                                                          `json:"Ad review request ID,omitempty"`
+			AdRevisionID                  *string                                                                          `json:"Ad revision ID,omitempty"`
+			AdRevisionNumber              *string                                                                          `json:"Ad revision number,omitempty"`
 			AdSyncEndDate                 *string                                                                          `json:"Ad sync end date,omitempty"`
 			AdSyncRunID                   *string                                                                          `json:"Ad sync run ID,omitempty"`
 			AdSyncStartDate               *string                                                                          `json:"Ad sync start date,omitempty"`
@@ -9672,6 +10472,8 @@ func (r GetV1OrganizationWebappAuditLogsResponse) GetJSON200() *struct {
 			CommentTargetType             *string                                                                          `json:"Comment target type,omitempty"`
 			CommentText                   *string                                                                          `json:"Comment text,omitempty"`
 			Connector                     *string                                                                          `json:"Connector,omitempty"`
+			ContractEnd                   *string                                                                          `json:"Contract end,omitempty"`
+			ContractStart                 *string                                                                          `json:"Contract start,omitempty"`
 			CreativesCancelled            *float64                                                                         `json:"Creatives cancelled,omitempty"`
 			CreativesQueued               *float64                                                                         `json:"Creatives queued,omitempty"`
 			CreativesRetried              *float64                                                                         `json:"Creatives retried,omitempty"`
@@ -9686,6 +10488,7 @@ func (r GetV1OrganizationWebappAuditLogsResponse) GetJSON200() *struct {
 			ErrorCode                     *string                                                                          `json:"Error code,omitempty"`
 			Filename                      *string                                                                          `json:"Filename,omitempty"`
 			FilesMoved                    *float64                                                                         `json:"Files moved,omitempty"`
+			FromWorkspace                 *string                                                                          `json:"From workspace,omitempty"`
 			FromWorkspaceID               *float64                                                                         `json:"From workspace ID,omitempty"`
 			GroupName                     *string                                                                          `json:"Group name,omitempty"`
 			HardSpendCap                  *bool                                                                            `json:"Hard spend cap,omitempty"`
@@ -9700,6 +10503,7 @@ func (r GetV1OrganizationWebappAuditLogsResponse) GetJSON200() *struct {
 			Mentions                      *float64                                                                         `json:"Mentions,omitempty"`
 			Method                        *string                                                                          `json:"Method,omitempty"`
 			Model                         *string                                                                          `json:"Model,omitempty"`
+			ModelsChanged                 *[]string                                                                        `json:"Models changed,omitempty"`
 			NewUser                       *bool                                                                            `json:"New User,omitempty"`
 			NewEmail                      *string                                                                          `json:"New email,omitempty"`
 			NewRole                       *string                                                                          `json:"New role,omitempty"`
@@ -9715,6 +10519,7 @@ func (r GetV1OrganizationWebappAuditLogsResponse) GetJSON200() *struct {
 			PreviousEmail                 *string                                                                          `json:"Previous email,omitempty"`
 			PreviousProjectCreditCap      *float64                                                                         `json:"Previous project credit cap,omitempty"`
 			PreviousRole                  *string                                                                          `json:"Previous role,omitempty"`
+			PreviousSpendCap              *float64                                                                         `json:"Previous spend cap,omitempty"`
 			PreviousText                  *string                                                                          `json:"Previous text,omitempty"`
 			PreviousValue                 *GetV1OrganizationWebappAuditLogs200JSONResponseBody_Data_Metadata_PreviousValue `json:"Previous value,omitempty"`
 			PreviouslySharedInProject     *string                                                                          `json:"Previously shared in project,omitempty"`
@@ -9746,6 +10551,7 @@ func (r GetV1OrganizationWebappAuditLogsResponse) GetJSON200() *struct {
 			SpendCap                      *float64                                                                         `json:"Spend cap,omitempty"`
 			SpendCapUSDCents              *float64                                                                         `json:"Spend cap (USD cents),omitempty"`
 			SpendCapChange                *float64                                                                         `json:"Spend cap change,omitempty"`
+			SpendCapUsed                  *float64                                                                         `json:"Spend cap used,omitempty"`
 			StatusAfter                   *string                                                                          `json:"Status after,omitempty"`
 			StatusBefore                  *string                                                                          `json:"Status before,omitempty"`
 			SubmittedVia                  *string                                                                          `json:"Submitted via,omitempty"`
@@ -9753,6 +10559,7 @@ func (r GetV1OrganizationWebappAuditLogsResponse) GetJSON200() *struct {
 			TagName                       *string                                                                          `json:"Tag name,omitempty"`
 			TargetMember                  *string                                                                          `json:"Target member,omitempty"`
 			TaskID                        *string                                                                          `json:"Task ID,omitempty"`
+			ToWorkspace                   *string                                                                          `json:"To workspace,omitempty"`
 			ToWorkspaceID                 *float64                                                                         `json:"To workspace ID,omitempty"`
 			Tool                          *string                                                                          `json:"Tool,omitempty"`
 			UpdatedFields                 *[]string                                                                        `json:"Updated fields,omitempty"`
@@ -9848,6 +10655,8 @@ type GetV1OrganizationWebappAuditLogsEventIdResponse struct {
 			AdPublishBatchID              *string                                                                            `json:"Ad publish batch ID,omitempty"`
 			AdReviewBatchID               *string                                                                            `json:"Ad review batch ID,omitempty"`
 			AdReviewRequestID             *string                                                                            `json:"Ad review request ID,omitempty"`
+			AdRevisionID                  *string                                                                            `json:"Ad revision ID,omitempty"`
+			AdRevisionNumber              *string                                                                            `json:"Ad revision number,omitempty"`
 			AdSyncEndDate                 *string                                                                            `json:"Ad sync end date,omitempty"`
 			AdSyncRunID                   *string                                                                            `json:"Ad sync run ID,omitempty"`
 			AdSyncStartDate               *string                                                                            `json:"Ad sync start date,omitempty"`
@@ -9879,6 +10688,8 @@ type GetV1OrganizationWebappAuditLogsEventIdResponse struct {
 			CommentTargetType             *string                                                                            `json:"Comment target type,omitempty"`
 			CommentText                   *string                                                                            `json:"Comment text,omitempty"`
 			Connector                     *string                                                                            `json:"Connector,omitempty"`
+			ContractEnd                   *string                                                                            `json:"Contract end,omitempty"`
+			ContractStart                 *string                                                                            `json:"Contract start,omitempty"`
 			CreativesCancelled            *float64                                                                           `json:"Creatives cancelled,omitempty"`
 			CreativesQueued               *float64                                                                           `json:"Creatives queued,omitempty"`
 			CreativesRetried              *float64                                                                           `json:"Creatives retried,omitempty"`
@@ -9893,6 +10704,7 @@ type GetV1OrganizationWebappAuditLogsEventIdResponse struct {
 			ErrorCode                     *string                                                                            `json:"Error code,omitempty"`
 			Filename                      *string                                                                            `json:"Filename,omitempty"`
 			FilesMoved                    *float64                                                                           `json:"Files moved,omitempty"`
+			FromWorkspace                 *string                                                                            `json:"From workspace,omitempty"`
 			FromWorkspaceID               *float64                                                                           `json:"From workspace ID,omitempty"`
 			GroupName                     *string                                                                            `json:"Group name,omitempty"`
 			HardSpendCap                  *bool                                                                              `json:"Hard spend cap,omitempty"`
@@ -9907,6 +10719,7 @@ type GetV1OrganizationWebappAuditLogsEventIdResponse struct {
 			Mentions                      *float64                                                                           `json:"Mentions,omitempty"`
 			Method                        *string                                                                            `json:"Method,omitempty"`
 			Model                         *string                                                                            `json:"Model,omitempty"`
+			ModelsChanged                 *[]string                                                                          `json:"Models changed,omitempty"`
 			NewUser                       *bool                                                                              `json:"New User,omitempty"`
 			NewEmail                      *string                                                                            `json:"New email,omitempty"`
 			NewRole                       *string                                                                            `json:"New role,omitempty"`
@@ -9922,6 +10735,7 @@ type GetV1OrganizationWebappAuditLogsEventIdResponse struct {
 			PreviousEmail                 *string                                                                            `json:"Previous email,omitempty"`
 			PreviousProjectCreditCap      *float64                                                                           `json:"Previous project credit cap,omitempty"`
 			PreviousRole                  *string                                                                            `json:"Previous role,omitempty"`
+			PreviousSpendCap              *float64                                                                           `json:"Previous spend cap,omitempty"`
 			PreviousText                  *string                                                                            `json:"Previous text,omitempty"`
 			PreviousValue                 *GetV1OrganizationWebappAuditLogsEventId200JSONResponseBody_Metadata_PreviousValue `json:"Previous value,omitempty"`
 			PreviouslySharedInProject     *string                                                                            `json:"Previously shared in project,omitempty"`
@@ -9953,6 +10767,7 @@ type GetV1OrganizationWebappAuditLogsEventIdResponse struct {
 			SpendCap                      *float64                                                                           `json:"Spend cap,omitempty"`
 			SpendCapUSDCents              *float64                                                                           `json:"Spend cap (USD cents),omitempty"`
 			SpendCapChange                *float64                                                                           `json:"Spend cap change,omitempty"`
+			SpendCapUsed                  *float64                                                                           `json:"Spend cap used,omitempty"`
 			StatusAfter                   *string                                                                            `json:"Status after,omitempty"`
 			StatusBefore                  *string                                                                            `json:"Status before,omitempty"`
 			SubmittedVia                  *string                                                                            `json:"Submitted via,omitempty"`
@@ -9960,6 +10775,7 @@ type GetV1OrganizationWebappAuditLogsEventIdResponse struct {
 			TagName                       *string                                                                            `json:"Tag name,omitempty"`
 			TargetMember                  *string                                                                            `json:"Target member,omitempty"`
 			TaskID                        *string                                                                            `json:"Task ID,omitempty"`
+			ToWorkspace                   *string                                                                            `json:"To workspace,omitempty"`
 			ToWorkspaceID                 *float64                                                                           `json:"To workspace ID,omitempty"`
 			Tool                          *string                                                                            `json:"Tool,omitempty"`
 			UpdatedFields                 *[]string                                                                          `json:"Updated fields,omitempty"`
@@ -10031,6 +10847,8 @@ func (r GetV1OrganizationWebappAuditLogsEventIdResponse) GetJSON200() *struct {
 		AdPublishBatchID              *string                                                                            `json:"Ad publish batch ID,omitempty"`
 		AdReviewBatchID               *string                                                                            `json:"Ad review batch ID,omitempty"`
 		AdReviewRequestID             *string                                                                            `json:"Ad review request ID,omitempty"`
+		AdRevisionID                  *string                                                                            `json:"Ad revision ID,omitempty"`
+		AdRevisionNumber              *string                                                                            `json:"Ad revision number,omitempty"`
 		AdSyncEndDate                 *string                                                                            `json:"Ad sync end date,omitempty"`
 		AdSyncRunID                   *string                                                                            `json:"Ad sync run ID,omitempty"`
 		AdSyncStartDate               *string                                                                            `json:"Ad sync start date,omitempty"`
@@ -10062,6 +10880,8 @@ func (r GetV1OrganizationWebappAuditLogsEventIdResponse) GetJSON200() *struct {
 		CommentTargetType             *string                                                                            `json:"Comment target type,omitempty"`
 		CommentText                   *string                                                                            `json:"Comment text,omitempty"`
 		Connector                     *string                                                                            `json:"Connector,omitempty"`
+		ContractEnd                   *string                                                                            `json:"Contract end,omitempty"`
+		ContractStart                 *string                                                                            `json:"Contract start,omitempty"`
 		CreativesCancelled            *float64                                                                           `json:"Creatives cancelled,omitempty"`
 		CreativesQueued               *float64                                                                           `json:"Creatives queued,omitempty"`
 		CreativesRetried              *float64                                                                           `json:"Creatives retried,omitempty"`
@@ -10076,6 +10896,7 @@ func (r GetV1OrganizationWebappAuditLogsEventIdResponse) GetJSON200() *struct {
 		ErrorCode                     *string                                                                            `json:"Error code,omitempty"`
 		Filename                      *string                                                                            `json:"Filename,omitempty"`
 		FilesMoved                    *float64                                                                           `json:"Files moved,omitempty"`
+		FromWorkspace                 *string                                                                            `json:"From workspace,omitempty"`
 		FromWorkspaceID               *float64                                                                           `json:"From workspace ID,omitempty"`
 		GroupName                     *string                                                                            `json:"Group name,omitempty"`
 		HardSpendCap                  *bool                                                                              `json:"Hard spend cap,omitempty"`
@@ -10090,6 +10911,7 @@ func (r GetV1OrganizationWebappAuditLogsEventIdResponse) GetJSON200() *struct {
 		Mentions                      *float64                                                                           `json:"Mentions,omitempty"`
 		Method                        *string                                                                            `json:"Method,omitempty"`
 		Model                         *string                                                                            `json:"Model,omitempty"`
+		ModelsChanged                 *[]string                                                                          `json:"Models changed,omitempty"`
 		NewUser                       *bool                                                                              `json:"New User,omitempty"`
 		NewEmail                      *string                                                                            `json:"New email,omitempty"`
 		NewRole                       *string                                                                            `json:"New role,omitempty"`
@@ -10105,6 +10927,7 @@ func (r GetV1OrganizationWebappAuditLogsEventIdResponse) GetJSON200() *struct {
 		PreviousEmail                 *string                                                                            `json:"Previous email,omitempty"`
 		PreviousProjectCreditCap      *float64                                                                           `json:"Previous project credit cap,omitempty"`
 		PreviousRole                  *string                                                                            `json:"Previous role,omitempty"`
+		PreviousSpendCap              *float64                                                                           `json:"Previous spend cap,omitempty"`
 		PreviousText                  *string                                                                            `json:"Previous text,omitempty"`
 		PreviousValue                 *GetV1OrganizationWebappAuditLogsEventId200JSONResponseBody_Metadata_PreviousValue `json:"Previous value,omitempty"`
 		PreviouslySharedInProject     *string                                                                            `json:"Previously shared in project,omitempty"`
@@ -10136,6 +10959,7 @@ func (r GetV1OrganizationWebappAuditLogsEventIdResponse) GetJSON200() *struct {
 		SpendCap                      *float64                                                                           `json:"Spend cap,omitempty"`
 		SpendCapUSDCents              *float64                                                                           `json:"Spend cap (USD cents),omitempty"`
 		SpendCapChange                *float64                                                                           `json:"Spend cap change,omitempty"`
+		SpendCapUsed                  *float64                                                                           `json:"Spend cap used,omitempty"`
 		StatusAfter                   *string                                                                            `json:"Status after,omitempty"`
 		StatusBefore                  *string                                                                            `json:"Status before,omitempty"`
 		SubmittedVia                  *string                                                                            `json:"Submitted via,omitempty"`
@@ -10143,6 +10967,7 @@ func (r GetV1OrganizationWebappAuditLogsEventIdResponse) GetJSON200() *struct {
 		TagName                       *string                                                                            `json:"Tag name,omitempty"`
 		TargetMember                  *string                                                                            `json:"Target member,omitempty"`
 		TaskID                        *string                                                                            `json:"Task ID,omitempty"`
+		ToWorkspace                   *string                                                                            `json:"To workspace,omitempty"`
 		ToWorkspaceID                 *float64                                                                           `json:"To workspace ID,omitempty"`
 		Tool                          *string                                                                            `json:"Tool,omitempty"`
 		UpdatedFields                 *[]string                                                                          `json:"Updated fields,omitempty"`
@@ -10644,6 +11469,9 @@ type PostV1RecipesAdLocalizationResponse struct {
 
 		// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 		Reason *PostV1RecipesAdLocalization400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+		// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+		ReasonCode *PostV1RecipesAdLocalization400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 	}
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *struct {
@@ -10678,6 +11506,9 @@ func (r PostV1RecipesAdLocalizationResponse) GetJSON400() *struct {
 
 	// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 	Reason *PostV1RecipesAdLocalization400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+	// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+	ReasonCode *PostV1RecipesAdLocalization400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 } {
 	return r.JSON400
 }
@@ -10745,6 +11576,9 @@ type PostV1RecipesMarketingStockImageResponse struct {
 
 		// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 		Reason *PostV1RecipesMarketingStockImage400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+		// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+		ReasonCode *PostV1RecipesMarketingStockImage400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 	}
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *struct {
@@ -10779,6 +11613,9 @@ func (r PostV1RecipesMarketingStockImageResponse) GetJSON400() *struct {
 
 	// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 	Reason *PostV1RecipesMarketingStockImage400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+	// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+	ReasonCode *PostV1RecipesMarketingStockImage400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 } {
 	return r.JSON400
 }
@@ -10846,6 +11683,9 @@ type PostV1RecipesMultiShotVideoResponse struct {
 
 		// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 		Reason *PostV1RecipesMultiShotVideo400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+		// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+		ReasonCode *PostV1RecipesMultiShotVideo400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 	}
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *struct {
@@ -10880,6 +11720,9 @@ func (r PostV1RecipesMultiShotVideoResponse) GetJSON400() *struct {
 
 	// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 	Reason *PostV1RecipesMultiShotVideo400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+	// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+	ReasonCode *PostV1RecipesMultiShotVideo400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 } {
 	return r.JSON400
 }
@@ -10947,6 +11790,9 @@ type PostV1RecipesProductAdResponse struct {
 
 		// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 		Reason *PostV1RecipesProductAd400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+		// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+		ReasonCode *PostV1RecipesProductAd400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 	}
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *struct {
@@ -10981,6 +11827,9 @@ func (r PostV1RecipesProductAdResponse) GetJSON400() *struct {
 
 	// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 	Reason *PostV1RecipesProductAd400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+	// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+	ReasonCode *PostV1RecipesProductAd400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 } {
 	return r.JSON400
 }
@@ -11048,6 +11897,9 @@ type PostV1RecipesProductCampaignImageResponse struct {
 
 		// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 		Reason *PostV1RecipesProductCampaignImage400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+		// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+		ReasonCode *PostV1RecipesProductCampaignImage400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 	}
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *struct {
@@ -11082,6 +11934,9 @@ func (r PostV1RecipesProductCampaignImageResponse) GetJSON400() *struct {
 
 	// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 	Reason *PostV1RecipesProductCampaignImage400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+	// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+	ReasonCode *PostV1RecipesProductCampaignImage400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 } {
 	return r.JSON400
 }
@@ -11149,6 +12004,9 @@ type PostV1RecipesProductSwapResponse struct {
 
 		// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 		Reason *PostV1RecipesProductSwap400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+		// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+		ReasonCode *PostV1RecipesProductSwap400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 	}
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *struct {
@@ -11183,6 +12041,9 @@ func (r PostV1RecipesProductSwapResponse) GetJSON400() *struct {
 
 	// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 	Reason *PostV1RecipesProductSwap400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+	// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+	ReasonCode *PostV1RecipesProductSwap400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 } {
 	return r.JSON400
 }
@@ -11250,6 +12111,9 @@ type PostV1RecipesProductUgcResponse struct {
 
 		// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 		Reason *PostV1RecipesProductUgc400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+		// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+		ReasonCode *PostV1RecipesProductUgc400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 	}
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *struct {
@@ -11284,6 +12148,9 @@ func (r PostV1RecipesProductUgcResponse) GetJSON400() *struct {
 
 	// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 	Reason *PostV1RecipesProductUgc400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+	// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+	ReasonCode *PostV1RecipesProductUgc400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 } {
 	return r.JSON400
 }
@@ -12056,6 +12923,9 @@ type PostV1SoundEffectResponse struct {
 
 		// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 		Reason *PostV1SoundEffect400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+		// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+		ReasonCode *PostV1SoundEffect400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 	}
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *struct {
@@ -12090,6 +12960,9 @@ func (r PostV1SoundEffectResponse) GetJSON400() *struct {
 
 	// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 	Reason *PostV1SoundEffect400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+	// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+	ReasonCode *PostV1SoundEffect400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 } {
 	return r.JSON400
 }
@@ -12157,6 +13030,9 @@ type PostV1SpeechToSpeechResponse struct {
 
 		// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 		Reason *PostV1SpeechToSpeech400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+		// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+		ReasonCode *PostV1SpeechToSpeech400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 	}
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *struct {
@@ -12191,6 +13067,9 @@ func (r PostV1SpeechToSpeechResponse) GetJSON400() *struct {
 
 	// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 	Reason *PostV1SpeechToSpeech400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+	// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+	ReasonCode *PostV1SpeechToSpeech400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 } {
 	return r.JSON400
 }
@@ -12344,6 +13223,9 @@ type PostV1TextToImageResponse struct {
 
 		// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 		Reason *PostV1TextToImage400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+		// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+		ReasonCode *PostV1TextToImage400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 	}
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *struct {
@@ -12378,6 +13260,9 @@ func (r PostV1TextToImageResponse) GetJSON400() *struct {
 
 	// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 	Reason *PostV1TextToImage400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+	// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+	ReasonCode *PostV1TextToImage400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 } {
 	return r.JSON400
 }
@@ -12418,6 +13303,113 @@ func (r PostV1TextToImageResponse) ContentType() string {
 	return ""
 }
 
+type PostV1TextToMeshResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// EstimatedCost The maximum credits this task may charge. The final amount may be lower after the task completes.
+		EstimatedCost struct {
+			// Credits Estimated cost of the generation in credits.
+			Credits float64 `json:"credits"`
+		} `json:"estimatedCost"`
+
+		// Id The ID of the task that was created. Use this to retrieve the task later.
+		Id openapi_types.UUID `json:"id"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *struct {
+		// DocUrl A link to the public API documentation.
+		DocUrl *string `json:"docUrl,omitempty"`
+
+		// Error A message describing why the request was rejected.
+		Error string `json:"error"`
+
+		// Issues Field-level validation issues when the request failed Zod body/query validation. Omitted for other 400s.
+		Issues *[]PostV1TextToMesh400JSONResponseBody_Issues_Item `json:"issues,omitempty"`
+
+		// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
+		Reason *PostV1TextToMesh400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+		// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+		ReasonCode *PostV1TextToMesh400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
+	}
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *struct {
+		Error string `json:"error"`
+	}
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PostV1TextToMeshResponse) GetJSON200() *struct {
+	// EstimatedCost The maximum credits this task may charge. The final amount may be lower after the task completes.
+	EstimatedCost struct {
+		// Credits Estimated cost of the generation in credits.
+		Credits float64 `json:"credits"`
+	} `json:"estimatedCost"`
+
+	// Id The ID of the task that was created. Use this to retrieve the task later.
+	Id openapi_types.UUID `json:"id"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PostV1TextToMeshResponse) GetJSON400() *struct {
+	// DocUrl A link to the public API documentation.
+	DocUrl *string `json:"docUrl,omitempty"`
+
+	// Error A message describing why the request was rejected.
+	Error string `json:"error"`
+
+	// Issues Field-level validation issues when the request failed Zod body/query validation. Omitted for other 400s.
+	Issues *[]PostV1TextToMesh400JSONResponseBody_Issues_Item `json:"issues,omitempty"`
+
+	// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
+	Reason *PostV1TextToMesh400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+	// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+	ReasonCode *PostV1TextToMesh400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
+} {
+	return r.JSON400
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r PostV1TextToMeshResponse) GetJSON429() *struct {
+	Error string `json:"error"`
+} {
+	return r.JSON429
+}
+
+// GetBody returns the raw response body bytes
+func (r PostV1TextToMeshResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PostV1TextToMeshResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PostV1TextToMeshResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PostV1TextToMeshResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
 type PostV1TextToMusicResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -12445,6 +13437,9 @@ type PostV1TextToMusicResponse struct {
 
 		// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 		Reason *PostV1TextToMusic400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+		// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+		ReasonCode *PostV1TextToMusic400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 	}
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *struct {
@@ -12479,6 +13474,9 @@ func (r PostV1TextToMusicResponse) GetJSON400() *struct {
 
 	// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 	Reason *PostV1TextToMusic400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+	// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+	ReasonCode *PostV1TextToMusic400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 } {
 	return r.JSON400
 }
@@ -12546,6 +13544,9 @@ type PostV1TextToSpeechResponse struct {
 
 		// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 		Reason *PostV1TextToSpeech400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+		// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+		ReasonCode *PostV1TextToSpeech400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 	}
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *struct {
@@ -12580,6 +13581,9 @@ func (r PostV1TextToSpeechResponse) GetJSON400() *struct {
 
 	// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 	Reason *PostV1TextToSpeech400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+	// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+	ReasonCode *PostV1TextToSpeech400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 } {
 	return r.JSON400
 }
@@ -12647,6 +13651,9 @@ type PostV1TextToVideoResponse struct {
 
 		// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 		Reason *PostV1TextToVideo400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+		// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+		ReasonCode *PostV1TextToVideo400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 	}
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *struct {
@@ -12681,6 +13688,9 @@ func (r PostV1TextToVideoResponse) GetJSON400() *struct {
 
 	// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 	Reason *PostV1TextToVideo400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+	// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+	ReasonCode *PostV1TextToVideo400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 } {
 	return r.JSON400
 }
@@ -12818,6 +13828,9 @@ type PostV1VideoToAudioResponse struct {
 
 		// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 		Reason *PostV1VideoToAudio400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+		// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+		ReasonCode *PostV1VideoToAudio400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 	}
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *struct {
@@ -12852,6 +13865,9 @@ func (r PostV1VideoToAudioResponse) GetJSON400() *struct {
 
 	// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 	Reason *PostV1VideoToAudio400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+	// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+	ReasonCode *PostV1VideoToAudio400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 } {
 	return r.JSON400
 }
@@ -12919,6 +13935,9 @@ type PostV1VideoToHdrResponse struct {
 
 		// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 		Reason *PostV1VideoToHdr400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+		// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+		ReasonCode *PostV1VideoToHdr400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 	}
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *struct {
@@ -12953,6 +13972,9 @@ func (r PostV1VideoToHdrResponse) GetJSON400() *struct {
 
 	// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 	Reason *PostV1VideoToHdr400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+	// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+	ReasonCode *PostV1VideoToHdr400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 } {
 	return r.JSON400
 }
@@ -13020,6 +14042,9 @@ type PostV1VideoToVideoResponse struct {
 
 		// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 		Reason *PostV1VideoToVideo400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+		// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+		ReasonCode *PostV1VideoToVideo400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 	}
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *struct {
@@ -13054,6 +14079,9 @@ func (r PostV1VideoToVideoResponse) GetJSON400() *struct {
 
 	// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 	Reason *PostV1VideoToVideo400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+	// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+	ReasonCode *PostV1VideoToVideo400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 } {
 	return r.JSON400
 }
@@ -13121,6 +14149,9 @@ type PostV1VideoUpscaleResponse struct {
 
 		// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 		Reason *PostV1VideoUpscale400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+		// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+		ReasonCode *PostV1VideoUpscale400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 	}
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *struct {
@@ -13155,6 +14186,9 @@ func (r PostV1VideoUpscaleResponse) GetJSON400() *struct {
 
 	// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 	Reason *PostV1VideoUpscale400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+	// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+	ReasonCode *PostV1VideoUpscale400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 } {
 	return r.JSON400
 }
@@ -13222,6 +14256,9 @@ type PostV1VoiceDubbingResponse struct {
 
 		// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 		Reason *PostV1VoiceDubbing400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+		// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+		ReasonCode *PostV1VoiceDubbing400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 	}
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *struct {
@@ -13256,6 +14293,9 @@ func (r PostV1VoiceDubbingResponse) GetJSON400() *struct {
 
 	// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 	Reason *PostV1VoiceDubbing400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+	// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+	ReasonCode *PostV1VoiceDubbing400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 } {
 	return r.JSON400
 }
@@ -13323,6 +14363,9 @@ type PostV1VoiceIsolationResponse struct {
 
 		// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 		Reason *PostV1VoiceIsolation400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+		// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+		ReasonCode *PostV1VoiceIsolation400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 	}
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *struct {
@@ -13357,6 +14400,9 @@ func (r PostV1VoiceIsolationResponse) GetJSON400() *struct {
 
 	// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 	Reason *PostV1VoiceIsolation400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+	// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+	ReasonCode *PostV1VoiceIsolation400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 } {
 	return r.JSON400
 }
@@ -14361,6 +15407,36 @@ func (c *ClientWithResponses) PostV1GenerateImageWithResponse(ctx context.Contex
 	return ParsePostV1GenerateImageResponse(rsp)
 }
 
+// PostV1GenerateMeshWithBodyWithResponse Routed 3D mesh generation
+//
+// Generate a GLB mesh using a saved Model Router config.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/generate/mesh (the `PostV1GenerateMesh` operationId).
+func (c *ClientWithResponses) PostV1GenerateMeshWithBodyWithResponse(ctx context.Context, params *PostV1GenerateMeshParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1GenerateMeshResponse, error) {
+	rsp, err := c.PostV1GenerateMeshWithBody(ctx, params, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1GenerateMeshResponse(rsp)
+}
+
+// PostV1GenerateMeshWithResponse Routed 3D mesh generation
+//
+// Generate a GLB mesh using a saved Model Router config.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/generate/mesh (the `PostV1GenerateMesh` operationId).
+func (c *ClientWithResponses) PostV1GenerateMeshWithResponse(ctx context.Context, params *PostV1GenerateMeshParams, body PostV1GenerateMeshJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1GenerateMeshResponse, error) {
+	rsp, err := c.PostV1GenerateMesh(ctx, params, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1GenerateMeshResponse(rsp)
+}
+
 // PostV1GenerateVideoWithBodyWithResponse Routed video generation
 //
 // Start a video generation task using a saved Model Router config instead of naming a model.
@@ -14389,6 +15465,36 @@ func (c *ClientWithResponses) PostV1GenerateVideoWithResponse(ctx context.Contex
 		return nil, err
 	}
 	return ParsePostV1GenerateVideoResponse(rsp)
+}
+
+// PostV1ImageToMeshWithBodyWithResponse Generate a mesh from images
+//
+// Generate a GLB mesh from one image or ordered views of the same object.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/image_to_mesh (the `PostV1ImageToMesh` operationId).
+func (c *ClientWithResponses) PostV1ImageToMeshWithBodyWithResponse(ctx context.Context, params *PostV1ImageToMeshParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1ImageToMeshResponse, error) {
+	rsp, err := c.PostV1ImageToMeshWithBody(ctx, params, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1ImageToMeshResponse(rsp)
+}
+
+// PostV1ImageToMeshWithResponse Generate a mesh from images
+//
+// Generate a GLB mesh from one image or ordered views of the same object.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/image_to_mesh (the `PostV1ImageToMesh` operationId).
+func (c *ClientWithResponses) PostV1ImageToMeshWithResponse(ctx context.Context, params *PostV1ImageToMeshParams, body PostV1ImageToMeshJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1ImageToMeshResponse, error) {
+	rsp, err := c.PostV1ImageToMesh(ctx, params, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1ImageToMeshResponse(rsp)
 }
 
 // PostV1ImageToVectorWithBodyWithResponse Image to vector
@@ -14479,6 +15585,21 @@ func (c *ClientWithResponses) PostV1ImageUpscaleWithResponse(ctx context.Context
 		return nil, err
 	}
 	return ParsePostV1ImageUpscaleResponse(rsp)
+}
+
+// GetV1ModelCatalogWithResponse List available models
+//
+// List the endpoints and `model` values the organization associated with the API key has access to, grouped by model. An entry is `available` when model admission, the check a request makes on its `model` value before reading the body, accepts that value on that endpoint for the organization now, and `gated` with a reason when admission refuses it for a workspace policy or because the task it runs has been retired. A `model` value admission refuses for any other reason, such as no access or a release that has not reached the organization, has no entry. Deprecated and retired `model` values have no entry, and a request for a retired one is refused with a sunset error. A `model` value not yet announced has an entry only when admission accepts it, listed in `ungroupedEntries` and never `gated`. Checks that depend on the caller, the request or the moment run afterwards, at submission, and refuse with their own errors: the caller's region, the organization's country lock, daily task limits, credits, and provider outages.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/model_catalog (the `GetV1ModelCatalog` operationId).
+func (c *ClientWithResponses) GetV1ModelCatalogWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetV1ModelCatalogResponse, error) {
+	rsp, err := c.GetV1ModelCatalog(ctx, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetV1ModelCatalogResponse(rsp)
 }
 
 // GetV1OrganizationWithResponse Get organization information
@@ -15098,6 +16219,36 @@ func (c *ClientWithResponses) PostV1TextToImageWithResponse(ctx context.Context,
 		return nil, err
 	}
 	return ParsePostV1TextToImageResponse(rsp)
+}
+
+// PostV1TextToMeshWithBodyWithResponse Generate a mesh from text
+//
+// Generate a GLB mesh from a text description.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/text_to_mesh (the `PostV1TextToMesh` operationId).
+func (c *ClientWithResponses) PostV1TextToMeshWithBodyWithResponse(ctx context.Context, params *PostV1TextToMeshParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1TextToMeshResponse, error) {
+	rsp, err := c.PostV1TextToMeshWithBody(ctx, params, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1TextToMeshResponse(rsp)
+}
+
+// PostV1TextToMeshWithResponse Generate a mesh from text
+//
+// Generate a GLB mesh from a text description.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/text_to_mesh (the `PostV1TextToMesh` operationId).
+func (c *ClientWithResponses) PostV1TextToMeshWithResponse(ctx context.Context, params *PostV1TextToMeshParams, body PostV1TextToMeshJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1TextToMeshResponse, error) {
+	rsp, err := c.PostV1TextToMesh(ctx, params, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1TextToMeshResponse(rsp)
 }
 
 // PostV1TextToMusicWithBodyWithResponse Generate music
@@ -15968,6 +17119,9 @@ func ParsePostV1CharacterPerformanceResponse(rsp *http.Response) (*PostV1Charact
 
 			// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 			Reason *PostV1CharacterPerformance400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+			// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+			ReasonCode *PostV1CharacterPerformance400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
@@ -16298,6 +17452,58 @@ func ParsePostV1GenerateImageResponse(rsp *http.Response) (*PostV1GenerateImageR
 	return response, nil
 }
 
+// ParsePostV1GenerateMeshResponse parses an HTTP response from a PostV1GenerateMeshWithResponse call
+func ParsePostV1GenerateMeshResponse(rsp *http.Response) (*PostV1GenerateMeshResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PostV1GenerateMeshResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest PostV1GenerateMesh200JSONResponseBody
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PostV1GenerateMesh400JSONResponseBody
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest struct {
+			Code  PostV1GenerateMesh404JSONResponseBodyCode `json:"code"`
+			Error string                                    `json:"error"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest struct {
+			Error string `json:"error"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
 // ParsePostV1GenerateVideoResponse parses an HTTP response from a PostV1GenerateVideoWithResponse call
 func ParsePostV1GenerateVideoResponse(rsp *http.Response) (*PostV1GenerateVideoResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -16335,6 +17541,72 @@ func ParsePostV1GenerateVideoResponse(rsp *http.Response) (*PostV1GenerateVideoR
 			return nil, err
 		}
 		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest struct {
+			Error string `json:"error"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePostV1ImageToMeshResponse parses an HTTP response from a PostV1ImageToMeshWithResponse call
+func ParsePostV1ImageToMeshResponse(rsp *http.Response) (*PostV1ImageToMeshResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PostV1ImageToMeshResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// EstimatedCost The maximum credits this task may charge. The final amount may be lower after the task completes.
+			EstimatedCost struct {
+				// Credits Estimated cost of the generation in credits.
+				Credits float64 `json:"credits"`
+			} `json:"estimatedCost"`
+
+			// Id The ID of the task that was created. Use this to retrieve the task later.
+			Id openapi_types.UUID `json:"id"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest struct {
+			// DocUrl A link to the public API documentation.
+			DocUrl *string `json:"docUrl,omitempty"`
+
+			// Error A message describing why the request was rejected.
+			Error string `json:"error"`
+
+			// Issues Field-level validation issues when the request failed Zod body/query validation. Omitted for other 400s.
+			Issues *[]PostV1ImageToMesh400JSONResponseBody_Issues_Item `json:"issues,omitempty"`
+
+			// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
+			Reason *PostV1ImageToMesh400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+			// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+			ReasonCode *PostV1ImageToMesh400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
 		var dest struct {
@@ -16393,6 +17665,9 @@ func ParsePostV1ImageToVectorResponse(rsp *http.Response) (*PostV1ImageToVectorR
 
 			// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 			Reason *PostV1ImageToVector400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+			// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+			ReasonCode *PostV1ImageToVector400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
@@ -16456,6 +17731,9 @@ func ParsePostV1ImageToVideoResponse(rsp *http.Response) (*PostV1ImageToVideoRes
 
 			// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 			Reason *PostV1ImageToVideo400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+			// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+			ReasonCode *PostV1ImageToVideo400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
@@ -16519,6 +17797,9 @@ func ParsePostV1ImageUpscaleResponse(rsp *http.Response) (*PostV1ImageUpscaleRes
 
 			// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 			Reason *PostV1ImageUpscale400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+			// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+			ReasonCode *PostV1ImageUpscale400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
@@ -16533,6 +17814,81 @@ func ParsePostV1ImageUpscaleResponse(rsp *http.Response) (*PostV1ImageUpscaleRes
 			return nil, err
 		}
 		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseGetV1ModelCatalogResponse parses an HTTP response from a GetV1ModelCatalogWithResponse call
+func ParseGetV1ModelCatalogResponse(rsp *http.Response) (*GetV1ModelCatalogResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetV1ModelCatalogResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// Models The models the organization has access to, with an entry per endpoint and `model` value. A `model` value admission refuses on an endpoint for a reason other than a workspace policy or a retired task, such as no access, has no entry. Deprecated and retired `model` values have no entry, and neither does a `model` value not yet announced that admission refuses.
+			Models *[]struct {
+				// Entries Each endpoint and `model` value for this model, each answered on its own.
+				Entries *[]struct {
+					// Path The endpoint path that accepts this `model` value.
+					Path string `json:"path"`
+
+					// Reason Why a request for a gated model would be refused.
+					Reason *string `json:"reason,omitempty"`
+
+					// ReasonCode A stable code for `reason` on a gated entry, for clients that write their own message. Known codes: `sunset` when admission refuses because the task it runs has been retired; `admin_disabled`, `runway_disabled`, `not_purchased` or `region_restricted` when a workspace policy refuses it (`runway_disabled` when Runway turned the model off for the workspace and its admins cannot turn it on). New codes may be added; treat a code you do not recognize as absent and show `reason`.
+					ReasonCode *string `json:"reasonCode,omitempty"`
+
+					// RequestName The value to send as `model` in a request to `path`.
+					RequestName string `json:"requestName"`
+
+					// State `available` when model admission accepts this `model` value on this endpoint for the organization now. `gated` when admission refuses it for a workspace policy or because the task it runs has been retired, explained in `reason`; a `model` value not yet announced is never `gated`. Admission does not cover the checks a request meets later at submission, which refuse with their own errors.
+					State GetV1ModelCatalog200JSONResponseBodyModelsEntriesState `json:"state"`
+				} `json:"entries,omitempty"`
+
+				// Id The model's catalog identifier.
+				Id string `json:"id"`
+
+				// Medium The kind of media the model produces.
+				Medium GetV1ModelCatalog200JSONResponseBodyModelsMedium `json:"medium"`
+
+				// Name The model's display name.
+				Name string `json:"name"`
+			} `json:"models,omitempty"`
+			SchemaVersion GetV1ModelCatalog200JSONResponseBodySchemaVersion `json:"schemaVersion"`
+
+			// UngroupedEntries Entries for `model` values that belong to no model listed in `models`, including every `model` value not yet announced.
+			UngroupedEntries *[]struct {
+				// Path The endpoint path that accepts this `model` value.
+				Path string `json:"path"`
+
+				// Reason Why a request for a gated model would be refused.
+				Reason *string `json:"reason,omitempty"`
+
+				// ReasonCode A stable code for `reason` on a gated entry, for clients that write their own message. Known codes: `sunset` when admission refuses because the task it runs has been retired; `admin_disabled`, `runway_disabled`, `not_purchased` or `region_restricted` when a workspace policy refuses it (`runway_disabled` when Runway turned the model off for the workspace and its admins cannot turn it on). New codes may be added; treat a code you do not recognize as absent and show `reason`.
+				ReasonCode *string `json:"reasonCode,omitempty"`
+
+				// RequestName The value to send as `model` in a request to `path`.
+				RequestName string `json:"requestName"`
+
+				// State `available` when model admission accepts this `model` value on this endpoint for the organization now. `gated` when admission refuses it for a workspace policy or because the task it runs has been retired, explained in `reason`; a `model` value not yet announced is never `gated`. Admission does not cover the checks a request meets later at submission, which refuse with their own errors.
+				State GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesState `json:"state"`
+			} `json:"ungroupedEntries,omitempty"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
 
 	}
 
@@ -16708,6 +18064,8 @@ func ParseGetV1OrganizationWebappAuditLogsResponse(rsp *http.Response) (*GetV1Or
 					AdPublishBatchID              *string                                                                          `json:"Ad publish batch ID,omitempty"`
 					AdReviewBatchID               *string                                                                          `json:"Ad review batch ID,omitempty"`
 					AdReviewRequestID             *string                                                                          `json:"Ad review request ID,omitempty"`
+					AdRevisionID                  *string                                                                          `json:"Ad revision ID,omitempty"`
+					AdRevisionNumber              *string                                                                          `json:"Ad revision number,omitempty"`
 					AdSyncEndDate                 *string                                                                          `json:"Ad sync end date,omitempty"`
 					AdSyncRunID                   *string                                                                          `json:"Ad sync run ID,omitempty"`
 					AdSyncStartDate               *string                                                                          `json:"Ad sync start date,omitempty"`
@@ -16739,6 +18097,8 @@ func ParseGetV1OrganizationWebappAuditLogsResponse(rsp *http.Response) (*GetV1Or
 					CommentTargetType             *string                                                                          `json:"Comment target type,omitempty"`
 					CommentText                   *string                                                                          `json:"Comment text,omitempty"`
 					Connector                     *string                                                                          `json:"Connector,omitempty"`
+					ContractEnd                   *string                                                                          `json:"Contract end,omitempty"`
+					ContractStart                 *string                                                                          `json:"Contract start,omitempty"`
 					CreativesCancelled            *float64                                                                         `json:"Creatives cancelled,omitempty"`
 					CreativesQueued               *float64                                                                         `json:"Creatives queued,omitempty"`
 					CreativesRetried              *float64                                                                         `json:"Creatives retried,omitempty"`
@@ -16753,6 +18113,7 @@ func ParseGetV1OrganizationWebappAuditLogsResponse(rsp *http.Response) (*GetV1Or
 					ErrorCode                     *string                                                                          `json:"Error code,omitempty"`
 					Filename                      *string                                                                          `json:"Filename,omitempty"`
 					FilesMoved                    *float64                                                                         `json:"Files moved,omitempty"`
+					FromWorkspace                 *string                                                                          `json:"From workspace,omitempty"`
 					FromWorkspaceID               *float64                                                                         `json:"From workspace ID,omitempty"`
 					GroupName                     *string                                                                          `json:"Group name,omitempty"`
 					HardSpendCap                  *bool                                                                            `json:"Hard spend cap,omitempty"`
@@ -16767,6 +18128,7 @@ func ParseGetV1OrganizationWebappAuditLogsResponse(rsp *http.Response) (*GetV1Or
 					Mentions                      *float64                                                                         `json:"Mentions,omitempty"`
 					Method                        *string                                                                          `json:"Method,omitempty"`
 					Model                         *string                                                                          `json:"Model,omitempty"`
+					ModelsChanged                 *[]string                                                                        `json:"Models changed,omitempty"`
 					NewUser                       *bool                                                                            `json:"New User,omitempty"`
 					NewEmail                      *string                                                                          `json:"New email,omitempty"`
 					NewRole                       *string                                                                          `json:"New role,omitempty"`
@@ -16782,6 +18144,7 @@ func ParseGetV1OrganizationWebappAuditLogsResponse(rsp *http.Response) (*GetV1Or
 					PreviousEmail                 *string                                                                          `json:"Previous email,omitempty"`
 					PreviousProjectCreditCap      *float64                                                                         `json:"Previous project credit cap,omitempty"`
 					PreviousRole                  *string                                                                          `json:"Previous role,omitempty"`
+					PreviousSpendCap              *float64                                                                         `json:"Previous spend cap,omitempty"`
 					PreviousText                  *string                                                                          `json:"Previous text,omitempty"`
 					PreviousValue                 *GetV1OrganizationWebappAuditLogs200JSONResponseBody_Data_Metadata_PreviousValue `json:"Previous value,omitempty"`
 					PreviouslySharedInProject     *string                                                                          `json:"Previously shared in project,omitempty"`
@@ -16813,6 +18176,7 @@ func ParseGetV1OrganizationWebappAuditLogsResponse(rsp *http.Response) (*GetV1Or
 					SpendCap                      *float64                                                                         `json:"Spend cap,omitempty"`
 					SpendCapUSDCents              *float64                                                                         `json:"Spend cap (USD cents),omitempty"`
 					SpendCapChange                *float64                                                                         `json:"Spend cap change,omitempty"`
+					SpendCapUsed                  *float64                                                                         `json:"Spend cap used,omitempty"`
 					StatusAfter                   *string                                                                          `json:"Status after,omitempty"`
 					StatusBefore                  *string                                                                          `json:"Status before,omitempty"`
 					SubmittedVia                  *string                                                                          `json:"Submitted via,omitempty"`
@@ -16820,6 +18184,7 @@ func ParseGetV1OrganizationWebappAuditLogsResponse(rsp *http.Response) (*GetV1Or
 					TagName                       *string                                                                          `json:"Tag name,omitempty"`
 					TargetMember                  *string                                                                          `json:"Target member,omitempty"`
 					TaskID                        *string                                                                          `json:"Task ID,omitempty"`
+					ToWorkspace                   *string                                                                          `json:"To workspace,omitempty"`
 					ToWorkspaceID                 *float64                                                                         `json:"To workspace ID,omitempty"`
 					Tool                          *string                                                                          `json:"Tool,omitempty"`
 					UpdatedFields                 *[]string                                                                        `json:"Updated fields,omitempty"`
@@ -16904,6 +18269,8 @@ func ParseGetV1OrganizationWebappAuditLogsEventIdResponse(rsp *http.Response) (*
 				AdPublishBatchID              *string                                                                            `json:"Ad publish batch ID,omitempty"`
 				AdReviewBatchID               *string                                                                            `json:"Ad review batch ID,omitempty"`
 				AdReviewRequestID             *string                                                                            `json:"Ad review request ID,omitempty"`
+				AdRevisionID                  *string                                                                            `json:"Ad revision ID,omitempty"`
+				AdRevisionNumber              *string                                                                            `json:"Ad revision number,omitempty"`
 				AdSyncEndDate                 *string                                                                            `json:"Ad sync end date,omitempty"`
 				AdSyncRunID                   *string                                                                            `json:"Ad sync run ID,omitempty"`
 				AdSyncStartDate               *string                                                                            `json:"Ad sync start date,omitempty"`
@@ -16935,6 +18302,8 @@ func ParseGetV1OrganizationWebappAuditLogsEventIdResponse(rsp *http.Response) (*
 				CommentTargetType             *string                                                                            `json:"Comment target type,omitempty"`
 				CommentText                   *string                                                                            `json:"Comment text,omitempty"`
 				Connector                     *string                                                                            `json:"Connector,omitempty"`
+				ContractEnd                   *string                                                                            `json:"Contract end,omitempty"`
+				ContractStart                 *string                                                                            `json:"Contract start,omitempty"`
 				CreativesCancelled            *float64                                                                           `json:"Creatives cancelled,omitempty"`
 				CreativesQueued               *float64                                                                           `json:"Creatives queued,omitempty"`
 				CreativesRetried              *float64                                                                           `json:"Creatives retried,omitempty"`
@@ -16949,6 +18318,7 @@ func ParseGetV1OrganizationWebappAuditLogsEventIdResponse(rsp *http.Response) (*
 				ErrorCode                     *string                                                                            `json:"Error code,omitempty"`
 				Filename                      *string                                                                            `json:"Filename,omitempty"`
 				FilesMoved                    *float64                                                                           `json:"Files moved,omitempty"`
+				FromWorkspace                 *string                                                                            `json:"From workspace,omitempty"`
 				FromWorkspaceID               *float64                                                                           `json:"From workspace ID,omitempty"`
 				GroupName                     *string                                                                            `json:"Group name,omitempty"`
 				HardSpendCap                  *bool                                                                              `json:"Hard spend cap,omitempty"`
@@ -16963,6 +18333,7 @@ func ParseGetV1OrganizationWebappAuditLogsEventIdResponse(rsp *http.Response) (*
 				Mentions                      *float64                                                                           `json:"Mentions,omitempty"`
 				Method                        *string                                                                            `json:"Method,omitempty"`
 				Model                         *string                                                                            `json:"Model,omitempty"`
+				ModelsChanged                 *[]string                                                                          `json:"Models changed,omitempty"`
 				NewUser                       *bool                                                                              `json:"New User,omitempty"`
 				NewEmail                      *string                                                                            `json:"New email,omitempty"`
 				NewRole                       *string                                                                            `json:"New role,omitempty"`
@@ -16978,6 +18349,7 @@ func ParseGetV1OrganizationWebappAuditLogsEventIdResponse(rsp *http.Response) (*
 				PreviousEmail                 *string                                                                            `json:"Previous email,omitempty"`
 				PreviousProjectCreditCap      *float64                                                                           `json:"Previous project credit cap,omitempty"`
 				PreviousRole                  *string                                                                            `json:"Previous role,omitempty"`
+				PreviousSpendCap              *float64                                                                           `json:"Previous spend cap,omitempty"`
 				PreviousText                  *string                                                                            `json:"Previous text,omitempty"`
 				PreviousValue                 *GetV1OrganizationWebappAuditLogsEventId200JSONResponseBody_Metadata_PreviousValue `json:"Previous value,omitempty"`
 				PreviouslySharedInProject     *string                                                                            `json:"Previously shared in project,omitempty"`
@@ -17009,6 +18381,7 @@ func ParseGetV1OrganizationWebappAuditLogsEventIdResponse(rsp *http.Response) (*
 				SpendCap                      *float64                                                                           `json:"Spend cap,omitempty"`
 				SpendCapUSDCents              *float64                                                                           `json:"Spend cap (USD cents),omitempty"`
 				SpendCapChange                *float64                                                                           `json:"Spend cap change,omitempty"`
+				SpendCapUsed                  *float64                                                                           `json:"Spend cap used,omitempty"`
 				StatusAfter                   *string                                                                            `json:"Status after,omitempty"`
 				StatusBefore                  *string                                                                            `json:"Status before,omitempty"`
 				SubmittedVia                  *string                                                                            `json:"Submitted via,omitempty"`
@@ -17016,6 +18389,7 @@ func ParseGetV1OrganizationWebappAuditLogsEventIdResponse(rsp *http.Response) (*
 				TagName                       *string                                                                            `json:"Tag name,omitempty"`
 				TargetMember                  *string                                                                            `json:"Target member,omitempty"`
 				TaskID                        *string                                                                            `json:"Task ID,omitempty"`
+				ToWorkspace                   *string                                                                            `json:"To workspace,omitempty"`
 				ToWorkspaceID                 *float64                                                                           `json:"To workspace ID,omitempty"`
 				Tool                          *string                                                                            `json:"Tool,omitempty"`
 				UpdatedFields                 *[]string                                                                          `json:"Updated fields,omitempty"`
@@ -17333,6 +18707,9 @@ func ParsePostV1RecipesAdLocalizationResponse(rsp *http.Response) (*PostV1Recipe
 
 			// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 			Reason *PostV1RecipesAdLocalization400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+			// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+			ReasonCode *PostV1RecipesAdLocalization400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
@@ -17396,6 +18773,9 @@ func ParsePostV1RecipesMarketingStockImageResponse(rsp *http.Response) (*PostV1R
 
 			// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 			Reason *PostV1RecipesMarketingStockImage400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+			// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+			ReasonCode *PostV1RecipesMarketingStockImage400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
@@ -17459,6 +18839,9 @@ func ParsePostV1RecipesMultiShotVideoResponse(rsp *http.Response) (*PostV1Recipe
 
 			// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 			Reason *PostV1RecipesMultiShotVideo400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+			// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+			ReasonCode *PostV1RecipesMultiShotVideo400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
@@ -17522,6 +18905,9 @@ func ParsePostV1RecipesProductAdResponse(rsp *http.Response) (*PostV1RecipesProd
 
 			// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 			Reason *PostV1RecipesProductAd400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+			// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+			ReasonCode *PostV1RecipesProductAd400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
@@ -17585,6 +18971,9 @@ func ParsePostV1RecipesProductCampaignImageResponse(rsp *http.Response) (*PostV1
 
 			// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 			Reason *PostV1RecipesProductCampaignImage400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+			// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+			ReasonCode *PostV1RecipesProductCampaignImage400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
@@ -17648,6 +19037,9 @@ func ParsePostV1RecipesProductSwapResponse(rsp *http.Response) (*PostV1RecipesPr
 
 			// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 			Reason *PostV1RecipesProductSwap400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+			// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+			ReasonCode *PostV1RecipesProductSwap400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
@@ -17711,6 +19103,9 @@ func ParsePostV1RecipesProductUgcResponse(rsp *http.Response) (*PostV1RecipesPro
 
 			// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 			Reason *PostV1RecipesProductUgc400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+			// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+			ReasonCode *PostV1RecipesProductUgc400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
@@ -18153,6 +19548,9 @@ func ParsePostV1SoundEffectResponse(rsp *http.Response) (*PostV1SoundEffectRespo
 
 			// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 			Reason *PostV1SoundEffect400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+			// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+			ReasonCode *PostV1SoundEffect400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
@@ -18216,6 +19614,9 @@ func ParsePostV1SpeechToSpeechResponse(rsp *http.Response) (*PostV1SpeechToSpeec
 
 			// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 			Reason *PostV1SpeechToSpeech400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+			// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+			ReasonCode *PostV1SpeechToSpeech400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
@@ -18330,6 +19731,75 @@ func ParsePostV1TextToImageResponse(rsp *http.Response) (*PostV1TextToImageRespo
 
 			// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 			Reason *PostV1TextToImage400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+			// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+			ReasonCode *PostV1TextToImage400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest struct {
+			Error string `json:"error"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePostV1TextToMeshResponse parses an HTTP response from a PostV1TextToMeshWithResponse call
+func ParsePostV1TextToMeshResponse(rsp *http.Response) (*PostV1TextToMeshResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PostV1TextToMeshResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// EstimatedCost The maximum credits this task may charge. The final amount may be lower after the task completes.
+			EstimatedCost struct {
+				// Credits Estimated cost of the generation in credits.
+				Credits float64 `json:"credits"`
+			} `json:"estimatedCost"`
+
+			// Id The ID of the task that was created. Use this to retrieve the task later.
+			Id openapi_types.UUID `json:"id"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest struct {
+			// DocUrl A link to the public API documentation.
+			DocUrl *string `json:"docUrl,omitempty"`
+
+			// Error A message describing why the request was rejected.
+			Error string `json:"error"`
+
+			// Issues Field-level validation issues when the request failed Zod body/query validation. Omitted for other 400s.
+			Issues *[]PostV1TextToMesh400JSONResponseBody_Issues_Item `json:"issues,omitempty"`
+
+			// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
+			Reason *PostV1TextToMesh400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+			// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+			ReasonCode *PostV1TextToMesh400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
@@ -18393,6 +19863,9 @@ func ParsePostV1TextToMusicResponse(rsp *http.Response) (*PostV1TextToMusicRespo
 
 			// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 			Reason *PostV1TextToMusic400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+			// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+			ReasonCode *PostV1TextToMusic400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
@@ -18456,6 +19929,9 @@ func ParsePostV1TextToSpeechResponse(rsp *http.Response) (*PostV1TextToSpeechRes
 
 			// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 			Reason *PostV1TextToSpeech400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+			// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+			ReasonCode *PostV1TextToSpeech400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
@@ -18519,6 +19995,9 @@ func ParsePostV1TextToVideoResponse(rsp *http.Response) (*PostV1TextToVideoRespo
 
 			// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 			Reason *PostV1TextToVideo400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+			// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+			ReasonCode *PostV1TextToVideo400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
@@ -18626,6 +20105,9 @@ func ParsePostV1VideoToAudioResponse(rsp *http.Response) (*PostV1VideoToAudioRes
 
 			// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 			Reason *PostV1VideoToAudio400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+			// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+			ReasonCode *PostV1VideoToAudio400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
@@ -18689,6 +20171,9 @@ func ParsePostV1VideoToHdrResponse(rsp *http.Response) (*PostV1VideoToHdrRespons
 
 			// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 			Reason *PostV1VideoToHdr400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+			// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+			ReasonCode *PostV1VideoToHdr400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
@@ -18752,6 +20237,9 @@ func ParsePostV1VideoToVideoResponse(rsp *http.Response) (*PostV1VideoToVideoRes
 
 			// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 			Reason *PostV1VideoToVideo400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+			// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+			ReasonCode *PostV1VideoToVideo400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
@@ -18815,6 +20303,9 @@ func ParsePostV1VideoUpscaleResponse(rsp *http.Response) (*PostV1VideoUpscaleRes
 
 			// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 			Reason *PostV1VideoUpscale400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+			// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+			ReasonCode *PostV1VideoUpscale400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
@@ -18878,6 +20369,9 @@ func ParsePostV1VoiceDubbingResponse(rsp *http.Response) (*PostV1VoiceDubbingRes
 
 			// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 			Reason *PostV1VoiceDubbing400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+			// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+			ReasonCode *PostV1VoiceDubbing400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
@@ -18941,6 +20435,9 @@ func ParsePostV1VoiceIsolationResponse(rsp *http.Response) (*PostV1VoiceIsolatio
 
 			// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
 			Reason *PostV1VoiceIsolation400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+			// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+			ReasonCode *PostV1VoiceIsolation400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
 		}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err

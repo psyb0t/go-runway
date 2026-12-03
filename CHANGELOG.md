@@ -2,6 +2,16 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.9.0, 2026-12-03
+
+- Added mesh generation: `PostV1GenerateMesh`, `PostV1ImageToMesh` and `PostV1TextToMesh` on `ClientInterface`, each with a `WithBody` variant and a matching `WithResponse` method on `ClientWithResponsesInterface`. Request builders are `NewPostV1GenerateMeshRequest`, `NewPostV1ImageToMeshRequest` and `NewPostV1TextToMeshRequest`.
+- Added `GetV1ModelCatalog` and `GetV1ModelCatalogWithResponse` for `GET /v1/model_catalog`, plus `NewGetV1ModelCatalogRequest`.
+- Added interface methods mean any custom implementation of `ClientInterface` or `ClientWithResponsesInterface` must add them.
+- Removed `PostV1OrganizationUsage200JSONResponseBodyModelsElevenScribeV2` and `PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelElevenScribeV2`.
+- Changed the `JSON200` field and `GetJSON200` method on `GetV1OrganizationWebappAuditLogsResponse` and `GetV1OrganizationWebappAuditLogsEventIdResponse`: the audit log `Metadata` struct has new fields, for example `AdRevisionID`, `ContractStart` and `ContractEnd`.
+- Changed `JSON400` and `GetJSON400` on the responses for `PostV1CharacterPerformance`, `PostV1ImageToVector`, `PostV1ImageToVideo`, `PostV1ImageUpscale`, `PostV1SoundEffect` and the `PostV1Recipes*` endpoints. The `Reason` union gained `Reason30` and `Reason31` variants with `From` and `Merge` methods.
+- Changed the `Input` field on `PostV1GenerateVideoJSONBody` and `PostV1GenerateVideoJSONRequestBody`.
+
 ## v0.8.0, 2026-11-23
 
 - Open-ended JSON values in generated types are now `json.RawMessage` instead of `interface{}`. Callers decode the raw bytes themselves.
