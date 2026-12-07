@@ -92,6 +92,24 @@ func WithRequestEditorFn(fn RequestEditorFn) ClientOption {
 // The interface specification for the client above.
 type ClientInterface interface {
 
+	// PostV1AudioToAudioWithBody Transform audio
+	//
+	// Extract the tracks described in a prompt from source audio. Each extracted track is returned as a separate audio output.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/audio_to_audio (the `PostV1AudioToAudio` operationId).
+	PostV1AudioToAudioWithBody(ctx context.Context, params *PostV1AudioToAudioParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PostV1AudioToAudio Transform audio
+	//
+	// Extract the tracks described in a prompt from source audio. Each extracted track is returned as a separate audio output.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/audio_to_audio (the `PostV1AudioToAudio` operationId).
+	PostV1AudioToAudio(ctx context.Context, params *PostV1AudioToAudioParams, body PostV1AudioToAudioJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// GetV1AvatarConversations List conversations
 	//
 	// List realtime avatar conversations for the authenticated user with cursor-based pagination. Each conversation corresponds to a realtime session, and the conversation ID matches the realtime session ID. Pass `avatar` to restrict results to a single avatar.
@@ -419,7 +437,7 @@ type ClientInterface interface {
 	// List the endpoints and `model` values the organization associated with the API key has access to, grouped by model. An entry is `available` when model admission, the check a request makes on its `model` value before reading the body, accepts that value on that endpoint for the organization now, and `gated` with a reason when admission refuses it for a workspace policy or because the task it runs has been retired. A `model` value admission refuses for any other reason, such as no access or a release that has not reached the organization, has no entry. Deprecated and retired `model` values have no entry, and a request for a retired one is refused with a sunset error. A `model` value not yet announced has an entry only when admission accepts it, listed in `ungroupedEntries` and never `gated`. Checks that depend on the caller, the request or the moment run afterwards, at submission, and refuse with their own errors: the caller's region, the organization's country lock, daily task limits, credits, and provider outages.
 	//
 	// Corresponds with GET /v1/model_catalog (the `GetV1ModelCatalog` operationId).
-	GetV1ModelCatalog(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
+	GetV1ModelCatalog(ctx context.Context, params *GetV1ModelCatalogParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1Organization Get organization information
 	//
@@ -1079,6 +1097,44 @@ type ClientInterface interface {
 	//
 	// Corresponds with POST /v1/workflows/{id} (the `PostV1WorkflowsId` operationId).
 	PostV1WorkflowsId(ctx context.Context, id openapi_types.UUID, params *PostV1WorkflowsIdParams, body PostV1WorkflowsIdJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+}
+
+// PostV1AudioToAudioWithBody Transform audio
+//
+// Extract the tracks described in a prompt from source audio. Each extracted track is returned as a separate audio output.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/audio_to_audio (the `PostV1AudioToAudio` operationId).
+func (c *Client) PostV1AudioToAudioWithBody(ctx context.Context, params *PostV1AudioToAudioParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1AudioToAudioRequestWithBody(c.Server, params, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PostV1AudioToAudio Transform audio
+//
+// Extract the tracks described in a prompt from source audio. Each extracted track is returned as a separate audio output.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/audio_to_audio (the `PostV1AudioToAudio` operationId).
+func (c *Client) PostV1AudioToAudio(ctx context.Context, params *PostV1AudioToAudioParams, body PostV1AudioToAudioJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPostV1AudioToAudioRequest(c.Server, params, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
 }
 
 // GetV1AvatarConversations List conversations
@@ -1788,8 +1844,8 @@ func (c *Client) PostV1ImageUpscale(ctx context.Context, params *PostV1ImageUpsc
 // List the endpoints and `model` values the organization associated with the API key has access to, grouped by model. An entry is `available` when model admission, the check a request makes on its `model` value before reading the body, accepts that value on that endpoint for the organization now, and `gated` with a reason when admission refuses it for a workspace policy or because the task it runs has been retired. A `model` value admission refuses for any other reason, such as no access or a release that has not reached the organization, has no entry. Deprecated and retired `model` values have no entry, and a request for a retired one is refused with a sunset error. A `model` value not yet announced has an entry only when admission accepts it, listed in `ungroupedEntries` and never `gated`. Checks that depend on the caller, the request or the moment run afterwards, at submission, and refuse with their own errors: the caller's region, the organization's country lock, daily task limits, credits, and provider outages.
 //
 // Corresponds with GET /v1/model_catalog (the `GetV1ModelCatalog` operationId).
-func (c *Client) GetV1ModelCatalog(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewGetV1ModelCatalogRequest(c.Server)
+func (c *Client) GetV1ModelCatalog(ctx context.Context, params *GetV1ModelCatalogParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV1ModelCatalogRequest(c.Server, params)
 	if err != nil {
 		return nil, err
 	}
@@ -3229,6 +3285,61 @@ func (c *Client) PostV1WorkflowsId(ctx context.Context, id openapi_types.UUID, p
 	return c.Client.Do(req)
 }
 
+// NewPostV1AudioToAudioRequest calls the generic PostV1AudioToAudio builder with application/json body
+func NewPostV1AudioToAudioRequest(server string, params *PostV1AudioToAudioParams, body PostV1AudioToAudioJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewPostV1AudioToAudioRequestWithBody(server, params, "application/json", bodyReader)
+}
+
+// NewPostV1AudioToAudioRequestWithBody constructs an http.Request for the PostV1AudioToAudio method, with any body, and a specified content type
+func NewPostV1AudioToAudioRequestWithBody(server string, params *PostV1AudioToAudioParams, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/audio_to_audio")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	if params != nil {
+
+		if params.XRunwayTags != nil {
+			var headerParam0 string
+
+			headerParam0, err = runtime.StyleParamWithOptions("simple", false, "X-Runway-Tags", *params.XRunwayTags, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Runway-Tags", headerParam0)
+		}
+
+	}
+
+	return req, nil
+}
+
 // NewGetV1AvatarConversationsRequest constructs an http.Request for the GetV1AvatarConversations method
 func NewGetV1AvatarConversationsRequest(server string, params *GetV1AvatarConversationsParams) (*http.Request, error) {
 	var err error
@@ -4474,7 +4585,7 @@ func NewPostV1ImageUpscaleRequestWithBody(server string, params *PostV1ImageUpsc
 }
 
 // NewGetV1ModelCatalogRequest constructs an http.Request for the GetV1ModelCatalog method
-func NewGetV1ModelCatalogRequest(server string) (*http.Request, error) {
+func NewGetV1ModelCatalogRequest(server string, params *GetV1ModelCatalogParams) (*http.Request, error) {
 	var err error
 
 	serverURL, err := url.Parse(server)
@@ -4490,6 +4601,69 @@ func NewGetV1ModelCatalogRequest(server string) (*http.Request, error) {
 	queryURL, err := serverURL.Parse(operationPath)
 	if err != nil {
 		return nil, err
+	}
+
+	if params != nil {
+		// queryValues collects non-styled parameters (passthrough, JSON)
+		// that are safe to round-trip through url.Values.Encode().
+		queryValues := queryURL.Query()
+		// rawQueryFragments collects pre-encoded query fragments from
+		// styled parameters, preserving literal commas as delimiters
+		// per the OpenAPI spec (e.g. "color=blue,black,brown").
+		var rawQueryFragments []string
+
+		if params.IncludeSchema != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "includeSchema", *params.IncludeSchema, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.IncludePrice != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "includePrice", *params.IncludePrice, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Endpoint != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "endpoint", *params.Endpoint, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Model != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "model", *params.Model, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if encoded := queryValues.Encode(); encoded != "" {
+			rawQueryFragments = append(rawQueryFragments, encoded)
+		}
+		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
 	}
 
 	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
@@ -7064,6 +7238,24 @@ func WithBaseURL(baseURL string) ClientOption {
 // ClientWithResponsesInterface is the interface specification for the client with responses above.
 type ClientWithResponsesInterface interface {
 
+	// PostV1AudioToAudioWithBodyWithResponse Transform audio
+	//
+	// Extract the tracks described in a prompt from source audio. Each extracted track is returned as a separate audio output.
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/audio_to_audio (the `PostV1AudioToAudio` operationId).
+	PostV1AudioToAudioWithBodyWithResponse(ctx context.Context, params *PostV1AudioToAudioParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1AudioToAudioResponse, error)
+
+	// PostV1AudioToAudioWithResponse Transform audio
+	//
+	// Extract the tracks described in a prompt from source audio. Each extracted track is returned as a separate audio output.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/audio_to_audio (the `PostV1AudioToAudio` operationId).
+	PostV1AudioToAudioWithResponse(ctx context.Context, params *PostV1AudioToAudioParams, body PostV1AudioToAudioJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1AudioToAudioResponse, error)
+
 	// GetV1AvatarConversationsWithResponse List conversations
 	//
 	// List realtime avatar conversations for the authenticated user with cursor-based pagination. Each conversation corresponds to a realtime session, and the conversation ID matches the realtime session ID. Pass `avatar` to restrict results to a single avatar.
@@ -7413,7 +7605,7 @@ type ClientWithResponsesInterface interface {
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with GET /v1/model_catalog (the `GetV1ModelCatalog` operationId).
-	GetV1ModelCatalogWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetV1ModelCatalogResponse, error)
+	GetV1ModelCatalogWithResponse(ctx context.Context, params *GetV1ModelCatalogParams, reqEditors ...RequestEditorFn) (*GetV1ModelCatalogResponse, error)
 
 	// GetV1OrganizationWithResponse Get organization information
 	//
@@ -8111,6 +8303,113 @@ type ClientWithResponsesInterface interface {
 	//
 	// Corresponds with POST /v1/workflows/{id} (the `PostV1WorkflowsId` operationId).
 	PostV1WorkflowsIdWithResponse(ctx context.Context, id openapi_types.UUID, params *PostV1WorkflowsIdParams, body PostV1WorkflowsIdJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1WorkflowsIdResponse, error)
+}
+
+type PostV1AudioToAudioResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *struct {
+		// EstimatedCost The maximum credits this task may charge. The final amount may be lower after the task completes.
+		EstimatedCost struct {
+			// Credits Estimated cost of the generation in credits.
+			Credits float64 `json:"credits"`
+		} `json:"estimatedCost"`
+
+		// Id The ID of the task that was created. Use this to retrieve the task later.
+		Id openapi_types.UUID `json:"id"`
+	}
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *struct {
+		// DocUrl A link to the public API documentation.
+		DocUrl *string `json:"docUrl,omitempty"`
+
+		// Error A message describing why the request was rejected.
+		Error string `json:"error"`
+
+		// Issues Field-level validation issues when the request failed Zod body/query validation. Omitted for other 400s.
+		Issues *[]PostV1AudioToAudio400JSONResponseBody_Issues_Item `json:"issues,omitempty"`
+
+		// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
+		Reason *PostV1AudioToAudio400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+		// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+		ReasonCode *PostV1AudioToAudio400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
+	}
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *struct {
+		Error string `json:"error"`
+	}
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PostV1AudioToAudioResponse) GetJSON200() *struct {
+	// EstimatedCost The maximum credits this task may charge. The final amount may be lower after the task completes.
+	EstimatedCost struct {
+		// Credits Estimated cost of the generation in credits.
+		Credits float64 `json:"credits"`
+	} `json:"estimatedCost"`
+
+	// Id The ID of the task that was created. Use this to retrieve the task later.
+	Id openapi_types.UUID `json:"id"`
+} {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r PostV1AudioToAudioResponse) GetJSON400() *struct {
+	// DocUrl A link to the public API documentation.
+	DocUrl *string `json:"docUrl,omitempty"`
+
+	// Error A message describing why the request was rejected.
+	Error string `json:"error"`
+
+	// Issues Field-level validation issues when the request failed Zod body/query validation. Omitted for other 400s.
+	Issues *[]PostV1AudioToAudio400JSONResponseBody_Issues_Item `json:"issues,omitempty"`
+
+	// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
+	Reason *PostV1AudioToAudio400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+	// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+	ReasonCode *PostV1AudioToAudio400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
+} {
+	return r.JSON400
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r PostV1AudioToAudioResponse) GetJSON429() *struct {
+	Error string `json:"error"`
+} {
+	return r.JSON429
+}
+
+// GetBody returns the raw response body bytes
+func (r PostV1AudioToAudioResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PostV1AudioToAudioResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PostV1AudioToAudioResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PostV1AudioToAudioResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
 }
 
 type GetV1AvatarConversationsResponse struct {
@@ -9867,8 +10166,35 @@ type GetV1ModelCatalogResponse struct {
 		Models *[]struct {
 			// Entries Each endpoint and `model` value for this model, each answered on its own.
 			Entries *[]struct {
+				// InputSchema JSON Schema (draft-2020-12) for the request body accepted by `path` for this `model` value, tailored to the organization’s enabled features. Omitted unless `includeSchema=true` on an `available` advertised entry.
+				InputSchema *map[string]json.RawMessage `json:"inputSchema,omitempty"`
+
 				// Path The endpoint path that accepts this `model` value.
 				Path string `json:"path"`
+
+				// Price Advertised credit pricing when requested via `includePrice=true`, or `null` when no rate is published for this model. Omitted unless `includePrice=true` on an `available` advertised entry.
+				Price *struct {
+					// Credits Base or default rate in the declared unit. Caller-selected options such as audio, higher resolutions, reference inputs, or per-task minimums can increase cost.
+					Credits float64 `json:"credits"`
+
+					// DefaultCredits Charge in credits when the request omits the billable quantity.
+					DefaultCredits *float64 `json:"defaultCredits,omitempty"`
+
+					// MaximumCredits Highest rate in the declared unit when caller-selected options change the rate.
+					MaximumCredits *float64 `json:"maximumCredits,omitempty"`
+
+					// MinimumCredits Known request-level minimum charge in credits.
+					MinimumCredits *float64 `json:"minimumCredits,omitempty"`
+
+					// QuantityRounding Rounding applied after dividing the billable quantity by `unitsPerCharge`.
+					QuantityRounding *GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceQuantityRounding `json:"quantityRounding,omitempty"`
+
+					// Unit The billing unit that `credits` is quoted in.
+					Unit GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceUnit `json:"unit"`
+
+					// UnitsPerCharge Quantity of the declared unit covered by each `credits` charge; defaults to 1.
+					UnitsPerCharge *float64 `json:"unitsPerCharge,omitempty"`
+				} `json:"price,omitempty"`
 
 				// Reason Why a request for a gated model would be refused.
 				Reason *string `json:"reason,omitempty"`
@@ -9896,8 +10222,35 @@ type GetV1ModelCatalogResponse struct {
 
 		// UngroupedEntries Entries for `model` values that belong to no model listed in `models`, including every `model` value not yet announced.
 		UngroupedEntries *[]struct {
+			// InputSchema JSON Schema (draft-2020-12) for the request body accepted by `path` for this `model` value, tailored to the organization’s enabled features. Omitted unless `includeSchema=true` on an `available` advertised entry.
+			InputSchema *map[string]json.RawMessage `json:"inputSchema,omitempty"`
+
 			// Path The endpoint path that accepts this `model` value.
 			Path string `json:"path"`
+
+			// Price Advertised credit pricing when requested via `includePrice=true`, or `null` when no rate is published for this model. Omitted unless `includePrice=true` on an `available` advertised entry.
+			Price *struct {
+				// Credits Base or default rate in the declared unit. Caller-selected options such as audio, higher resolutions, reference inputs, or per-task minimums can increase cost.
+				Credits float64 `json:"credits"`
+
+				// DefaultCredits Charge in credits when the request omits the billable quantity.
+				DefaultCredits *float64 `json:"defaultCredits,omitempty"`
+
+				// MaximumCredits Highest rate in the declared unit when caller-selected options change the rate.
+				MaximumCredits *float64 `json:"maximumCredits,omitempty"`
+
+				// MinimumCredits Known request-level minimum charge in credits.
+				MinimumCredits *float64 `json:"minimumCredits,omitempty"`
+
+				// QuantityRounding Rounding applied after dividing the billable quantity by `unitsPerCharge`.
+				QuantityRounding *GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceQuantityRounding `json:"quantityRounding,omitempty"`
+
+				// Unit The billing unit that `credits` is quoted in.
+				Unit GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceUnit `json:"unit"`
+
+				// UnitsPerCharge Quantity of the declared unit covered by each `credits` charge; defaults to 1.
+				UnitsPerCharge *float64 `json:"unitsPerCharge,omitempty"`
+			} `json:"price,omitempty"`
 
 			// Reason Why a request for a gated model would be refused.
 			Reason *string `json:"reason,omitempty"`
@@ -9920,8 +10273,35 @@ func (r GetV1ModelCatalogResponse) GetJSON200() *struct {
 	Models *[]struct {
 		// Entries Each endpoint and `model` value for this model, each answered on its own.
 		Entries *[]struct {
+			// InputSchema JSON Schema (draft-2020-12) for the request body accepted by `path` for this `model` value, tailored to the organization’s enabled features. Omitted unless `includeSchema=true` on an `available` advertised entry.
+			InputSchema *map[string]json.RawMessage `json:"inputSchema,omitempty"`
+
 			// Path The endpoint path that accepts this `model` value.
 			Path string `json:"path"`
+
+			// Price Advertised credit pricing when requested via `includePrice=true`, or `null` when no rate is published for this model. Omitted unless `includePrice=true` on an `available` advertised entry.
+			Price *struct {
+				// Credits Base or default rate in the declared unit. Caller-selected options such as audio, higher resolutions, reference inputs, or per-task minimums can increase cost.
+				Credits float64 `json:"credits"`
+
+				// DefaultCredits Charge in credits when the request omits the billable quantity.
+				DefaultCredits *float64 `json:"defaultCredits,omitempty"`
+
+				// MaximumCredits Highest rate in the declared unit when caller-selected options change the rate.
+				MaximumCredits *float64 `json:"maximumCredits,omitempty"`
+
+				// MinimumCredits Known request-level minimum charge in credits.
+				MinimumCredits *float64 `json:"minimumCredits,omitempty"`
+
+				// QuantityRounding Rounding applied after dividing the billable quantity by `unitsPerCharge`.
+				QuantityRounding *GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceQuantityRounding `json:"quantityRounding,omitempty"`
+
+				// Unit The billing unit that `credits` is quoted in.
+				Unit GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceUnit `json:"unit"`
+
+				// UnitsPerCharge Quantity of the declared unit covered by each `credits` charge; defaults to 1.
+				UnitsPerCharge *float64 `json:"unitsPerCharge,omitempty"`
+			} `json:"price,omitempty"`
 
 			// Reason Why a request for a gated model would be refused.
 			Reason *string `json:"reason,omitempty"`
@@ -9949,8 +10329,35 @@ func (r GetV1ModelCatalogResponse) GetJSON200() *struct {
 
 	// UngroupedEntries Entries for `model` values that belong to no model listed in `models`, including every `model` value not yet announced.
 	UngroupedEntries *[]struct {
+		// InputSchema JSON Schema (draft-2020-12) for the request body accepted by `path` for this `model` value, tailored to the organization’s enabled features. Omitted unless `includeSchema=true` on an `available` advertised entry.
+		InputSchema *map[string]json.RawMessage `json:"inputSchema,omitempty"`
+
 		// Path The endpoint path that accepts this `model` value.
 		Path string `json:"path"`
+
+		// Price Advertised credit pricing when requested via `includePrice=true`, or `null` when no rate is published for this model. Omitted unless `includePrice=true` on an `available` advertised entry.
+		Price *struct {
+			// Credits Base or default rate in the declared unit. Caller-selected options such as audio, higher resolutions, reference inputs, or per-task minimums can increase cost.
+			Credits float64 `json:"credits"`
+
+			// DefaultCredits Charge in credits when the request omits the billable quantity.
+			DefaultCredits *float64 `json:"defaultCredits,omitempty"`
+
+			// MaximumCredits Highest rate in the declared unit when caller-selected options change the rate.
+			MaximumCredits *float64 `json:"maximumCredits,omitempty"`
+
+			// MinimumCredits Known request-level minimum charge in credits.
+			MinimumCredits *float64 `json:"minimumCredits,omitempty"`
+
+			// QuantityRounding Rounding applied after dividing the billable quantity by `unitsPerCharge`.
+			QuantityRounding *GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceQuantityRounding `json:"quantityRounding,omitempty"`
+
+			// Unit The billing unit that `credits` is quoted in.
+			Unit GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceUnit `json:"unit"`
+
+			// UnitsPerCharge Quantity of the declared unit covered by each `credits` charge; defaults to 1.
+			UnitsPerCharge *float64 `json:"unitsPerCharge,omitempty"`
+		} `json:"price,omitempty"`
 
 		// Reason Why a request for a gated model would be refused.
 		Reason *string `json:"reason,omitempty"`
@@ -10345,6 +10752,7 @@ type GetV1OrganizationWebappAuditLogsResponse struct {
 				ProjectCreditCap              *float64                                                                         `json:"Project credit cap,omitempty"`
 				Promotion                     *string                                                                          `json:"Promotion,omitempty"`
 				Provider                      *string                                                                          `json:"Provider,omitempty"`
+				Reactivated                   *bool                                                                            `json:"Reactivated,omitempty"`
 				ReadOrWrite                   *string                                                                          `json:"Read or write,omitempty"`
 				Reason                        *string                                                                          `json:"Reason,omitempty"`
 				RechargeAmountUSDCents        *float64                                                                         `json:"Recharge amount (USD cents),omitempty"`
@@ -10527,6 +10935,7 @@ func (r GetV1OrganizationWebappAuditLogsResponse) GetJSON200() *struct {
 			ProjectCreditCap              *float64                                                                         `json:"Project credit cap,omitempty"`
 			Promotion                     *string                                                                          `json:"Promotion,omitempty"`
 			Provider                      *string                                                                          `json:"Provider,omitempty"`
+			Reactivated                   *bool                                                                            `json:"Reactivated,omitempty"`
 			ReadOrWrite                   *string                                                                          `json:"Read or write,omitempty"`
 			Reason                        *string                                                                          `json:"Reason,omitempty"`
 			RechargeAmountUSDCents        *float64                                                                         `json:"Recharge amount (USD cents),omitempty"`
@@ -10743,6 +11152,7 @@ type GetV1OrganizationWebappAuditLogsEventIdResponse struct {
 			ProjectCreditCap              *float64                                                                           `json:"Project credit cap,omitempty"`
 			Promotion                     *string                                                                            `json:"Promotion,omitempty"`
 			Provider                      *string                                                                            `json:"Provider,omitempty"`
+			Reactivated                   *bool                                                                              `json:"Reactivated,omitempty"`
 			ReadOrWrite                   *string                                                                            `json:"Read or write,omitempty"`
 			Reason                        *string                                                                            `json:"Reason,omitempty"`
 			RechargeAmountUSDCents        *float64                                                                           `json:"Recharge amount (USD cents),omitempty"`
@@ -10935,6 +11345,7 @@ func (r GetV1OrganizationWebappAuditLogsEventIdResponse) GetJSON200() *struct {
 		ProjectCreditCap              *float64                                                                           `json:"Project credit cap,omitempty"`
 		Promotion                     *string                                                                            `json:"Promotion,omitempty"`
 		Provider                      *string                                                                            `json:"Provider,omitempty"`
+		Reactivated                   *bool                                                                              `json:"Reactivated,omitempty"`
 		ReadOrWrite                   *string                                                                            `json:"Read or write,omitempty"`
 		Reason                        *string                                                                            `json:"Reason,omitempty"`
 		RechargeAmountUSDCents        *float64                                                                           `json:"Recharge amount (USD cents),omitempty"`
@@ -15017,6 +15428,36 @@ func (r PostV1WorkflowsIdResponse) ContentType() string {
 	return ""
 }
 
+// PostV1AudioToAudioWithBodyWithResponse Transform audio
+//
+// Extract the tracks described in a prompt from source audio. Each extracted track is returned as a separate audio output.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/audio_to_audio (the `PostV1AudioToAudio` operationId).
+func (c *ClientWithResponses) PostV1AudioToAudioWithBodyWithResponse(ctx context.Context, params *PostV1AudioToAudioParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PostV1AudioToAudioResponse, error) {
+	rsp, err := c.PostV1AudioToAudioWithBody(ctx, params, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1AudioToAudioResponse(rsp)
+}
+
+// PostV1AudioToAudioWithResponse Transform audio
+//
+// Extract the tracks described in a prompt from source audio. Each extracted track is returned as a separate audio output.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/audio_to_audio (the `PostV1AudioToAudio` operationId).
+func (c *ClientWithResponses) PostV1AudioToAudioWithResponse(ctx context.Context, params *PostV1AudioToAudioParams, body PostV1AudioToAudioJSONRequestBody, reqEditors ...RequestEditorFn) (*PostV1AudioToAudioResponse, error) {
+	rsp, err := c.PostV1AudioToAudio(ctx, params, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePostV1AudioToAudioResponse(rsp)
+}
+
 // GetV1AvatarConversationsWithResponse List conversations
 //
 // List realtime avatar conversations for the authenticated user with cursor-based pagination. Each conversation corresponds to a realtime session, and the conversation ID matches the realtime session ID. Pass `avatar` to restrict results to a single avatar.
@@ -15594,8 +16035,8 @@ func (c *ClientWithResponses) PostV1ImageUpscaleWithResponse(ctx context.Context
 // Returns a wrapper object for the known response body format(s).
 //
 // Corresponds with GET /v1/model_catalog (the `GetV1ModelCatalog` operationId).
-func (c *ClientWithResponses) GetV1ModelCatalogWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetV1ModelCatalogResponse, error) {
-	rsp, err := c.GetV1ModelCatalog(ctx, reqEditors...)
+func (c *ClientWithResponses) GetV1ModelCatalogWithResponse(ctx context.Context, params *GetV1ModelCatalogParams, reqEditors ...RequestEditorFn) (*GetV1ModelCatalogResponse, error) {
+	rsp, err := c.GetV1ModelCatalog(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
@@ -16761,6 +17202,72 @@ func (c *ClientWithResponses) PostV1WorkflowsIdWithResponse(ctx context.Context,
 	return ParsePostV1WorkflowsIdResponse(rsp)
 }
 
+// ParsePostV1AudioToAudioResponse parses an HTTP response from a PostV1AudioToAudioWithResponse call
+func ParsePostV1AudioToAudioResponse(rsp *http.Response) (*PostV1AudioToAudioResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PostV1AudioToAudioResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			// EstimatedCost The maximum credits this task may charge. The final amount may be lower after the task completes.
+			EstimatedCost struct {
+				// Credits Estimated cost of the generation in credits.
+				Credits float64 `json:"credits"`
+			} `json:"estimatedCost"`
+
+			// Id The ID of the task that was created. Use this to retrieve the task later.
+			Id openapi_types.UUID `json:"id"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest struct {
+			// DocUrl A link to the public API documentation.
+			DocUrl *string `json:"docUrl,omitempty"`
+
+			// Error A message describing why the request was rejected.
+			Error string `json:"error"`
+
+			// Issues Field-level validation issues when the request failed Zod body/query validation. Omitted for other 400s.
+			Issues *[]PostV1AudioToAudio400JSONResponseBody_Issues_Item `json:"issues,omitempty"`
+
+			// Reason A machine-readable rejection reason when one applies — e.g. DEPRECATED_MODEL when the requested model has reached its sunset date.
+			Reason *PostV1AudioToAudio400JSONResponseBody_Reason `json:"reason,omitempty"`
+
+			// ReasonCode The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+			ReasonCode *PostV1AudioToAudio400JSONResponseBodyReasonCode `json:"reasonCode,omitempty"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest struct {
+			Error string `json:"error"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
 // ParseGetV1AvatarConversationsResponse parses an HTTP response from a GetV1AvatarConversationsWithResponse call
 func ParseGetV1AvatarConversationsResponse(rsp *http.Response) (*GetV1AvatarConversationsResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -17840,8 +18347,35 @@ func ParseGetV1ModelCatalogResponse(rsp *http.Response) (*GetV1ModelCatalogRespo
 			Models *[]struct {
 				// Entries Each endpoint and `model` value for this model, each answered on its own.
 				Entries *[]struct {
+					// InputSchema JSON Schema (draft-2020-12) for the request body accepted by `path` for this `model` value, tailored to the organization’s enabled features. Omitted unless `includeSchema=true` on an `available` advertised entry.
+					InputSchema *map[string]json.RawMessage `json:"inputSchema,omitempty"`
+
 					// Path The endpoint path that accepts this `model` value.
 					Path string `json:"path"`
+
+					// Price Advertised credit pricing when requested via `includePrice=true`, or `null` when no rate is published for this model. Omitted unless `includePrice=true` on an `available` advertised entry.
+					Price *struct {
+						// Credits Base or default rate in the declared unit. Caller-selected options such as audio, higher resolutions, reference inputs, or per-task minimums can increase cost.
+						Credits float64 `json:"credits"`
+
+						// DefaultCredits Charge in credits when the request omits the billable quantity.
+						DefaultCredits *float64 `json:"defaultCredits,omitempty"`
+
+						// MaximumCredits Highest rate in the declared unit when caller-selected options change the rate.
+						MaximumCredits *float64 `json:"maximumCredits,omitempty"`
+
+						// MinimumCredits Known request-level minimum charge in credits.
+						MinimumCredits *float64 `json:"minimumCredits,omitempty"`
+
+						// QuantityRounding Rounding applied after dividing the billable quantity by `unitsPerCharge`.
+						QuantityRounding *GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceQuantityRounding `json:"quantityRounding,omitempty"`
+
+						// Unit The billing unit that `credits` is quoted in.
+						Unit GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceUnit `json:"unit"`
+
+						// UnitsPerCharge Quantity of the declared unit covered by each `credits` charge; defaults to 1.
+						UnitsPerCharge *float64 `json:"unitsPerCharge,omitempty"`
+					} `json:"price,omitempty"`
 
 					// Reason Why a request for a gated model would be refused.
 					Reason *string `json:"reason,omitempty"`
@@ -17869,8 +18403,35 @@ func ParseGetV1ModelCatalogResponse(rsp *http.Response) (*GetV1ModelCatalogRespo
 
 			// UngroupedEntries Entries for `model` values that belong to no model listed in `models`, including every `model` value not yet announced.
 			UngroupedEntries *[]struct {
+				// InputSchema JSON Schema (draft-2020-12) for the request body accepted by `path` for this `model` value, tailored to the organization’s enabled features. Omitted unless `includeSchema=true` on an `available` advertised entry.
+				InputSchema *map[string]json.RawMessage `json:"inputSchema,omitempty"`
+
 				// Path The endpoint path that accepts this `model` value.
 				Path string `json:"path"`
+
+				// Price Advertised credit pricing when requested via `includePrice=true`, or `null` when no rate is published for this model. Omitted unless `includePrice=true` on an `available` advertised entry.
+				Price *struct {
+					// Credits Base or default rate in the declared unit. Caller-selected options such as audio, higher resolutions, reference inputs, or per-task minimums can increase cost.
+					Credits float64 `json:"credits"`
+
+					// DefaultCredits Charge in credits when the request omits the billable quantity.
+					DefaultCredits *float64 `json:"defaultCredits,omitempty"`
+
+					// MaximumCredits Highest rate in the declared unit when caller-selected options change the rate.
+					MaximumCredits *float64 `json:"maximumCredits,omitempty"`
+
+					// MinimumCredits Known request-level minimum charge in credits.
+					MinimumCredits *float64 `json:"minimumCredits,omitempty"`
+
+					// QuantityRounding Rounding applied after dividing the billable quantity by `unitsPerCharge`.
+					QuantityRounding *GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceQuantityRounding `json:"quantityRounding,omitempty"`
+
+					// Unit The billing unit that `credits` is quoted in.
+					Unit GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceUnit `json:"unit"`
+
+					// UnitsPerCharge Quantity of the declared unit covered by each `credits` charge; defaults to 1.
+					UnitsPerCharge *float64 `json:"unitsPerCharge,omitempty"`
+				} `json:"price,omitempty"`
 
 				// Reason Why a request for a gated model would be refused.
 				Reason *string `json:"reason,omitempty"`
@@ -17889,6 +18450,9 @@ func ParseGetV1ModelCatalogResponse(rsp *http.Response) (*GetV1ModelCatalogRespo
 			return nil, err
 		}
 		response.JSON200 = &dest
+
+	case rsp.StatusCode == 304:
+		break // No content-type
 
 	}
 
@@ -18152,6 +18716,7 @@ func ParseGetV1OrganizationWebappAuditLogsResponse(rsp *http.Response) (*GetV1Or
 					ProjectCreditCap              *float64                                                                         `json:"Project credit cap,omitempty"`
 					Promotion                     *string                                                                          `json:"Promotion,omitempty"`
 					Provider                      *string                                                                          `json:"Provider,omitempty"`
+					Reactivated                   *bool                                                                            `json:"Reactivated,omitempty"`
 					ReadOrWrite                   *string                                                                          `json:"Read or write,omitempty"`
 					Reason                        *string                                                                          `json:"Reason,omitempty"`
 					RechargeAmountUSDCents        *float64                                                                         `json:"Recharge amount (USD cents),omitempty"`
@@ -18357,6 +18922,7 @@ func ParseGetV1OrganizationWebappAuditLogsEventIdResponse(rsp *http.Response) (*
 				ProjectCreditCap              *float64                                                                           `json:"Project credit cap,omitempty"`
 				Promotion                     *string                                                                            `json:"Promotion,omitempty"`
 				Provider                      *string                                                                            `json:"Provider,omitempty"`
+				Reactivated                   *bool                                                                              `json:"Reactivated,omitempty"`
 				ReadOrWrite                   *string                                                                            `json:"Read or write,omitempty"`
 				Reason                        *string                                                                            `json:"Reason,omitempty"`
 				RechargeAmountUSDCents        *float64                                                                           `json:"Recharge amount (USD cents),omitempty"`

@@ -2,6 +2,17 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.10.0, 2026-12-07
+
+- Added audio to audio: `PostV1AudioToAudio` and `PostV1AudioToAudioWithBody` on `ClientInterface`, with matching `PostV1AudioToAudioWithResponse` and `PostV1AudioToAudioWithBodyWithResponse` on `ClientWithResponsesInterface`. Request builders are `NewPostV1AudioToAudioRequest` and `NewPostV1AudioToAudioRequestWithBody`, and the response parser is `ParsePostV1AudioToAudioResponse`.
+- Added interface methods mean any custom implementation of `ClientInterface` or `ClientWithResponsesInterface` must add them.
+- Changed `GetV1ModelCatalog`, `GetV1ModelCatalogWithResponse` and `NewGetV1ModelCatalogRequest`: they now take a `*GetV1ModelCatalogParams` argument. Pass `nil` for the old behavior. The new struct has `IncludeSchema`, `IncludePrice` and `Endpoint` query fields.
+- Changed `JSON200` and `GetJSON200` on `GetV1ModelCatalogResponse`: catalog entries gained price fields with unit and quantity rounding enums, for example `GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceUnit`.
+- Removed the `Ads` field from `GetV1TasksId200JSONResponseBody5`, along with `GetV1TasksId200JSONResponseBody5AdsMediaType` and its `Image` and `Video` constants.
+- Added the `AppStudioConnectorRunOpened` audit log action to `GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction` and `GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction`, which changes `JSON200` and `GetJSON200` on both audit log responses.
+- Added `Reason32` variants with `From` and `Merge` methods to the `Reason` union on the `JSON400` bodies of the generation endpoints, for example `PostV1TextToImage400JSONResponseBody_Reason`.
+- Added `FromPostV1TextToVideoJSONBody29`, `FromPostV1TextToVideoJSONBody30`, `FromPostV1ImageToVideoJSONBody30`, `FromPostV1ImageToVideoJSONBody31`, `FromPostV1VideoToVideoJSONBody17`, `FromPostV1VideoToVideoJSONBody18`, `FromPostV1TextToSpeechJSONBody7` and `FromPostV1VideoToAudioJSONBody1`, plus the matching `Merge` methods, for new request body variants.
+
 ## v0.9.0, 2026-12-03
 
 - Added mesh generation: `PostV1GenerateMesh`, `PostV1ImageToMesh` and `PostV1TextToMesh` on `ClientInterface`, each with a `WithBody` variant and a matching `WithResponse` method on `ClientWithResponsesInterface`. Request builders are `NewPostV1GenerateMeshRequest`, `NewPostV1ImageToMeshRequest` and `NewPostV1TextToMeshRequest`.
