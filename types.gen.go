@@ -1101,102 +1101,102 @@ func (e GetV1Avatars200JSONResponseBodyData0Status) Valid() bool {
 	}
 }
 
-// Defines values for GetV1Avatars200JSONResponseBodyData0Voice0PresetId.
+// Defines values for GetV1Avatars200JSONResponseBodyData0Voice0PresetId0.
 const (
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdAdam     GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "adam"
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdAdrian   GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "adrian"
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdAurora   GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "aurora"
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdBlake    GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "blake"
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdClara    GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "clara"
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdDavid    GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "david"
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdDrew     GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "drew"
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdEmma     GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "emma"
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdFelix    GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "felix"
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdGeorgia  GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "georgia"
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdJasper   GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "jasper"
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdLeo      GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "leo"
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdLuna     GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "luna"
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdMarcus   GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "marcus"
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdMax      GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "max"
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdMaya     GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "maya"
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdMia      GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "mia"
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdMorgan   GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "morgan"
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdNathan   GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "nathan"
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdNina     GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "nina"
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdPetra    GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "petra"
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdRoman    GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "roman"
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdRuby     GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "ruby"
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdSam      GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "sam"
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdSkye     GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "skye"
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdSummer   GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "summer"
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdVictoria GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "victoria"
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdVincent  GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "vincent"
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdViolet   GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "violet"
-	GetV1Avatars200JSONResponseBodyData0Voice0PresetIdZach     GetV1Avatars200JSONResponseBodyData0Voice0PresetId = "zach"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Adam     GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "adam"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Adrian   GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "adrian"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Aurora   GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "aurora"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Blake    GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "blake"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Clara    GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "clara"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0David    GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "david"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Drew     GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "drew"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Emma     GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "emma"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Felix    GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "felix"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Georgia  GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "georgia"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Jasper   GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "jasper"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Leo      GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "leo"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Luna     GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "luna"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Marcus   GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "marcus"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Max      GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "max"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Maya     GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "maya"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Mia      GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "mia"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Morgan   GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "morgan"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Nathan   GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "nathan"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Nina     GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "nina"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Petra    GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "petra"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Roman    GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "roman"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Ruby     GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "ruby"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Sam      GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "sam"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Skye     GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "skye"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Summer   GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "summer"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Victoria GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "victoria"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Vincent  GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "vincent"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Violet   GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "violet"
+	GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Zach     GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 = "zach"
 )
 
-// Valid indicates whether the value is a known member of the GetV1Avatars200JSONResponseBodyData0Voice0PresetId enum.
-func (e GetV1Avatars200JSONResponseBodyData0Voice0PresetId) Valid() bool {
+// Valid indicates whether the value is a known member of the GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 enum.
+func (e GetV1Avatars200JSONResponseBodyData0Voice0PresetId0) Valid() bool {
 	switch e {
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdAdam:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Adam:
 		return true
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdAdrian:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Adrian:
 		return true
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdAurora:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Aurora:
 		return true
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdBlake:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Blake:
 		return true
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdClara:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Clara:
 		return true
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdDavid:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0David:
 		return true
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdDrew:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Drew:
 		return true
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdEmma:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Emma:
 		return true
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdFelix:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Felix:
 		return true
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdGeorgia:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Georgia:
 		return true
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdJasper:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Jasper:
 		return true
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdLeo:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Leo:
 		return true
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdLuna:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Luna:
 		return true
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdMarcus:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Marcus:
 		return true
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdMax:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Max:
 		return true
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdMaya:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Maya:
 		return true
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdMia:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Mia:
 		return true
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdMorgan:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Morgan:
 		return true
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdNathan:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Nathan:
 		return true
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdNina:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Nina:
 		return true
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdPetra:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Petra:
 		return true
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdRoman:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Roman:
 		return true
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdRuby:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Ruby:
 		return true
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdSam:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Sam:
 		return true
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdSkye:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Skye:
 		return true
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdSummer:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Summer:
 		return true
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdVictoria:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Victoria:
 		return true
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdVincent:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Vincent:
 		return true
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdViolet:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Violet:
 		return true
-	case GetV1Avatars200JSONResponseBodyData0Voice0PresetIdZach:
+	case GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Zach:
 		return true
 	default:
 		return false
@@ -1248,102 +1248,102 @@ func (e GetV1Avatars200JSONResponseBodyData1Status) Valid() bool {
 	}
 }
 
-// Defines values for GetV1Avatars200JSONResponseBodyData1Voice0PresetId.
+// Defines values for GetV1Avatars200JSONResponseBodyData1Voice0PresetId0.
 const (
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdAdam     GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "adam"
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdAdrian   GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "adrian"
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdAurora   GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "aurora"
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdBlake    GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "blake"
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdClara    GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "clara"
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdDavid    GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "david"
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdDrew     GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "drew"
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdEmma     GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "emma"
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdFelix    GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "felix"
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdGeorgia  GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "georgia"
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdJasper   GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "jasper"
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdLeo      GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "leo"
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdLuna     GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "luna"
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdMarcus   GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "marcus"
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdMax      GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "max"
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdMaya     GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "maya"
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdMia      GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "mia"
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdMorgan   GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "morgan"
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdNathan   GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "nathan"
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdNina     GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "nina"
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdPetra    GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "petra"
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdRoman    GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "roman"
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdRuby     GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "ruby"
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdSam      GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "sam"
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdSkye     GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "skye"
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdSummer   GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "summer"
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdVictoria GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "victoria"
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdVincent  GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "vincent"
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdViolet   GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "violet"
-	GetV1Avatars200JSONResponseBodyData1Voice0PresetIdZach     GetV1Avatars200JSONResponseBodyData1Voice0PresetId = "zach"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Adam     GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "adam"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Adrian   GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "adrian"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Aurora   GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "aurora"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Blake    GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "blake"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Clara    GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "clara"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0David    GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "david"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Drew     GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "drew"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Emma     GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "emma"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Felix    GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "felix"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Georgia  GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "georgia"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Jasper   GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "jasper"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Leo      GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "leo"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Luna     GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "luna"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Marcus   GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "marcus"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Max      GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "max"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Maya     GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "maya"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Mia      GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "mia"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Morgan   GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "morgan"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Nathan   GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "nathan"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Nina     GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "nina"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Petra    GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "petra"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Roman    GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "roman"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Ruby     GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "ruby"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Sam      GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "sam"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Skye     GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "skye"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Summer   GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "summer"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Victoria GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "victoria"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Vincent  GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "vincent"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Violet   GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "violet"
+	GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Zach     GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 = "zach"
 )
 
-// Valid indicates whether the value is a known member of the GetV1Avatars200JSONResponseBodyData1Voice0PresetId enum.
-func (e GetV1Avatars200JSONResponseBodyData1Voice0PresetId) Valid() bool {
+// Valid indicates whether the value is a known member of the GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 enum.
+func (e GetV1Avatars200JSONResponseBodyData1Voice0PresetId0) Valid() bool {
 	switch e {
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdAdam:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Adam:
 		return true
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdAdrian:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Adrian:
 		return true
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdAurora:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Aurora:
 		return true
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdBlake:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Blake:
 		return true
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdClara:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Clara:
 		return true
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdDavid:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0David:
 		return true
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdDrew:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Drew:
 		return true
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdEmma:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Emma:
 		return true
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdFelix:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Felix:
 		return true
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdGeorgia:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Georgia:
 		return true
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdJasper:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Jasper:
 		return true
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdLeo:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Leo:
 		return true
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdLuna:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Luna:
 		return true
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdMarcus:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Marcus:
 		return true
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdMax:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Max:
 		return true
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdMaya:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Maya:
 		return true
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdMia:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Mia:
 		return true
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdMorgan:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Morgan:
 		return true
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdNathan:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Nathan:
 		return true
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdNina:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Nina:
 		return true
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdPetra:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Petra:
 		return true
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdRoman:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Roman:
 		return true
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdRuby:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Ruby:
 		return true
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdSam:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Sam:
 		return true
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdSkye:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Skye:
 		return true
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdSummer:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Summer:
 		return true
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdVictoria:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Victoria:
 		return true
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdVincent:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Vincent:
 		return true
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdViolet:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Violet:
 		return true
-	case GetV1Avatars200JSONResponseBodyData1Voice0PresetIdZach:
+	case GetV1Avatars200JSONResponseBodyData1Voice0PresetId0Zach:
 		return true
 	default:
 		return false
@@ -1395,102 +1395,102 @@ func (e GetV1Avatars200JSONResponseBodyData2Status) Valid() bool {
 	}
 }
 
-// Defines values for GetV1Avatars200JSONResponseBodyData2Voice0PresetId.
+// Defines values for GetV1Avatars200JSONResponseBodyData2Voice0PresetId0.
 const (
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdAdam     GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "adam"
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdAdrian   GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "adrian"
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdAurora   GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "aurora"
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdBlake    GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "blake"
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdClara    GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "clara"
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdDavid    GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "david"
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdDrew     GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "drew"
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdEmma     GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "emma"
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdFelix    GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "felix"
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdGeorgia  GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "georgia"
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdJasper   GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "jasper"
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdLeo      GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "leo"
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdLuna     GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "luna"
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdMarcus   GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "marcus"
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdMax      GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "max"
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdMaya     GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "maya"
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdMia      GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "mia"
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdMorgan   GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "morgan"
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdNathan   GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "nathan"
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdNina     GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "nina"
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdPetra    GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "petra"
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdRoman    GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "roman"
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdRuby     GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "ruby"
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdSam      GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "sam"
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdSkye     GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "skye"
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdSummer   GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "summer"
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdVictoria GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "victoria"
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdVincent  GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "vincent"
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdViolet   GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "violet"
-	GetV1Avatars200JSONResponseBodyData2Voice0PresetIdZach     GetV1Avatars200JSONResponseBodyData2Voice0PresetId = "zach"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Adam     GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "adam"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Adrian   GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "adrian"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Aurora   GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "aurora"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Blake    GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "blake"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Clara    GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "clara"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0David    GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "david"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Drew     GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "drew"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Emma     GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "emma"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Felix    GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "felix"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Georgia  GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "georgia"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Jasper   GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "jasper"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Leo      GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "leo"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Luna     GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "luna"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Marcus   GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "marcus"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Max      GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "max"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Maya     GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "maya"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Mia      GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "mia"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Morgan   GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "morgan"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Nathan   GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "nathan"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Nina     GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "nina"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Petra    GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "petra"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Roman    GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "roman"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Ruby     GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "ruby"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Sam      GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "sam"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Skye     GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "skye"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Summer   GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "summer"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Victoria GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "victoria"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Vincent  GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "vincent"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Violet   GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "violet"
+	GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Zach     GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 = "zach"
 )
 
-// Valid indicates whether the value is a known member of the GetV1Avatars200JSONResponseBodyData2Voice0PresetId enum.
-func (e GetV1Avatars200JSONResponseBodyData2Voice0PresetId) Valid() bool {
+// Valid indicates whether the value is a known member of the GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 enum.
+func (e GetV1Avatars200JSONResponseBodyData2Voice0PresetId0) Valid() bool {
 	switch e {
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdAdam:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Adam:
 		return true
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdAdrian:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Adrian:
 		return true
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdAurora:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Aurora:
 		return true
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdBlake:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Blake:
 		return true
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdClara:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Clara:
 		return true
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdDavid:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0David:
 		return true
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdDrew:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Drew:
 		return true
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdEmma:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Emma:
 		return true
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdFelix:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Felix:
 		return true
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdGeorgia:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Georgia:
 		return true
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdJasper:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Jasper:
 		return true
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdLeo:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Leo:
 		return true
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdLuna:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Luna:
 		return true
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdMarcus:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Marcus:
 		return true
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdMax:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Max:
 		return true
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdMaya:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Maya:
 		return true
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdMia:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Mia:
 		return true
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdMorgan:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Morgan:
 		return true
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdNathan:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Nathan:
 		return true
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdNina:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Nina:
 		return true
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdPetra:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Petra:
 		return true
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdRoman:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Roman:
 		return true
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdRuby:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Ruby:
 		return true
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdSam:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Sam:
 		return true
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdSkye:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Skye:
 		return true
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdSummer:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Summer:
 		return true
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdVictoria:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Victoria:
 		return true
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdVincent:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Vincent:
 		return true
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdViolet:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Violet:
 		return true
-	case GetV1Avatars200JSONResponseBodyData2Voice0PresetIdZach:
+	case GetV1Avatars200JSONResponseBodyData2Voice0PresetId0Zach:
 		return true
 	default:
 		return false
@@ -1692,102 +1692,102 @@ func (e PostV1Avatars200JSONResponseBody0Status) Valid() bool {
 	}
 }
 
-// Defines values for PostV1Avatars200JSONResponseBody0Voice0PresetId.
+// Defines values for PostV1Avatars200JSONResponseBody0Voice0PresetId0.
 const (
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdAdam     PostV1Avatars200JSONResponseBody0Voice0PresetId = "adam"
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdAdrian   PostV1Avatars200JSONResponseBody0Voice0PresetId = "adrian"
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdAurora   PostV1Avatars200JSONResponseBody0Voice0PresetId = "aurora"
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdBlake    PostV1Avatars200JSONResponseBody0Voice0PresetId = "blake"
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdClara    PostV1Avatars200JSONResponseBody0Voice0PresetId = "clara"
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdDavid    PostV1Avatars200JSONResponseBody0Voice0PresetId = "david"
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdDrew     PostV1Avatars200JSONResponseBody0Voice0PresetId = "drew"
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdEmma     PostV1Avatars200JSONResponseBody0Voice0PresetId = "emma"
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdFelix    PostV1Avatars200JSONResponseBody0Voice0PresetId = "felix"
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdGeorgia  PostV1Avatars200JSONResponseBody0Voice0PresetId = "georgia"
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdJasper   PostV1Avatars200JSONResponseBody0Voice0PresetId = "jasper"
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdLeo      PostV1Avatars200JSONResponseBody0Voice0PresetId = "leo"
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdLuna     PostV1Avatars200JSONResponseBody0Voice0PresetId = "luna"
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdMarcus   PostV1Avatars200JSONResponseBody0Voice0PresetId = "marcus"
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdMax      PostV1Avatars200JSONResponseBody0Voice0PresetId = "max"
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdMaya     PostV1Avatars200JSONResponseBody0Voice0PresetId = "maya"
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdMia      PostV1Avatars200JSONResponseBody0Voice0PresetId = "mia"
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdMorgan   PostV1Avatars200JSONResponseBody0Voice0PresetId = "morgan"
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdNathan   PostV1Avatars200JSONResponseBody0Voice0PresetId = "nathan"
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdNina     PostV1Avatars200JSONResponseBody0Voice0PresetId = "nina"
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdPetra    PostV1Avatars200JSONResponseBody0Voice0PresetId = "petra"
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdRoman    PostV1Avatars200JSONResponseBody0Voice0PresetId = "roman"
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdRuby     PostV1Avatars200JSONResponseBody0Voice0PresetId = "ruby"
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdSam      PostV1Avatars200JSONResponseBody0Voice0PresetId = "sam"
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdSkye     PostV1Avatars200JSONResponseBody0Voice0PresetId = "skye"
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdSummer   PostV1Avatars200JSONResponseBody0Voice0PresetId = "summer"
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdVictoria PostV1Avatars200JSONResponseBody0Voice0PresetId = "victoria"
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdVincent  PostV1Avatars200JSONResponseBody0Voice0PresetId = "vincent"
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdViolet   PostV1Avatars200JSONResponseBody0Voice0PresetId = "violet"
-	PostV1Avatars200JSONResponseBody0Voice0PresetIdZach     PostV1Avatars200JSONResponseBody0Voice0PresetId = "zach"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0Adam     PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "adam"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0Adrian   PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "adrian"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0Aurora   PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "aurora"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0Blake    PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "blake"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0Clara    PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "clara"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0David    PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "david"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0Drew     PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "drew"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0Emma     PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "emma"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0Felix    PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "felix"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0Georgia  PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "georgia"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0Jasper   PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "jasper"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0Leo      PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "leo"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0Luna     PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "luna"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0Marcus   PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "marcus"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0Max      PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "max"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0Maya     PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "maya"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0Mia      PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "mia"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0Morgan   PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "morgan"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0Nathan   PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "nathan"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0Nina     PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "nina"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0Petra    PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "petra"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0Roman    PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "roman"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0Ruby     PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "ruby"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0Sam      PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "sam"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0Skye     PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "skye"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0Summer   PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "summer"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0Victoria PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "victoria"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0Vincent  PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "vincent"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0Violet   PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "violet"
+	PostV1Avatars200JSONResponseBody0Voice0PresetId0Zach     PostV1Avatars200JSONResponseBody0Voice0PresetId0 = "zach"
 )
 
-// Valid indicates whether the value is a known member of the PostV1Avatars200JSONResponseBody0Voice0PresetId enum.
-func (e PostV1Avatars200JSONResponseBody0Voice0PresetId) Valid() bool {
+// Valid indicates whether the value is a known member of the PostV1Avatars200JSONResponseBody0Voice0PresetId0 enum.
+func (e PostV1Avatars200JSONResponseBody0Voice0PresetId0) Valid() bool {
 	switch e {
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdAdam:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0Adam:
 		return true
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdAdrian:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0Adrian:
 		return true
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdAurora:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0Aurora:
 		return true
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdBlake:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0Blake:
 		return true
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdClara:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0Clara:
 		return true
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdDavid:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0David:
 		return true
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdDrew:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0Drew:
 		return true
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdEmma:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0Emma:
 		return true
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdFelix:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0Felix:
 		return true
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdGeorgia:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0Georgia:
 		return true
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdJasper:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0Jasper:
 		return true
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdLeo:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0Leo:
 		return true
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdLuna:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0Luna:
 		return true
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdMarcus:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0Marcus:
 		return true
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdMax:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0Max:
 		return true
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdMaya:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0Maya:
 		return true
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdMia:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0Mia:
 		return true
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdMorgan:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0Morgan:
 		return true
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdNathan:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0Nathan:
 		return true
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdNina:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0Nina:
 		return true
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdPetra:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0Petra:
 		return true
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdRoman:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0Roman:
 		return true
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdRuby:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0Ruby:
 		return true
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdSam:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0Sam:
 		return true
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdSkye:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0Skye:
 		return true
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdSummer:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0Summer:
 		return true
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdVictoria:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0Victoria:
 		return true
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdVincent:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0Vincent:
 		return true
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdViolet:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0Violet:
 		return true
-	case PostV1Avatars200JSONResponseBody0Voice0PresetIdZach:
+	case PostV1Avatars200JSONResponseBody0Voice0PresetId0Zach:
 		return true
 	default:
 		return false
@@ -1839,102 +1839,102 @@ func (e PostV1Avatars200JSONResponseBody1Status) Valid() bool {
 	}
 }
 
-// Defines values for PostV1Avatars200JSONResponseBody1Voice0PresetId.
+// Defines values for PostV1Avatars200JSONResponseBody1Voice0PresetId0.
 const (
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdAdam     PostV1Avatars200JSONResponseBody1Voice0PresetId = "adam"
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdAdrian   PostV1Avatars200JSONResponseBody1Voice0PresetId = "adrian"
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdAurora   PostV1Avatars200JSONResponseBody1Voice0PresetId = "aurora"
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdBlake    PostV1Avatars200JSONResponseBody1Voice0PresetId = "blake"
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdClara    PostV1Avatars200JSONResponseBody1Voice0PresetId = "clara"
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdDavid    PostV1Avatars200JSONResponseBody1Voice0PresetId = "david"
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdDrew     PostV1Avatars200JSONResponseBody1Voice0PresetId = "drew"
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdEmma     PostV1Avatars200JSONResponseBody1Voice0PresetId = "emma"
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdFelix    PostV1Avatars200JSONResponseBody1Voice0PresetId = "felix"
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdGeorgia  PostV1Avatars200JSONResponseBody1Voice0PresetId = "georgia"
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdJasper   PostV1Avatars200JSONResponseBody1Voice0PresetId = "jasper"
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdLeo      PostV1Avatars200JSONResponseBody1Voice0PresetId = "leo"
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdLuna     PostV1Avatars200JSONResponseBody1Voice0PresetId = "luna"
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdMarcus   PostV1Avatars200JSONResponseBody1Voice0PresetId = "marcus"
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdMax      PostV1Avatars200JSONResponseBody1Voice0PresetId = "max"
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdMaya     PostV1Avatars200JSONResponseBody1Voice0PresetId = "maya"
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdMia      PostV1Avatars200JSONResponseBody1Voice0PresetId = "mia"
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdMorgan   PostV1Avatars200JSONResponseBody1Voice0PresetId = "morgan"
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdNathan   PostV1Avatars200JSONResponseBody1Voice0PresetId = "nathan"
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdNina     PostV1Avatars200JSONResponseBody1Voice0PresetId = "nina"
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdPetra    PostV1Avatars200JSONResponseBody1Voice0PresetId = "petra"
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdRoman    PostV1Avatars200JSONResponseBody1Voice0PresetId = "roman"
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdRuby     PostV1Avatars200JSONResponseBody1Voice0PresetId = "ruby"
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdSam      PostV1Avatars200JSONResponseBody1Voice0PresetId = "sam"
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdSkye     PostV1Avatars200JSONResponseBody1Voice0PresetId = "skye"
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdSummer   PostV1Avatars200JSONResponseBody1Voice0PresetId = "summer"
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdVictoria PostV1Avatars200JSONResponseBody1Voice0PresetId = "victoria"
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdVincent  PostV1Avatars200JSONResponseBody1Voice0PresetId = "vincent"
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdViolet   PostV1Avatars200JSONResponseBody1Voice0PresetId = "violet"
-	PostV1Avatars200JSONResponseBody1Voice0PresetIdZach     PostV1Avatars200JSONResponseBody1Voice0PresetId = "zach"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0Adam     PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "adam"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0Adrian   PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "adrian"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0Aurora   PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "aurora"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0Blake    PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "blake"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0Clara    PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "clara"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0David    PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "david"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0Drew     PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "drew"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0Emma     PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "emma"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0Felix    PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "felix"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0Georgia  PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "georgia"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0Jasper   PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "jasper"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0Leo      PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "leo"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0Luna     PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "luna"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0Marcus   PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "marcus"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0Max      PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "max"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0Maya     PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "maya"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0Mia      PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "mia"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0Morgan   PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "morgan"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0Nathan   PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "nathan"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0Nina     PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "nina"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0Petra    PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "petra"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0Roman    PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "roman"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0Ruby     PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "ruby"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0Sam      PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "sam"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0Skye     PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "skye"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0Summer   PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "summer"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0Victoria PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "victoria"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0Vincent  PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "vincent"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0Violet   PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "violet"
+	PostV1Avatars200JSONResponseBody1Voice0PresetId0Zach     PostV1Avatars200JSONResponseBody1Voice0PresetId0 = "zach"
 )
 
-// Valid indicates whether the value is a known member of the PostV1Avatars200JSONResponseBody1Voice0PresetId enum.
-func (e PostV1Avatars200JSONResponseBody1Voice0PresetId) Valid() bool {
+// Valid indicates whether the value is a known member of the PostV1Avatars200JSONResponseBody1Voice0PresetId0 enum.
+func (e PostV1Avatars200JSONResponseBody1Voice0PresetId0) Valid() bool {
 	switch e {
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdAdam:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0Adam:
 		return true
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdAdrian:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0Adrian:
 		return true
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdAurora:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0Aurora:
 		return true
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdBlake:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0Blake:
 		return true
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdClara:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0Clara:
 		return true
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdDavid:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0David:
 		return true
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdDrew:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0Drew:
 		return true
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdEmma:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0Emma:
 		return true
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdFelix:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0Felix:
 		return true
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdGeorgia:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0Georgia:
 		return true
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdJasper:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0Jasper:
 		return true
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdLeo:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0Leo:
 		return true
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdLuna:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0Luna:
 		return true
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdMarcus:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0Marcus:
 		return true
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdMax:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0Max:
 		return true
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdMaya:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0Maya:
 		return true
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdMia:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0Mia:
 		return true
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdMorgan:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0Morgan:
 		return true
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdNathan:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0Nathan:
 		return true
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdNina:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0Nina:
 		return true
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdPetra:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0Petra:
 		return true
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdRoman:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0Roman:
 		return true
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdRuby:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0Ruby:
 		return true
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdSam:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0Sam:
 		return true
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdSkye:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0Skye:
 		return true
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdSummer:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0Summer:
 		return true
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdVictoria:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0Victoria:
 		return true
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdVincent:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0Vincent:
 		return true
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdViolet:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0Violet:
 		return true
-	case PostV1Avatars200JSONResponseBody1Voice0PresetIdZach:
+	case PostV1Avatars200JSONResponseBody1Voice0PresetId0Zach:
 		return true
 	default:
 		return false
@@ -1986,102 +1986,102 @@ func (e PostV1Avatars200JSONResponseBody2Status) Valid() bool {
 	}
 }
 
-// Defines values for PostV1Avatars200JSONResponseBody2Voice0PresetId.
+// Defines values for PostV1Avatars200JSONResponseBody2Voice0PresetId0.
 const (
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdAdam     PostV1Avatars200JSONResponseBody2Voice0PresetId = "adam"
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdAdrian   PostV1Avatars200JSONResponseBody2Voice0PresetId = "adrian"
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdAurora   PostV1Avatars200JSONResponseBody2Voice0PresetId = "aurora"
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdBlake    PostV1Avatars200JSONResponseBody2Voice0PresetId = "blake"
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdClara    PostV1Avatars200JSONResponseBody2Voice0PresetId = "clara"
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdDavid    PostV1Avatars200JSONResponseBody2Voice0PresetId = "david"
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdDrew     PostV1Avatars200JSONResponseBody2Voice0PresetId = "drew"
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdEmma     PostV1Avatars200JSONResponseBody2Voice0PresetId = "emma"
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdFelix    PostV1Avatars200JSONResponseBody2Voice0PresetId = "felix"
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdGeorgia  PostV1Avatars200JSONResponseBody2Voice0PresetId = "georgia"
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdJasper   PostV1Avatars200JSONResponseBody2Voice0PresetId = "jasper"
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdLeo      PostV1Avatars200JSONResponseBody2Voice0PresetId = "leo"
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdLuna     PostV1Avatars200JSONResponseBody2Voice0PresetId = "luna"
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdMarcus   PostV1Avatars200JSONResponseBody2Voice0PresetId = "marcus"
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdMax      PostV1Avatars200JSONResponseBody2Voice0PresetId = "max"
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdMaya     PostV1Avatars200JSONResponseBody2Voice0PresetId = "maya"
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdMia      PostV1Avatars200JSONResponseBody2Voice0PresetId = "mia"
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdMorgan   PostV1Avatars200JSONResponseBody2Voice0PresetId = "morgan"
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdNathan   PostV1Avatars200JSONResponseBody2Voice0PresetId = "nathan"
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdNina     PostV1Avatars200JSONResponseBody2Voice0PresetId = "nina"
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdPetra    PostV1Avatars200JSONResponseBody2Voice0PresetId = "petra"
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdRoman    PostV1Avatars200JSONResponseBody2Voice0PresetId = "roman"
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdRuby     PostV1Avatars200JSONResponseBody2Voice0PresetId = "ruby"
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdSam      PostV1Avatars200JSONResponseBody2Voice0PresetId = "sam"
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdSkye     PostV1Avatars200JSONResponseBody2Voice0PresetId = "skye"
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdSummer   PostV1Avatars200JSONResponseBody2Voice0PresetId = "summer"
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdVictoria PostV1Avatars200JSONResponseBody2Voice0PresetId = "victoria"
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdVincent  PostV1Avatars200JSONResponseBody2Voice0PresetId = "vincent"
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdViolet   PostV1Avatars200JSONResponseBody2Voice0PresetId = "violet"
-	PostV1Avatars200JSONResponseBody2Voice0PresetIdZach     PostV1Avatars200JSONResponseBody2Voice0PresetId = "zach"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0Adam     PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "adam"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0Adrian   PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "adrian"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0Aurora   PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "aurora"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0Blake    PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "blake"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0Clara    PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "clara"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0David    PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "david"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0Drew     PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "drew"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0Emma     PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "emma"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0Felix    PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "felix"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0Georgia  PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "georgia"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0Jasper   PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "jasper"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0Leo      PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "leo"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0Luna     PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "luna"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0Marcus   PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "marcus"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0Max      PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "max"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0Maya     PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "maya"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0Mia      PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "mia"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0Morgan   PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "morgan"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0Nathan   PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "nathan"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0Nina     PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "nina"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0Petra    PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "petra"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0Roman    PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "roman"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0Ruby     PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "ruby"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0Sam      PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "sam"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0Skye     PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "skye"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0Summer   PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "summer"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0Victoria PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "victoria"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0Vincent  PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "vincent"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0Violet   PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "violet"
+	PostV1Avatars200JSONResponseBody2Voice0PresetId0Zach     PostV1Avatars200JSONResponseBody2Voice0PresetId0 = "zach"
 )
 
-// Valid indicates whether the value is a known member of the PostV1Avatars200JSONResponseBody2Voice0PresetId enum.
-func (e PostV1Avatars200JSONResponseBody2Voice0PresetId) Valid() bool {
+// Valid indicates whether the value is a known member of the PostV1Avatars200JSONResponseBody2Voice0PresetId0 enum.
+func (e PostV1Avatars200JSONResponseBody2Voice0PresetId0) Valid() bool {
 	switch e {
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdAdam:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0Adam:
 		return true
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdAdrian:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0Adrian:
 		return true
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdAurora:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0Aurora:
 		return true
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdBlake:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0Blake:
 		return true
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdClara:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0Clara:
 		return true
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdDavid:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0David:
 		return true
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdDrew:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0Drew:
 		return true
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdEmma:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0Emma:
 		return true
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdFelix:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0Felix:
 		return true
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdGeorgia:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0Georgia:
 		return true
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdJasper:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0Jasper:
 		return true
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdLeo:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0Leo:
 		return true
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdLuna:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0Luna:
 		return true
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdMarcus:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0Marcus:
 		return true
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdMax:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0Max:
 		return true
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdMaya:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0Maya:
 		return true
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdMia:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0Mia:
 		return true
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdMorgan:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0Morgan:
 		return true
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdNathan:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0Nathan:
 		return true
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdNina:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0Nina:
 		return true
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdPetra:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0Petra:
 		return true
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdRoman:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0Roman:
 		return true
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdRuby:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0Ruby:
 		return true
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdSam:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0Sam:
 		return true
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdSkye:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0Skye:
 		return true
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdSummer:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0Summer:
 		return true
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdVictoria:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0Victoria:
 		return true
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdVincent:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0Vincent:
 		return true
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdViolet:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0Violet:
 		return true
-	case PostV1Avatars200JSONResponseBody2Voice0PresetIdZach:
+	case PostV1Avatars200JSONResponseBody2Voice0PresetId0Zach:
 		return true
 	default:
 		return false
@@ -2133,102 +2133,102 @@ func (e GetV1AvatarsId200JSONResponseBody0Status) Valid() bool {
 	}
 }
 
-// Defines values for GetV1AvatarsId200JSONResponseBody0Voice0PresetId.
+// Defines values for GetV1AvatarsId200JSONResponseBody0Voice0PresetId0.
 const (
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdAdam     GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "adam"
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdAdrian   GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "adrian"
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdAurora   GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "aurora"
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdBlake    GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "blake"
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdClara    GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "clara"
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdDavid    GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "david"
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdDrew     GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "drew"
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdEmma     GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "emma"
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdFelix    GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "felix"
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdGeorgia  GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "georgia"
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdJasper   GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "jasper"
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdLeo      GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "leo"
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdLuna     GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "luna"
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdMarcus   GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "marcus"
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdMax      GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "max"
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdMaya     GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "maya"
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdMia      GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "mia"
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdMorgan   GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "morgan"
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdNathan   GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "nathan"
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdNina     GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "nina"
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdPetra    GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "petra"
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdRoman    GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "roman"
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdRuby     GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "ruby"
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdSam      GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "sam"
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdSkye     GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "skye"
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdSummer   GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "summer"
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdVictoria GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "victoria"
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdVincent  GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "vincent"
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdViolet   GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "violet"
-	GetV1AvatarsId200JSONResponseBody0Voice0PresetIdZach     GetV1AvatarsId200JSONResponseBody0Voice0PresetId = "zach"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Adam     GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "adam"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Adrian   GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "adrian"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Aurora   GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "aurora"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Blake    GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "blake"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Clara    GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "clara"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0David    GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "david"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Drew     GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "drew"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Emma     GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "emma"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Felix    GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "felix"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Georgia  GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "georgia"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Jasper   GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "jasper"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Leo      GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "leo"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Luna     GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "luna"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Marcus   GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "marcus"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Max      GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "max"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Maya     GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "maya"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Mia      GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "mia"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Morgan   GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "morgan"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Nathan   GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "nathan"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Nina     GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "nina"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Petra    GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "petra"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Roman    GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "roman"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Ruby     GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "ruby"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Sam      GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "sam"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Skye     GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "skye"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Summer   GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "summer"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Victoria GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "victoria"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Vincent  GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "vincent"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Violet   GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "violet"
+	GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Zach     GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "zach"
 )
 
-// Valid indicates whether the value is a known member of the GetV1AvatarsId200JSONResponseBody0Voice0PresetId enum.
-func (e GetV1AvatarsId200JSONResponseBody0Voice0PresetId) Valid() bool {
+// Valid indicates whether the value is a known member of the GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 enum.
+func (e GetV1AvatarsId200JSONResponseBody0Voice0PresetId0) Valid() bool {
 	switch e {
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdAdam:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Adam:
 		return true
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdAdrian:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Adrian:
 		return true
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdAurora:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Aurora:
 		return true
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdBlake:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Blake:
 		return true
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdClara:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Clara:
 		return true
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdDavid:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0David:
 		return true
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdDrew:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Drew:
 		return true
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdEmma:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Emma:
 		return true
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdFelix:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Felix:
 		return true
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdGeorgia:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Georgia:
 		return true
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdJasper:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Jasper:
 		return true
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdLeo:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Leo:
 		return true
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdLuna:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Luna:
 		return true
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdMarcus:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Marcus:
 		return true
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdMax:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Max:
 		return true
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdMaya:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Maya:
 		return true
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdMia:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Mia:
 		return true
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdMorgan:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Morgan:
 		return true
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdNathan:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Nathan:
 		return true
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdNina:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Nina:
 		return true
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdPetra:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Petra:
 		return true
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdRoman:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Roman:
 		return true
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdRuby:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Ruby:
 		return true
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdSam:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Sam:
 		return true
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdSkye:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Skye:
 		return true
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdSummer:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Summer:
 		return true
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdVictoria:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Victoria:
 		return true
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdVincent:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Vincent:
 		return true
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdViolet:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Violet:
 		return true
-	case GetV1AvatarsId200JSONResponseBody0Voice0PresetIdZach:
+	case GetV1AvatarsId200JSONResponseBody0Voice0PresetId0Zach:
 		return true
 	default:
 		return false
@@ -2280,102 +2280,102 @@ func (e GetV1AvatarsId200JSONResponseBody1Status) Valid() bool {
 	}
 }
 
-// Defines values for GetV1AvatarsId200JSONResponseBody1Voice0PresetId.
+// Defines values for GetV1AvatarsId200JSONResponseBody1Voice0PresetId0.
 const (
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdAdam     GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "adam"
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdAdrian   GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "adrian"
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdAurora   GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "aurora"
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdBlake    GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "blake"
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdClara    GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "clara"
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdDavid    GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "david"
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdDrew     GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "drew"
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdEmma     GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "emma"
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdFelix    GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "felix"
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdGeorgia  GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "georgia"
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdJasper   GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "jasper"
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdLeo      GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "leo"
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdLuna     GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "luna"
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdMarcus   GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "marcus"
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdMax      GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "max"
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdMaya     GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "maya"
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdMia      GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "mia"
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdMorgan   GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "morgan"
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdNathan   GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "nathan"
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdNina     GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "nina"
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdPetra    GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "petra"
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdRoman    GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "roman"
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdRuby     GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "ruby"
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdSam      GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "sam"
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdSkye     GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "skye"
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdSummer   GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "summer"
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdVictoria GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "victoria"
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdVincent  GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "vincent"
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdViolet   GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "violet"
-	GetV1AvatarsId200JSONResponseBody1Voice0PresetIdZach     GetV1AvatarsId200JSONResponseBody1Voice0PresetId = "zach"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Adam     GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "adam"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Adrian   GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "adrian"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Aurora   GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "aurora"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Blake    GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "blake"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Clara    GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "clara"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0David    GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "david"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Drew     GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "drew"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Emma     GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "emma"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Felix    GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "felix"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Georgia  GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "georgia"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Jasper   GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "jasper"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Leo      GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "leo"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Luna     GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "luna"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Marcus   GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "marcus"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Max      GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "max"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Maya     GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "maya"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Mia      GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "mia"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Morgan   GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "morgan"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Nathan   GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "nathan"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Nina     GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "nina"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Petra    GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "petra"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Roman    GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "roman"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Ruby     GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "ruby"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Sam      GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "sam"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Skye     GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "skye"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Summer   GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "summer"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Victoria GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "victoria"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Vincent  GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "vincent"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Violet   GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "violet"
+	GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Zach     GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "zach"
 )
 
-// Valid indicates whether the value is a known member of the GetV1AvatarsId200JSONResponseBody1Voice0PresetId enum.
-func (e GetV1AvatarsId200JSONResponseBody1Voice0PresetId) Valid() bool {
+// Valid indicates whether the value is a known member of the GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 enum.
+func (e GetV1AvatarsId200JSONResponseBody1Voice0PresetId0) Valid() bool {
 	switch e {
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdAdam:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Adam:
 		return true
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdAdrian:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Adrian:
 		return true
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdAurora:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Aurora:
 		return true
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdBlake:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Blake:
 		return true
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdClara:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Clara:
 		return true
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdDavid:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0David:
 		return true
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdDrew:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Drew:
 		return true
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdEmma:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Emma:
 		return true
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdFelix:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Felix:
 		return true
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdGeorgia:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Georgia:
 		return true
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdJasper:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Jasper:
 		return true
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdLeo:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Leo:
 		return true
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdLuna:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Luna:
 		return true
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdMarcus:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Marcus:
 		return true
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdMax:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Max:
 		return true
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdMaya:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Maya:
 		return true
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdMia:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Mia:
 		return true
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdMorgan:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Morgan:
 		return true
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdNathan:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Nathan:
 		return true
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdNina:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Nina:
 		return true
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdPetra:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Petra:
 		return true
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdRoman:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Roman:
 		return true
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdRuby:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Ruby:
 		return true
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdSam:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Sam:
 		return true
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdSkye:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Skye:
 		return true
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdSummer:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Summer:
 		return true
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdVictoria:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Victoria:
 		return true
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdVincent:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Vincent:
 		return true
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdViolet:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Violet:
 		return true
-	case GetV1AvatarsId200JSONResponseBody1Voice0PresetIdZach:
+	case GetV1AvatarsId200JSONResponseBody1Voice0PresetId0Zach:
 		return true
 	default:
 		return false
@@ -2427,102 +2427,102 @@ func (e GetV1AvatarsId200JSONResponseBody2Status) Valid() bool {
 	}
 }
 
-// Defines values for GetV1AvatarsId200JSONResponseBody2Voice0PresetId.
+// Defines values for GetV1AvatarsId200JSONResponseBody2Voice0PresetId0.
 const (
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdAdam     GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "adam"
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdAdrian   GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "adrian"
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdAurora   GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "aurora"
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdBlake    GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "blake"
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdClara    GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "clara"
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdDavid    GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "david"
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdDrew     GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "drew"
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdEmma     GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "emma"
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdFelix    GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "felix"
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdGeorgia  GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "georgia"
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdJasper   GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "jasper"
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdLeo      GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "leo"
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdLuna     GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "luna"
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdMarcus   GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "marcus"
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdMax      GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "max"
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdMaya     GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "maya"
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdMia      GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "mia"
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdMorgan   GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "morgan"
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdNathan   GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "nathan"
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdNina     GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "nina"
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdPetra    GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "petra"
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdRoman    GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "roman"
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdRuby     GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "ruby"
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdSam      GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "sam"
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdSkye     GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "skye"
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdSummer   GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "summer"
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdVictoria GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "victoria"
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdVincent  GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "vincent"
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdViolet   GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "violet"
-	GetV1AvatarsId200JSONResponseBody2Voice0PresetIdZach     GetV1AvatarsId200JSONResponseBody2Voice0PresetId = "zach"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Adam     GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "adam"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Adrian   GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "adrian"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Aurora   GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "aurora"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Blake    GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "blake"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Clara    GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "clara"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0David    GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "david"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Drew     GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "drew"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Emma     GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "emma"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Felix    GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "felix"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Georgia  GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "georgia"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Jasper   GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "jasper"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Leo      GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "leo"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Luna     GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "luna"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Marcus   GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "marcus"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Max      GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "max"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Maya     GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "maya"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Mia      GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "mia"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Morgan   GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "morgan"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Nathan   GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "nathan"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Nina     GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "nina"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Petra    GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "petra"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Roman    GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "roman"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Ruby     GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "ruby"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Sam      GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "sam"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Skye     GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "skye"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Summer   GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "summer"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Victoria GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "victoria"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Vincent  GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "vincent"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Violet   GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "violet"
+	GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Zach     GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "zach"
 )
 
-// Valid indicates whether the value is a known member of the GetV1AvatarsId200JSONResponseBody2Voice0PresetId enum.
-func (e GetV1AvatarsId200JSONResponseBody2Voice0PresetId) Valid() bool {
+// Valid indicates whether the value is a known member of the GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 enum.
+func (e GetV1AvatarsId200JSONResponseBody2Voice0PresetId0) Valid() bool {
 	switch e {
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdAdam:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Adam:
 		return true
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdAdrian:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Adrian:
 		return true
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdAurora:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Aurora:
 		return true
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdBlake:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Blake:
 		return true
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdClara:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Clara:
 		return true
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdDavid:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0David:
 		return true
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdDrew:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Drew:
 		return true
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdEmma:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Emma:
 		return true
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdFelix:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Felix:
 		return true
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdGeorgia:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Georgia:
 		return true
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdJasper:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Jasper:
 		return true
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdLeo:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Leo:
 		return true
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdLuna:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Luna:
 		return true
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdMarcus:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Marcus:
 		return true
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdMax:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Max:
 		return true
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdMaya:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Maya:
 		return true
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdMia:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Mia:
 		return true
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdMorgan:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Morgan:
 		return true
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdNathan:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Nathan:
 		return true
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdNina:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Nina:
 		return true
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdPetra:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Petra:
 		return true
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdRoman:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Roman:
 		return true
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdRuby:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Ruby:
 		return true
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdSam:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Sam:
 		return true
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdSkye:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Skye:
 		return true
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdSummer:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Summer:
 		return true
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdVictoria:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Victoria:
 		return true
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdVincent:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Vincent:
 		return true
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdViolet:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Violet:
 		return true
-	case GetV1AvatarsId200JSONResponseBody2Voice0PresetIdZach:
+	case GetV1AvatarsId200JSONResponseBody2Voice0PresetId0Zach:
 		return true
 	default:
 		return false
@@ -2724,102 +2724,102 @@ func (e PatchV1AvatarsId200JSONResponseBody0Status) Valid() bool {
 	}
 }
 
-// Defines values for PatchV1AvatarsId200JSONResponseBody0Voice0PresetId.
+// Defines values for PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0.
 const (
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdAdam     PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "adam"
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdAdrian   PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "adrian"
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdAurora   PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "aurora"
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdBlake    PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "blake"
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdClara    PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "clara"
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdDavid    PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "david"
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdDrew     PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "drew"
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdEmma     PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "emma"
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdFelix    PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "felix"
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdGeorgia  PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "georgia"
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdJasper   PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "jasper"
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdLeo      PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "leo"
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdLuna     PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "luna"
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdMarcus   PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "marcus"
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdMax      PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "max"
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdMaya     PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "maya"
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdMia      PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "mia"
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdMorgan   PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "morgan"
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdNathan   PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "nathan"
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdNina     PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "nina"
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdPetra    PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "petra"
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdRoman    PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "roman"
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdRuby     PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "ruby"
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdSam      PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "sam"
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdSkye     PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "skye"
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdSummer   PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "summer"
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdVictoria PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "victoria"
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdVincent  PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "vincent"
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdViolet   PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "violet"
-	PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdZach     PatchV1AvatarsId200JSONResponseBody0Voice0PresetId = "zach"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Adam     PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "adam"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Adrian   PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "adrian"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Aurora   PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "aurora"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Blake    PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "blake"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Clara    PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "clara"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0David    PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "david"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Drew     PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "drew"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Emma     PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "emma"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Felix    PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "felix"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Georgia  PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "georgia"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Jasper   PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "jasper"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Leo      PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "leo"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Luna     PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "luna"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Marcus   PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "marcus"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Max      PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "max"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Maya     PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "maya"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Mia      PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "mia"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Morgan   PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "morgan"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Nathan   PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "nathan"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Nina     PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "nina"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Petra    PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "petra"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Roman    PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "roman"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Ruby     PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "ruby"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Sam      PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "sam"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Skye     PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "skye"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Summer   PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "summer"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Victoria PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "victoria"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Vincent  PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "vincent"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Violet   PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "violet"
+	PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Zach     PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 = "zach"
 )
 
-// Valid indicates whether the value is a known member of the PatchV1AvatarsId200JSONResponseBody0Voice0PresetId enum.
-func (e PatchV1AvatarsId200JSONResponseBody0Voice0PresetId) Valid() bool {
+// Valid indicates whether the value is a known member of the PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 enum.
+func (e PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0) Valid() bool {
 	switch e {
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdAdam:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Adam:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdAdrian:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Adrian:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdAurora:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Aurora:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdBlake:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Blake:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdClara:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Clara:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdDavid:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0David:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdDrew:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Drew:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdEmma:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Emma:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdFelix:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Felix:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdGeorgia:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Georgia:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdJasper:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Jasper:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdLeo:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Leo:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdLuna:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Luna:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdMarcus:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Marcus:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdMax:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Max:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdMaya:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Maya:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdMia:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Mia:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdMorgan:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Morgan:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdNathan:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Nathan:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdNina:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Nina:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdPetra:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Petra:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdRoman:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Roman:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdRuby:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Ruby:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdSam:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Sam:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdSkye:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Skye:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdSummer:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Summer:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdVictoria:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Victoria:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdVincent:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Vincent:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdViolet:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Violet:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetIdZach:
+	case PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0Zach:
 		return true
 	default:
 		return false
@@ -2871,102 +2871,102 @@ func (e PatchV1AvatarsId200JSONResponseBody1Status) Valid() bool {
 	}
 }
 
-// Defines values for PatchV1AvatarsId200JSONResponseBody1Voice0PresetId.
+// Defines values for PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0.
 const (
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdAdam     PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "adam"
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdAdrian   PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "adrian"
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdAurora   PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "aurora"
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdBlake    PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "blake"
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdClara    PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "clara"
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdDavid    PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "david"
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdDrew     PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "drew"
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdEmma     PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "emma"
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdFelix    PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "felix"
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdGeorgia  PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "georgia"
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdJasper   PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "jasper"
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdLeo      PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "leo"
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdLuna     PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "luna"
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdMarcus   PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "marcus"
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdMax      PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "max"
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdMaya     PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "maya"
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdMia      PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "mia"
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdMorgan   PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "morgan"
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdNathan   PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "nathan"
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdNina     PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "nina"
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdPetra    PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "petra"
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdRoman    PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "roman"
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdRuby     PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "ruby"
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdSam      PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "sam"
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdSkye     PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "skye"
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdSummer   PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "summer"
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdVictoria PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "victoria"
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdVincent  PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "vincent"
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdViolet   PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "violet"
-	PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdZach     PatchV1AvatarsId200JSONResponseBody1Voice0PresetId = "zach"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Adam     PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "adam"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Adrian   PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "adrian"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Aurora   PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "aurora"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Blake    PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "blake"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Clara    PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "clara"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0David    PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "david"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Drew     PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "drew"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Emma     PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "emma"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Felix    PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "felix"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Georgia  PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "georgia"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Jasper   PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "jasper"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Leo      PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "leo"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Luna     PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "luna"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Marcus   PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "marcus"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Max      PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "max"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Maya     PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "maya"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Mia      PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "mia"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Morgan   PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "morgan"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Nathan   PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "nathan"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Nina     PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "nina"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Petra    PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "petra"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Roman    PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "roman"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Ruby     PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "ruby"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Sam      PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "sam"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Skye     PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "skye"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Summer   PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "summer"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Victoria PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "victoria"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Vincent  PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "vincent"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Violet   PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "violet"
+	PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Zach     PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 = "zach"
 )
 
-// Valid indicates whether the value is a known member of the PatchV1AvatarsId200JSONResponseBody1Voice0PresetId enum.
-func (e PatchV1AvatarsId200JSONResponseBody1Voice0PresetId) Valid() bool {
+// Valid indicates whether the value is a known member of the PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 enum.
+func (e PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0) Valid() bool {
 	switch e {
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdAdam:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Adam:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdAdrian:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Adrian:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdAurora:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Aurora:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdBlake:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Blake:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdClara:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Clara:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdDavid:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0David:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdDrew:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Drew:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdEmma:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Emma:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdFelix:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Felix:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdGeorgia:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Georgia:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdJasper:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Jasper:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdLeo:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Leo:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdLuna:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Luna:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdMarcus:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Marcus:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdMax:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Max:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdMaya:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Maya:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdMia:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Mia:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdMorgan:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Morgan:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdNathan:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Nathan:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdNina:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Nina:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdPetra:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Petra:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdRoman:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Roman:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdRuby:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Ruby:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdSam:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Sam:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdSkye:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Skye:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdSummer:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Summer:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdVictoria:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Victoria:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdVincent:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Vincent:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdViolet:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Violet:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetIdZach:
+	case PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0Zach:
 		return true
 	default:
 		return false
@@ -3018,102 +3018,102 @@ func (e PatchV1AvatarsId200JSONResponseBody2Status) Valid() bool {
 	}
 }
 
-// Defines values for PatchV1AvatarsId200JSONResponseBody2Voice0PresetId.
+// Defines values for PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0.
 const (
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdAdam     PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "adam"
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdAdrian   PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "adrian"
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdAurora   PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "aurora"
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdBlake    PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "blake"
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdClara    PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "clara"
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdDavid    PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "david"
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdDrew     PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "drew"
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdEmma     PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "emma"
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdFelix    PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "felix"
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdGeorgia  PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "georgia"
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdJasper   PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "jasper"
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdLeo      PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "leo"
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdLuna     PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "luna"
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdMarcus   PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "marcus"
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdMax      PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "max"
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdMaya     PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "maya"
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdMia      PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "mia"
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdMorgan   PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "morgan"
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdNathan   PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "nathan"
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdNina     PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "nina"
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdPetra    PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "petra"
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdRoman    PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "roman"
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdRuby     PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "ruby"
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdSam      PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "sam"
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdSkye     PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "skye"
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdSummer   PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "summer"
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdVictoria PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "victoria"
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdVincent  PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "vincent"
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdViolet   PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "violet"
-	PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdZach     PatchV1AvatarsId200JSONResponseBody2Voice0PresetId = "zach"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Adam     PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "adam"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Adrian   PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "adrian"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Aurora   PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "aurora"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Blake    PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "blake"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Clara    PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "clara"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0David    PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "david"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Drew     PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "drew"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Emma     PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "emma"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Felix    PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "felix"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Georgia  PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "georgia"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Jasper   PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "jasper"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Leo      PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "leo"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Luna     PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "luna"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Marcus   PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "marcus"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Max      PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "max"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Maya     PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "maya"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Mia      PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "mia"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Morgan   PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "morgan"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Nathan   PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "nathan"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Nina     PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "nina"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Petra    PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "petra"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Roman    PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "roman"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Ruby     PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "ruby"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Sam      PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "sam"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Skye     PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "skye"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Summer   PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "summer"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Victoria PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "victoria"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Vincent  PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "vincent"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Violet   PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "violet"
+	PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Zach     PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 = "zach"
 )
 
-// Valid indicates whether the value is a known member of the PatchV1AvatarsId200JSONResponseBody2Voice0PresetId enum.
-func (e PatchV1AvatarsId200JSONResponseBody2Voice0PresetId) Valid() bool {
+// Valid indicates whether the value is a known member of the PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 enum.
+func (e PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0) Valid() bool {
 	switch e {
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdAdam:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Adam:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdAdrian:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Adrian:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdAurora:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Aurora:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdBlake:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Blake:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdClara:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Clara:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdDavid:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0David:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdDrew:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Drew:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdEmma:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Emma:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdFelix:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Felix:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdGeorgia:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Georgia:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdJasper:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Jasper:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdLeo:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Leo:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdLuna:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Luna:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdMarcus:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Marcus:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdMax:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Max:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdMaya:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Maya:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdMia:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Mia:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdMorgan:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Morgan:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdNathan:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Nathan:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdNina:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Nina:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdPetra:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Petra:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdRoman:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Roman:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdRuby:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Ruby:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdSam:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Sam:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdSkye:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Skye:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdSummer:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Summer:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdVictoria:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Victoria:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdVincent:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Vincent:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdViolet:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Violet:
 		return true
-	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetIdZach:
+	case PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0Zach:
 		return true
 	default:
 		return false
@@ -9117,6 +9117,24 @@ func (e PostV1ImageToVideoJSONBody30Model) Valid() bool {
 	}
 }
 
+// Defines values for PostV1ImageToVideoJSONBody30PromptImage1Position.
+const (
+	PostV1ImageToVideoJSONBody30PromptImage1PositionFirst PostV1ImageToVideoJSONBody30PromptImage1Position = "first"
+	PostV1ImageToVideoJSONBody30PromptImage1PositionLast  PostV1ImageToVideoJSONBody30PromptImage1Position = "last"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToVideoJSONBody30PromptImage1Position enum.
+func (e PostV1ImageToVideoJSONBody30PromptImage1Position) Valid() bool {
+	switch e {
+	case PostV1ImageToVideoJSONBody30PromptImage1PositionFirst:
+		return true
+	case PostV1ImageToVideoJSONBody30PromptImage1PositionLast:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1ImageToVideoJSONBody30Ratio.
 const (
 	PostV1ImageToVideoJSONBody30RatioAuto1080p PostV1ImageToVideoJSONBody30Ratio = "auto_1080p"
@@ -9231,6 +9249,24 @@ const (
 func (e PostV1ImageToVideoJSONBody31Model) Valid() bool {
 	switch e {
 	case PostV1ImageToVideoJSONBody31ModelHappywanPrime:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToVideoJSONBody31PromptImage1Position.
+const (
+	PostV1ImageToVideoJSONBody31PromptImage1PositionFirst PostV1ImageToVideoJSONBody31PromptImage1Position = "first"
+	PostV1ImageToVideoJSONBody31PromptImage1PositionLast  PostV1ImageToVideoJSONBody31PromptImage1Position = "last"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToVideoJSONBody31PromptImage1Position enum.
+func (e PostV1ImageToVideoJSONBody31PromptImage1Position) Valid() bool {
+	switch e {
+	case PostV1ImageToVideoJSONBody31PromptImage1PositionFirst:
+		return true
+	case PostV1ImageToVideoJSONBody31PromptImage1PositionLast:
 		return true
 	default:
 		return false
@@ -33545,7 +33581,7 @@ type PostV1AudioToAudioJSONBody0 struct {
 	Model        PostV1AudioToAudioJSONBody0Model         `json:"model"`
 	OutputFormat *PostV1AudioToAudioJSONBody0OutputFormat `json:"outputFormat,omitempty"`
 
-	// PromptText The complete text to speak, with optional speaker and delivery directions, or the tracks to extract for stem separation.
+	// PromptText The tracks to extract for stem separation.
 	PromptText string                                 `json:"promptText"`
 	SampleRate *PostV1AudioToAudioJSONBody0SampleRate `json:"sampleRate,omitempty"`
 }
@@ -34340,13 +34376,21 @@ type GetV1Avatars200JSONResponseBodyData0Voice0 struct {
 	// Name The display name of the voice.
 	Name string `json:"name"`
 
-	// PresetId The preset voice identifier.
-	PresetId GetV1Avatars200JSONResponseBodyData0Voice0PresetId `json:"presetId"`
-	Type     GetV1Avatars200JSONResponseBodyData0Voice0Type     `json:"type"`
+	// PresetId The preset voice identifier. New voices may be added over time.
+	PresetId GetV1Avatars200JSONResponseBody_Data_0_Voice_0_PresetId `json:"presetId"`
+	Type     GetV1Avatars200JSONResponseBodyData0Voice0Type          `json:"type"`
 }
 
-// GetV1Avatars200JSONResponseBodyData0Voice0PresetId defines parameters for GetV1Avatars.
-type GetV1Avatars200JSONResponseBodyData0Voice0PresetId string
+// GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 defines parameters for GetV1Avatars.
+type GetV1Avatars200JSONResponseBodyData0Voice0PresetId0 string
+
+// GetV1Avatars200JSONResponseBodyData0Voice0PresetId1 defines parameters for GetV1Avatars.
+type GetV1Avatars200JSONResponseBodyData0Voice0PresetId1 = string
+
+// GetV1Avatars200JSONResponseBody_Data_0_Voice_0_PresetId defines parameters for GetV1Avatars.
+type GetV1Avatars200JSONResponseBody_Data_0_Voice_0_PresetId struct {
+	union json.RawMessage
+}
 
 // GetV1Avatars200JSONResponseBodyData0Voice0Type defines parameters for GetV1Avatars.
 type GetV1Avatars200JSONResponseBodyData0Voice0Type string
@@ -34420,13 +34464,21 @@ type GetV1Avatars200JSONResponseBodyData1Voice0 struct {
 	// Name The display name of the voice.
 	Name string `json:"name"`
 
-	// PresetId The preset voice identifier.
-	PresetId GetV1Avatars200JSONResponseBodyData1Voice0PresetId `json:"presetId"`
-	Type     GetV1Avatars200JSONResponseBodyData1Voice0Type     `json:"type"`
+	// PresetId The preset voice identifier. New voices may be added over time.
+	PresetId GetV1Avatars200JSONResponseBody_Data_1_Voice_0_PresetId `json:"presetId"`
+	Type     GetV1Avatars200JSONResponseBodyData1Voice0Type          `json:"type"`
 }
 
-// GetV1Avatars200JSONResponseBodyData1Voice0PresetId defines parameters for GetV1Avatars.
-type GetV1Avatars200JSONResponseBodyData1Voice0PresetId string
+// GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 defines parameters for GetV1Avatars.
+type GetV1Avatars200JSONResponseBodyData1Voice0PresetId0 string
+
+// GetV1Avatars200JSONResponseBodyData1Voice0PresetId1 defines parameters for GetV1Avatars.
+type GetV1Avatars200JSONResponseBodyData1Voice0PresetId1 = string
+
+// GetV1Avatars200JSONResponseBody_Data_1_Voice_0_PresetId defines parameters for GetV1Avatars.
+type GetV1Avatars200JSONResponseBody_Data_1_Voice_0_PresetId struct {
+	union json.RawMessage
+}
 
 // GetV1Avatars200JSONResponseBodyData1Voice0Type defines parameters for GetV1Avatars.
 type GetV1Avatars200JSONResponseBodyData1Voice0Type string
@@ -34503,13 +34555,21 @@ type GetV1Avatars200JSONResponseBodyData2Voice0 struct {
 	// Name The display name of the voice.
 	Name string `json:"name"`
 
-	// PresetId The preset voice identifier.
-	PresetId GetV1Avatars200JSONResponseBodyData2Voice0PresetId `json:"presetId"`
-	Type     GetV1Avatars200JSONResponseBodyData2Voice0Type     `json:"type"`
+	// PresetId The preset voice identifier. New voices may be added over time.
+	PresetId GetV1Avatars200JSONResponseBody_Data_2_Voice_0_PresetId `json:"presetId"`
+	Type     GetV1Avatars200JSONResponseBodyData2Voice0Type          `json:"type"`
 }
 
-// GetV1Avatars200JSONResponseBodyData2Voice0PresetId defines parameters for GetV1Avatars.
-type GetV1Avatars200JSONResponseBodyData2Voice0PresetId string
+// GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 defines parameters for GetV1Avatars.
+type GetV1Avatars200JSONResponseBodyData2Voice0PresetId0 string
+
+// GetV1Avatars200JSONResponseBodyData2Voice0PresetId1 defines parameters for GetV1Avatars.
+type GetV1Avatars200JSONResponseBodyData2Voice0PresetId1 = string
+
+// GetV1Avatars200JSONResponseBody_Data_2_Voice_0_PresetId defines parameters for GetV1Avatars.
+type GetV1Avatars200JSONResponseBody_Data_2_Voice_0_PresetId struct {
+	union json.RawMessage
+}
 
 // GetV1Avatars200JSONResponseBodyData2Voice0Type defines parameters for GetV1Avatars.
 type GetV1Avatars200JSONResponseBodyData2Voice0Type string
@@ -34657,13 +34717,21 @@ type PostV1Avatars200JSONResponseBody0Voice0 struct {
 	// Name The display name of the voice.
 	Name string `json:"name"`
 
-	// PresetId The preset voice identifier.
-	PresetId PostV1Avatars200JSONResponseBody0Voice0PresetId `json:"presetId"`
-	Type     PostV1Avatars200JSONResponseBody0Voice0Type     `json:"type"`
+	// PresetId The preset voice identifier. New voices may be added over time.
+	PresetId PostV1Avatars200JSONResponseBody_0_Voice_0_PresetId `json:"presetId"`
+	Type     PostV1Avatars200JSONResponseBody0Voice0Type         `json:"type"`
 }
 
-// PostV1Avatars200JSONResponseBody0Voice0PresetId defines parameters for PostV1Avatars.
-type PostV1Avatars200JSONResponseBody0Voice0PresetId string
+// PostV1Avatars200JSONResponseBody0Voice0PresetId0 defines parameters for PostV1Avatars.
+type PostV1Avatars200JSONResponseBody0Voice0PresetId0 string
+
+// PostV1Avatars200JSONResponseBody0Voice0PresetId1 defines parameters for PostV1Avatars.
+type PostV1Avatars200JSONResponseBody0Voice0PresetId1 = string
+
+// PostV1Avatars200JSONResponseBody_0_Voice_0_PresetId defines parameters for PostV1Avatars.
+type PostV1Avatars200JSONResponseBody_0_Voice_0_PresetId struct {
+	union json.RawMessage
+}
 
 // PostV1Avatars200JSONResponseBody0Voice0Type defines parameters for PostV1Avatars.
 type PostV1Avatars200JSONResponseBody0Voice0Type string
@@ -34737,13 +34805,21 @@ type PostV1Avatars200JSONResponseBody1Voice0 struct {
 	// Name The display name of the voice.
 	Name string `json:"name"`
 
-	// PresetId The preset voice identifier.
-	PresetId PostV1Avatars200JSONResponseBody1Voice0PresetId `json:"presetId"`
-	Type     PostV1Avatars200JSONResponseBody1Voice0Type     `json:"type"`
+	// PresetId The preset voice identifier. New voices may be added over time.
+	PresetId PostV1Avatars200JSONResponseBody_1_Voice_0_PresetId `json:"presetId"`
+	Type     PostV1Avatars200JSONResponseBody1Voice0Type         `json:"type"`
 }
 
-// PostV1Avatars200JSONResponseBody1Voice0PresetId defines parameters for PostV1Avatars.
-type PostV1Avatars200JSONResponseBody1Voice0PresetId string
+// PostV1Avatars200JSONResponseBody1Voice0PresetId0 defines parameters for PostV1Avatars.
+type PostV1Avatars200JSONResponseBody1Voice0PresetId0 string
+
+// PostV1Avatars200JSONResponseBody1Voice0PresetId1 defines parameters for PostV1Avatars.
+type PostV1Avatars200JSONResponseBody1Voice0PresetId1 = string
+
+// PostV1Avatars200JSONResponseBody_1_Voice_0_PresetId defines parameters for PostV1Avatars.
+type PostV1Avatars200JSONResponseBody_1_Voice_0_PresetId struct {
+	union json.RawMessage
+}
 
 // PostV1Avatars200JSONResponseBody1Voice0Type defines parameters for PostV1Avatars.
 type PostV1Avatars200JSONResponseBody1Voice0Type string
@@ -34820,13 +34896,21 @@ type PostV1Avatars200JSONResponseBody2Voice0 struct {
 	// Name The display name of the voice.
 	Name string `json:"name"`
 
-	// PresetId The preset voice identifier.
-	PresetId PostV1Avatars200JSONResponseBody2Voice0PresetId `json:"presetId"`
-	Type     PostV1Avatars200JSONResponseBody2Voice0Type     `json:"type"`
+	// PresetId The preset voice identifier. New voices may be added over time.
+	PresetId PostV1Avatars200JSONResponseBody_2_Voice_0_PresetId `json:"presetId"`
+	Type     PostV1Avatars200JSONResponseBody2Voice0Type         `json:"type"`
 }
 
-// PostV1Avatars200JSONResponseBody2Voice0PresetId defines parameters for PostV1Avatars.
-type PostV1Avatars200JSONResponseBody2Voice0PresetId string
+// PostV1Avatars200JSONResponseBody2Voice0PresetId0 defines parameters for PostV1Avatars.
+type PostV1Avatars200JSONResponseBody2Voice0PresetId0 string
+
+// PostV1Avatars200JSONResponseBody2Voice0PresetId1 defines parameters for PostV1Avatars.
+type PostV1Avatars200JSONResponseBody2Voice0PresetId1 = string
+
+// PostV1Avatars200JSONResponseBody_2_Voice_0_PresetId defines parameters for PostV1Avatars.
+type PostV1Avatars200JSONResponseBody_2_Voice_0_PresetId struct {
+	union json.RawMessage
+}
 
 // PostV1Avatars200JSONResponseBody2Voice0Type defines parameters for PostV1Avatars.
 type PostV1Avatars200JSONResponseBody2Voice0Type string
@@ -34905,13 +34989,21 @@ type GetV1AvatarsId200JSONResponseBody0Voice0 struct {
 	// Name The display name of the voice.
 	Name string `json:"name"`
 
-	// PresetId The preset voice identifier.
-	PresetId GetV1AvatarsId200JSONResponseBody0Voice0PresetId `json:"presetId"`
-	Type     GetV1AvatarsId200JSONResponseBody0Voice0Type     `json:"type"`
+	// PresetId The preset voice identifier. New voices may be added over time.
+	PresetId GetV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId `json:"presetId"`
+	Type     GetV1AvatarsId200JSONResponseBody0Voice0Type         `json:"type"`
 }
 
-// GetV1AvatarsId200JSONResponseBody0Voice0PresetId defines parameters for GetV1AvatarsId.
-type GetV1AvatarsId200JSONResponseBody0Voice0PresetId string
+// GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 defines parameters for GetV1AvatarsId.
+type GetV1AvatarsId200JSONResponseBody0Voice0PresetId0 string
+
+// GetV1AvatarsId200JSONResponseBody0Voice0PresetId1 defines parameters for GetV1AvatarsId.
+type GetV1AvatarsId200JSONResponseBody0Voice0PresetId1 = string
+
+// GetV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId defines parameters for GetV1AvatarsId.
+type GetV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId struct {
+	union json.RawMessage
+}
 
 // GetV1AvatarsId200JSONResponseBody0Voice0Type defines parameters for GetV1AvatarsId.
 type GetV1AvatarsId200JSONResponseBody0Voice0Type string
@@ -34985,13 +35077,21 @@ type GetV1AvatarsId200JSONResponseBody1Voice0 struct {
 	// Name The display name of the voice.
 	Name string `json:"name"`
 
-	// PresetId The preset voice identifier.
-	PresetId GetV1AvatarsId200JSONResponseBody1Voice0PresetId `json:"presetId"`
-	Type     GetV1AvatarsId200JSONResponseBody1Voice0Type     `json:"type"`
+	// PresetId The preset voice identifier. New voices may be added over time.
+	PresetId GetV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId `json:"presetId"`
+	Type     GetV1AvatarsId200JSONResponseBody1Voice0Type         `json:"type"`
 }
 
-// GetV1AvatarsId200JSONResponseBody1Voice0PresetId defines parameters for GetV1AvatarsId.
-type GetV1AvatarsId200JSONResponseBody1Voice0PresetId string
+// GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 defines parameters for GetV1AvatarsId.
+type GetV1AvatarsId200JSONResponseBody1Voice0PresetId0 string
+
+// GetV1AvatarsId200JSONResponseBody1Voice0PresetId1 defines parameters for GetV1AvatarsId.
+type GetV1AvatarsId200JSONResponseBody1Voice0PresetId1 = string
+
+// GetV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId defines parameters for GetV1AvatarsId.
+type GetV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId struct {
+	union json.RawMessage
+}
 
 // GetV1AvatarsId200JSONResponseBody1Voice0Type defines parameters for GetV1AvatarsId.
 type GetV1AvatarsId200JSONResponseBody1Voice0Type string
@@ -35068,13 +35168,21 @@ type GetV1AvatarsId200JSONResponseBody2Voice0 struct {
 	// Name The display name of the voice.
 	Name string `json:"name"`
 
-	// PresetId The preset voice identifier.
-	PresetId GetV1AvatarsId200JSONResponseBody2Voice0PresetId `json:"presetId"`
-	Type     GetV1AvatarsId200JSONResponseBody2Voice0Type     `json:"type"`
+	// PresetId The preset voice identifier. New voices may be added over time.
+	PresetId GetV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId `json:"presetId"`
+	Type     GetV1AvatarsId200JSONResponseBody2Voice0Type         `json:"type"`
 }
 
-// GetV1AvatarsId200JSONResponseBody2Voice0PresetId defines parameters for GetV1AvatarsId.
-type GetV1AvatarsId200JSONResponseBody2Voice0PresetId string
+// GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 defines parameters for GetV1AvatarsId.
+type GetV1AvatarsId200JSONResponseBody2Voice0PresetId0 string
+
+// GetV1AvatarsId200JSONResponseBody2Voice0PresetId1 defines parameters for GetV1AvatarsId.
+type GetV1AvatarsId200JSONResponseBody2Voice0PresetId1 = string
+
+// GetV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId defines parameters for GetV1AvatarsId.
+type GetV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId struct {
+	union json.RawMessage
+}
 
 // GetV1AvatarsId200JSONResponseBody2Voice0Type defines parameters for GetV1AvatarsId.
 type GetV1AvatarsId200JSONResponseBody2Voice0Type string
@@ -35222,13 +35330,21 @@ type PatchV1AvatarsId200JSONResponseBody0Voice0 struct {
 	// Name The display name of the voice.
 	Name string `json:"name"`
 
-	// PresetId The preset voice identifier.
-	PresetId PatchV1AvatarsId200JSONResponseBody0Voice0PresetId `json:"presetId"`
-	Type     PatchV1AvatarsId200JSONResponseBody0Voice0Type     `json:"type"`
+	// PresetId The preset voice identifier. New voices may be added over time.
+	PresetId PatchV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId `json:"presetId"`
+	Type     PatchV1AvatarsId200JSONResponseBody0Voice0Type         `json:"type"`
 }
 
-// PatchV1AvatarsId200JSONResponseBody0Voice0PresetId defines parameters for PatchV1AvatarsId.
-type PatchV1AvatarsId200JSONResponseBody0Voice0PresetId string
+// PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 defines parameters for PatchV1AvatarsId.
+type PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 string
+
+// PatchV1AvatarsId200JSONResponseBody0Voice0PresetId1 defines parameters for PatchV1AvatarsId.
+type PatchV1AvatarsId200JSONResponseBody0Voice0PresetId1 = string
+
+// PatchV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId defines parameters for PatchV1AvatarsId.
+type PatchV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId struct {
+	union json.RawMessage
+}
 
 // PatchV1AvatarsId200JSONResponseBody0Voice0Type defines parameters for PatchV1AvatarsId.
 type PatchV1AvatarsId200JSONResponseBody0Voice0Type string
@@ -35302,13 +35418,21 @@ type PatchV1AvatarsId200JSONResponseBody1Voice0 struct {
 	// Name The display name of the voice.
 	Name string `json:"name"`
 
-	// PresetId The preset voice identifier.
-	PresetId PatchV1AvatarsId200JSONResponseBody1Voice0PresetId `json:"presetId"`
-	Type     PatchV1AvatarsId200JSONResponseBody1Voice0Type     `json:"type"`
+	// PresetId The preset voice identifier. New voices may be added over time.
+	PresetId PatchV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId `json:"presetId"`
+	Type     PatchV1AvatarsId200JSONResponseBody1Voice0Type         `json:"type"`
 }
 
-// PatchV1AvatarsId200JSONResponseBody1Voice0PresetId defines parameters for PatchV1AvatarsId.
-type PatchV1AvatarsId200JSONResponseBody1Voice0PresetId string
+// PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 defines parameters for PatchV1AvatarsId.
+type PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 string
+
+// PatchV1AvatarsId200JSONResponseBody1Voice0PresetId1 defines parameters for PatchV1AvatarsId.
+type PatchV1AvatarsId200JSONResponseBody1Voice0PresetId1 = string
+
+// PatchV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId defines parameters for PatchV1AvatarsId.
+type PatchV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId struct {
+	union json.RawMessage
+}
 
 // PatchV1AvatarsId200JSONResponseBody1Voice0Type defines parameters for PatchV1AvatarsId.
 type PatchV1AvatarsId200JSONResponseBody1Voice0Type string
@@ -35385,13 +35509,21 @@ type PatchV1AvatarsId200JSONResponseBody2Voice0 struct {
 	// Name The display name of the voice.
 	Name string `json:"name"`
 
-	// PresetId The preset voice identifier.
-	PresetId PatchV1AvatarsId200JSONResponseBody2Voice0PresetId `json:"presetId"`
-	Type     PatchV1AvatarsId200JSONResponseBody2Voice0Type     `json:"type"`
+	// PresetId The preset voice identifier. New voices may be added over time.
+	PresetId PatchV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId `json:"presetId"`
+	Type     PatchV1AvatarsId200JSONResponseBody2Voice0Type         `json:"type"`
 }
 
-// PatchV1AvatarsId200JSONResponseBody2Voice0PresetId defines parameters for PatchV1AvatarsId.
-type PatchV1AvatarsId200JSONResponseBody2Voice0PresetId string
+// PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 defines parameters for PatchV1AvatarsId.
+type PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 string
+
+// PatchV1AvatarsId200JSONResponseBody2Voice0PresetId1 defines parameters for PatchV1AvatarsId.
+type PatchV1AvatarsId200JSONResponseBody2Voice0PresetId1 = string
+
+// PatchV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId defines parameters for PatchV1AvatarsId.
+type PatchV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId struct {
+	union json.RawMessage
+}
 
 // PatchV1AvatarsId200JSONResponseBody2Voice0Type defines parameters for PatchV1AvatarsId.
 type PatchV1AvatarsId200JSONResponseBody2Voice0Type string
@@ -40226,7 +40358,7 @@ type PostV1ImageToVideoJSONBody30 struct {
 	Duration *int                              `json:"duration,omitempty"`
 	Model    PostV1ImageToVideoJSONBody30Model `json:"model"`
 
-	// PromptImage An image or array of images. Use position `first`/`last` for keyframe mode, or omit position for reference images. The two modes cannot be mixed.
+	// PromptImage An image or array of images. A bare image URI is treated as the `first` frame. Use position `first`/`last` for keyframe mode, or omit position for reference images. The two modes cannot be mixed, and keyframe mode cannot be combined with `referenceVideos` or `referenceAudio`.
 	PromptImage PostV1ImageToVideoJSONBody_30_PromptImage `json:"promptImage"`
 
 	// PromptText A text prompt describing the output. Refer to inputs as Image 1, Video 1 or Audio 1, numbered in the order you add each type.
@@ -40235,7 +40367,7 @@ type PostV1ImageToVideoJSONBody30 struct {
 	// Ratio The resolution of the output video, as `<width>:<height>`, or `auto_480p`, `auto_720p` or `auto_1080p` to follow the framing of the inputs at that quality tier.
 	Ratio *PostV1ImageToVideoJSONBody30Ratio `json:"ratio,omitempty"`
 
-	// ReferenceAudio An optional array of audio references, each 2 to 45 seconds long. The combined duration across all audio references must not exceed 45 seconds.
+	// ReferenceAudio An optional array of audio references, each 2 to 45 seconds long. The combined duration across all audio references must not exceed 45 seconds. Not allowed in keyframe mode (a bare `promptImage` string or an array with `position` set).
 	ReferenceAudio *[]struct {
 		Type PostV1ImageToVideoJSONBody30ReferenceAudioType `json:"type"`
 
@@ -40243,7 +40375,7 @@ type PostV1ImageToVideoJSONBody30 struct {
 		Uri PostV1ImageToVideoJSONBody_30_ReferenceAudio_Uri `json:"uri"`
 	} `json:"referenceAudio,omitempty"`
 
-	// ReferenceVideos An optional array of video references, each 2 to 45 seconds long. The combined duration across all video references must not exceed 45 seconds. See [our docs](/assets/inputs#videos) on video inputs for more information.
+	// ReferenceVideos An optional array of video references, each 2 to 45 seconds long. The combined duration across all video references must not exceed 45 seconds. See [our docs](/assets/inputs#videos) on video inputs for more information. Not allowed in keyframe mode (a bare `promptImage` string or an array with `position` set).
 	ReferenceVideos *[]struct {
 		Type PostV1ImageToVideoJSONBody30ReferenceVideosType `json:"type"`
 
@@ -40270,7 +40402,30 @@ type PostV1ImageToVideoJSONBody30PromptImage01 = string
 type PostV1ImageToVideoJSONBody30PromptImage02 = string
 
 // PostV1ImageToVideoJSONBody30PromptImage1 defines parameters for PostV1ImageToVideo.
-type PostV1ImageToVideoJSONBody30PromptImage1 = []interface{}
+type PostV1ImageToVideoJSONBody30PromptImage1 = []struct {
+	// Position The position of the image in the output video. "first" will use the image as the first frame, "last" as the last frame. Omit for a reference image.
+	Position *PostV1ImageToVideoJSONBody30PromptImage1Position `json:"position,omitempty"`
+
+	// Uri A HTTPS URL, Runway or data URI containing an encoded image. See [our docs](/assets/inputs#images) on image inputs for more information.
+	Uri PostV1ImageToVideoJSONBody_30_PromptImage_1_Uri `json:"uri"`
+}
+
+// PostV1ImageToVideoJSONBody30PromptImage1Position defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody30PromptImage1Position string
+
+// PostV1ImageToVideoJSONBody30PromptImage1Uri0 defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody30PromptImage1Uri0 = string
+
+// PostV1ImageToVideoJSONBody30PromptImage1Uri1 defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody30PromptImage1Uri1 = string
+
+// PostV1ImageToVideoJSONBody30PromptImage1Uri2 defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody30PromptImage1Uri2 = string
+
+// PostV1ImageToVideoJSONBody_30_PromptImage_1_Uri defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody_30_PromptImage_1_Uri struct {
+	union json.RawMessage
+}
 
 // PostV1ImageToVideoJSONBody_30_PromptImage defines parameters for PostV1ImageToVideo.
 type PostV1ImageToVideoJSONBody_30_PromptImage struct {
@@ -40323,7 +40478,7 @@ type PostV1ImageToVideoJSONBody31 struct {
 	Duration *int                              `json:"duration,omitempty"`
 	Model    PostV1ImageToVideoJSONBody31Model `json:"model"`
 
-	// PromptImage An image or array of images. Use position `first`/`last` for keyframe mode, or omit position for reference images. The two modes cannot be mixed.
+	// PromptImage An image or array of images. A bare image URI is treated as the `first` frame. Use position `first`/`last` for keyframe mode, or omit position for reference images. The two modes cannot be mixed, and keyframe mode cannot be combined with `referenceVideos` or `referenceAudio`.
 	PromptImage PostV1ImageToVideoJSONBody_31_PromptImage `json:"promptImage"`
 
 	// PromptText A text prompt describing the output. Refer to inputs as Image 1, Video 1 or Audio 1, numbered in the order you add each type.
@@ -40332,7 +40487,7 @@ type PostV1ImageToVideoJSONBody31 struct {
 	// Ratio The resolution of the output video, as `<width>:<height>`, or `auto_480p`, `auto_720p` or `auto_1080p` to follow the framing of the inputs at that quality tier.
 	Ratio *PostV1ImageToVideoJSONBody31Ratio `json:"ratio,omitempty"`
 
-	// ReferenceAudio An optional array of audio references, each 2 to 45 seconds long. The combined duration across all audio references must not exceed 45 seconds.
+	// ReferenceAudio An optional array of audio references, each 2 to 45 seconds long. The combined duration across all audio references must not exceed 45 seconds. Not allowed in keyframe mode (a bare `promptImage` string or an array with `position` set).
 	ReferenceAudio *[]struct {
 		Type PostV1ImageToVideoJSONBody31ReferenceAudioType `json:"type"`
 
@@ -40340,7 +40495,7 @@ type PostV1ImageToVideoJSONBody31 struct {
 		Uri PostV1ImageToVideoJSONBody_31_ReferenceAudio_Uri `json:"uri"`
 	} `json:"referenceAudio,omitempty"`
 
-	// ReferenceVideos An optional array of video references, each 2 to 45 seconds long. The combined duration across all video references must not exceed 45 seconds. See [our docs](/assets/inputs#videos) on video inputs for more information.
+	// ReferenceVideos An optional array of video references, each 2 to 45 seconds long. The combined duration across all video references must not exceed 45 seconds. See [our docs](/assets/inputs#videos) on video inputs for more information. Not allowed in keyframe mode (a bare `promptImage` string or an array with `position` set).
 	ReferenceVideos *[]struct {
 		Type PostV1ImageToVideoJSONBody31ReferenceVideosType `json:"type"`
 
@@ -40367,7 +40522,30 @@ type PostV1ImageToVideoJSONBody31PromptImage01 = string
 type PostV1ImageToVideoJSONBody31PromptImage02 = string
 
 // PostV1ImageToVideoJSONBody31PromptImage1 defines parameters for PostV1ImageToVideo.
-type PostV1ImageToVideoJSONBody31PromptImage1 = []interface{}
+type PostV1ImageToVideoJSONBody31PromptImage1 = []struct {
+	// Position The position of the image in the output video. "first" will use the image as the first frame, "last" as the last frame. Omit for a reference image.
+	Position *PostV1ImageToVideoJSONBody31PromptImage1Position `json:"position,omitempty"`
+
+	// Uri A HTTPS URL, Runway or data URI containing an encoded image. See [our docs](/assets/inputs#images) on image inputs for more information.
+	Uri PostV1ImageToVideoJSONBody_31_PromptImage_1_Uri `json:"uri"`
+}
+
+// PostV1ImageToVideoJSONBody31PromptImage1Position defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody31PromptImage1Position string
+
+// PostV1ImageToVideoJSONBody31PromptImage1Uri0 defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody31PromptImage1Uri0 = string
+
+// PostV1ImageToVideoJSONBody31PromptImage1Uri1 defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody31PromptImage1Uri1 = string
+
+// PostV1ImageToVideoJSONBody31PromptImage1Uri2 defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody31PromptImage1Uri2 = string
+
+// PostV1ImageToVideoJSONBody_31_PromptImage_1_Uri defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody_31_PromptImage_1_Uri struct {
+	union json.RawMessage
+}
 
 // PostV1ImageToVideoJSONBody_31_PromptImage defines parameters for PostV1ImageToVideo.
 type PostV1ImageToVideoJSONBody_31_PromptImage struct {
@@ -46042,7 +46220,7 @@ type PostV1TextToSpeechJSONBody7 struct {
 	OutputFormat *PostV1TextToSpeechJSONBody7OutputFormat `json:"outputFormat,omitempty"`
 	PitchRate    *int                                     `json:"pitchRate,omitempty"`
 
-	// PromptText The complete text to speak, with optional speaker and delivery directions, or the tracks to extract for stem separation.
+	// PromptText The complete text to speak, with optional speaker and delivery directions.
 	PromptText      string                                               `json:"promptText"`
 	ReferenceAudios *[]PostV1TextToSpeechJSONBody_7_ReferenceAudios_Item `json:"referenceAudios,omitempty"`
 	ReferenceImages *[]PostV1TextToSpeechJSONBody_7_ReferenceImages_Item `json:"referenceImages,omitempty"`
@@ -48447,7 +48625,6 @@ type PostV1VideoToAudioJSONBody1 struct {
 	Model          PostV1VideoToAudioJSONBody1Model          `json:"model"`
 	OutputFormat   *PostV1VideoToAudioJSONBody1OutputFormat  `json:"outputFormat,omitempty"`
 	SampleRate     *PostV1VideoToAudioJSONBody1SampleRate    `json:"sampleRate,omitempty"`
-	SourceLanguage interface{}                               `json:"sourceLanguage,omitempty"`
 	TargetLanguage PostV1VideoToAudioJSONBody1TargetLanguage `json:"targetLanguage"`
 
 	// VideoUri A HTTPS URL, Runway or data URI containing an encoded video. See [our docs](/assets/inputs#videos) on video inputs for more information.
@@ -50569,7 +50746,7 @@ type PostV1VideoToVideoJSONBody17 struct {
 	// Audio Whether to generate audio with the video.
 	Audio *bool `json:"audio,omitempty"`
 
-	// Duration The number of seconds of duration for the output video.
+	// Duration The number of seconds of duration for the output video. May not be provided when `mode` is `edit`.
 	Duration *int `json:"duration,omitempty"`
 
 	// Mode How the input video is used. `reference` (the default) generates a new video with the input video as context, beside any other references. `edit` changes the input video in place: the output follows its length and framing, so `duration` may not be provided and `ratio` only picks the quality tier (`auto_480p`, `auto_720p` or `auto_1080p`). `extend` generates new footage before or after the input video, as the prompt says, for `duration` seconds; it follows the input's framing, so `ratio` only picks the quality tier, and it takes no other references.
@@ -50582,10 +50759,10 @@ type PostV1VideoToVideoJSONBody17 struct {
 	// PromptVideo The input video, 2 to 45 seconds long. In `reference` mode it counts toward the 45-second budget shared with `referenceVideos`.
 	PromptVideo PostV1VideoToVideoJSONBody_17_PromptVideo `json:"promptVideo"`
 
-	// Ratio The resolution of the output video, as `<width>:<height>`, or `auto_480p`, `auto_720p` or `auto_1080p` to follow the framing of the inputs at that quality tier.
+	// Ratio The resolution of the output video, as `<width>:<height>`, or `auto_480p`, `auto_720p` or `auto_1080p` to follow the framing of the inputs at that quality tier. When `mode` is `edit` or `extend`, only `auto_480p`, `auto_720p`, or `auto_1080p` may be provided.
 	Ratio *PostV1VideoToVideoJSONBody17Ratio `json:"ratio,omitempty"`
 
-	// ReferenceAudio An optional array of audio references, each 2 to 45 seconds long. The combined duration across all audio references must not exceed 45 seconds.
+	// ReferenceAudio An optional array of audio references, each 2 to 45 seconds long. The combined duration across all audio references must not exceed 45 seconds. Not allowed when `mode` is `extend`.
 	ReferenceAudio *[]struct {
 		Type PostV1VideoToVideoJSONBody17ReferenceAudioType `json:"type"`
 
@@ -50593,7 +50770,7 @@ type PostV1VideoToVideoJSONBody17 struct {
 		Uri PostV1VideoToVideoJSONBody_17_ReferenceAudio_Uri `json:"uri"`
 	} `json:"referenceAudio,omitempty"`
 
-	// ReferenceVideos An optional array of video references, each 2 to 45 seconds long. The combined duration across all video references must not exceed 45 seconds. See [our docs](/assets/inputs#videos) on video inputs for more information.
+	// ReferenceVideos An optional array of video references, each 2 to 45 seconds long. The combined duration across all video references must not exceed 45 seconds. See [our docs](/assets/inputs#videos) on video inputs for more information. Only allowed when `mode` is `reference`.
 	ReferenceVideos *[]struct {
 		Type PostV1VideoToVideoJSONBody17ReferenceVideosType `json:"type"`
 
@@ -50601,7 +50778,7 @@ type PostV1VideoToVideoJSONBody17 struct {
 		Uri PostV1VideoToVideoJSONBody_17_ReferenceVideos_Uri `json:"uri"`
 	} `json:"referenceVideos,omitempty"`
 
-	// References Images of characters, objects or styles to use in the video (up to 50). See [our docs](/assets/inputs#images) on image inputs for more information.
+	// References Images of characters, objects or styles to use in the video (up to 50). See [our docs](/assets/inputs#images) on image inputs for more information. Not allowed when `mode` is `extend`.
 	References *[]struct {
 		// Uri A HTTPS URL, Runway or data URI containing an encoded image. See [our docs](/assets/inputs#images) on image inputs for more information.
 		Uri PostV1VideoToVideoJSONBody_17_References_Uri `json:"uri"`
@@ -50684,7 +50861,7 @@ type PostV1VideoToVideoJSONBody18 struct {
 	// Audio Whether to generate audio with the video.
 	Audio *bool `json:"audio,omitempty"`
 
-	// Duration The number of seconds of duration for the output video.
+	// Duration The number of seconds of duration for the output video. May not be provided when `mode` is `edit`.
 	Duration *int `json:"duration,omitempty"`
 
 	// Mode How the input video is used. `reference` (the default) generates a new video with the input video as context, beside any other references. `edit` changes the input video in place: the output follows its length and framing, so `duration` may not be provided and `ratio` only picks the quality tier (`auto_480p`, `auto_720p` or `auto_1080p`). `extend` generates new footage before or after the input video, as the prompt says, for `duration` seconds; it follows the input's framing, so `ratio` only picks the quality tier, and it takes no other references.
@@ -50697,10 +50874,10 @@ type PostV1VideoToVideoJSONBody18 struct {
 	// PromptVideo The input video, 2 to 45 seconds long. In `reference` mode it counts toward the 45-second budget shared with `referenceVideos`.
 	PromptVideo PostV1VideoToVideoJSONBody_18_PromptVideo `json:"promptVideo"`
 
-	// Ratio The resolution of the output video, as `<width>:<height>`, or `auto_480p`, `auto_720p` or `auto_1080p` to follow the framing of the inputs at that quality tier.
+	// Ratio The resolution of the output video, as `<width>:<height>`, or `auto_480p`, `auto_720p` or `auto_1080p` to follow the framing of the inputs at that quality tier. When `mode` is `edit` or `extend`, only `auto_480p`, `auto_720p`, or `auto_1080p` may be provided.
 	Ratio *PostV1VideoToVideoJSONBody18Ratio `json:"ratio,omitempty"`
 
-	// ReferenceAudio An optional array of audio references, each 2 to 45 seconds long. The combined duration across all audio references must not exceed 45 seconds.
+	// ReferenceAudio An optional array of audio references, each 2 to 45 seconds long. The combined duration across all audio references must not exceed 45 seconds. Not allowed when `mode` is `extend`.
 	ReferenceAudio *[]struct {
 		Type PostV1VideoToVideoJSONBody18ReferenceAudioType `json:"type"`
 
@@ -50708,7 +50885,7 @@ type PostV1VideoToVideoJSONBody18 struct {
 		Uri PostV1VideoToVideoJSONBody_18_ReferenceAudio_Uri `json:"uri"`
 	} `json:"referenceAudio,omitempty"`
 
-	// ReferenceVideos An optional array of video references, each 2 to 45 seconds long. The combined duration across all video references must not exceed 45 seconds. See [our docs](/assets/inputs#videos) on video inputs for more information.
+	// ReferenceVideos An optional array of video references, each 2 to 45 seconds long. The combined duration across all video references must not exceed 45 seconds. See [our docs](/assets/inputs#videos) on video inputs for more information. Only allowed when `mode` is `reference`.
 	ReferenceVideos *[]struct {
 		Type PostV1VideoToVideoJSONBody18ReferenceVideosType `json:"type"`
 
@@ -50716,7 +50893,7 @@ type PostV1VideoToVideoJSONBody18 struct {
 		Uri PostV1VideoToVideoJSONBody_18_ReferenceVideos_Uri `json:"uri"`
 	} `json:"referenceVideos,omitempty"`
 
-	// References Images of characters, objects or styles to use in the video (up to 50). See [our docs](/assets/inputs#images) on image inputs for more information.
+	// References Images of characters, objects or styles to use in the video (up to 50). See [our docs](/assets/inputs#images) on image inputs for more information. Not allowed when `mode` is `extend`.
 	References *[]struct {
 		// Uri A HTTPS URL, Runway or data URI containing an encoded image. See [our docs](/assets/inputs#images) on image inputs for more information.
 		Uri PostV1VideoToVideoJSONBody_18_References_Uri `json:"uri"`
@@ -56237,6 +56414,68 @@ func (t *PostV1AvatarVideosJSONBody_Speech) UnmarshalJSON(b []byte) error {
 	return err
 }
 
+// AsGetV1Avatars200JSONResponseBodyData0Voice0PresetId0 returns the union data inside the GetV1Avatars200JSONResponseBody_Data_0_Voice_0_PresetId as a GetV1Avatars200JSONResponseBodyData0Voice0PresetId0
+func (t GetV1Avatars200JSONResponseBody_Data_0_Voice_0_PresetId) AsGetV1Avatars200JSONResponseBodyData0Voice0PresetId0() (GetV1Avatars200JSONResponseBodyData0Voice0PresetId0, error) {
+	var body GetV1Avatars200JSONResponseBodyData0Voice0PresetId0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromGetV1Avatars200JSONResponseBodyData0Voice0PresetId0 overwrites any union data inside the GetV1Avatars200JSONResponseBody_Data_0_Voice_0_PresetId as the provided GetV1Avatars200JSONResponseBodyData0Voice0PresetId0
+func (t *GetV1Avatars200JSONResponseBody_Data_0_Voice_0_PresetId) FromGetV1Avatars200JSONResponseBodyData0Voice0PresetId0(v GetV1Avatars200JSONResponseBodyData0Voice0PresetId0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeGetV1Avatars200JSONResponseBodyData0Voice0PresetId0 performs a merge with any union data inside the GetV1Avatars200JSONResponseBody_Data_0_Voice_0_PresetId, using the provided GetV1Avatars200JSONResponseBodyData0Voice0PresetId0
+func (t *GetV1Avatars200JSONResponseBody_Data_0_Voice_0_PresetId) MergeGetV1Avatars200JSONResponseBodyData0Voice0PresetId0(v GetV1Avatars200JSONResponseBodyData0Voice0PresetId0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsGetV1Avatars200JSONResponseBodyData0Voice0PresetId1 returns the union data inside the GetV1Avatars200JSONResponseBody_Data_0_Voice_0_PresetId as a GetV1Avatars200JSONResponseBodyData0Voice0PresetId1
+func (t GetV1Avatars200JSONResponseBody_Data_0_Voice_0_PresetId) AsGetV1Avatars200JSONResponseBodyData0Voice0PresetId1() (GetV1Avatars200JSONResponseBodyData0Voice0PresetId1, error) {
+	var body GetV1Avatars200JSONResponseBodyData0Voice0PresetId1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromGetV1Avatars200JSONResponseBodyData0Voice0PresetId1 overwrites any union data inside the GetV1Avatars200JSONResponseBody_Data_0_Voice_0_PresetId as the provided GetV1Avatars200JSONResponseBodyData0Voice0PresetId1
+func (t *GetV1Avatars200JSONResponseBody_Data_0_Voice_0_PresetId) FromGetV1Avatars200JSONResponseBodyData0Voice0PresetId1(v GetV1Avatars200JSONResponseBodyData0Voice0PresetId1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeGetV1Avatars200JSONResponseBodyData0Voice0PresetId1 performs a merge with any union data inside the GetV1Avatars200JSONResponseBody_Data_0_Voice_0_PresetId, using the provided GetV1Avatars200JSONResponseBodyData0Voice0PresetId1
+func (t *GetV1Avatars200JSONResponseBody_Data_0_Voice_0_PresetId) MergeGetV1Avatars200JSONResponseBodyData0Voice0PresetId1(v GetV1Avatars200JSONResponseBodyData0Voice0PresetId1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t GetV1Avatars200JSONResponseBody_Data_0_Voice_0_PresetId) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *GetV1Avatars200JSONResponseBody_Data_0_Voice_0_PresetId) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsGetV1Avatars200JSONResponseBodyData0Voice0 returns the union data inside the GetV1Avatars200JSONResponseBody_Data_0_Voice as a GetV1Avatars200JSONResponseBodyData0Voice0
 func (t GetV1Avatars200JSONResponseBody_Data_0_Voice) AsGetV1Avatars200JSONResponseBodyData0Voice0() (GetV1Avatars200JSONResponseBodyData0Voice0, error) {
 	var body GetV1Avatars200JSONResponseBodyData0Voice0
@@ -56299,6 +56538,68 @@ func (t *GetV1Avatars200JSONResponseBody_Data_0_Voice) UnmarshalJSON(b []byte) e
 	return err
 }
 
+// AsGetV1Avatars200JSONResponseBodyData1Voice0PresetId0 returns the union data inside the GetV1Avatars200JSONResponseBody_Data_1_Voice_0_PresetId as a GetV1Avatars200JSONResponseBodyData1Voice0PresetId0
+func (t GetV1Avatars200JSONResponseBody_Data_1_Voice_0_PresetId) AsGetV1Avatars200JSONResponseBodyData1Voice0PresetId0() (GetV1Avatars200JSONResponseBodyData1Voice0PresetId0, error) {
+	var body GetV1Avatars200JSONResponseBodyData1Voice0PresetId0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromGetV1Avatars200JSONResponseBodyData1Voice0PresetId0 overwrites any union data inside the GetV1Avatars200JSONResponseBody_Data_1_Voice_0_PresetId as the provided GetV1Avatars200JSONResponseBodyData1Voice0PresetId0
+func (t *GetV1Avatars200JSONResponseBody_Data_1_Voice_0_PresetId) FromGetV1Avatars200JSONResponseBodyData1Voice0PresetId0(v GetV1Avatars200JSONResponseBodyData1Voice0PresetId0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeGetV1Avatars200JSONResponseBodyData1Voice0PresetId0 performs a merge with any union data inside the GetV1Avatars200JSONResponseBody_Data_1_Voice_0_PresetId, using the provided GetV1Avatars200JSONResponseBodyData1Voice0PresetId0
+func (t *GetV1Avatars200JSONResponseBody_Data_1_Voice_0_PresetId) MergeGetV1Avatars200JSONResponseBodyData1Voice0PresetId0(v GetV1Avatars200JSONResponseBodyData1Voice0PresetId0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsGetV1Avatars200JSONResponseBodyData1Voice0PresetId1 returns the union data inside the GetV1Avatars200JSONResponseBody_Data_1_Voice_0_PresetId as a GetV1Avatars200JSONResponseBodyData1Voice0PresetId1
+func (t GetV1Avatars200JSONResponseBody_Data_1_Voice_0_PresetId) AsGetV1Avatars200JSONResponseBodyData1Voice0PresetId1() (GetV1Avatars200JSONResponseBodyData1Voice0PresetId1, error) {
+	var body GetV1Avatars200JSONResponseBodyData1Voice0PresetId1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromGetV1Avatars200JSONResponseBodyData1Voice0PresetId1 overwrites any union data inside the GetV1Avatars200JSONResponseBody_Data_1_Voice_0_PresetId as the provided GetV1Avatars200JSONResponseBodyData1Voice0PresetId1
+func (t *GetV1Avatars200JSONResponseBody_Data_1_Voice_0_PresetId) FromGetV1Avatars200JSONResponseBodyData1Voice0PresetId1(v GetV1Avatars200JSONResponseBodyData1Voice0PresetId1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeGetV1Avatars200JSONResponseBodyData1Voice0PresetId1 performs a merge with any union data inside the GetV1Avatars200JSONResponseBody_Data_1_Voice_0_PresetId, using the provided GetV1Avatars200JSONResponseBodyData1Voice0PresetId1
+func (t *GetV1Avatars200JSONResponseBody_Data_1_Voice_0_PresetId) MergeGetV1Avatars200JSONResponseBodyData1Voice0PresetId1(v GetV1Avatars200JSONResponseBodyData1Voice0PresetId1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t GetV1Avatars200JSONResponseBody_Data_1_Voice_0_PresetId) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *GetV1Avatars200JSONResponseBody_Data_1_Voice_0_PresetId) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsGetV1Avatars200JSONResponseBodyData1Voice0 returns the union data inside the GetV1Avatars200JSONResponseBody_Data_1_Voice as a GetV1Avatars200JSONResponseBodyData1Voice0
 func (t GetV1Avatars200JSONResponseBody_Data_1_Voice) AsGetV1Avatars200JSONResponseBodyData1Voice0() (GetV1Avatars200JSONResponseBodyData1Voice0, error) {
 	var body GetV1Avatars200JSONResponseBodyData1Voice0
@@ -56357,6 +56658,68 @@ func (t GetV1Avatars200JSONResponseBody_Data_1_Voice) MarshalJSON() ([]byte, err
 }
 
 func (t *GetV1Avatars200JSONResponseBody_Data_1_Voice) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsGetV1Avatars200JSONResponseBodyData2Voice0PresetId0 returns the union data inside the GetV1Avatars200JSONResponseBody_Data_2_Voice_0_PresetId as a GetV1Avatars200JSONResponseBodyData2Voice0PresetId0
+func (t GetV1Avatars200JSONResponseBody_Data_2_Voice_0_PresetId) AsGetV1Avatars200JSONResponseBodyData2Voice0PresetId0() (GetV1Avatars200JSONResponseBodyData2Voice0PresetId0, error) {
+	var body GetV1Avatars200JSONResponseBodyData2Voice0PresetId0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromGetV1Avatars200JSONResponseBodyData2Voice0PresetId0 overwrites any union data inside the GetV1Avatars200JSONResponseBody_Data_2_Voice_0_PresetId as the provided GetV1Avatars200JSONResponseBodyData2Voice0PresetId0
+func (t *GetV1Avatars200JSONResponseBody_Data_2_Voice_0_PresetId) FromGetV1Avatars200JSONResponseBodyData2Voice0PresetId0(v GetV1Avatars200JSONResponseBodyData2Voice0PresetId0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeGetV1Avatars200JSONResponseBodyData2Voice0PresetId0 performs a merge with any union data inside the GetV1Avatars200JSONResponseBody_Data_2_Voice_0_PresetId, using the provided GetV1Avatars200JSONResponseBodyData2Voice0PresetId0
+func (t *GetV1Avatars200JSONResponseBody_Data_2_Voice_0_PresetId) MergeGetV1Avatars200JSONResponseBodyData2Voice0PresetId0(v GetV1Avatars200JSONResponseBodyData2Voice0PresetId0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsGetV1Avatars200JSONResponseBodyData2Voice0PresetId1 returns the union data inside the GetV1Avatars200JSONResponseBody_Data_2_Voice_0_PresetId as a GetV1Avatars200JSONResponseBodyData2Voice0PresetId1
+func (t GetV1Avatars200JSONResponseBody_Data_2_Voice_0_PresetId) AsGetV1Avatars200JSONResponseBodyData2Voice0PresetId1() (GetV1Avatars200JSONResponseBodyData2Voice0PresetId1, error) {
+	var body GetV1Avatars200JSONResponseBodyData2Voice0PresetId1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromGetV1Avatars200JSONResponseBodyData2Voice0PresetId1 overwrites any union data inside the GetV1Avatars200JSONResponseBody_Data_2_Voice_0_PresetId as the provided GetV1Avatars200JSONResponseBodyData2Voice0PresetId1
+func (t *GetV1Avatars200JSONResponseBody_Data_2_Voice_0_PresetId) FromGetV1Avatars200JSONResponseBodyData2Voice0PresetId1(v GetV1Avatars200JSONResponseBodyData2Voice0PresetId1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeGetV1Avatars200JSONResponseBodyData2Voice0PresetId1 performs a merge with any union data inside the GetV1Avatars200JSONResponseBody_Data_2_Voice_0_PresetId, using the provided GetV1Avatars200JSONResponseBodyData2Voice0PresetId1
+func (t *GetV1Avatars200JSONResponseBody_Data_2_Voice_0_PresetId) MergeGetV1Avatars200JSONResponseBodyData2Voice0PresetId1(v GetV1Avatars200JSONResponseBodyData2Voice0PresetId1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t GetV1Avatars200JSONResponseBody_Data_2_Voice_0_PresetId) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *GetV1Avatars200JSONResponseBody_Data_2_Voice_0_PresetId) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -56661,6 +57024,68 @@ func (t *PostV1AvatarsJSONBody_Voice) UnmarshalJSON(b []byte) error {
 	return err
 }
 
+// AsPostV1Avatars200JSONResponseBody0Voice0PresetId0 returns the union data inside the PostV1Avatars200JSONResponseBody_0_Voice_0_PresetId as a PostV1Avatars200JSONResponseBody0Voice0PresetId0
+func (t PostV1Avatars200JSONResponseBody_0_Voice_0_PresetId) AsPostV1Avatars200JSONResponseBody0Voice0PresetId0() (PostV1Avatars200JSONResponseBody0Voice0PresetId0, error) {
+	var body PostV1Avatars200JSONResponseBody0Voice0PresetId0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1Avatars200JSONResponseBody0Voice0PresetId0 overwrites any union data inside the PostV1Avatars200JSONResponseBody_0_Voice_0_PresetId as the provided PostV1Avatars200JSONResponseBody0Voice0PresetId0
+func (t *PostV1Avatars200JSONResponseBody_0_Voice_0_PresetId) FromPostV1Avatars200JSONResponseBody0Voice0PresetId0(v PostV1Avatars200JSONResponseBody0Voice0PresetId0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1Avatars200JSONResponseBody0Voice0PresetId0 performs a merge with any union data inside the PostV1Avatars200JSONResponseBody_0_Voice_0_PresetId, using the provided PostV1Avatars200JSONResponseBody0Voice0PresetId0
+func (t *PostV1Avatars200JSONResponseBody_0_Voice_0_PresetId) MergePostV1Avatars200JSONResponseBody0Voice0PresetId0(v PostV1Avatars200JSONResponseBody0Voice0PresetId0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1Avatars200JSONResponseBody0Voice0PresetId1 returns the union data inside the PostV1Avatars200JSONResponseBody_0_Voice_0_PresetId as a PostV1Avatars200JSONResponseBody0Voice0PresetId1
+func (t PostV1Avatars200JSONResponseBody_0_Voice_0_PresetId) AsPostV1Avatars200JSONResponseBody0Voice0PresetId1() (PostV1Avatars200JSONResponseBody0Voice0PresetId1, error) {
+	var body PostV1Avatars200JSONResponseBody0Voice0PresetId1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1Avatars200JSONResponseBody0Voice0PresetId1 overwrites any union data inside the PostV1Avatars200JSONResponseBody_0_Voice_0_PresetId as the provided PostV1Avatars200JSONResponseBody0Voice0PresetId1
+func (t *PostV1Avatars200JSONResponseBody_0_Voice_0_PresetId) FromPostV1Avatars200JSONResponseBody0Voice0PresetId1(v PostV1Avatars200JSONResponseBody0Voice0PresetId1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1Avatars200JSONResponseBody0Voice0PresetId1 performs a merge with any union data inside the PostV1Avatars200JSONResponseBody_0_Voice_0_PresetId, using the provided PostV1Avatars200JSONResponseBody0Voice0PresetId1
+func (t *PostV1Avatars200JSONResponseBody_0_Voice_0_PresetId) MergePostV1Avatars200JSONResponseBody0Voice0PresetId1(v PostV1Avatars200JSONResponseBody0Voice0PresetId1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1Avatars200JSONResponseBody_0_Voice_0_PresetId) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1Avatars200JSONResponseBody_0_Voice_0_PresetId) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsPostV1Avatars200JSONResponseBody0Voice0 returns the union data inside the PostV1Avatars200JSONResponseBody_0_Voice as a PostV1Avatars200JSONResponseBody0Voice0
 func (t PostV1Avatars200JSONResponseBody_0_Voice) AsPostV1Avatars200JSONResponseBody0Voice0() (PostV1Avatars200JSONResponseBody0Voice0, error) {
 	var body PostV1Avatars200JSONResponseBody0Voice0
@@ -56723,6 +57148,68 @@ func (t *PostV1Avatars200JSONResponseBody_0_Voice) UnmarshalJSON(b []byte) error
 	return err
 }
 
+// AsPostV1Avatars200JSONResponseBody1Voice0PresetId0 returns the union data inside the PostV1Avatars200JSONResponseBody_1_Voice_0_PresetId as a PostV1Avatars200JSONResponseBody1Voice0PresetId0
+func (t PostV1Avatars200JSONResponseBody_1_Voice_0_PresetId) AsPostV1Avatars200JSONResponseBody1Voice0PresetId0() (PostV1Avatars200JSONResponseBody1Voice0PresetId0, error) {
+	var body PostV1Avatars200JSONResponseBody1Voice0PresetId0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1Avatars200JSONResponseBody1Voice0PresetId0 overwrites any union data inside the PostV1Avatars200JSONResponseBody_1_Voice_0_PresetId as the provided PostV1Avatars200JSONResponseBody1Voice0PresetId0
+func (t *PostV1Avatars200JSONResponseBody_1_Voice_0_PresetId) FromPostV1Avatars200JSONResponseBody1Voice0PresetId0(v PostV1Avatars200JSONResponseBody1Voice0PresetId0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1Avatars200JSONResponseBody1Voice0PresetId0 performs a merge with any union data inside the PostV1Avatars200JSONResponseBody_1_Voice_0_PresetId, using the provided PostV1Avatars200JSONResponseBody1Voice0PresetId0
+func (t *PostV1Avatars200JSONResponseBody_1_Voice_0_PresetId) MergePostV1Avatars200JSONResponseBody1Voice0PresetId0(v PostV1Avatars200JSONResponseBody1Voice0PresetId0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1Avatars200JSONResponseBody1Voice0PresetId1 returns the union data inside the PostV1Avatars200JSONResponseBody_1_Voice_0_PresetId as a PostV1Avatars200JSONResponseBody1Voice0PresetId1
+func (t PostV1Avatars200JSONResponseBody_1_Voice_0_PresetId) AsPostV1Avatars200JSONResponseBody1Voice0PresetId1() (PostV1Avatars200JSONResponseBody1Voice0PresetId1, error) {
+	var body PostV1Avatars200JSONResponseBody1Voice0PresetId1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1Avatars200JSONResponseBody1Voice0PresetId1 overwrites any union data inside the PostV1Avatars200JSONResponseBody_1_Voice_0_PresetId as the provided PostV1Avatars200JSONResponseBody1Voice0PresetId1
+func (t *PostV1Avatars200JSONResponseBody_1_Voice_0_PresetId) FromPostV1Avatars200JSONResponseBody1Voice0PresetId1(v PostV1Avatars200JSONResponseBody1Voice0PresetId1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1Avatars200JSONResponseBody1Voice0PresetId1 performs a merge with any union data inside the PostV1Avatars200JSONResponseBody_1_Voice_0_PresetId, using the provided PostV1Avatars200JSONResponseBody1Voice0PresetId1
+func (t *PostV1Avatars200JSONResponseBody_1_Voice_0_PresetId) MergePostV1Avatars200JSONResponseBody1Voice0PresetId1(v PostV1Avatars200JSONResponseBody1Voice0PresetId1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1Avatars200JSONResponseBody_1_Voice_0_PresetId) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1Avatars200JSONResponseBody_1_Voice_0_PresetId) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsPostV1Avatars200JSONResponseBody1Voice0 returns the union data inside the PostV1Avatars200JSONResponseBody_1_Voice as a PostV1Avatars200JSONResponseBody1Voice0
 func (t PostV1Avatars200JSONResponseBody_1_Voice) AsPostV1Avatars200JSONResponseBody1Voice0() (PostV1Avatars200JSONResponseBody1Voice0, error) {
 	var body PostV1Avatars200JSONResponseBody1Voice0
@@ -56781,6 +57268,68 @@ func (t PostV1Avatars200JSONResponseBody_1_Voice) MarshalJSON() ([]byte, error) 
 }
 
 func (t *PostV1Avatars200JSONResponseBody_1_Voice) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1Avatars200JSONResponseBody2Voice0PresetId0 returns the union data inside the PostV1Avatars200JSONResponseBody_2_Voice_0_PresetId as a PostV1Avatars200JSONResponseBody2Voice0PresetId0
+func (t PostV1Avatars200JSONResponseBody_2_Voice_0_PresetId) AsPostV1Avatars200JSONResponseBody2Voice0PresetId0() (PostV1Avatars200JSONResponseBody2Voice0PresetId0, error) {
+	var body PostV1Avatars200JSONResponseBody2Voice0PresetId0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1Avatars200JSONResponseBody2Voice0PresetId0 overwrites any union data inside the PostV1Avatars200JSONResponseBody_2_Voice_0_PresetId as the provided PostV1Avatars200JSONResponseBody2Voice0PresetId0
+func (t *PostV1Avatars200JSONResponseBody_2_Voice_0_PresetId) FromPostV1Avatars200JSONResponseBody2Voice0PresetId0(v PostV1Avatars200JSONResponseBody2Voice0PresetId0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1Avatars200JSONResponseBody2Voice0PresetId0 performs a merge with any union data inside the PostV1Avatars200JSONResponseBody_2_Voice_0_PresetId, using the provided PostV1Avatars200JSONResponseBody2Voice0PresetId0
+func (t *PostV1Avatars200JSONResponseBody_2_Voice_0_PresetId) MergePostV1Avatars200JSONResponseBody2Voice0PresetId0(v PostV1Avatars200JSONResponseBody2Voice0PresetId0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1Avatars200JSONResponseBody2Voice0PresetId1 returns the union data inside the PostV1Avatars200JSONResponseBody_2_Voice_0_PresetId as a PostV1Avatars200JSONResponseBody2Voice0PresetId1
+func (t PostV1Avatars200JSONResponseBody_2_Voice_0_PresetId) AsPostV1Avatars200JSONResponseBody2Voice0PresetId1() (PostV1Avatars200JSONResponseBody2Voice0PresetId1, error) {
+	var body PostV1Avatars200JSONResponseBody2Voice0PresetId1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1Avatars200JSONResponseBody2Voice0PresetId1 overwrites any union data inside the PostV1Avatars200JSONResponseBody_2_Voice_0_PresetId as the provided PostV1Avatars200JSONResponseBody2Voice0PresetId1
+func (t *PostV1Avatars200JSONResponseBody_2_Voice_0_PresetId) FromPostV1Avatars200JSONResponseBody2Voice0PresetId1(v PostV1Avatars200JSONResponseBody2Voice0PresetId1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1Avatars200JSONResponseBody2Voice0PresetId1 performs a merge with any union data inside the PostV1Avatars200JSONResponseBody_2_Voice_0_PresetId, using the provided PostV1Avatars200JSONResponseBody2Voice0PresetId1
+func (t *PostV1Avatars200JSONResponseBody_2_Voice_0_PresetId) MergePostV1Avatars200JSONResponseBody2Voice0PresetId1(v PostV1Avatars200JSONResponseBody2Voice0PresetId1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1Avatars200JSONResponseBody_2_Voice_0_PresetId) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1Avatars200JSONResponseBody_2_Voice_0_PresetId) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -56935,6 +57484,68 @@ func (t *PostV1Avatars200JSONResponseBody) UnmarshalJSON(b []byte) error {
 	return err
 }
 
+// AsGetV1AvatarsId200JSONResponseBody0Voice0PresetId0 returns the union data inside the GetV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId as a GetV1AvatarsId200JSONResponseBody0Voice0PresetId0
+func (t GetV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId) AsGetV1AvatarsId200JSONResponseBody0Voice0PresetId0() (GetV1AvatarsId200JSONResponseBody0Voice0PresetId0, error) {
+	var body GetV1AvatarsId200JSONResponseBody0Voice0PresetId0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromGetV1AvatarsId200JSONResponseBody0Voice0PresetId0 overwrites any union data inside the GetV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId as the provided GetV1AvatarsId200JSONResponseBody0Voice0PresetId0
+func (t *GetV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId) FromGetV1AvatarsId200JSONResponseBody0Voice0PresetId0(v GetV1AvatarsId200JSONResponseBody0Voice0PresetId0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeGetV1AvatarsId200JSONResponseBody0Voice0PresetId0 performs a merge with any union data inside the GetV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId, using the provided GetV1AvatarsId200JSONResponseBody0Voice0PresetId0
+func (t *GetV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId) MergeGetV1AvatarsId200JSONResponseBody0Voice0PresetId0(v GetV1AvatarsId200JSONResponseBody0Voice0PresetId0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsGetV1AvatarsId200JSONResponseBody0Voice0PresetId1 returns the union data inside the GetV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId as a GetV1AvatarsId200JSONResponseBody0Voice0PresetId1
+func (t GetV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId) AsGetV1AvatarsId200JSONResponseBody0Voice0PresetId1() (GetV1AvatarsId200JSONResponseBody0Voice0PresetId1, error) {
+	var body GetV1AvatarsId200JSONResponseBody0Voice0PresetId1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromGetV1AvatarsId200JSONResponseBody0Voice0PresetId1 overwrites any union data inside the GetV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId as the provided GetV1AvatarsId200JSONResponseBody0Voice0PresetId1
+func (t *GetV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId) FromGetV1AvatarsId200JSONResponseBody0Voice0PresetId1(v GetV1AvatarsId200JSONResponseBody0Voice0PresetId1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeGetV1AvatarsId200JSONResponseBody0Voice0PresetId1 performs a merge with any union data inside the GetV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId, using the provided GetV1AvatarsId200JSONResponseBody0Voice0PresetId1
+func (t *GetV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId) MergeGetV1AvatarsId200JSONResponseBody0Voice0PresetId1(v GetV1AvatarsId200JSONResponseBody0Voice0PresetId1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t GetV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *GetV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsGetV1AvatarsId200JSONResponseBody0Voice0 returns the union data inside the GetV1AvatarsId200JSONResponseBody_0_Voice as a GetV1AvatarsId200JSONResponseBody0Voice0
 func (t GetV1AvatarsId200JSONResponseBody_0_Voice) AsGetV1AvatarsId200JSONResponseBody0Voice0() (GetV1AvatarsId200JSONResponseBody0Voice0, error) {
 	var body GetV1AvatarsId200JSONResponseBody0Voice0
@@ -56997,6 +57608,68 @@ func (t *GetV1AvatarsId200JSONResponseBody_0_Voice) UnmarshalJSON(b []byte) erro
 	return err
 }
 
+// AsGetV1AvatarsId200JSONResponseBody1Voice0PresetId0 returns the union data inside the GetV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId as a GetV1AvatarsId200JSONResponseBody1Voice0PresetId0
+func (t GetV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId) AsGetV1AvatarsId200JSONResponseBody1Voice0PresetId0() (GetV1AvatarsId200JSONResponseBody1Voice0PresetId0, error) {
+	var body GetV1AvatarsId200JSONResponseBody1Voice0PresetId0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromGetV1AvatarsId200JSONResponseBody1Voice0PresetId0 overwrites any union data inside the GetV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId as the provided GetV1AvatarsId200JSONResponseBody1Voice0PresetId0
+func (t *GetV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId) FromGetV1AvatarsId200JSONResponseBody1Voice0PresetId0(v GetV1AvatarsId200JSONResponseBody1Voice0PresetId0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeGetV1AvatarsId200JSONResponseBody1Voice0PresetId0 performs a merge with any union data inside the GetV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId, using the provided GetV1AvatarsId200JSONResponseBody1Voice0PresetId0
+func (t *GetV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId) MergeGetV1AvatarsId200JSONResponseBody1Voice0PresetId0(v GetV1AvatarsId200JSONResponseBody1Voice0PresetId0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsGetV1AvatarsId200JSONResponseBody1Voice0PresetId1 returns the union data inside the GetV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId as a GetV1AvatarsId200JSONResponseBody1Voice0PresetId1
+func (t GetV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId) AsGetV1AvatarsId200JSONResponseBody1Voice0PresetId1() (GetV1AvatarsId200JSONResponseBody1Voice0PresetId1, error) {
+	var body GetV1AvatarsId200JSONResponseBody1Voice0PresetId1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromGetV1AvatarsId200JSONResponseBody1Voice0PresetId1 overwrites any union data inside the GetV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId as the provided GetV1AvatarsId200JSONResponseBody1Voice0PresetId1
+func (t *GetV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId) FromGetV1AvatarsId200JSONResponseBody1Voice0PresetId1(v GetV1AvatarsId200JSONResponseBody1Voice0PresetId1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeGetV1AvatarsId200JSONResponseBody1Voice0PresetId1 performs a merge with any union data inside the GetV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId, using the provided GetV1AvatarsId200JSONResponseBody1Voice0PresetId1
+func (t *GetV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId) MergeGetV1AvatarsId200JSONResponseBody1Voice0PresetId1(v GetV1AvatarsId200JSONResponseBody1Voice0PresetId1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t GetV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *GetV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsGetV1AvatarsId200JSONResponseBody1Voice0 returns the union data inside the GetV1AvatarsId200JSONResponseBody_1_Voice as a GetV1AvatarsId200JSONResponseBody1Voice0
 func (t GetV1AvatarsId200JSONResponseBody_1_Voice) AsGetV1AvatarsId200JSONResponseBody1Voice0() (GetV1AvatarsId200JSONResponseBody1Voice0, error) {
 	var body GetV1AvatarsId200JSONResponseBody1Voice0
@@ -57055,6 +57728,68 @@ func (t GetV1AvatarsId200JSONResponseBody_1_Voice) MarshalJSON() ([]byte, error)
 }
 
 func (t *GetV1AvatarsId200JSONResponseBody_1_Voice) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsGetV1AvatarsId200JSONResponseBody2Voice0PresetId0 returns the union data inside the GetV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId as a GetV1AvatarsId200JSONResponseBody2Voice0PresetId0
+func (t GetV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId) AsGetV1AvatarsId200JSONResponseBody2Voice0PresetId0() (GetV1AvatarsId200JSONResponseBody2Voice0PresetId0, error) {
+	var body GetV1AvatarsId200JSONResponseBody2Voice0PresetId0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromGetV1AvatarsId200JSONResponseBody2Voice0PresetId0 overwrites any union data inside the GetV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId as the provided GetV1AvatarsId200JSONResponseBody2Voice0PresetId0
+func (t *GetV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId) FromGetV1AvatarsId200JSONResponseBody2Voice0PresetId0(v GetV1AvatarsId200JSONResponseBody2Voice0PresetId0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeGetV1AvatarsId200JSONResponseBody2Voice0PresetId0 performs a merge with any union data inside the GetV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId, using the provided GetV1AvatarsId200JSONResponseBody2Voice0PresetId0
+func (t *GetV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId) MergeGetV1AvatarsId200JSONResponseBody2Voice0PresetId0(v GetV1AvatarsId200JSONResponseBody2Voice0PresetId0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsGetV1AvatarsId200JSONResponseBody2Voice0PresetId1 returns the union data inside the GetV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId as a GetV1AvatarsId200JSONResponseBody2Voice0PresetId1
+func (t GetV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId) AsGetV1AvatarsId200JSONResponseBody2Voice0PresetId1() (GetV1AvatarsId200JSONResponseBody2Voice0PresetId1, error) {
+	var body GetV1AvatarsId200JSONResponseBody2Voice0PresetId1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromGetV1AvatarsId200JSONResponseBody2Voice0PresetId1 overwrites any union data inside the GetV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId as the provided GetV1AvatarsId200JSONResponseBody2Voice0PresetId1
+func (t *GetV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId) FromGetV1AvatarsId200JSONResponseBody2Voice0PresetId1(v GetV1AvatarsId200JSONResponseBody2Voice0PresetId1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeGetV1AvatarsId200JSONResponseBody2Voice0PresetId1 performs a merge with any union data inside the GetV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId, using the provided GetV1AvatarsId200JSONResponseBody2Voice0PresetId1
+func (t *GetV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId) MergeGetV1AvatarsId200JSONResponseBody2Voice0PresetId1(v GetV1AvatarsId200JSONResponseBody2Voice0PresetId1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t GetV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *GetV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -57359,6 +58094,68 @@ func (t *PatchV1AvatarsIdJSONBody_Voice) UnmarshalJSON(b []byte) error {
 	return err
 }
 
+// AsPatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 returns the union data inside the PatchV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId as a PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0
+func (t PatchV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId) AsPatchV1AvatarsId200JSONResponseBody0Voice0PresetId0() (PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0, error) {
+	var body PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 overwrites any union data inside the PatchV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId as the provided PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0
+func (t *PatchV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId) FromPatchV1AvatarsId200JSONResponseBody0Voice0PresetId0(v PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePatchV1AvatarsId200JSONResponseBody0Voice0PresetId0 performs a merge with any union data inside the PatchV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId, using the provided PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0
+func (t *PatchV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId) MergePatchV1AvatarsId200JSONResponseBody0Voice0PresetId0(v PatchV1AvatarsId200JSONResponseBody0Voice0PresetId0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPatchV1AvatarsId200JSONResponseBody0Voice0PresetId1 returns the union data inside the PatchV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId as a PatchV1AvatarsId200JSONResponseBody0Voice0PresetId1
+func (t PatchV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId) AsPatchV1AvatarsId200JSONResponseBody0Voice0PresetId1() (PatchV1AvatarsId200JSONResponseBody0Voice0PresetId1, error) {
+	var body PatchV1AvatarsId200JSONResponseBody0Voice0PresetId1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPatchV1AvatarsId200JSONResponseBody0Voice0PresetId1 overwrites any union data inside the PatchV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId as the provided PatchV1AvatarsId200JSONResponseBody0Voice0PresetId1
+func (t *PatchV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId) FromPatchV1AvatarsId200JSONResponseBody0Voice0PresetId1(v PatchV1AvatarsId200JSONResponseBody0Voice0PresetId1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePatchV1AvatarsId200JSONResponseBody0Voice0PresetId1 performs a merge with any union data inside the PatchV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId, using the provided PatchV1AvatarsId200JSONResponseBody0Voice0PresetId1
+func (t *PatchV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId) MergePatchV1AvatarsId200JSONResponseBody0Voice0PresetId1(v PatchV1AvatarsId200JSONResponseBody0Voice0PresetId1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PatchV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PatchV1AvatarsId200JSONResponseBody_0_Voice_0_PresetId) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsPatchV1AvatarsId200JSONResponseBody0Voice0 returns the union data inside the PatchV1AvatarsId200JSONResponseBody_0_Voice as a PatchV1AvatarsId200JSONResponseBody0Voice0
 func (t PatchV1AvatarsId200JSONResponseBody_0_Voice) AsPatchV1AvatarsId200JSONResponseBody0Voice0() (PatchV1AvatarsId200JSONResponseBody0Voice0, error) {
 	var body PatchV1AvatarsId200JSONResponseBody0Voice0
@@ -57421,6 +58218,68 @@ func (t *PatchV1AvatarsId200JSONResponseBody_0_Voice) UnmarshalJSON(b []byte) er
 	return err
 }
 
+// AsPatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 returns the union data inside the PatchV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId as a PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0
+func (t PatchV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId) AsPatchV1AvatarsId200JSONResponseBody1Voice0PresetId0() (PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0, error) {
+	var body PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 overwrites any union data inside the PatchV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId as the provided PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0
+func (t *PatchV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId) FromPatchV1AvatarsId200JSONResponseBody1Voice0PresetId0(v PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePatchV1AvatarsId200JSONResponseBody1Voice0PresetId0 performs a merge with any union data inside the PatchV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId, using the provided PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0
+func (t *PatchV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId) MergePatchV1AvatarsId200JSONResponseBody1Voice0PresetId0(v PatchV1AvatarsId200JSONResponseBody1Voice0PresetId0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPatchV1AvatarsId200JSONResponseBody1Voice0PresetId1 returns the union data inside the PatchV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId as a PatchV1AvatarsId200JSONResponseBody1Voice0PresetId1
+func (t PatchV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId) AsPatchV1AvatarsId200JSONResponseBody1Voice0PresetId1() (PatchV1AvatarsId200JSONResponseBody1Voice0PresetId1, error) {
+	var body PatchV1AvatarsId200JSONResponseBody1Voice0PresetId1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPatchV1AvatarsId200JSONResponseBody1Voice0PresetId1 overwrites any union data inside the PatchV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId as the provided PatchV1AvatarsId200JSONResponseBody1Voice0PresetId1
+func (t *PatchV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId) FromPatchV1AvatarsId200JSONResponseBody1Voice0PresetId1(v PatchV1AvatarsId200JSONResponseBody1Voice0PresetId1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePatchV1AvatarsId200JSONResponseBody1Voice0PresetId1 performs a merge with any union data inside the PatchV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId, using the provided PatchV1AvatarsId200JSONResponseBody1Voice0PresetId1
+func (t *PatchV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId) MergePatchV1AvatarsId200JSONResponseBody1Voice0PresetId1(v PatchV1AvatarsId200JSONResponseBody1Voice0PresetId1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PatchV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PatchV1AvatarsId200JSONResponseBody_1_Voice_0_PresetId) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsPatchV1AvatarsId200JSONResponseBody1Voice0 returns the union data inside the PatchV1AvatarsId200JSONResponseBody_1_Voice as a PatchV1AvatarsId200JSONResponseBody1Voice0
 func (t PatchV1AvatarsId200JSONResponseBody_1_Voice) AsPatchV1AvatarsId200JSONResponseBody1Voice0() (PatchV1AvatarsId200JSONResponseBody1Voice0, error) {
 	var body PatchV1AvatarsId200JSONResponseBody1Voice0
@@ -57479,6 +58338,68 @@ func (t PatchV1AvatarsId200JSONResponseBody_1_Voice) MarshalJSON() ([]byte, erro
 }
 
 func (t *PatchV1AvatarsId200JSONResponseBody_1_Voice) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 returns the union data inside the PatchV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId as a PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0
+func (t PatchV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId) AsPatchV1AvatarsId200JSONResponseBody2Voice0PresetId0() (PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0, error) {
+	var body PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 overwrites any union data inside the PatchV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId as the provided PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0
+func (t *PatchV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId) FromPatchV1AvatarsId200JSONResponseBody2Voice0PresetId0(v PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePatchV1AvatarsId200JSONResponseBody2Voice0PresetId0 performs a merge with any union data inside the PatchV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId, using the provided PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0
+func (t *PatchV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId) MergePatchV1AvatarsId200JSONResponseBody2Voice0PresetId0(v PatchV1AvatarsId200JSONResponseBody2Voice0PresetId0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPatchV1AvatarsId200JSONResponseBody2Voice0PresetId1 returns the union data inside the PatchV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId as a PatchV1AvatarsId200JSONResponseBody2Voice0PresetId1
+func (t PatchV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId) AsPatchV1AvatarsId200JSONResponseBody2Voice0PresetId1() (PatchV1AvatarsId200JSONResponseBody2Voice0PresetId1, error) {
+	var body PatchV1AvatarsId200JSONResponseBody2Voice0PresetId1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPatchV1AvatarsId200JSONResponseBody2Voice0PresetId1 overwrites any union data inside the PatchV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId as the provided PatchV1AvatarsId200JSONResponseBody2Voice0PresetId1
+func (t *PatchV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId) FromPatchV1AvatarsId200JSONResponseBody2Voice0PresetId1(v PatchV1AvatarsId200JSONResponseBody2Voice0PresetId1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePatchV1AvatarsId200JSONResponseBody2Voice0PresetId1 performs a merge with any union data inside the PatchV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId, using the provided PatchV1AvatarsId200JSONResponseBody2Voice0PresetId1
+func (t *PatchV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId) MergePatchV1AvatarsId200JSONResponseBody2Voice0PresetId1(v PatchV1AvatarsId200JSONResponseBody2Voice0PresetId1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PatchV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PatchV1AvatarsId200JSONResponseBody_2_Voice_0_PresetId) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -73309,6 +74230,94 @@ func (t *PostV1ImageToVideoJSONBody30PromptImage0) UnmarshalJSON(b []byte) error
 	return err
 }
 
+// AsPostV1ImageToVideoJSONBody30PromptImage1Uri0 returns the union data inside the PostV1ImageToVideoJSONBody_30_PromptImage_1_Uri as a PostV1ImageToVideoJSONBody30PromptImage1Uri0
+func (t PostV1ImageToVideoJSONBody_30_PromptImage_1_Uri) AsPostV1ImageToVideoJSONBody30PromptImage1Uri0() (PostV1ImageToVideoJSONBody30PromptImage1Uri0, error) {
+	var body PostV1ImageToVideoJSONBody30PromptImage1Uri0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToVideoJSONBody30PromptImage1Uri0 overwrites any union data inside the PostV1ImageToVideoJSONBody_30_PromptImage_1_Uri as the provided PostV1ImageToVideoJSONBody30PromptImage1Uri0
+func (t *PostV1ImageToVideoJSONBody_30_PromptImage_1_Uri) FromPostV1ImageToVideoJSONBody30PromptImage1Uri0(v PostV1ImageToVideoJSONBody30PromptImage1Uri0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToVideoJSONBody30PromptImage1Uri0 performs a merge with any union data inside the PostV1ImageToVideoJSONBody_30_PromptImage_1_Uri, using the provided PostV1ImageToVideoJSONBody30PromptImage1Uri0
+func (t *PostV1ImageToVideoJSONBody_30_PromptImage_1_Uri) MergePostV1ImageToVideoJSONBody30PromptImage1Uri0(v PostV1ImageToVideoJSONBody30PromptImage1Uri0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToVideoJSONBody30PromptImage1Uri1 returns the union data inside the PostV1ImageToVideoJSONBody_30_PromptImage_1_Uri as a PostV1ImageToVideoJSONBody30PromptImage1Uri1
+func (t PostV1ImageToVideoJSONBody_30_PromptImage_1_Uri) AsPostV1ImageToVideoJSONBody30PromptImage1Uri1() (PostV1ImageToVideoJSONBody30PromptImage1Uri1, error) {
+	var body PostV1ImageToVideoJSONBody30PromptImage1Uri1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToVideoJSONBody30PromptImage1Uri1 overwrites any union data inside the PostV1ImageToVideoJSONBody_30_PromptImage_1_Uri as the provided PostV1ImageToVideoJSONBody30PromptImage1Uri1
+func (t *PostV1ImageToVideoJSONBody_30_PromptImage_1_Uri) FromPostV1ImageToVideoJSONBody30PromptImage1Uri1(v PostV1ImageToVideoJSONBody30PromptImage1Uri1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToVideoJSONBody30PromptImage1Uri1 performs a merge with any union data inside the PostV1ImageToVideoJSONBody_30_PromptImage_1_Uri, using the provided PostV1ImageToVideoJSONBody30PromptImage1Uri1
+func (t *PostV1ImageToVideoJSONBody_30_PromptImage_1_Uri) MergePostV1ImageToVideoJSONBody30PromptImage1Uri1(v PostV1ImageToVideoJSONBody30PromptImage1Uri1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToVideoJSONBody30PromptImage1Uri2 returns the union data inside the PostV1ImageToVideoJSONBody_30_PromptImage_1_Uri as a PostV1ImageToVideoJSONBody30PromptImage1Uri2
+func (t PostV1ImageToVideoJSONBody_30_PromptImage_1_Uri) AsPostV1ImageToVideoJSONBody30PromptImage1Uri2() (PostV1ImageToVideoJSONBody30PromptImage1Uri2, error) {
+	var body PostV1ImageToVideoJSONBody30PromptImage1Uri2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToVideoJSONBody30PromptImage1Uri2 overwrites any union data inside the PostV1ImageToVideoJSONBody_30_PromptImage_1_Uri as the provided PostV1ImageToVideoJSONBody30PromptImage1Uri2
+func (t *PostV1ImageToVideoJSONBody_30_PromptImage_1_Uri) FromPostV1ImageToVideoJSONBody30PromptImage1Uri2(v PostV1ImageToVideoJSONBody30PromptImage1Uri2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToVideoJSONBody30PromptImage1Uri2 performs a merge with any union data inside the PostV1ImageToVideoJSONBody_30_PromptImage_1_Uri, using the provided PostV1ImageToVideoJSONBody30PromptImage1Uri2
+func (t *PostV1ImageToVideoJSONBody_30_PromptImage_1_Uri) MergePostV1ImageToVideoJSONBody30PromptImage1Uri2(v PostV1ImageToVideoJSONBody30PromptImage1Uri2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1ImageToVideoJSONBody_30_PromptImage_1_Uri) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1ImageToVideoJSONBody_30_PromptImage_1_Uri) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsPostV1ImageToVideoJSONBody30PromptImage0 returns the union data inside the PostV1ImageToVideoJSONBody_30_PromptImage as a PostV1ImageToVideoJSONBody30PromptImage0
 func (t PostV1ImageToVideoJSONBody_30_PromptImage) AsPostV1ImageToVideoJSONBody30PromptImage0() (PostV1ImageToVideoJSONBody30PromptImage0, error) {
 	var body PostV1ImageToVideoJSONBody30PromptImage0
@@ -73631,6 +74640,94 @@ func (t PostV1ImageToVideoJSONBody31PromptImage0) MarshalJSON() ([]byte, error) 
 }
 
 func (t *PostV1ImageToVideoJSONBody31PromptImage0) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1ImageToVideoJSONBody31PromptImage1Uri0 returns the union data inside the PostV1ImageToVideoJSONBody_31_PromptImage_1_Uri as a PostV1ImageToVideoJSONBody31PromptImage1Uri0
+func (t PostV1ImageToVideoJSONBody_31_PromptImage_1_Uri) AsPostV1ImageToVideoJSONBody31PromptImage1Uri0() (PostV1ImageToVideoJSONBody31PromptImage1Uri0, error) {
+	var body PostV1ImageToVideoJSONBody31PromptImage1Uri0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToVideoJSONBody31PromptImage1Uri0 overwrites any union data inside the PostV1ImageToVideoJSONBody_31_PromptImage_1_Uri as the provided PostV1ImageToVideoJSONBody31PromptImage1Uri0
+func (t *PostV1ImageToVideoJSONBody_31_PromptImage_1_Uri) FromPostV1ImageToVideoJSONBody31PromptImage1Uri0(v PostV1ImageToVideoJSONBody31PromptImage1Uri0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToVideoJSONBody31PromptImage1Uri0 performs a merge with any union data inside the PostV1ImageToVideoJSONBody_31_PromptImage_1_Uri, using the provided PostV1ImageToVideoJSONBody31PromptImage1Uri0
+func (t *PostV1ImageToVideoJSONBody_31_PromptImage_1_Uri) MergePostV1ImageToVideoJSONBody31PromptImage1Uri0(v PostV1ImageToVideoJSONBody31PromptImage1Uri0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToVideoJSONBody31PromptImage1Uri1 returns the union data inside the PostV1ImageToVideoJSONBody_31_PromptImage_1_Uri as a PostV1ImageToVideoJSONBody31PromptImage1Uri1
+func (t PostV1ImageToVideoJSONBody_31_PromptImage_1_Uri) AsPostV1ImageToVideoJSONBody31PromptImage1Uri1() (PostV1ImageToVideoJSONBody31PromptImage1Uri1, error) {
+	var body PostV1ImageToVideoJSONBody31PromptImage1Uri1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToVideoJSONBody31PromptImage1Uri1 overwrites any union data inside the PostV1ImageToVideoJSONBody_31_PromptImage_1_Uri as the provided PostV1ImageToVideoJSONBody31PromptImage1Uri1
+func (t *PostV1ImageToVideoJSONBody_31_PromptImage_1_Uri) FromPostV1ImageToVideoJSONBody31PromptImage1Uri1(v PostV1ImageToVideoJSONBody31PromptImage1Uri1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToVideoJSONBody31PromptImage1Uri1 performs a merge with any union data inside the PostV1ImageToVideoJSONBody_31_PromptImage_1_Uri, using the provided PostV1ImageToVideoJSONBody31PromptImage1Uri1
+func (t *PostV1ImageToVideoJSONBody_31_PromptImage_1_Uri) MergePostV1ImageToVideoJSONBody31PromptImage1Uri1(v PostV1ImageToVideoJSONBody31PromptImage1Uri1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToVideoJSONBody31PromptImage1Uri2 returns the union data inside the PostV1ImageToVideoJSONBody_31_PromptImage_1_Uri as a PostV1ImageToVideoJSONBody31PromptImage1Uri2
+func (t PostV1ImageToVideoJSONBody_31_PromptImage_1_Uri) AsPostV1ImageToVideoJSONBody31PromptImage1Uri2() (PostV1ImageToVideoJSONBody31PromptImage1Uri2, error) {
+	var body PostV1ImageToVideoJSONBody31PromptImage1Uri2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToVideoJSONBody31PromptImage1Uri2 overwrites any union data inside the PostV1ImageToVideoJSONBody_31_PromptImage_1_Uri as the provided PostV1ImageToVideoJSONBody31PromptImage1Uri2
+func (t *PostV1ImageToVideoJSONBody_31_PromptImage_1_Uri) FromPostV1ImageToVideoJSONBody31PromptImage1Uri2(v PostV1ImageToVideoJSONBody31PromptImage1Uri2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToVideoJSONBody31PromptImage1Uri2 performs a merge with any union data inside the PostV1ImageToVideoJSONBody_31_PromptImage_1_Uri, using the provided PostV1ImageToVideoJSONBody31PromptImage1Uri2
+func (t *PostV1ImageToVideoJSONBody_31_PromptImage_1_Uri) MergePostV1ImageToVideoJSONBody31PromptImage1Uri2(v PostV1ImageToVideoJSONBody31PromptImage1Uri2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1ImageToVideoJSONBody_31_PromptImage_1_Uri) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1ImageToVideoJSONBody_31_PromptImage_1_Uri) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }

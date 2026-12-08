@@ -10666,6 +10666,7 @@ type GetV1OrganizationWebappAuditLogsResponse struct {
 				AdReviewRequestID             *string                                                                          `json:"Ad review request ID,omitempty"`
 				AdRevisionID                  *string                                                                          `json:"Ad revision ID,omitempty"`
 				AdRevisionNumber              *string                                                                          `json:"Ad revision number,omitempty"`
+				AdSyncBatchID                 *string                                                                          `json:"Ad sync batch ID,omitempty"`
 				AdSyncEndDate                 *string                                                                          `json:"Ad sync end date,omitempty"`
 				AdSyncRunID                   *string                                                                          `json:"Ad sync run ID,omitempty"`
 				AdSyncStartDate               *string                                                                          `json:"Ad sync start date,omitempty"`
@@ -10849,6 +10850,7 @@ func (r GetV1OrganizationWebappAuditLogsResponse) GetJSON200() *struct {
 			AdReviewRequestID             *string                                                                          `json:"Ad review request ID,omitempty"`
 			AdRevisionID                  *string                                                                          `json:"Ad revision ID,omitempty"`
 			AdRevisionNumber              *string                                                                          `json:"Ad revision number,omitempty"`
+			AdSyncBatchID                 *string                                                                          `json:"Ad sync batch ID,omitempty"`
 			AdSyncEndDate                 *string                                                                          `json:"Ad sync end date,omitempty"`
 			AdSyncRunID                   *string                                                                          `json:"Ad sync run ID,omitempty"`
 			AdSyncStartDate               *string                                                                          `json:"Ad sync start date,omitempty"`
@@ -11066,6 +11068,7 @@ type GetV1OrganizationWebappAuditLogsEventIdResponse struct {
 			AdReviewRequestID             *string                                                                            `json:"Ad review request ID,omitempty"`
 			AdRevisionID                  *string                                                                            `json:"Ad revision ID,omitempty"`
 			AdRevisionNumber              *string                                                                            `json:"Ad revision number,omitempty"`
+			AdSyncBatchID                 *string                                                                            `json:"Ad sync batch ID,omitempty"`
 			AdSyncEndDate                 *string                                                                            `json:"Ad sync end date,omitempty"`
 			AdSyncRunID                   *string                                                                            `json:"Ad sync run ID,omitempty"`
 			AdSyncStartDate               *string                                                                            `json:"Ad sync start date,omitempty"`
@@ -11259,6 +11262,7 @@ func (r GetV1OrganizationWebappAuditLogsEventIdResponse) GetJSON200() *struct {
 		AdReviewRequestID             *string                                                                            `json:"Ad review request ID,omitempty"`
 		AdRevisionID                  *string                                                                            `json:"Ad revision ID,omitempty"`
 		AdRevisionNumber              *string                                                                            `json:"Ad revision number,omitempty"`
+		AdSyncBatchID                 *string                                                                            `json:"Ad sync batch ID,omitempty"`
 		AdSyncEndDate                 *string                                                                            `json:"Ad sync end date,omitempty"`
 		AdSyncRunID                   *string                                                                            `json:"Ad sync run ID,omitempty"`
 		AdSyncStartDate               *string                                                                            `json:"Ad sync start date,omitempty"`
@@ -18630,6 +18634,7 @@ func ParseGetV1OrganizationWebappAuditLogsResponse(rsp *http.Response) (*GetV1Or
 					AdReviewRequestID             *string                                                                          `json:"Ad review request ID,omitempty"`
 					AdRevisionID                  *string                                                                          `json:"Ad revision ID,omitempty"`
 					AdRevisionNumber              *string                                                                          `json:"Ad revision number,omitempty"`
+					AdSyncBatchID                 *string                                                                          `json:"Ad sync batch ID,omitempty"`
 					AdSyncEndDate                 *string                                                                          `json:"Ad sync end date,omitempty"`
 					AdSyncRunID                   *string                                                                          `json:"Ad sync run ID,omitempty"`
 					AdSyncStartDate               *string                                                                          `json:"Ad sync start date,omitempty"`
@@ -18836,6 +18841,7 @@ func ParseGetV1OrganizationWebappAuditLogsEventIdResponse(rsp *http.Response) (*
 				AdReviewRequestID             *string                                                                            `json:"Ad review request ID,omitempty"`
 				AdRevisionID                  *string                                                                            `json:"Ad revision ID,omitempty"`
 				AdRevisionNumber              *string                                                                            `json:"Ad revision number,omitempty"`
+				AdSyncBatchID                 *string                                                                            `json:"Ad sync batch ID,omitempty"`
 				AdSyncEndDate                 *string                                                                            `json:"Ad sync end date,omitempty"`
 				AdSyncRunID                   *string                                                                            `json:"Ad sync run ID,omitempty"`
 				AdSyncStartDate               *string                                                                            `json:"Ad sync start date,omitempty"`

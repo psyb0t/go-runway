@@ -2,6 +2,14 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.11.0, 2026-12-08
+
+- Changed the avatar voice preset: the `PresetId` string type and its named constants (`...Voice0PresetIdAdam`, `...Voice0PresetIdZach` and the rest) are removed from the `Voice0` types of `GetV1Avatars200JSONResponseBodyData0`, `Data1` and `Data2`, `GetV1AvatarsId200JSONResponseBody0` to `Body2`, `PatchV1AvatarsId200JSONResponseBody0` to `Body2` and `PostV1Avatars200JSONResponseBody0` to `Body2`. `PresetId` is now a union over `json.RawMessage`, with new `PresetId0` enum types and constants such as `GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Adam`.
+- Changed `GetV1Avatars200JSONResponseBodyData0Voice0` and its `Data1`, `Data2`, `GetV1AvatarsId` variants: they hold a union now, so they are no longer comparable with `==`.
+- Changed `PostV1ImageToVideoJSONBody30PromptImage1` and `PostV1ImageToVideoJSONBody31PromptImage1` from `[]interface{}` to a slice of typed structs with a `Position` enum (`first`, `last`) and `Valid` methods. This changes `FromPostV1ImageToVideoJSONBody30PromptImage1`, `MergePostV1ImageToVideoJSONBody30PromptImage1` and the `31` equivalents.
+- Added an `AdSyncBatchID` field (`json:"Ad sync batch ID"`) to the task response bodies in `client.gen.go`.
+- Changed the `PromptText` doc comment: it now describes only the tracks to extract for stem separation.
+
 ## v0.10.0, 2026-12-07
 
 - Added audio to audio: `PostV1AudioToAudio` and `PostV1AudioToAudioWithBody` on `ClientInterface`, with matching `PostV1AudioToAudioWithResponse` and `PostV1AudioToAudioWithBodyWithResponse` on `ClientWithResponsesInterface`. Request builders are `NewPostV1AudioToAudioRequest` and `NewPostV1AudioToAudioRequestWithBody`, and the response parser is `ParsePostV1AudioToAudioResponse`.
