@@ -806,7 +806,7 @@ type ClientInterface interface {
 
 	// PostV1TextToMusicWithBody Generate music
 	//
-	// This endpoint will start a new task to generate a song or instrumental track from a text description.
+	// This endpoint will start a new task to generate a song or instrumental track from a text description or structured composition plan.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -815,7 +815,7 @@ type ClientInterface interface {
 
 	// PostV1TextToMusic Generate music
 	//
-	// This endpoint will start a new task to generate a song or instrumental track from a text description.
+	// This endpoint will start a new task to generate a song or instrumental track from a text description or structured composition plan.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -2653,7 +2653,7 @@ func (c *Client) PostV1TextToMesh(ctx context.Context, params *PostV1TextToMeshP
 
 // PostV1TextToMusicWithBody Generate music
 //
-// This endpoint will start a new task to generate a song or instrumental track from a text description.
+// This endpoint will start a new task to generate a song or instrumental track from a text description or structured composition plan.
 //
 // Takes any type of body and a specified content type.
 //
@@ -2672,7 +2672,7 @@ func (c *Client) PostV1TextToMusicWithBody(ctx context.Context, params *PostV1Te
 
 // PostV1TextToMusic Generate music
 //
-// This endpoint will start a new task to generate a song or instrumental track from a text description.
+// This endpoint will start a new task to generate a song or instrumental track from a text description or structured composition plan.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -8000,7 +8000,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1TextToMusicWithBodyWithResponse Generate music
 	//
-	// This endpoint will start a new task to generate a song or instrumental track from a text description.
+	// This endpoint will start a new task to generate a song or instrumental track from a text description or structured composition plan.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -8009,7 +8009,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1TextToMusicWithResponse Generate music
 	//
-	// This endpoint will start a new task to generate a song or instrumental track from a text description.
+	// This endpoint will start a new task to generate a song or instrumental track from a text description or structured composition plan.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -10189,6 +10189,18 @@ type GetV1ModelCatalogResponse struct {
 					// QuantityRounding Rounding applied after dividing the billable quantity by `unitsPerCharge`.
 					QuantityRounding *GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceQuantityRounding `json:"quantityRounding,omitempty"`
 
+					// Rates Per-configuration rates in the declared unit when pricing varies by output attributes such as resolution.
+					Rates *[]struct {
+						// Audio Whether generated or preserved audio is enabled for this rate when pricing varies by audio.
+						Audio *bool `json:"audio,omitempty"`
+
+						// Credits Rate in the declared billing unit for this output configuration.
+						Credits float64 `json:"credits"`
+
+						// Resolution Output resolution tier (for example "480p", "720p", "1080p", "1K", "2K", "4K", "1MP").
+						Resolution *string `json:"resolution,omitempty"`
+					} `json:"rates,omitempty"`
+
 					// Unit The billing unit that `credits` is quoted in.
 					Unit GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceUnit `json:"unit"`
 
@@ -10245,6 +10257,18 @@ type GetV1ModelCatalogResponse struct {
 				// QuantityRounding Rounding applied after dividing the billable quantity by `unitsPerCharge`.
 				QuantityRounding *GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceQuantityRounding `json:"quantityRounding,omitempty"`
 
+				// Rates Per-configuration rates in the declared unit when pricing varies by output attributes such as resolution.
+				Rates *[]struct {
+					// Audio Whether generated or preserved audio is enabled for this rate when pricing varies by audio.
+					Audio *bool `json:"audio,omitempty"`
+
+					// Credits Rate in the declared billing unit for this output configuration.
+					Credits float64 `json:"credits"`
+
+					// Resolution Output resolution tier (for example "480p", "720p", "1080p", "1K", "2K", "4K", "1MP").
+					Resolution *string `json:"resolution,omitempty"`
+				} `json:"rates,omitempty"`
+
 				// Unit The billing unit that `credits` is quoted in.
 				Unit GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceUnit `json:"unit"`
 
@@ -10295,6 +10319,18 @@ func (r GetV1ModelCatalogResponse) GetJSON200() *struct {
 
 				// QuantityRounding Rounding applied after dividing the billable quantity by `unitsPerCharge`.
 				QuantityRounding *GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceQuantityRounding `json:"quantityRounding,omitempty"`
+
+				// Rates Per-configuration rates in the declared unit when pricing varies by output attributes such as resolution.
+				Rates *[]struct {
+					// Audio Whether generated or preserved audio is enabled for this rate when pricing varies by audio.
+					Audio *bool `json:"audio,omitempty"`
+
+					// Credits Rate in the declared billing unit for this output configuration.
+					Credits float64 `json:"credits"`
+
+					// Resolution Output resolution tier (for example "480p", "720p", "1080p", "1K", "2K", "4K", "1MP").
+					Resolution *string `json:"resolution,omitempty"`
+				} `json:"rates,omitempty"`
 
 				// Unit The billing unit that `credits` is quoted in.
 				Unit GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceUnit `json:"unit"`
@@ -10351,6 +10387,18 @@ func (r GetV1ModelCatalogResponse) GetJSON200() *struct {
 
 			// QuantityRounding Rounding applied after dividing the billable quantity by `unitsPerCharge`.
 			QuantityRounding *GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceQuantityRounding `json:"quantityRounding,omitempty"`
+
+			// Rates Per-configuration rates in the declared unit when pricing varies by output attributes such as resolution.
+			Rates *[]struct {
+				// Audio Whether generated or preserved audio is enabled for this rate when pricing varies by audio.
+				Audio *bool `json:"audio,omitempty"`
+
+				// Credits Rate in the declared billing unit for this output configuration.
+				Credits float64 `json:"credits"`
+
+				// Resolution Output resolution tier (for example "480p", "720p", "1080p", "1K", "2K", "4K", "1MP").
+				Resolution *string `json:"resolution,omitempty"`
+			} `json:"rates,omitempty"`
 
 			// Unit The billing unit that `credits` is quoted in.
 			Unit GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceUnit `json:"unit"`
@@ -16698,7 +16746,7 @@ func (c *ClientWithResponses) PostV1TextToMeshWithResponse(ctx context.Context, 
 
 // PostV1TextToMusicWithBodyWithResponse Generate music
 //
-// This endpoint will start a new task to generate a song or instrumental track from a text description.
+// This endpoint will start a new task to generate a song or instrumental track from a text description or structured composition plan.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -16713,7 +16761,7 @@ func (c *ClientWithResponses) PostV1TextToMusicWithBodyWithResponse(ctx context.
 
 // PostV1TextToMusicWithResponse Generate music
 //
-// This endpoint will start a new task to generate a song or instrumental track from a text description.
+// This endpoint will start a new task to generate a song or instrumental track from a text description or structured composition plan.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -18374,6 +18422,18 @@ func ParseGetV1ModelCatalogResponse(rsp *http.Response) (*GetV1ModelCatalogRespo
 						// QuantityRounding Rounding applied after dividing the billable quantity by `unitsPerCharge`.
 						QuantityRounding *GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceQuantityRounding `json:"quantityRounding,omitempty"`
 
+						// Rates Per-configuration rates in the declared unit when pricing varies by output attributes such as resolution.
+						Rates *[]struct {
+							// Audio Whether generated or preserved audio is enabled for this rate when pricing varies by audio.
+							Audio *bool `json:"audio,omitempty"`
+
+							// Credits Rate in the declared billing unit for this output configuration.
+							Credits float64 `json:"credits"`
+
+							// Resolution Output resolution tier (for example "480p", "720p", "1080p", "1K", "2K", "4K", "1MP").
+							Resolution *string `json:"resolution,omitempty"`
+						} `json:"rates,omitempty"`
+
 						// Unit The billing unit that `credits` is quoted in.
 						Unit GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceUnit `json:"unit"`
 
@@ -18429,6 +18489,18 @@ func ParseGetV1ModelCatalogResponse(rsp *http.Response) (*GetV1ModelCatalogRespo
 
 					// QuantityRounding Rounding applied after dividing the billable quantity by `unitsPerCharge`.
 					QuantityRounding *GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceQuantityRounding `json:"quantityRounding,omitempty"`
+
+					// Rates Per-configuration rates in the declared unit when pricing varies by output attributes such as resolution.
+					Rates *[]struct {
+						// Audio Whether generated or preserved audio is enabled for this rate when pricing varies by audio.
+						Audio *bool `json:"audio,omitempty"`
+
+						// Credits Rate in the declared billing unit for this output configuration.
+						Credits float64 `json:"credits"`
+
+						// Resolution Output resolution tier (for example "480p", "720p", "1080p", "1K", "2K", "4K", "1MP").
+						Resolution *string `json:"resolution,omitempty"`
+					} `json:"rates,omitempty"`
 
 					// Unit The billing unit that `credits` is quoted in.
 					Unit GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceUnit `json:"unit"`

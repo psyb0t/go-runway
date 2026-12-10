@@ -2,6 +2,13 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.12.0, 2026-12-10
+
+- Added `CompositionPlan` to `PostV1TextToMusicJSONBody0`, with the `PostV1TextToMusicJSONBody0CompositionPlanChunksContextAdherence` enum (`Low`, `Medium`, `High` constants and a `Valid` method).
+- Changed `PostV1TextToMusicJSONBody0.PromptText` from `string` to `*string`, so callers must take its address and check for nil. The text to music doc comments now mention the structured composition plan.
+- Changed `JSON200` and `GetJSON200` on `GetV1ModelCatalogResponse`: price structs gained a `Rates` slice with `Audio`, `Credits` and `Resolution` fields, for models whose price depends on output attributes.
+- Added audit log action constants `AgentArtifactCommentUpdated`, `AppStudioAppPinned` and `AppStudioAppUnpinned` for `GetV1OrganizationWebappAuditLogs` and `GetV1OrganizationWebappAuditLogsEventId` response bodies.
+
 ## v0.11.0, 2026-12-08
 
 - Changed the avatar voice preset: the `PresetId` string type and its named constants (`...Voice0PresetIdAdam`, `...Voice0PresetIdZach` and the rest) are removed from the `Voice0` types of `GetV1Avatars200JSONResponseBodyData0`, `Data1` and `Data2`, `GetV1AvatarsId200JSONResponseBody0` to `Body2`, `PatchV1AvatarsId200JSONResponseBody0` to `Body2` and `PostV1Avatars200JSONResponseBody0` to `Body2`. `PresetId` is now a union over `json.RawMessage`, with new `PresetId0` enum types and constants such as `GetV1Avatars200JSONResponseBodyData0Voice0PresetId0Adam`.

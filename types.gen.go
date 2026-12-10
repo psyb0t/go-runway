@@ -11227,6 +11227,7 @@ const (
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAdWorkspaceOnboardingUpdated               GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AdWorkspaceOnboardingUpdated"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAgentArtifactCommentCreated                GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AgentArtifactCommentCreated"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAgentArtifactCommentDeleted                GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AgentArtifactCommentDeleted"
+	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAgentArtifactCommentUpdated                GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AgentArtifactCommentUpdated"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAgentArtifactCreated                       GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AgentArtifactCreated"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAgentArtifactSessionAttached               GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AgentArtifactSessionAttached"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAgentArtifactSessionDetached               GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AgentArtifactSessionDetached"
@@ -11247,11 +11248,13 @@ const (
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAppStudioAppCoOwnerChanged                 GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AppStudioAppCoOwnerChanged"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAppStudioAppCreated                        GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AppStudioAppCreated"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAppStudioAppDeleted                        GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AppStudioAppDeleted"
+	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAppStudioAppPinned                         GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AppStudioAppPinned"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAppStudioAppPublished                      GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AppStudioAppPublished"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAppStudioAppRenamed                        GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AppStudioAppRenamed"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAppStudioAppRunwayAccessGranted            GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AppStudioAppRunwayAccessGranted"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAppStudioAppRunwayAccessRevoked            GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AppStudioAppRunwayAccessRevoked"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAppStudioAppSecretChanged                  GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AppStudioAppSecretChanged"
+	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAppStudioAppUnpinned                       GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AppStudioAppUnpinned"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAppStudioAppVisibilityChanged              GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AppStudioAppVisibilityChanged"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAppStudioConnectorAppGranted               GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AppStudioConnectorAppGranted"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAppStudioConnectorAppRevoked               GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AppStudioConnectorAppRevoked"
@@ -11400,6 +11403,8 @@ func (e GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction) Valid() b
 		return true
 	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAgentArtifactCommentDeleted:
 		return true
+	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAgentArtifactCommentUpdated:
+		return true
 	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAgentArtifactCreated:
 		return true
 	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAgentArtifactSessionAttached:
@@ -11440,6 +11445,8 @@ func (e GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction) Valid() b
 		return true
 	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAppStudioAppDeleted:
 		return true
+	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAppStudioAppPinned:
+		return true
 	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAppStudioAppPublished:
 		return true
 	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAppStudioAppRenamed:
@@ -11449,6 +11456,8 @@ func (e GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction) Valid() b
 	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAppStudioAppRunwayAccessRevoked:
 		return true
 	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAppStudioAppSecretChanged:
+		return true
+	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAppStudioAppUnpinned:
 		return true
 	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAppStudioAppVisibilityChanged:
 		return true
@@ -11665,6 +11674,7 @@ const (
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAdWorkspaceOnboardingUpdated               GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AdWorkspaceOnboardingUpdated"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAgentArtifactCommentCreated                GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AgentArtifactCommentCreated"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAgentArtifactCommentDeleted                GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AgentArtifactCommentDeleted"
+	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAgentArtifactCommentUpdated                GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AgentArtifactCommentUpdated"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAgentArtifactCreated                       GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AgentArtifactCreated"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAgentArtifactSessionAttached               GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AgentArtifactSessionAttached"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAgentArtifactSessionDetached               GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AgentArtifactSessionDetached"
@@ -11685,11 +11695,13 @@ const (
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAppStudioAppCoOwnerChanged                 GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AppStudioAppCoOwnerChanged"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAppStudioAppCreated                        GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AppStudioAppCreated"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAppStudioAppDeleted                        GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AppStudioAppDeleted"
+	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAppStudioAppPinned                         GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AppStudioAppPinned"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAppStudioAppPublished                      GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AppStudioAppPublished"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAppStudioAppRenamed                        GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AppStudioAppRenamed"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAppStudioAppRunwayAccessGranted            GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AppStudioAppRunwayAccessGranted"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAppStudioAppRunwayAccessRevoked            GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AppStudioAppRunwayAccessRevoked"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAppStudioAppSecretChanged                  GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AppStudioAppSecretChanged"
+	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAppStudioAppUnpinned                       GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AppStudioAppUnpinned"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAppStudioAppVisibilityChanged              GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AppStudioAppVisibilityChanged"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAppStudioConnectorAppGranted               GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AppStudioConnectorAppGranted"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAppStudioConnectorAppRevoked               GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AppStudioConnectorAppRevoked"
@@ -11838,6 +11850,8 @@ func (e GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction) Valid(
 		return true
 	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAgentArtifactCommentDeleted:
 		return true
+	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAgentArtifactCommentUpdated:
+		return true
 	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAgentArtifactCreated:
 		return true
 	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAgentArtifactSessionAttached:
@@ -11878,6 +11892,8 @@ func (e GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction) Valid(
 		return true
 	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAppStudioAppDeleted:
 		return true
+	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAppStudioAppPinned:
+		return true
 	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAppStudioAppPublished:
 		return true
 	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAppStudioAppRenamed:
@@ -11887,6 +11903,8 @@ func (e GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction) Valid(
 	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAppStudioAppRunwayAccessRevoked:
 		return true
 	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAppStudioAppSecretChanged:
+		return true
+	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAppStudioAppUnpinned:
 		return true
 	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAppStudioAppVisibilityChanged:
 		return true
@@ -22830,6 +22848,27 @@ func (e PostV1TextToMesh400JSONResponseBodyReasonCode) Valid() bool {
 	case PostV1TextToMesh400JSONResponseBodyReasonCodeSunset:
 		return true
 	case PostV1TextToMesh400JSONResponseBodyReasonCodeUpgrade:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToMusicJSONBody0CompositionPlanChunksContextAdherence.
+const (
+	PostV1TextToMusicJSONBody0CompositionPlanChunksContextAdherenceHigh   PostV1TextToMusicJSONBody0CompositionPlanChunksContextAdherence = "high"
+	PostV1TextToMusicJSONBody0CompositionPlanChunksContextAdherenceLow    PostV1TextToMusicJSONBody0CompositionPlanChunksContextAdherence = "low"
+	PostV1TextToMusicJSONBody0CompositionPlanChunksContextAdherenceMedium PostV1TextToMusicJSONBody0CompositionPlanChunksContextAdherence = "medium"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToMusicJSONBody0CompositionPlanChunksContextAdherence enum.
+func (e PostV1TextToMusicJSONBody0CompositionPlanChunksContextAdherence) Valid() bool {
+	switch e {
+	case PostV1TextToMusicJSONBody0CompositionPlanChunksContextAdherenceHigh:
+		return true
+	case PostV1TextToMusicJSONBody0CompositionPlanChunksContextAdherenceLow:
+		return true
+	case PostV1TextToMusicJSONBody0CompositionPlanChunksContextAdherenceMedium:
 		return true
 	default:
 		return false
@@ -40989,7 +41028,7 @@ type GetV1OrganizationWebappAuditLogsParams struct {
 	// WorkspaceIds Restrict results to these workspace IDs, as a comma-separated list of up to 50 IDs. Defaults to every workspace you administer in the organization.
 	WorkspaceIds *string `form:"workspaceIds,omitempty" json:"workspaceIds,omitempty"`
 
-	// Actions Restrict results to these audit log actions, as a comma-separated list of up to 50 actions. Allowed values: `AgentArtifactCommentCreated`, `AgentArtifactCommentDeleted`, `AgentArtifactCreated`, `AgentArtifactVersionSaved`, `AgentArtifactSessionAttached`, `AgentArtifactSessionDetached`, `UserLogin`, `PasswordChanged`, `EmailChangeRequested`, `EmailChanged`, `UserRegistered`, `UserAccountDeleted`, `WorkspaceCreated`, `WorkspaceDeleted`, `MemberInvited`, `MemberInviteReminderSent`, `MemberRemoved`, `MemberRoleChanged`, `InviteAccepted`, `MemberJoinedViaDomain`, `TeamSettingsUpdated`, `InviteLinkToggled`, `UserGroupCreated`, `UserGroupUpdated`, `UserGroupDeleted`, `UserGroupArchived`, `UserGroupRestored`, `UserGroupMemberAdded`, `UserGroupMemberRemoved`, `UserGroupCreditCapUpdated`, `UserGroupVisibilityUpdated`, `SSOLogin`, `SSOUserProvisioned`, `SSOConfigCreated`, `SSOUserAutoAddedToTeam`, `SSODomainRegistrationCloned`, `AssetCreated`, `AssetUpdated`, `AssetDeleted`, `AssetDownloaded`, `AssetShared`, `AssetUnshared`, `CommentCreated`, `CommentEdited`, `CommentDeleted`, `CommentAgentCallRun`, `CommentRemovedByModerator`, `CommentRestoredByModerator`, `CommentRemovalReasonChanged`, `PermissionGranted`, `PermissionUpdated`, `PermissionRevoked`, `PermissionAccepted`, `SubscriptionCancelled`, `SubscriptionReactivatedWithOffer`, `SubscriptionPlanSwitched`, `CreditsTransferred`, `SeatsTransferred`, `SessionShared`, `SessionUnshared`, `SessionMadePrivateByAdmin`, `VideoProjectShared`, `VideoProjectUnshared`, `BrandKitShared`, `BrandKitUnshared`, `AgentCustomSkillCreated`, `AgentCustomSkillDeleted`, `AgentCustomSkillShared`, `AgentCustomSkillUnshared`, `AgentSessionShared`, `AgentSessionUnshared`, `AgentConnectorLinkTokenCreated`, `AgentConnectorConnected`, `AgentConnectorDisconnected`, `AgentConnectorAssetExported`, `AgentConnectorSessionEnabled`, `AgentConnectorSessionDisabled`, `GenerationCreated`, `StudioSessionOpened`, `AppStudioAiRunOpened`, `AppStudioConnectorRunOpened`, `AppStudioAppCreated`, `AppStudioAppPublished`, `AppStudioAppVisibilityChanged`, `AppStudioAppRenamed`, `AppStudioAppDeleted`, `AppStudioAppCoOwnerChanged`, `AppStudioAppSecretChanged`, `AppStudioAppRunwayAccessGranted`, `AppStudioAppRunwayAccessRevoked`, `AppStudioConnectorConnected`, `AppStudioConnectorDisconnected`, `AppStudioConnectorAppGranted`, `AppStudioConnectorAppRevoked`, `AppStudioConnectorPolicyChanged`, `AppStudioConnectorToolCalled`, `AccountLinkCreated`, `AccountLinkDeleted`, `AdConnectionAuthorizationStarted`, `AdConnectionConnected`, `AdAccountSelectionUpdated`, `AdAccountSyncRequested`, `AdConnectionDisconnected`, `AdWorkspaceOnboardingUpdated`, `AdCreativeReviewSubmitted`, `AdCreativeReviewCancelled`, `AdCreativeReviewDecided`, `AdCreativeApprovalRevoked`, `AdCreativeArchived`, `AdCreativeUnarchived`, `AdCreativeCopyUpdated`, `AdPublishBatchQueued`, `AdPublishBatchCancelled`, `AdPublishBatchRetried`, `AdStatusChanged`, `AdCampaignSetupDrafted`, `AdCampaignSetupDiscarded`, `AdCampaignSetupConfirmed`, `AdCampaignSetupCancelled`, `AdCampaignSetupRetried`, `OrganizationSettingsUpdated`, `OrganizationDisabledModelsUpdated`, `OrganizationAgentSandboxUpdated`, `OrganizationApiAccountReleased`, `OrganizationApiAccountMemberInvited`, `OrganizationApiAccountMemberRoleChanged`, `OrganizationApiAccountMemberRemoved`, `WorkspaceCountryLockUpdated`, `WorkspaceTagCreated`, `WorkspaceTagUpdated`, `WorkspaceTagDeleted`, `WorkspaceTagAssigned`, `WorkspaceTagUnassigned`, `MeteredBillingConfigUpdated`, `MeteredBillingRefillTriggered`, `MeteredBillingRetryTriggered`, `EnterpriseSpendCapEnforcementUpdated`, `OnboardingBonusGranted`, `PromotionCreditsGranted`, `CreditsGranted`, `SpendCapAmountChanged`, `AwsMarketplaceEnterpriseSubscriptionLinked`.
+	// Actions Restrict results to these audit log actions, as a comma-separated list of up to 50 actions. Allowed values: `AgentArtifactCommentCreated`, `AgentArtifactCommentUpdated`, `AgentArtifactCommentDeleted`, `AgentArtifactCreated`, `AgentArtifactVersionSaved`, `AgentArtifactSessionAttached`, `AgentArtifactSessionDetached`, `UserLogin`, `PasswordChanged`, `EmailChangeRequested`, `EmailChanged`, `UserRegistered`, `UserAccountDeleted`, `WorkspaceCreated`, `WorkspaceDeleted`, `MemberInvited`, `MemberInviteReminderSent`, `MemberRemoved`, `MemberRoleChanged`, `InviteAccepted`, `MemberJoinedViaDomain`, `TeamSettingsUpdated`, `InviteLinkToggled`, `UserGroupCreated`, `UserGroupUpdated`, `UserGroupDeleted`, `UserGroupArchived`, `UserGroupRestored`, `UserGroupMemberAdded`, `UserGroupMemberRemoved`, `UserGroupCreditCapUpdated`, `UserGroupVisibilityUpdated`, `SSOLogin`, `SSOUserProvisioned`, `SSOConfigCreated`, `SSOUserAutoAddedToTeam`, `SSODomainRegistrationCloned`, `AssetCreated`, `AssetUpdated`, `AssetDeleted`, `AssetDownloaded`, `AssetShared`, `AssetUnshared`, `CommentCreated`, `CommentEdited`, `CommentDeleted`, `CommentAgentCallRun`, `CommentRemovedByModerator`, `CommentRestoredByModerator`, `CommentRemovalReasonChanged`, `PermissionGranted`, `PermissionUpdated`, `PermissionRevoked`, `PermissionAccepted`, `SubscriptionCancelled`, `SubscriptionReactivatedWithOffer`, `SubscriptionPlanSwitched`, `CreditsTransferred`, `SeatsTransferred`, `SessionShared`, `SessionUnshared`, `SessionMadePrivateByAdmin`, `VideoProjectShared`, `VideoProjectUnshared`, `BrandKitShared`, `BrandKitUnshared`, `AgentCustomSkillCreated`, `AgentCustomSkillDeleted`, `AgentCustomSkillShared`, `AgentCustomSkillUnshared`, `AgentSessionShared`, `AgentSessionUnshared`, `AgentConnectorLinkTokenCreated`, `AgentConnectorConnected`, `AgentConnectorDisconnected`, `AgentConnectorAssetExported`, `AgentConnectorSessionEnabled`, `AgentConnectorSessionDisabled`, `GenerationCreated`, `StudioSessionOpened`, `AppStudioAiRunOpened`, `AppStudioConnectorRunOpened`, `AppStudioAppCreated`, `AppStudioAppPublished`, `AppStudioAppVisibilityChanged`, `AppStudioAppRenamed`, `AppStudioAppDeleted`, `AppStudioAppCoOwnerChanged`, `AppStudioAppSecretChanged`, `AppStudioAppRunwayAccessGranted`, `AppStudioAppRunwayAccessRevoked`, `AppStudioAppPinned`, `AppStudioAppUnpinned`, `AppStudioConnectorConnected`, `AppStudioConnectorDisconnected`, `AppStudioConnectorAppGranted`, `AppStudioConnectorAppRevoked`, `AppStudioConnectorPolicyChanged`, `AppStudioConnectorToolCalled`, `AccountLinkCreated`, `AccountLinkDeleted`, `AdConnectionAuthorizationStarted`, `AdConnectionConnected`, `AdAccountSelectionUpdated`, `AdAccountSyncRequested`, `AdConnectionDisconnected`, `AdWorkspaceOnboardingUpdated`, `AdCreativeReviewSubmitted`, `AdCreativeReviewCancelled`, `AdCreativeReviewDecided`, `AdCreativeApprovalRevoked`, `AdCreativeArchived`, `AdCreativeUnarchived`, `AdCreativeCopyUpdated`, `AdPublishBatchQueued`, `AdPublishBatchCancelled`, `AdPublishBatchRetried`, `AdStatusChanged`, `AdCampaignSetupDrafted`, `AdCampaignSetupDiscarded`, `AdCampaignSetupConfirmed`, `AdCampaignSetupCancelled`, `AdCampaignSetupRetried`, `OrganizationSettingsUpdated`, `OrganizationDisabledModelsUpdated`, `OrganizationAgentSandboxUpdated`, `OrganizationApiAccountReleased`, `OrganizationApiAccountMemberInvited`, `OrganizationApiAccountMemberRoleChanged`, `OrganizationApiAccountMemberRemoved`, `WorkspaceCountryLockUpdated`, `WorkspaceTagCreated`, `WorkspaceTagUpdated`, `WorkspaceTagDeleted`, `WorkspaceTagAssigned`, `WorkspaceTagUnassigned`, `MeteredBillingConfigUpdated`, `MeteredBillingRefillTriggered`, `MeteredBillingRetryTriggered`, `EnterpriseSpendCapEnforcementUpdated`, `OnboardingBonusGranted`, `PromotionCreditsGranted`, `CreditsGranted`, `SpendCapAmountChanged`, `AwsMarketplaceEnterpriseSubscriptionLinked`.
 	Actions *string `form:"actions,omitempty" json:"actions,omitempty"`
 
 	// ActorEmails Restrict results to entries performed by the users with these emails, as a comma-separated list of up to 50 emails.
@@ -45704,16 +45743,40 @@ type PostV1TextToMusicParams struct {
 
 // PostV1TextToMusicJSONBody0 defines parameters for PostV1TextToMusic.
 type PostV1TextToMusicJSONBody0 struct {
-	// Duration The length of the track in whole seconds. You are billed for the requested length.
+	// CompositionPlan A structured composition plan specifying ordered chunks with exact lyrics, durations, and styles. Mutually exclusive with `promptText`, `duration`, and `instrumental`. You are billed for the total duration across all chunks.
+	CompositionPlan *struct {
+		// Chunks Ordered music chunks (1 to 30). Total duration across all chunks must be between 3000 and 600000 milliseconds.
+		Chunks []struct {
+			// ContextAdherence How closely this chunk follows the musical context of previous chunks. Defaults to `high`.
+			ContextAdherence *PostV1TextToMusicJSONBody0CompositionPlanChunksContextAdherence `json:"contextAdherence,omitempty"`
+
+			// DurationMs Duration of this chunk in milliseconds (3000 to 120000).
+			DurationMs int `json:"durationMs"`
+
+			// NegativeStyles Style, instrument, or vocal tags to avoid in this chunk (up to 50 tags).
+			NegativeStyles *[]string `json:"negativeStyles,omitempty"`
+
+			// PositiveStyles Style, genre, instrumentation, vocal, or mood tags to include in this chunk (up to 50 tags).
+			PositiveStyles []string `json:"positiveStyles"`
+
+			// Text Lyrics, optional section headers such as `[Verse]` or `[Chorus]`, and inline cues for this chunk. May be empty for an instrumental chunk. At most 6132 characters, 30 lines, and 200 characters per line.
+			Text string `json:"text"`
+		} `json:"chunks"`
+	} `json:"compositionPlan,omitempty"`
+
+	// Duration The length of the track in whole seconds (3 to 600). Defaults to 30 seconds when `promptText` is provided. Cannot be used with `compositionPlan`; set `durationMs` on each chunk instead. You are billed for the requested length.
 	Duration *int `json:"duration,omitempty"`
 
-	// Instrumental When true, the track has no vocals. When omitted, the model decides from the prompt.
+	// Instrumental When true, the track has no vocals. When omitted, the model decides from the prompt. Cannot be used with `compositionPlan`.
 	Instrumental *bool                           `json:"instrumental,omitempty"`
 	Model        PostV1TextToMusicJSONBody0Model `json:"model"`
 
-	// PromptText A description of the track to generate, such as its genre, mood, instruments, and vocals. Prompts that name specific artists or songs are rejected.
-	PromptText string `json:"promptText"`
+	// PromptText A description of the track to generate, such as its genre, mood, instruments, and vocals. Prompts that name specific artists or songs are rejected. Mutually exclusive with `compositionPlan`.
+	PromptText *string `json:"promptText,omitempty"`
 }
+
+// PostV1TextToMusicJSONBody0CompositionPlanChunksContextAdherence defines parameters for PostV1TextToMusic.
+type PostV1TextToMusicJSONBody0CompositionPlanChunksContextAdherence string
 
 // PostV1TextToMusicJSONBody0Model defines parameters for PostV1TextToMusic.
 type PostV1TextToMusicJSONBody0Model string
