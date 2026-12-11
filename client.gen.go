@@ -10174,6 +10174,21 @@ type GetV1ModelCatalogResponse struct {
 
 				// Price Advertised credit pricing when requested via `includePrice=true`, or `null` when no rate is published for this model. Omitted unless `includePrice=true` on an `available` advertised entry.
 				Price *struct {
+					// Charges Additive charges that apply on top of the base rate (for example per reference input, per input-video second, or optional quality/encoding add-ons).
+					Charges *[]struct {
+						// Credits Additive credit charge in the declared unit.
+						Credits float64 `json:"credits"`
+
+						// Label Human-readable description of the additive pricing factor (for example "Video reference", "Reference image or audio", "Detailed texture").
+						Label string `json:"label"`
+
+						// PerOutput Charges are always multiplied by the quantity of the declared unit. When true, this charge is also multiplied by the number of generated outputs (for example per generated image); when omitted or false, it is not multiplied by output count.
+						PerOutput *bool `json:"perOutput,omitempty"`
+
+						// Unit What each unit of this additive charge applies to.
+						Unit GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceChargesUnit `json:"unit"`
+					} `json:"charges,omitempty"`
+
 					// Credits Base or default rate in the declared unit. Caller-selected options such as audio, higher resolutions, reference inputs, or per-task minimums can increase cost.
 					Credits float64 `json:"credits"`
 
@@ -10189,13 +10204,31 @@ type GetV1ModelCatalogResponse struct {
 					// QuantityRounding Rounding applied after dividing the billable quantity by `unitsPerCharge`.
 					QuantityRounding *GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceQuantityRounding `json:"quantityRounding,omitempty"`
 
-					// Rates Per-configuration rates in the declared unit when pricing varies by output attributes such as resolution.
+					// Rates Per-configuration rates in the declared unit when pricing varies by output attributes such as resolution, audio, or quality.
 					Rates *[]struct {
 						// Audio Whether generated or preserved audio is enabled for this rate when pricing varies by audio.
 						Audio *bool `json:"audio,omitempty"`
 
+						// Charges Additive charges whose rate depends on this configuration (for example per-second video reference rate at this resolution).
+						Charges *[]struct {
+							// Credits Additive credit charge in the declared unit.
+							Credits float64 `json:"credits"`
+
+							// Label Human-readable description of the additive pricing factor (for example "Video reference", "Reference image or audio", "Detailed texture").
+							Label string `json:"label"`
+
+							// PerOutput Charges are always multiplied by the quantity of the declared unit. When true, this charge is also multiplied by the number of generated outputs (for example per generated image); when omitted or false, it is not multiplied by output count.
+							PerOutput *bool `json:"perOutput,omitempty"`
+
+							// Unit What each unit of this additive charge applies to.
+							Unit GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceRatesChargesUnit `json:"unit"`
+						} `json:"charges,omitempty"`
+
 						// Credits Rate in the declared billing unit for this output configuration.
 						Credits float64 `json:"credits"`
+
+						// Quality Quality or speed tier (for example "low", "medium", "high", "standard", "detailed", "highspeed") when pricing varies by quality.
+						Quality *string `json:"quality,omitempty"`
 
 						// Resolution Output resolution tier (for example "480p", "720p", "1080p", "1K", "2K", "4K", "1MP").
 						Resolution *string `json:"resolution,omitempty"`
@@ -10242,6 +10275,21 @@ type GetV1ModelCatalogResponse struct {
 
 			// Price Advertised credit pricing when requested via `includePrice=true`, or `null` when no rate is published for this model. Omitted unless `includePrice=true` on an `available` advertised entry.
 			Price *struct {
+				// Charges Additive charges that apply on top of the base rate (for example per reference input, per input-video second, or optional quality/encoding add-ons).
+				Charges *[]struct {
+					// Credits Additive credit charge in the declared unit.
+					Credits float64 `json:"credits"`
+
+					// Label Human-readable description of the additive pricing factor (for example "Video reference", "Reference image or audio", "Detailed texture").
+					Label string `json:"label"`
+
+					// PerOutput Charges are always multiplied by the quantity of the declared unit. When true, this charge is also multiplied by the number of generated outputs (for example per generated image); when omitted or false, it is not multiplied by output count.
+					PerOutput *bool `json:"perOutput,omitempty"`
+
+					// Unit What each unit of this additive charge applies to.
+					Unit GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceChargesUnit `json:"unit"`
+				} `json:"charges,omitempty"`
+
 				// Credits Base or default rate in the declared unit. Caller-selected options such as audio, higher resolutions, reference inputs, or per-task minimums can increase cost.
 				Credits float64 `json:"credits"`
 
@@ -10257,13 +10305,31 @@ type GetV1ModelCatalogResponse struct {
 				// QuantityRounding Rounding applied after dividing the billable quantity by `unitsPerCharge`.
 				QuantityRounding *GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceQuantityRounding `json:"quantityRounding,omitempty"`
 
-				// Rates Per-configuration rates in the declared unit when pricing varies by output attributes such as resolution.
+				// Rates Per-configuration rates in the declared unit when pricing varies by output attributes such as resolution, audio, or quality.
 				Rates *[]struct {
 					// Audio Whether generated or preserved audio is enabled for this rate when pricing varies by audio.
 					Audio *bool `json:"audio,omitempty"`
 
+					// Charges Additive charges whose rate depends on this configuration (for example per-second video reference rate at this resolution).
+					Charges *[]struct {
+						// Credits Additive credit charge in the declared unit.
+						Credits float64 `json:"credits"`
+
+						// Label Human-readable description of the additive pricing factor (for example "Video reference", "Reference image or audio", "Detailed texture").
+						Label string `json:"label"`
+
+						// PerOutput Charges are always multiplied by the quantity of the declared unit. When true, this charge is also multiplied by the number of generated outputs (for example per generated image); when omitted or false, it is not multiplied by output count.
+						PerOutput *bool `json:"perOutput,omitempty"`
+
+						// Unit What each unit of this additive charge applies to.
+						Unit GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceRatesChargesUnit `json:"unit"`
+					} `json:"charges,omitempty"`
+
 					// Credits Rate in the declared billing unit for this output configuration.
 					Credits float64 `json:"credits"`
+
+					// Quality Quality or speed tier (for example "low", "medium", "high", "standard", "detailed", "highspeed") when pricing varies by quality.
+					Quality *string `json:"quality,omitempty"`
 
 					// Resolution Output resolution tier (for example "480p", "720p", "1080p", "1K", "2K", "4K", "1MP").
 					Resolution *string `json:"resolution,omitempty"`
@@ -10305,6 +10371,21 @@ func (r GetV1ModelCatalogResponse) GetJSON200() *struct {
 
 			// Price Advertised credit pricing when requested via `includePrice=true`, or `null` when no rate is published for this model. Omitted unless `includePrice=true` on an `available` advertised entry.
 			Price *struct {
+				// Charges Additive charges that apply on top of the base rate (for example per reference input, per input-video second, or optional quality/encoding add-ons).
+				Charges *[]struct {
+					// Credits Additive credit charge in the declared unit.
+					Credits float64 `json:"credits"`
+
+					// Label Human-readable description of the additive pricing factor (for example "Video reference", "Reference image or audio", "Detailed texture").
+					Label string `json:"label"`
+
+					// PerOutput Charges are always multiplied by the quantity of the declared unit. When true, this charge is also multiplied by the number of generated outputs (for example per generated image); when omitted or false, it is not multiplied by output count.
+					PerOutput *bool `json:"perOutput,omitempty"`
+
+					// Unit What each unit of this additive charge applies to.
+					Unit GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceChargesUnit `json:"unit"`
+				} `json:"charges,omitempty"`
+
 				// Credits Base or default rate in the declared unit. Caller-selected options such as audio, higher resolutions, reference inputs, or per-task minimums can increase cost.
 				Credits float64 `json:"credits"`
 
@@ -10320,13 +10401,31 @@ func (r GetV1ModelCatalogResponse) GetJSON200() *struct {
 				// QuantityRounding Rounding applied after dividing the billable quantity by `unitsPerCharge`.
 				QuantityRounding *GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceQuantityRounding `json:"quantityRounding,omitempty"`
 
-				// Rates Per-configuration rates in the declared unit when pricing varies by output attributes such as resolution.
+				// Rates Per-configuration rates in the declared unit when pricing varies by output attributes such as resolution, audio, or quality.
 				Rates *[]struct {
 					// Audio Whether generated or preserved audio is enabled for this rate when pricing varies by audio.
 					Audio *bool `json:"audio,omitempty"`
 
+					// Charges Additive charges whose rate depends on this configuration (for example per-second video reference rate at this resolution).
+					Charges *[]struct {
+						// Credits Additive credit charge in the declared unit.
+						Credits float64 `json:"credits"`
+
+						// Label Human-readable description of the additive pricing factor (for example "Video reference", "Reference image or audio", "Detailed texture").
+						Label string `json:"label"`
+
+						// PerOutput Charges are always multiplied by the quantity of the declared unit. When true, this charge is also multiplied by the number of generated outputs (for example per generated image); when omitted or false, it is not multiplied by output count.
+						PerOutput *bool `json:"perOutput,omitempty"`
+
+						// Unit What each unit of this additive charge applies to.
+						Unit GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceRatesChargesUnit `json:"unit"`
+					} `json:"charges,omitempty"`
+
 					// Credits Rate in the declared billing unit for this output configuration.
 					Credits float64 `json:"credits"`
+
+					// Quality Quality or speed tier (for example "low", "medium", "high", "standard", "detailed", "highspeed") when pricing varies by quality.
+					Quality *string `json:"quality,omitempty"`
 
 					// Resolution Output resolution tier (for example "480p", "720p", "1080p", "1K", "2K", "4K", "1MP").
 					Resolution *string `json:"resolution,omitempty"`
@@ -10373,6 +10472,21 @@ func (r GetV1ModelCatalogResponse) GetJSON200() *struct {
 
 		// Price Advertised credit pricing when requested via `includePrice=true`, or `null` when no rate is published for this model. Omitted unless `includePrice=true` on an `available` advertised entry.
 		Price *struct {
+			// Charges Additive charges that apply on top of the base rate (for example per reference input, per input-video second, or optional quality/encoding add-ons).
+			Charges *[]struct {
+				// Credits Additive credit charge in the declared unit.
+				Credits float64 `json:"credits"`
+
+				// Label Human-readable description of the additive pricing factor (for example "Video reference", "Reference image or audio", "Detailed texture").
+				Label string `json:"label"`
+
+				// PerOutput Charges are always multiplied by the quantity of the declared unit. When true, this charge is also multiplied by the number of generated outputs (for example per generated image); when omitted or false, it is not multiplied by output count.
+				PerOutput *bool `json:"perOutput,omitempty"`
+
+				// Unit What each unit of this additive charge applies to.
+				Unit GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceChargesUnit `json:"unit"`
+			} `json:"charges,omitempty"`
+
 			// Credits Base or default rate in the declared unit. Caller-selected options such as audio, higher resolutions, reference inputs, or per-task minimums can increase cost.
 			Credits float64 `json:"credits"`
 
@@ -10388,13 +10502,31 @@ func (r GetV1ModelCatalogResponse) GetJSON200() *struct {
 			// QuantityRounding Rounding applied after dividing the billable quantity by `unitsPerCharge`.
 			QuantityRounding *GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceQuantityRounding `json:"quantityRounding,omitempty"`
 
-			// Rates Per-configuration rates in the declared unit when pricing varies by output attributes such as resolution.
+			// Rates Per-configuration rates in the declared unit when pricing varies by output attributes such as resolution, audio, or quality.
 			Rates *[]struct {
 				// Audio Whether generated or preserved audio is enabled for this rate when pricing varies by audio.
 				Audio *bool `json:"audio,omitempty"`
 
+				// Charges Additive charges whose rate depends on this configuration (for example per-second video reference rate at this resolution).
+				Charges *[]struct {
+					// Credits Additive credit charge in the declared unit.
+					Credits float64 `json:"credits"`
+
+					// Label Human-readable description of the additive pricing factor (for example "Video reference", "Reference image or audio", "Detailed texture").
+					Label string `json:"label"`
+
+					// PerOutput Charges are always multiplied by the quantity of the declared unit. When true, this charge is also multiplied by the number of generated outputs (for example per generated image); when omitted or false, it is not multiplied by output count.
+					PerOutput *bool `json:"perOutput,omitempty"`
+
+					// Unit What each unit of this additive charge applies to.
+					Unit GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceRatesChargesUnit `json:"unit"`
+				} `json:"charges,omitempty"`
+
 				// Credits Rate in the declared billing unit for this output configuration.
 				Credits float64 `json:"credits"`
+
+				// Quality Quality or speed tier (for example "low", "medium", "high", "standard", "detailed", "highspeed") when pricing varies by quality.
+				Quality *string `json:"quality,omitempty"`
 
 				// Resolution Output resolution tier (for example "480p", "720p", "1080p", "1K", "2K", "4K", "1MP").
 				Resolution *string `json:"resolution,omitempty"`
@@ -18407,6 +18539,21 @@ func ParseGetV1ModelCatalogResponse(rsp *http.Response) (*GetV1ModelCatalogRespo
 
 					// Price Advertised credit pricing when requested via `includePrice=true`, or `null` when no rate is published for this model. Omitted unless `includePrice=true` on an `available` advertised entry.
 					Price *struct {
+						// Charges Additive charges that apply on top of the base rate (for example per reference input, per input-video second, or optional quality/encoding add-ons).
+						Charges *[]struct {
+							// Credits Additive credit charge in the declared unit.
+							Credits float64 `json:"credits"`
+
+							// Label Human-readable description of the additive pricing factor (for example "Video reference", "Reference image or audio", "Detailed texture").
+							Label string `json:"label"`
+
+							// PerOutput Charges are always multiplied by the quantity of the declared unit. When true, this charge is also multiplied by the number of generated outputs (for example per generated image); when omitted or false, it is not multiplied by output count.
+							PerOutput *bool `json:"perOutput,omitempty"`
+
+							// Unit What each unit of this additive charge applies to.
+							Unit GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceChargesUnit `json:"unit"`
+						} `json:"charges,omitempty"`
+
 						// Credits Base or default rate in the declared unit. Caller-selected options such as audio, higher resolutions, reference inputs, or per-task minimums can increase cost.
 						Credits float64 `json:"credits"`
 
@@ -18422,13 +18569,31 @@ func ParseGetV1ModelCatalogResponse(rsp *http.Response) (*GetV1ModelCatalogRespo
 						// QuantityRounding Rounding applied after dividing the billable quantity by `unitsPerCharge`.
 						QuantityRounding *GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceQuantityRounding `json:"quantityRounding,omitempty"`
 
-						// Rates Per-configuration rates in the declared unit when pricing varies by output attributes such as resolution.
+						// Rates Per-configuration rates in the declared unit when pricing varies by output attributes such as resolution, audio, or quality.
 						Rates *[]struct {
 							// Audio Whether generated or preserved audio is enabled for this rate when pricing varies by audio.
 							Audio *bool `json:"audio,omitempty"`
 
+							// Charges Additive charges whose rate depends on this configuration (for example per-second video reference rate at this resolution).
+							Charges *[]struct {
+								// Credits Additive credit charge in the declared unit.
+								Credits float64 `json:"credits"`
+
+								// Label Human-readable description of the additive pricing factor (for example "Video reference", "Reference image or audio", "Detailed texture").
+								Label string `json:"label"`
+
+								// PerOutput Charges are always multiplied by the quantity of the declared unit. When true, this charge is also multiplied by the number of generated outputs (for example per generated image); when omitted or false, it is not multiplied by output count.
+								PerOutput *bool `json:"perOutput,omitempty"`
+
+								// Unit What each unit of this additive charge applies to.
+								Unit GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceRatesChargesUnit `json:"unit"`
+							} `json:"charges,omitempty"`
+
 							// Credits Rate in the declared billing unit for this output configuration.
 							Credits float64 `json:"credits"`
+
+							// Quality Quality or speed tier (for example "low", "medium", "high", "standard", "detailed", "highspeed") when pricing varies by quality.
+							Quality *string `json:"quality,omitempty"`
 
 							// Resolution Output resolution tier (for example "480p", "720p", "1080p", "1K", "2K", "4K", "1MP").
 							Resolution *string `json:"resolution,omitempty"`
@@ -18475,6 +18640,21 @@ func ParseGetV1ModelCatalogResponse(rsp *http.Response) (*GetV1ModelCatalogRespo
 
 				// Price Advertised credit pricing when requested via `includePrice=true`, or `null` when no rate is published for this model. Omitted unless `includePrice=true` on an `available` advertised entry.
 				Price *struct {
+					// Charges Additive charges that apply on top of the base rate (for example per reference input, per input-video second, or optional quality/encoding add-ons).
+					Charges *[]struct {
+						// Credits Additive credit charge in the declared unit.
+						Credits float64 `json:"credits"`
+
+						// Label Human-readable description of the additive pricing factor (for example "Video reference", "Reference image or audio", "Detailed texture").
+						Label string `json:"label"`
+
+						// PerOutput Charges are always multiplied by the quantity of the declared unit. When true, this charge is also multiplied by the number of generated outputs (for example per generated image); when omitted or false, it is not multiplied by output count.
+						PerOutput *bool `json:"perOutput,omitempty"`
+
+						// Unit What each unit of this additive charge applies to.
+						Unit GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceChargesUnit `json:"unit"`
+					} `json:"charges,omitempty"`
+
 					// Credits Base or default rate in the declared unit. Caller-selected options such as audio, higher resolutions, reference inputs, or per-task minimums can increase cost.
 					Credits float64 `json:"credits"`
 
@@ -18490,13 +18670,31 @@ func ParseGetV1ModelCatalogResponse(rsp *http.Response) (*GetV1ModelCatalogRespo
 					// QuantityRounding Rounding applied after dividing the billable quantity by `unitsPerCharge`.
 					QuantityRounding *GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceQuantityRounding `json:"quantityRounding,omitempty"`
 
-					// Rates Per-configuration rates in the declared unit when pricing varies by output attributes such as resolution.
+					// Rates Per-configuration rates in the declared unit when pricing varies by output attributes such as resolution, audio, or quality.
 					Rates *[]struct {
 						// Audio Whether generated or preserved audio is enabled for this rate when pricing varies by audio.
 						Audio *bool `json:"audio,omitempty"`
 
+						// Charges Additive charges whose rate depends on this configuration (for example per-second video reference rate at this resolution).
+						Charges *[]struct {
+							// Credits Additive credit charge in the declared unit.
+							Credits float64 `json:"credits"`
+
+							// Label Human-readable description of the additive pricing factor (for example "Video reference", "Reference image or audio", "Detailed texture").
+							Label string `json:"label"`
+
+							// PerOutput Charges are always multiplied by the quantity of the declared unit. When true, this charge is also multiplied by the number of generated outputs (for example per generated image); when omitted or false, it is not multiplied by output count.
+							PerOutput *bool `json:"perOutput,omitempty"`
+
+							// Unit What each unit of this additive charge applies to.
+							Unit GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceRatesChargesUnit `json:"unit"`
+						} `json:"charges,omitempty"`
+
 						// Credits Rate in the declared billing unit for this output configuration.
 						Credits float64 `json:"credits"`
+
+						// Quality Quality or speed tier (for example "low", "medium", "high", "standard", "detailed", "highspeed") when pricing varies by quality.
+						Quality *string `json:"quality,omitempty"`
 
 						// Resolution Output resolution tier (for example "480p", "720p", "1080p", "1K", "2K", "4K", "1MP").
 						Resolution *string `json:"resolution,omitempty"`

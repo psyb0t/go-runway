@@ -2,6 +2,15 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.13.0, 2026-12-11
+
+- Added `PostV1TextToImageJSONBody29`, a new `PostV1TextToImage` request body variant with `Model`, `OutputCount`, `PromptText`, `Ratio`, `ReferenceImages` and `ThinkingLevel` fields. It comes with the enum types `PostV1TextToImageJSONBody29Model`, `PostV1TextToImageJSONBody29Ratio` and `PostV1TextToImageJSONBody29ThinkingLevel`, and the union methods `FromPostV1TextToImageJSONBody29` and `MergePostV1TextToImageJSONBody29`.
+- Changed `JSON200` and `GetJSON200` on `GetV1ModelCatalogResponse`: price structs and their `Rates` entries gained a `Charges` slice with a `Unit` field, for additive charges such as per reference input. Code that names the old anonymous struct type must change.
+- Added the enum types `GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceChargesUnit`, `...PriceRatesChargesUnit` and their `UngroupedEntries` equivalents, each with a `Valid` method.
+- Added the `SAFETY.OUTPUT.KNOWN_CHARACTER` reason as `...400JSONResponseBodyReason33` enum types, with `As`, `From` and `Merge` methods on the `_Reason` union, for 400 responses of the audio, image, video, voice, recipe, text to speech, text to music and text to mesh endpoints, for example `PostV1AudioToAudio400JSONResponseBodyReason33`.
+- Updated the `Rates` doc comment on the model catalog price: it now mentions audio and quality.
+- Raised the minimum Go version to 1.26.12 in `go.mod` and the dev image, to pick up fixes for three `net/http` vulnerabilities reported by govulncheck (GO-2026-7052, GO-2026-7051, GO-2026-7049).
+
 ## v0.12.0, 2026-12-10
 
 - Added `CompositionPlan` to `PostV1TextToMusicJSONBody0`, with the `PostV1TextToMusicJSONBody0CompositionPlanChunksContextAdherence` enum (`Low`, `Medium`, `High` constants and a `Valid` method).
