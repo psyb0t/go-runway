@@ -2,6 +2,15 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.14.0, 2026-12-16
+
+- Removed the constants `PostV1SoundEffectJSONBody1FormatFlac` and `PostV1VideoToAudioJSONBody0FormatFlac`. The flac output format is gone from those endpoints.
+- Changed `PostV1TextToImageJSONBody29.Ratio` from `PostV1TextToImageJSONBody29Ratio` to `*PostV1TextToImageJSONBody29Ratio`. Callers must take its address and check for nil.
+- Changed `JSON200` and `GetJSON200` on `GetV1ModelCatalogResponse`: price structs gained `DurationBasis` and `CreditsByAspectRatio` fields. Code that names the old anonymous struct type must change. Added the enum types `GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceDurationBasis` and the `UngroupedEntries` equivalent.
+- Changed `JSON200` and `GetJSON200` on `GetV1OrganizationWebappAuditLogsResponse` and `GetV1OrganizationWebappAuditLogsEventIdResponse`. Added action constants for agent action approved and rejected, and for workflow deleted, published, shared, shared publicly, unshared and unshared publicly.
+- Added new request body variants with `As`, `From` and `Merge` union methods: `PostV1ImageToVideoJSONBody32` and `PostV1ImageToVideoJSONBody33`, `PostV1TextToVideoJSONBody31` and `PostV1TextToVideoJSONBody32`, `PostV1VideoToVideoJSONBody19`, `PostV1VideoToAudioJSONBody2`, `PostV1SoundEffectJSONBody3`, `PostV1ImageUpscaleJSONBody1` and `PostV1TextToImageJSONBody30`.
+- Added the usage model constants `Kling45`, `MireloSfx21`, `NanoBanana3Layers`, `NanoBanana3Upscale` and `PixverseV7` to `PostV1OrganizationUsage200JSONResponseBodyModels` and the matching `UsedCreditsModel` types.
+
 ## v0.13.0, 2026-12-11
 
 - Added `PostV1TextToImageJSONBody29`, a new `PostV1TextToImage` request body variant with `Model`, `OutputCount`, `PromptText`, `Ratio`, `ReferenceImages` and `ThinkingLevel` fields. It comes with the enum types `PostV1TextToImageJSONBody29Model`, `PostV1TextToImageJSONBody29Ratio` and `PostV1TextToImageJSONBody29ThinkingLevel`, and the union methods `FromPostV1TextToImageJSONBody29` and `MergePostV1TextToImageJSONBody29`.

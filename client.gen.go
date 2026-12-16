@@ -416,7 +416,7 @@ type ClientInterface interface {
 
 	// PostV1ImageUpscaleWithBody Image upscale
 	//
-	// Upscale an image with Magnific precision upscaling. Each input dimension must be between 300px and 8000px. Output width and height are the input dimensions multiplied by `scaleFactor` (default 2). Output width times height cannot exceed 25,300,000 pixels (~25.3 million).
+	// Upscale an image. With `magnific_precision_upscaler_v2`, each input dimension must be between 300px and 8000px. Output width and height are the input dimensions multiplied by `scaleFactor` (default 2). Output width times height cannot exceed 25,300,000 pixels (~25.3 million). With `nano_banana_3_upscale`, the output keeps the input’s aspect ratio at the chosen `resolution`, and the input must be smaller than that size.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -425,7 +425,7 @@ type ClientInterface interface {
 
 	// PostV1ImageUpscale Image upscale
 	//
-	// Upscale an image with Magnific precision upscaling. Each input dimension must be between 300px and 8000px. Output width and height are the input dimensions multiplied by `scaleFactor` (default 2). Output width times height cannot exceed 25,300,000 pixels (~25.3 million).
+	// Upscale an image. With `magnific_precision_upscaler_v2`, each input dimension must be between 300px and 8000px. Output width and height are the input dimensions multiplied by `scaleFactor` (default 2). Output width times height cannot exceed 25,300,000 pixels (~25.3 million). With `nano_banana_3_upscale`, the output keeps the input’s aspect ratio at the chosen `resolution`, and the input must be smaller than that size.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -1803,7 +1803,7 @@ func (c *Client) PostV1ImageToVideo(ctx context.Context, params *PostV1ImageToVi
 
 // PostV1ImageUpscaleWithBody Image upscale
 //
-// Upscale an image with Magnific precision upscaling. Each input dimension must be between 300px and 8000px. Output width and height are the input dimensions multiplied by `scaleFactor` (default 2). Output width times height cannot exceed 25,300,000 pixels (~25.3 million).
+// Upscale an image. With `magnific_precision_upscaler_v2`, each input dimension must be between 300px and 8000px. Output width and height are the input dimensions multiplied by `scaleFactor` (default 2). Output width times height cannot exceed 25,300,000 pixels (~25.3 million). With `nano_banana_3_upscale`, the output keeps the input’s aspect ratio at the chosen `resolution`, and the input must be smaller than that size.
 //
 // Takes any type of body and a specified content type.
 //
@@ -1822,7 +1822,7 @@ func (c *Client) PostV1ImageUpscaleWithBody(ctx context.Context, params *PostV1I
 
 // PostV1ImageUpscale Image upscale
 //
-// Upscale an image with Magnific precision upscaling. Each input dimension must be between 300px and 8000px. Output width and height are the input dimensions multiplied by `scaleFactor` (default 2). Output width times height cannot exceed 25,300,000 pixels (~25.3 million).
+// Upscale an image. With `magnific_precision_upscaler_v2`, each input dimension must be between 300px and 8000px. Output width and height are the input dimensions multiplied by `scaleFactor` (default 2). Output width times height cannot exceed 25,300,000 pixels (~25.3 million). With `nano_banana_3_upscale`, the output keeps the input’s aspect ratio at the chosen `resolution`, and the input must be smaller than that size.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -7582,7 +7582,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1ImageUpscaleWithBodyWithResponse Image upscale
 	//
-	// Upscale an image with Magnific precision upscaling. Each input dimension must be between 300px and 8000px. Output width and height are the input dimensions multiplied by `scaleFactor` (default 2). Output width times height cannot exceed 25,300,000 pixels (~25.3 million).
+	// Upscale an image. With `magnific_precision_upscaler_v2`, each input dimension must be between 300px and 8000px. Output width and height are the input dimensions multiplied by `scaleFactor` (default 2). Output width times height cannot exceed 25,300,000 pixels (~25.3 million). With `nano_banana_3_upscale`, the output keeps the input’s aspect ratio at the chosen `resolution`, and the input must be smaller than that size.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -7591,7 +7591,7 @@ type ClientWithResponsesInterface interface {
 
 	// PostV1ImageUpscaleWithResponse Image upscale
 	//
-	// Upscale an image with Magnific precision upscaling. Each input dimension must be between 300px and 8000px. Output width and height are the input dimensions multiplied by `scaleFactor` (default 2). Output width times height cannot exceed 25,300,000 pixels (~25.3 million).
+	// Upscale an image. With `magnific_precision_upscaler_v2`, each input dimension must be between 300px and 8000px. Output width and height are the input dimensions multiplied by `scaleFactor` (default 2). Output width times height cannot exceed 25,300,000 pixels (~25.3 million). With `nano_banana_3_upscale`, the output keeps the input’s aspect ratio at the chosen `resolution`, and the input must be smaller than that size.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -10182,6 +10182,9 @@ type GetV1ModelCatalogResponse struct {
 						// Label Human-readable description of the additive pricing factor (for example "Video reference", "Reference image or audio", "Detailed texture").
 						Label string `json:"label"`
 
+						// OnlyBeyondOutputDuration When true, charge only for the input video seconds in excess of the output duration.
+						OnlyBeyondOutputDuration *bool `json:"onlyBeyondOutputDuration,omitempty"`
+
 						// PerOutput Charges are always multiplied by the quantity of the declared unit. When true, this charge is also multiplied by the number of generated outputs (for example per generated image); when omitted or false, it is not multiplied by output count.
 						PerOutput *bool `json:"perOutput,omitempty"`
 
@@ -10195,11 +10198,20 @@ type GetV1ModelCatalogResponse struct {
 					// DefaultCredits Charge in credits when the request omits the billable quantity.
 					DefaultCredits *float64 `json:"defaultCredits,omitempty"`
 
+					// DefaultReservedImages Default number of images reserved upfront. When resolution is omitted, use the auto rate shown in credits. The final charge uses the number of images returned, including the base image, plus any source charge, rounded up to a whole credit.
+					DefaultReservedImages *int `json:"defaultReservedImages,omitempty"`
+
+					// DurationBasis Duration of the original generated audio before changes to playback speed.
+					DurationBasis *GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceDurationBasis `json:"durationBasis,omitempty"`
+
 					// MaximumCredits Highest rate in the declared unit when caller-selected options change the rate.
 					MaximumCredits *float64 `json:"maximumCredits,omitempty"`
 
 					// MinimumCredits Known request-level minimum charge in credits.
 					MinimumCredits *float64 `json:"minimumCredits,omitempty"`
+
+					// PerVariant When true, the rate applies to each requested variant.
+					PerVariant *bool `json:"perVariant,omitempty"`
 
 					// QuantityRounding Rounding applied after dividing the billable quantity by `unitsPerCharge`.
 					QuantityRounding *GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceQuantityRounding `json:"quantityRounding,omitempty"`
@@ -10217,6 +10229,9 @@ type GetV1ModelCatalogResponse struct {
 							// Label Human-readable description of the additive pricing factor (for example "Video reference", "Reference image or audio", "Detailed texture").
 							Label string `json:"label"`
 
+							// OnlyBeyondOutputDuration When true, charge only for the input video seconds in excess of the output duration.
+							OnlyBeyondOutputDuration *bool `json:"onlyBeyondOutputDuration,omitempty"`
+
 							// PerOutput Charges are always multiplied by the quantity of the declared unit. When true, this charge is also multiplied by the number of generated outputs (for example per generated image); when omitted or false, it is not multiplied by output count.
 							PerOutput *bool `json:"perOutput,omitempty"`
 
@@ -10226,6 +10241,12 @@ type GetV1ModelCatalogResponse struct {
 
 						// Credits Rate in the declared billing unit for this output configuration.
 						Credits float64 `json:"credits"`
+
+						// CreditsByAspectRatio Base credits by aspect ratio for this tier. Without an explicit aspect ratio, credits gives the highest rate.
+						CreditsByAspectRatio *map[string]float64 `json:"creditsByAspectRatio,omitempty"`
+
+						// CreditsByReferenceImageCount Full credits per output image by number of reference images. Replaces the zero-reference rate.
+						CreditsByReferenceImageCount *map[string]float64 `json:"creditsByReferenceImageCount,omitempty"`
 
 						// Quality Quality or speed tier (for example "low", "medium", "high", "standard", "detailed", "highspeed") when pricing varies by quality.
 						Quality *string `json:"quality,omitempty"`
@@ -10283,6 +10304,9 @@ type GetV1ModelCatalogResponse struct {
 					// Label Human-readable description of the additive pricing factor (for example "Video reference", "Reference image or audio", "Detailed texture").
 					Label string `json:"label"`
 
+					// OnlyBeyondOutputDuration When true, charge only for the input video seconds in excess of the output duration.
+					OnlyBeyondOutputDuration *bool `json:"onlyBeyondOutputDuration,omitempty"`
+
 					// PerOutput Charges are always multiplied by the quantity of the declared unit. When true, this charge is also multiplied by the number of generated outputs (for example per generated image); when omitted or false, it is not multiplied by output count.
 					PerOutput *bool `json:"perOutput,omitempty"`
 
@@ -10296,11 +10320,20 @@ type GetV1ModelCatalogResponse struct {
 				// DefaultCredits Charge in credits when the request omits the billable quantity.
 				DefaultCredits *float64 `json:"defaultCredits,omitempty"`
 
+				// DefaultReservedImages Default number of images reserved upfront. When resolution is omitted, use the auto rate shown in credits. The final charge uses the number of images returned, including the base image, plus any source charge, rounded up to a whole credit.
+				DefaultReservedImages *int `json:"defaultReservedImages,omitempty"`
+
+				// DurationBasis Duration of the original generated audio before changes to playback speed.
+				DurationBasis *GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceDurationBasis `json:"durationBasis,omitempty"`
+
 				// MaximumCredits Highest rate in the declared unit when caller-selected options change the rate.
 				MaximumCredits *float64 `json:"maximumCredits,omitempty"`
 
 				// MinimumCredits Known request-level minimum charge in credits.
 				MinimumCredits *float64 `json:"minimumCredits,omitempty"`
+
+				// PerVariant When true, the rate applies to each requested variant.
+				PerVariant *bool `json:"perVariant,omitempty"`
 
 				// QuantityRounding Rounding applied after dividing the billable quantity by `unitsPerCharge`.
 				QuantityRounding *GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceQuantityRounding `json:"quantityRounding,omitempty"`
@@ -10318,6 +10351,9 @@ type GetV1ModelCatalogResponse struct {
 						// Label Human-readable description of the additive pricing factor (for example "Video reference", "Reference image or audio", "Detailed texture").
 						Label string `json:"label"`
 
+						// OnlyBeyondOutputDuration When true, charge only for the input video seconds in excess of the output duration.
+						OnlyBeyondOutputDuration *bool `json:"onlyBeyondOutputDuration,omitempty"`
+
 						// PerOutput Charges are always multiplied by the quantity of the declared unit. When true, this charge is also multiplied by the number of generated outputs (for example per generated image); when omitted or false, it is not multiplied by output count.
 						PerOutput *bool `json:"perOutput,omitempty"`
 
@@ -10327,6 +10363,12 @@ type GetV1ModelCatalogResponse struct {
 
 					// Credits Rate in the declared billing unit for this output configuration.
 					Credits float64 `json:"credits"`
+
+					// CreditsByAspectRatio Base credits by aspect ratio for this tier. Without an explicit aspect ratio, credits gives the highest rate.
+					CreditsByAspectRatio *map[string]float64 `json:"creditsByAspectRatio,omitempty"`
+
+					// CreditsByReferenceImageCount Full credits per output image by number of reference images. Replaces the zero-reference rate.
+					CreditsByReferenceImageCount *map[string]float64 `json:"creditsByReferenceImageCount,omitempty"`
 
 					// Quality Quality or speed tier (for example "low", "medium", "high", "standard", "detailed", "highspeed") when pricing varies by quality.
 					Quality *string `json:"quality,omitempty"`
@@ -10379,6 +10421,9 @@ func (r GetV1ModelCatalogResponse) GetJSON200() *struct {
 					// Label Human-readable description of the additive pricing factor (for example "Video reference", "Reference image or audio", "Detailed texture").
 					Label string `json:"label"`
 
+					// OnlyBeyondOutputDuration When true, charge only for the input video seconds in excess of the output duration.
+					OnlyBeyondOutputDuration *bool `json:"onlyBeyondOutputDuration,omitempty"`
+
 					// PerOutput Charges are always multiplied by the quantity of the declared unit. When true, this charge is also multiplied by the number of generated outputs (for example per generated image); when omitted or false, it is not multiplied by output count.
 					PerOutput *bool `json:"perOutput,omitempty"`
 
@@ -10392,11 +10437,20 @@ func (r GetV1ModelCatalogResponse) GetJSON200() *struct {
 				// DefaultCredits Charge in credits when the request omits the billable quantity.
 				DefaultCredits *float64 `json:"defaultCredits,omitempty"`
 
+				// DefaultReservedImages Default number of images reserved upfront. When resolution is omitted, use the auto rate shown in credits. The final charge uses the number of images returned, including the base image, plus any source charge, rounded up to a whole credit.
+				DefaultReservedImages *int `json:"defaultReservedImages,omitempty"`
+
+				// DurationBasis Duration of the original generated audio before changes to playback speed.
+				DurationBasis *GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceDurationBasis `json:"durationBasis,omitempty"`
+
 				// MaximumCredits Highest rate in the declared unit when caller-selected options change the rate.
 				MaximumCredits *float64 `json:"maximumCredits,omitempty"`
 
 				// MinimumCredits Known request-level minimum charge in credits.
 				MinimumCredits *float64 `json:"minimumCredits,omitempty"`
+
+				// PerVariant When true, the rate applies to each requested variant.
+				PerVariant *bool `json:"perVariant,omitempty"`
 
 				// QuantityRounding Rounding applied after dividing the billable quantity by `unitsPerCharge`.
 				QuantityRounding *GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceQuantityRounding `json:"quantityRounding,omitempty"`
@@ -10414,6 +10468,9 @@ func (r GetV1ModelCatalogResponse) GetJSON200() *struct {
 						// Label Human-readable description of the additive pricing factor (for example "Video reference", "Reference image or audio", "Detailed texture").
 						Label string `json:"label"`
 
+						// OnlyBeyondOutputDuration When true, charge only for the input video seconds in excess of the output duration.
+						OnlyBeyondOutputDuration *bool `json:"onlyBeyondOutputDuration,omitempty"`
+
 						// PerOutput Charges are always multiplied by the quantity of the declared unit. When true, this charge is also multiplied by the number of generated outputs (for example per generated image); when omitted or false, it is not multiplied by output count.
 						PerOutput *bool `json:"perOutput,omitempty"`
 
@@ -10423,6 +10480,12 @@ func (r GetV1ModelCatalogResponse) GetJSON200() *struct {
 
 					// Credits Rate in the declared billing unit for this output configuration.
 					Credits float64 `json:"credits"`
+
+					// CreditsByAspectRatio Base credits by aspect ratio for this tier. Without an explicit aspect ratio, credits gives the highest rate.
+					CreditsByAspectRatio *map[string]float64 `json:"creditsByAspectRatio,omitempty"`
+
+					// CreditsByReferenceImageCount Full credits per output image by number of reference images. Replaces the zero-reference rate.
+					CreditsByReferenceImageCount *map[string]float64 `json:"creditsByReferenceImageCount,omitempty"`
 
 					// Quality Quality or speed tier (for example "low", "medium", "high", "standard", "detailed", "highspeed") when pricing varies by quality.
 					Quality *string `json:"quality,omitempty"`
@@ -10480,6 +10543,9 @@ func (r GetV1ModelCatalogResponse) GetJSON200() *struct {
 				// Label Human-readable description of the additive pricing factor (for example "Video reference", "Reference image or audio", "Detailed texture").
 				Label string `json:"label"`
 
+				// OnlyBeyondOutputDuration When true, charge only for the input video seconds in excess of the output duration.
+				OnlyBeyondOutputDuration *bool `json:"onlyBeyondOutputDuration,omitempty"`
+
 				// PerOutput Charges are always multiplied by the quantity of the declared unit. When true, this charge is also multiplied by the number of generated outputs (for example per generated image); when omitted or false, it is not multiplied by output count.
 				PerOutput *bool `json:"perOutput,omitempty"`
 
@@ -10493,11 +10559,20 @@ func (r GetV1ModelCatalogResponse) GetJSON200() *struct {
 			// DefaultCredits Charge in credits when the request omits the billable quantity.
 			DefaultCredits *float64 `json:"defaultCredits,omitempty"`
 
+			// DefaultReservedImages Default number of images reserved upfront. When resolution is omitted, use the auto rate shown in credits. The final charge uses the number of images returned, including the base image, plus any source charge, rounded up to a whole credit.
+			DefaultReservedImages *int `json:"defaultReservedImages,omitempty"`
+
+			// DurationBasis Duration of the original generated audio before changes to playback speed.
+			DurationBasis *GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceDurationBasis `json:"durationBasis,omitempty"`
+
 			// MaximumCredits Highest rate in the declared unit when caller-selected options change the rate.
 			MaximumCredits *float64 `json:"maximumCredits,omitempty"`
 
 			// MinimumCredits Known request-level minimum charge in credits.
 			MinimumCredits *float64 `json:"minimumCredits,omitempty"`
+
+			// PerVariant When true, the rate applies to each requested variant.
+			PerVariant *bool `json:"perVariant,omitempty"`
 
 			// QuantityRounding Rounding applied after dividing the billable quantity by `unitsPerCharge`.
 			QuantityRounding *GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceQuantityRounding `json:"quantityRounding,omitempty"`
@@ -10515,6 +10590,9 @@ func (r GetV1ModelCatalogResponse) GetJSON200() *struct {
 					// Label Human-readable description of the additive pricing factor (for example "Video reference", "Reference image or audio", "Detailed texture").
 					Label string `json:"label"`
 
+					// OnlyBeyondOutputDuration When true, charge only for the input video seconds in excess of the output duration.
+					OnlyBeyondOutputDuration *bool `json:"onlyBeyondOutputDuration,omitempty"`
+
 					// PerOutput Charges are always multiplied by the quantity of the declared unit. When true, this charge is also multiplied by the number of generated outputs (for example per generated image); when omitted or false, it is not multiplied by output count.
 					PerOutput *bool `json:"perOutput,omitempty"`
 
@@ -10524,6 +10602,12 @@ func (r GetV1ModelCatalogResponse) GetJSON200() *struct {
 
 				// Credits Rate in the declared billing unit for this output configuration.
 				Credits float64 `json:"credits"`
+
+				// CreditsByAspectRatio Base credits by aspect ratio for this tier. Without an explicit aspect ratio, credits gives the highest rate.
+				CreditsByAspectRatio *map[string]float64 `json:"creditsByAspectRatio,omitempty"`
+
+				// CreditsByReferenceImageCount Full credits per output image by number of reference images. Replaces the zero-reference rate.
+				CreditsByReferenceImageCount *map[string]float64 `json:"creditsByReferenceImageCount,omitempty"`
 
 				// Quality Quality or speed tier (for example "low", "medium", "high", "standard", "detailed", "highspeed") when pricing varies by quality.
 				Quality *string `json:"quality,omitempty"`
@@ -10834,149 +10918,156 @@ type GetV1OrganizationWebappAuditLogsResponse struct {
 
 			// Metadata Action-specific details.
 			Metadata struct {
-				APIAccount                    *string                                                                          `json:"API account,omitempty"`
-				APIProjectID                  *string                                                                          `json:"API project ID,omitempty"`
-				AWSLicense                    *string                                                                          `json:"AWS license,omitempty"`
-				AcceptedBy                    *string                                                                          `json:"Accepted by,omitempty"`
-				AdAccountID                   *string                                                                          `json:"Ad account ID,omitempty"`
-				AdCreativeID                  *string                                                                          `json:"Ad creative ID,omitempty"`
-				AdLevel                       *string                                                                          `json:"Ad level,omitempty"`
-				AdPublishBatchID              *string                                                                          `json:"Ad publish batch ID,omitempty"`
-				AdReviewBatchID               *string                                                                          `json:"Ad review batch ID,omitempty"`
-				AdReviewRequestID             *string                                                                          `json:"Ad review request ID,omitempty"`
-				AdRevisionID                  *string                                                                          `json:"Ad revision ID,omitempty"`
-				AdRevisionNumber              *string                                                                          `json:"Ad revision number,omitempty"`
-				AdSyncBatchID                 *string                                                                          `json:"Ad sync batch ID,omitempty"`
-				AdSyncEndDate                 *string                                                                          `json:"Ad sync end date,omitempty"`
-				AdSyncRunID                   *string                                                                          `json:"Ad sync run ID,omitempty"`
-				AdSyncStartDate               *string                                                                          `json:"Ad sync start date,omitempty"`
-				AddedMember                   *string                                                                          `json:"Added member,omitempty"`
-				AdsCreatedAs                  *string                                                                          `json:"Ads created as,omitempty"`
-				AdsOnboardingAnswers          *[]string                                                                        `json:"Ads onboarding answers,omitempty"`
-				AdsOnboardingCompleted        *bool                                                                            `json:"Ads onboarding completed,omitempty"`
-				AgentSessionID                *string                                                                          `json:"Agent session ID,omitempty"`
-				AgentTagged                   *bool                                                                            `json:"Agent tagged,omitempty"`
-				Amount                        *float64                                                                         `json:"Amount,omitempty"`
-				AmountReceived                *float64                                                                         `json:"Amount received,omitempty"`
-				Anonymous                     *bool                                                                            `json:"Anonymous,omitempty"`
-				AppStudioApp                  *string                                                                          `json:"App Studio app,omitempty"`
-				AppStudioAppID                *string                                                                          `json:"App Studio app ID,omitempty"`
-				AppStudioDeploy               *string                                                                          `json:"App Studio deploy,omitempty"`
-				AppStudioSession              *string                                                                          `json:"App Studio session,omitempty"`
-				Application                   *string                                                                          `json:"Application,omitempty"`
-				AssetID                       *string                                                                          `json:"Asset ID,omitempty"`
-				AssetName                     *string                                                                          `json:"Asset name,omitempty"`
-				AssetType                     *string                                                                          `json:"Asset type,omitempty"`
-				Automatic                     *bool                                                                            `json:"Automatic,omitempty"`
-				BrandKitID                    *string                                                                          `json:"Brand kit ID,omitempty"`
-				CampaignSetupID               *string                                                                          `json:"Campaign setup ID,omitempty"`
-				CampaignSetupType             *string                                                                          `json:"Campaign setup type,omitempty"`
-				CampaignSetupVersion          *float64                                                                         `json:"Campaign setup version,omitempty"`
-				CancelsAtPeriodEnd            *bool                                                                            `json:"Cancels at period end,omitempty"`
-				CommentID                     *string                                                                          `json:"Comment ID,omitempty"`
-				CommentTargetID               *string                                                                          `json:"Comment target ID,omitempty"`
-				CommentTargetType             *string                                                                          `json:"Comment target type,omitempty"`
-				CommentText                   *string                                                                          `json:"Comment text,omitempty"`
-				Connector                     *string                                                                          `json:"Connector,omitempty"`
-				ContractEnd                   *string                                                                          `json:"Contract end,omitempty"`
-				ContractStart                 *string                                                                          `json:"Contract start,omitempty"`
-				CreativesCancelled            *float64                                                                         `json:"Creatives cancelled,omitempty"`
-				CreativesQueued               *float64                                                                         `json:"Creatives queued,omitempty"`
-				CreativesRetried              *float64                                                                         `json:"Creatives retried,omitempty"`
-				CreditsUsed                   *float64                                                                         `json:"Credits used,omitempty"`
-				DefaultProjectDiscoverability *string                                                                          `json:"Default project discoverability,omitempty"`
-				DefaultTaskNameTemplate       *string                                                                          `json:"Default task name template,omitempty"`
-				DestinationCategoryID         *string                                                                          `json:"Destination category ID,omitempty"`
-				Direction                     *string                                                                          `json:"Direction,omitempty"`
-				DownloadedByOwner             *bool                                                                            `json:"Downloaded by owner,omitempty"`
-				EmailDomain                   *string                                                                          `json:"Email domain,omitempty"`
-				Enabled                       *bool                                                                            `json:"Enabled,omitempty"`
-				ErrorCode                     *string                                                                          `json:"Error code,omitempty"`
-				Filename                      *string                                                                          `json:"Filename,omitempty"`
-				FilesMoved                    *float64                                                                         `json:"Files moved,omitempty"`
-				FromWorkspace                 *string                                                                          `json:"From workspace,omitempty"`
-				FromWorkspaceID               *float64                                                                         `json:"From workspace ID,omitempty"`
-				GroupName                     *string                                                                          `json:"Group name,omitempty"`
-				HardSpendCap                  *bool                                                                            `json:"Hard spend cap,omitempty"`
-				IntoANewTestAdSet             *bool                                                                            `json:"Into a new test ad set,omitempty"`
-				InvitedMember                 *string                                                                          `json:"Invited member,omitempty"`
-				JoinPolicy                    *string                                                                          `json:"Join policy,omitempty"`
-				LanguageModelOrProvider       *string                                                                          `json:"Language model or provider,omitempty"`
-				LinkType                      *string                                                                          `json:"Link type,omitempty"`
-				LoginMethod                   *string                                                                          `json:"Login method,omitempty"`
-				MediaIncluded                 *bool                                                                            `json:"Media included,omitempty"`
-				MemberEmail                   *string                                                                          `json:"Member email,omitempty"`
-				Mentions                      *float64                                                                         `json:"Mentions,omitempty"`
-				Method                        *string                                                                          `json:"Method,omitempty"`
-				Model                         *string                                                                          `json:"Model,omitempty"`
-				ModelsChanged                 *[]string                                                                        `json:"Models changed,omitempty"`
-				NewUser                       *bool                                                                            `json:"New User,omitempty"`
-				NewEmail                      *string                                                                          `json:"New email,omitempty"`
-				NewRole                       *string                                                                          `json:"New role,omitempty"`
-				NewText                       *string                                                                          `json:"New text,omitempty"`
-				NewValue                      *GetV1OrganizationWebappAuditLogs200JSONResponseBody_Data_Metadata_NewValue      `json:"New value,omitempty"`
-				Operation                     *string                                                                          `json:"Operation,omitempty"`
-				Organization                  *string                                                                          `json:"Organization,omitempty"`
-				Outcome                       *string                                                                          `json:"Outcome,omitempty"`
-				Plan                          *string                                                                          `json:"Plan,omitempty"`
-				Platform                      *string                                                                          `json:"Platform,omitempty"`
-				PlatformAdAccountID           *string                                                                          `json:"Platform ad account ID,omitempty"`
-				PlatformObjectID              *string                                                                          `json:"Platform object ID,omitempty"`
-				PreviousEmail                 *string                                                                          `json:"Previous email,omitempty"`
-				PreviousProjectCreditCap      *float64                                                                         `json:"Previous project credit cap,omitempty"`
-				PreviousRole                  *string                                                                          `json:"Previous role,omitempty"`
-				PreviousSpendCap              *float64                                                                         `json:"Previous spend cap,omitempty"`
-				PreviousText                  *string                                                                          `json:"Previous text,omitempty"`
-				PreviousValue                 *GetV1OrganizationWebappAuditLogs200JSONResponseBody_Data_Metadata_PreviousValue `json:"Previous value,omitempty"`
-				PreviouslySharedInProject     *string                                                                          `json:"Previously shared in project,omitempty"`
-				ProjectID                     *string                                                                          `json:"Project ID,omitempty"`
-				ProjectCreditCap              *float64                                                                         `json:"Project credit cap,omitempty"`
-				Promotion                     *string                                                                          `json:"Promotion,omitempty"`
-				Provider                      *string                                                                          `json:"Provider,omitempty"`
-				Reactivated                   *bool                                                                            `json:"Reactivated,omitempty"`
-				ReadOrWrite                   *string                                                                          `json:"Read or write,omitempty"`
-				Reason                        *string                                                                          `json:"Reason,omitempty"`
-				RechargeAmountUSDCents        *float64                                                                         `json:"Recharge amount (USD cents),omitempty"`
-				RechargeBelowCredits          *float64                                                                         `json:"Recharge below (credits),omitempty"`
-				RemovedMember                 *string                                                                          `json:"Removed member,omitempty"`
-				RequestedVia                  *[]string                                                                        `json:"Requested via,omitempty"`
-				Result                        *string                                                                          `json:"Result,omitempty"`
-				ResultMetricID                *string                                                                          `json:"Result metric ID,omitempty"`
-				ReviewDecision                *string                                                                          `json:"Review decision,omitempty"`
-				Role                          *string                                                                          `json:"Role,omitempty"`
-				RootAssetID                   *string                                                                          `json:"Root asset ID,omitempty"`
-				SecretName                    *string                                                                          `json:"Secret name,omitempty"`
-				Selected                      *bool                                                                            `json:"Selected,omitempty"`
-				Setting                       *string                                                                          `json:"Setting,omitempty"`
-				SharedInProject               *string                                                                          `json:"Shared in project,omitempty"`
-				SharedWithProjects            *[]string                                                                        `json:"Shared with projects,omitempty"`
-				SharedWithWorkspace           *bool                                                                            `json:"Shared with workspace,omitempty"`
-				Source                        *string                                                                          `json:"Source,omitempty"`
-				SourceApplication             *string                                                                          `json:"Source application,omitempty"`
-				SourceCategoryID              *string                                                                          `json:"Source category ID,omitempty"`
-				SourceVersionAssetID          *string                                                                          `json:"Source version asset ID,omitempty"`
-				SpendCap                      *float64                                                                         `json:"Spend cap,omitempty"`
-				SpendCapUSDCents              *float64                                                                         `json:"Spend cap (USD cents),omitempty"`
-				SpendCapChange                *float64                                                                         `json:"Spend cap change,omitempty"`
-				SpendCapUsed                  *float64                                                                         `json:"Spend cap used,omitempty"`
-				StatusAfter                   *string                                                                          `json:"Status after,omitempty"`
-				StatusBefore                  *string                                                                          `json:"Status before,omitempty"`
-				SubmittedVia                  *string                                                                          `json:"Submitted via,omitempty"`
-				TagColor                      *string                                                                          `json:"Tag color,omitempty"`
-				TagName                       *string                                                                          `json:"Tag name,omitempty"`
-				TargetMember                  *string                                                                          `json:"Target member,omitempty"`
-				TaskID                        *string                                                                          `json:"Task ID,omitempty"`
-				ToWorkspace                   *string                                                                          `json:"To workspace,omitempty"`
-				ToWorkspaceID                 *float64                                                                         `json:"To workspace ID,omitempty"`
-				Tool                          *string                                                                          `json:"Tool,omitempty"`
-				UpdatedFields                 *[]string                                                                        `json:"Updated fields,omitempty"`
-				ViaPublicAPI                  *bool                                                                            `json:"Via public API,omitempty"`
-				Watermarked                   *bool                                                                            `json:"Watermarked,omitempty"`
-				Workspace                     *string                                                                          `json:"Workspace,omitempty"`
-				WorkspaceID                   *float64                                                                         `json:"Workspace ID,omitempty"`
-				WorkspaceDescription          *string                                                                          `json:"Workspace description,omitempty"`
-				WorkspaceName                 *string                                                                          `json:"Workspace name,omitempty"`
-				WorkspacePicture              *string                                                                          `json:"Workspace picture,omitempty"`
+				APIAccount                       *string                                                                          `json:"API account,omitempty"`
+				APIProjectID                     *string                                                                          `json:"API project ID,omitempty"`
+				AWSLicense                       *string                                                                          `json:"AWS license,omitempty"`
+				AcceptedBy                       *string                                                                          `json:"Accepted by,omitempty"`
+				Action                           *string                                                                          `json:"Action,omitempty"`
+				AdAccountID                      *string                                                                          `json:"Ad account ID,omitempty"`
+				AdCreativeID                     *string                                                                          `json:"Ad creative ID,omitempty"`
+				AdLevel                          *string                                                                          `json:"Ad level,omitempty"`
+				AdPublishBatchID                 *string                                                                          `json:"Ad publish batch ID,omitempty"`
+				AdReviewBatchID                  *string                                                                          `json:"Ad review batch ID,omitempty"`
+				AdReviewRequestID                *string                                                                          `json:"Ad review request ID,omitempty"`
+				AdRevisionID                     *string                                                                          `json:"Ad revision ID,omitempty"`
+				AdRevisionNumber                 *string                                                                          `json:"Ad revision number,omitempty"`
+				AdSyncBatchID                    *string                                                                          `json:"Ad sync batch ID,omitempty"`
+				AdSyncEndDate                    *string                                                                          `json:"Ad sync end date,omitempty"`
+				AdSyncRunID                      *string                                                                          `json:"Ad sync run ID,omitempty"`
+				AdSyncStartDate                  *string                                                                          `json:"Ad sync start date,omitempty"`
+				AddedMember                      *string                                                                          `json:"Added member,omitempty"`
+				AdsCreatedAs                     *string                                                                          `json:"Ads created as,omitempty"`
+				AdsOnboardingAnswers             *[]string                                                                        `json:"Ads onboarding answers,omitempty"`
+				AdsOnboardingCompleted           *bool                                                                            `json:"Ads onboarding completed,omitempty"`
+				AgentSessionID                   *string                                                                          `json:"Agent session ID,omitempty"`
+				AgentTagged                      *bool                                                                            `json:"Agent tagged,omitempty"`
+				Amount                           *float64                                                                         `json:"Amount,omitempty"`
+				AmountReceived                   *float64                                                                         `json:"Amount received,omitempty"`
+				Anonymous                        *bool                                                                            `json:"Anonymous,omitempty"`
+				AppStudioApp                     *string                                                                          `json:"App Studio app,omitempty"`
+				AppStudioAppID                   *string                                                                          `json:"App Studio app ID,omitempty"`
+				AppStudioDeploy                  *string                                                                          `json:"App Studio deploy,omitempty"`
+				AppStudioSession                 *string                                                                          `json:"App Studio session,omitempty"`
+				Application                      *string                                                                          `json:"Application,omitempty"`
+				AssetID                          *string                                                                          `json:"Asset ID,omitempty"`
+				AssetName                        *string                                                                          `json:"Asset name,omitempty"`
+				AssetType                        *string                                                                          `json:"Asset type,omitempty"`
+				Automatic                        *bool                                                                            `json:"Automatic,omitempty"`
+				BrandKitID                       *string                                                                          `json:"Brand kit ID,omitempty"`
+				CampaignSetupID                  *string                                                                          `json:"Campaign setup ID,omitempty"`
+				CampaignSetupType                *string                                                                          `json:"Campaign setup type,omitempty"`
+				CampaignSetupVersion             *float64                                                                         `json:"Campaign setup version,omitempty"`
+				CancelsAtPeriodEnd               *bool                                                                            `json:"Cancels at period end,omitempty"`
+				CommentID                        *string                                                                          `json:"Comment ID,omitempty"`
+				CommentTargetID                  *string                                                                          `json:"Comment target ID,omitempty"`
+				CommentTargetType                *string                                                                          `json:"Comment target type,omitempty"`
+				CommentText                      *string                                                                          `json:"Comment text,omitempty"`
+				Connector                        *string                                                                          `json:"Connector,omitempty"`
+				ContractEnd                      *string                                                                          `json:"Contract end,omitempty"`
+				ContractStart                    *string                                                                          `json:"Contract start,omitempty"`
+				CopiedFromAssetID                *string                                                                          `json:"Copied from asset ID,omitempty"`
+				CreativesCancelled               *float64                                                                         `json:"Creatives cancelled,omitempty"`
+				CreativesQueued                  *float64                                                                         `json:"Creatives queued,omitempty"`
+				CreativesRetried                 *float64                                                                         `json:"Creatives retried,omitempty"`
+				CreditsUsed                      *float64                                                                         `json:"Credits used,omitempty"`
+				DefaultProjectDiscoverability    *string                                                                          `json:"Default project discoverability,omitempty"`
+				DefaultTaskNameTemplate          *string                                                                          `json:"Default task name template,omitempty"`
+				DestinationCategoryID            *string                                                                          `json:"Destination category ID,omitempty"`
+				Direction                        *string                                                                          `json:"Direction,omitempty"`
+				DownloadedByOwner                *bool                                                                            `json:"Downloaded by owner,omitempty"`
+				EmailDomain                      *string                                                                          `json:"Email domain,omitempty"`
+				Enabled                          *bool                                                                            `json:"Enabled,omitempty"`
+				ErrorCode                        *string                                                                          `json:"Error code,omitempty"`
+				Filename                         *string                                                                          `json:"Filename,omitempty"`
+				FilesMoved                       *float64                                                                         `json:"Files moved,omitempty"`
+				FromWorkspace                    *string                                                                          `json:"From workspace,omitempty"`
+				FromWorkspaceID                  *float64                                                                         `json:"From workspace ID,omitempty"`
+				GroupName                        *string                                                                          `json:"Group name,omitempty"`
+				HardSpendCap                     *bool                                                                            `json:"Hard spend cap,omitempty"`
+				IntoANewTestAdSet                *bool                                                                            `json:"Into a new test ad set,omitempty"`
+				InvitedMember                    *string                                                                          `json:"Invited member,omitempty"`
+				JoinPolicy                       *string                                                                          `json:"Join policy,omitempty"`
+				LanguageModelOrProvider          *string                                                                          `json:"Language model or provider,omitempty"`
+				LinkType                         *string                                                                          `json:"Link type,omitempty"`
+				LoginMethod                      *string                                                                          `json:"Login method,omitempty"`
+				MediaIncluded                    *bool                                                                            `json:"Media included,omitempty"`
+				MemberEmail                      *string                                                                          `json:"Member email,omitempty"`
+				Mentions                         *float64                                                                         `json:"Mentions,omitempty"`
+				Method                           *string                                                                          `json:"Method,omitempty"`
+				Model                            *string                                                                          `json:"Model,omitempty"`
+				ModelsChanged                    *[]string                                                                        `json:"Models changed,omitempty"`
+				NewUser                          *bool                                                                            `json:"New User,omitempty"`
+				NewEmail                         *string                                                                          `json:"New email,omitempty"`
+				NewRole                          *string                                                                          `json:"New role,omitempty"`
+				NewText                          *string                                                                          `json:"New text,omitempty"`
+				NewValue                         *GetV1OrganizationWebappAuditLogs200JSONResponseBody_Data_Metadata_NewValue      `json:"New value,omitempty"`
+				Operation                        *string                                                                          `json:"Operation,omitempty"`
+				Organization                     *string                                                                          `json:"Organization,omitempty"`
+				Outcome                          *string                                                                          `json:"Outcome,omitempty"`
+				Plan                             *string                                                                          `json:"Plan,omitempty"`
+				Platform                         *string                                                                          `json:"Platform,omitempty"`
+				PlatformAdAccountID              *string                                                                          `json:"Platform ad account ID,omitempty"`
+				PlatformObjectID                 *string                                                                          `json:"Platform object ID,omitempty"`
+				PreviousEmail                    *string                                                                          `json:"Previous email,omitempty"`
+				PreviousProjectCreditCap         *float64                                                                         `json:"Previous project credit cap,omitempty"`
+				PreviousRole                     *string                                                                          `json:"Previous role,omitempty"`
+				PreviousSpendCap                 *float64                                                                         `json:"Previous spend cap,omitempty"`
+				PreviousText                     *string                                                                          `json:"Previous text,omitempty"`
+				PreviousValue                    *GetV1OrganizationWebappAuditLogs200JSONResponseBody_Data_Metadata_PreviousValue `json:"Previous value,omitempty"`
+				PreviouslySharedInProject        *string                                                                          `json:"Previously shared in project,omitempty"`
+				ProjectID                        *string                                                                          `json:"Project ID,omitempty"`
+				ProjectCreditCap                 *float64                                                                         `json:"Project credit cap,omitempty"`
+				Promotion                        *string                                                                          `json:"Promotion,omitempty"`
+				Provider                         *string                                                                          `json:"Provider,omitempty"`
+				PublishedAs                      *string                                                                          `json:"Published as,omitempty"`
+				Reactivated                      *bool                                                                            `json:"Reactivated,omitempty"`
+				ReadOrWrite                      *string                                                                          `json:"Read or write,omitempty"`
+				Reason                           *string                                                                          `json:"Reason,omitempty"`
+				RechargeAmountUSDCents           *float64                                                                         `json:"Recharge amount (USD cents),omitempty"`
+				RechargeBelowCredits             *float64                                                                         `json:"Recharge below (credits),omitempty"`
+				RemovedMember                    *string                                                                          `json:"Removed member,omitempty"`
+				RequestedVia                     *[]string                                                                        `json:"Requested via,omitempty"`
+				Result                           *string                                                                          `json:"Result,omitempty"`
+				ResultMetricID                   *string                                                                          `json:"Result metric ID,omitempty"`
+				ReviewDecision                   *string                                                                          `json:"Review decision,omitempty"`
+				Role                             *string                                                                          `json:"Role,omitempty"`
+				RootAssetID                      *string                                                                          `json:"Root asset ID,omitempty"`
+				SecretName                       *string                                                                          `json:"Secret name,omitempty"`
+				Selected                         *bool                                                                            `json:"Selected,omitempty"`
+				Setting                          *string                                                                          `json:"Setting,omitempty"`
+				SharedInProject                  *string                                                                          `json:"Shared in project,omitempty"`
+				SharedWithProjects               *[]string                                                                        `json:"Shared with projects,omitempty"`
+				SharedWithWorkspace              *bool                                                                            `json:"Shared with workspace,omitempty"`
+				Source                           *string                                                                          `json:"Source,omitempty"`
+				SourceApplication                *string                                                                          `json:"Source application,omitempty"`
+				SourceCategoryID                 *string                                                                          `json:"Source category ID,omitempty"`
+				SourceVersionAssetID             *string                                                                          `json:"Source version asset ID,omitempty"`
+				SpendCap                         *float64                                                                         `json:"Spend cap,omitempty"`
+				SpendCapUSDCents                 *float64                                                                         `json:"Spend cap (USD cents),omitempty"`
+				SpendCapChange                   *float64                                                                         `json:"Spend cap change,omitempty"`
+				SpendCapUsed                     *float64                                                                         `json:"Spend cap used,omitempty"`
+				StatusAfter                      *string                                                                          `json:"Status after,omitempty"`
+				StatusBefore                     *string                                                                          `json:"Status before,omitempty"`
+				SubmittedVia                     *string                                                                          `json:"Submitted via,omitempty"`
+				TagColor                         *string                                                                          `json:"Tag color,omitempty"`
+				TagName                          *string                                                                          `json:"Tag name,omitempty"`
+				TargetMember                     *string                                                                          `json:"Target member,omitempty"`
+				TaskID                           *string                                                                          `json:"Task ID,omitempty"`
+				TeammatesRunsRemovedFromWorkflow *bool                                                                            `json:"Teammates' runs removed from workflow,omitempty"`
+				ToWorkspace                      *string                                                                          `json:"To workspace,omitempty"`
+				ToWorkspaceID                    *float64                                                                         `json:"To workspace ID,omitempty"`
+				Tool                             *string                                                                          `json:"Tool,omitempty"`
+				UpdatedFields                    *[]string                                                                        `json:"Updated fields,omitempty"`
+				ViaPublicAPI                     *bool                                                                            `json:"Via public API,omitempty"`
+				Watermarked                      *bool                                                                            `json:"Watermarked,omitempty"`
+				WorkflowID                       *string                                                                          `json:"Workflow ID,omitempty"`
+				WorkflowName                     *string                                                                          `json:"Workflow name,omitempty"`
+				WorkflowVersion                  *float64                                                                         `json:"Workflow version,omitempty"`
+				Workspace                        *string                                                                          `json:"Workspace,omitempty"`
+				WorkspaceID                      *float64                                                                         `json:"Workspace ID,omitempty"`
+				WorkspaceDescription             *string                                                                          `json:"Workspace description,omitempty"`
+				WorkspaceName                    *string                                                                          `json:"Workspace name,omitempty"`
+				WorkspacePicture                 *string                                                                          `json:"Workspace picture,omitempty"`
 			} `json:"metadata"`
 
 			// Timestamp When the action occurred.
@@ -11018,149 +11109,156 @@ func (r GetV1OrganizationWebappAuditLogsResponse) GetJSON200() *struct {
 
 		// Metadata Action-specific details.
 		Metadata struct {
-			APIAccount                    *string                                                                          `json:"API account,omitempty"`
-			APIProjectID                  *string                                                                          `json:"API project ID,omitempty"`
-			AWSLicense                    *string                                                                          `json:"AWS license,omitempty"`
-			AcceptedBy                    *string                                                                          `json:"Accepted by,omitempty"`
-			AdAccountID                   *string                                                                          `json:"Ad account ID,omitempty"`
-			AdCreativeID                  *string                                                                          `json:"Ad creative ID,omitempty"`
-			AdLevel                       *string                                                                          `json:"Ad level,omitempty"`
-			AdPublishBatchID              *string                                                                          `json:"Ad publish batch ID,omitempty"`
-			AdReviewBatchID               *string                                                                          `json:"Ad review batch ID,omitempty"`
-			AdReviewRequestID             *string                                                                          `json:"Ad review request ID,omitempty"`
-			AdRevisionID                  *string                                                                          `json:"Ad revision ID,omitempty"`
-			AdRevisionNumber              *string                                                                          `json:"Ad revision number,omitempty"`
-			AdSyncBatchID                 *string                                                                          `json:"Ad sync batch ID,omitempty"`
-			AdSyncEndDate                 *string                                                                          `json:"Ad sync end date,omitempty"`
-			AdSyncRunID                   *string                                                                          `json:"Ad sync run ID,omitempty"`
-			AdSyncStartDate               *string                                                                          `json:"Ad sync start date,omitempty"`
-			AddedMember                   *string                                                                          `json:"Added member,omitempty"`
-			AdsCreatedAs                  *string                                                                          `json:"Ads created as,omitempty"`
-			AdsOnboardingAnswers          *[]string                                                                        `json:"Ads onboarding answers,omitempty"`
-			AdsOnboardingCompleted        *bool                                                                            `json:"Ads onboarding completed,omitempty"`
-			AgentSessionID                *string                                                                          `json:"Agent session ID,omitempty"`
-			AgentTagged                   *bool                                                                            `json:"Agent tagged,omitempty"`
-			Amount                        *float64                                                                         `json:"Amount,omitempty"`
-			AmountReceived                *float64                                                                         `json:"Amount received,omitempty"`
-			Anonymous                     *bool                                                                            `json:"Anonymous,omitempty"`
-			AppStudioApp                  *string                                                                          `json:"App Studio app,omitempty"`
-			AppStudioAppID                *string                                                                          `json:"App Studio app ID,omitempty"`
-			AppStudioDeploy               *string                                                                          `json:"App Studio deploy,omitempty"`
-			AppStudioSession              *string                                                                          `json:"App Studio session,omitempty"`
-			Application                   *string                                                                          `json:"Application,omitempty"`
-			AssetID                       *string                                                                          `json:"Asset ID,omitempty"`
-			AssetName                     *string                                                                          `json:"Asset name,omitempty"`
-			AssetType                     *string                                                                          `json:"Asset type,omitempty"`
-			Automatic                     *bool                                                                            `json:"Automatic,omitempty"`
-			BrandKitID                    *string                                                                          `json:"Brand kit ID,omitempty"`
-			CampaignSetupID               *string                                                                          `json:"Campaign setup ID,omitempty"`
-			CampaignSetupType             *string                                                                          `json:"Campaign setup type,omitempty"`
-			CampaignSetupVersion          *float64                                                                         `json:"Campaign setup version,omitempty"`
-			CancelsAtPeriodEnd            *bool                                                                            `json:"Cancels at period end,omitempty"`
-			CommentID                     *string                                                                          `json:"Comment ID,omitempty"`
-			CommentTargetID               *string                                                                          `json:"Comment target ID,omitempty"`
-			CommentTargetType             *string                                                                          `json:"Comment target type,omitempty"`
-			CommentText                   *string                                                                          `json:"Comment text,omitempty"`
-			Connector                     *string                                                                          `json:"Connector,omitempty"`
-			ContractEnd                   *string                                                                          `json:"Contract end,omitempty"`
-			ContractStart                 *string                                                                          `json:"Contract start,omitempty"`
-			CreativesCancelled            *float64                                                                         `json:"Creatives cancelled,omitempty"`
-			CreativesQueued               *float64                                                                         `json:"Creatives queued,omitempty"`
-			CreativesRetried              *float64                                                                         `json:"Creatives retried,omitempty"`
-			CreditsUsed                   *float64                                                                         `json:"Credits used,omitempty"`
-			DefaultProjectDiscoverability *string                                                                          `json:"Default project discoverability,omitempty"`
-			DefaultTaskNameTemplate       *string                                                                          `json:"Default task name template,omitempty"`
-			DestinationCategoryID         *string                                                                          `json:"Destination category ID,omitempty"`
-			Direction                     *string                                                                          `json:"Direction,omitempty"`
-			DownloadedByOwner             *bool                                                                            `json:"Downloaded by owner,omitempty"`
-			EmailDomain                   *string                                                                          `json:"Email domain,omitempty"`
-			Enabled                       *bool                                                                            `json:"Enabled,omitempty"`
-			ErrorCode                     *string                                                                          `json:"Error code,omitempty"`
-			Filename                      *string                                                                          `json:"Filename,omitempty"`
-			FilesMoved                    *float64                                                                         `json:"Files moved,omitempty"`
-			FromWorkspace                 *string                                                                          `json:"From workspace,omitempty"`
-			FromWorkspaceID               *float64                                                                         `json:"From workspace ID,omitempty"`
-			GroupName                     *string                                                                          `json:"Group name,omitempty"`
-			HardSpendCap                  *bool                                                                            `json:"Hard spend cap,omitempty"`
-			IntoANewTestAdSet             *bool                                                                            `json:"Into a new test ad set,omitempty"`
-			InvitedMember                 *string                                                                          `json:"Invited member,omitempty"`
-			JoinPolicy                    *string                                                                          `json:"Join policy,omitempty"`
-			LanguageModelOrProvider       *string                                                                          `json:"Language model or provider,omitempty"`
-			LinkType                      *string                                                                          `json:"Link type,omitempty"`
-			LoginMethod                   *string                                                                          `json:"Login method,omitempty"`
-			MediaIncluded                 *bool                                                                            `json:"Media included,omitempty"`
-			MemberEmail                   *string                                                                          `json:"Member email,omitempty"`
-			Mentions                      *float64                                                                         `json:"Mentions,omitempty"`
-			Method                        *string                                                                          `json:"Method,omitempty"`
-			Model                         *string                                                                          `json:"Model,omitempty"`
-			ModelsChanged                 *[]string                                                                        `json:"Models changed,omitempty"`
-			NewUser                       *bool                                                                            `json:"New User,omitempty"`
-			NewEmail                      *string                                                                          `json:"New email,omitempty"`
-			NewRole                       *string                                                                          `json:"New role,omitempty"`
-			NewText                       *string                                                                          `json:"New text,omitempty"`
-			NewValue                      *GetV1OrganizationWebappAuditLogs200JSONResponseBody_Data_Metadata_NewValue      `json:"New value,omitempty"`
-			Operation                     *string                                                                          `json:"Operation,omitempty"`
-			Organization                  *string                                                                          `json:"Organization,omitempty"`
-			Outcome                       *string                                                                          `json:"Outcome,omitempty"`
-			Plan                          *string                                                                          `json:"Plan,omitempty"`
-			Platform                      *string                                                                          `json:"Platform,omitempty"`
-			PlatformAdAccountID           *string                                                                          `json:"Platform ad account ID,omitempty"`
-			PlatformObjectID              *string                                                                          `json:"Platform object ID,omitempty"`
-			PreviousEmail                 *string                                                                          `json:"Previous email,omitempty"`
-			PreviousProjectCreditCap      *float64                                                                         `json:"Previous project credit cap,omitempty"`
-			PreviousRole                  *string                                                                          `json:"Previous role,omitempty"`
-			PreviousSpendCap              *float64                                                                         `json:"Previous spend cap,omitempty"`
-			PreviousText                  *string                                                                          `json:"Previous text,omitempty"`
-			PreviousValue                 *GetV1OrganizationWebappAuditLogs200JSONResponseBody_Data_Metadata_PreviousValue `json:"Previous value,omitempty"`
-			PreviouslySharedInProject     *string                                                                          `json:"Previously shared in project,omitempty"`
-			ProjectID                     *string                                                                          `json:"Project ID,omitempty"`
-			ProjectCreditCap              *float64                                                                         `json:"Project credit cap,omitempty"`
-			Promotion                     *string                                                                          `json:"Promotion,omitempty"`
-			Provider                      *string                                                                          `json:"Provider,omitempty"`
-			Reactivated                   *bool                                                                            `json:"Reactivated,omitempty"`
-			ReadOrWrite                   *string                                                                          `json:"Read or write,omitempty"`
-			Reason                        *string                                                                          `json:"Reason,omitempty"`
-			RechargeAmountUSDCents        *float64                                                                         `json:"Recharge amount (USD cents),omitempty"`
-			RechargeBelowCredits          *float64                                                                         `json:"Recharge below (credits),omitempty"`
-			RemovedMember                 *string                                                                          `json:"Removed member,omitempty"`
-			RequestedVia                  *[]string                                                                        `json:"Requested via,omitempty"`
-			Result                        *string                                                                          `json:"Result,omitempty"`
-			ResultMetricID                *string                                                                          `json:"Result metric ID,omitempty"`
-			ReviewDecision                *string                                                                          `json:"Review decision,omitempty"`
-			Role                          *string                                                                          `json:"Role,omitempty"`
-			RootAssetID                   *string                                                                          `json:"Root asset ID,omitempty"`
-			SecretName                    *string                                                                          `json:"Secret name,omitempty"`
-			Selected                      *bool                                                                            `json:"Selected,omitempty"`
-			Setting                       *string                                                                          `json:"Setting,omitempty"`
-			SharedInProject               *string                                                                          `json:"Shared in project,omitempty"`
-			SharedWithProjects            *[]string                                                                        `json:"Shared with projects,omitempty"`
-			SharedWithWorkspace           *bool                                                                            `json:"Shared with workspace,omitempty"`
-			Source                        *string                                                                          `json:"Source,omitempty"`
-			SourceApplication             *string                                                                          `json:"Source application,omitempty"`
-			SourceCategoryID              *string                                                                          `json:"Source category ID,omitempty"`
-			SourceVersionAssetID          *string                                                                          `json:"Source version asset ID,omitempty"`
-			SpendCap                      *float64                                                                         `json:"Spend cap,omitempty"`
-			SpendCapUSDCents              *float64                                                                         `json:"Spend cap (USD cents),omitempty"`
-			SpendCapChange                *float64                                                                         `json:"Spend cap change,omitempty"`
-			SpendCapUsed                  *float64                                                                         `json:"Spend cap used,omitempty"`
-			StatusAfter                   *string                                                                          `json:"Status after,omitempty"`
-			StatusBefore                  *string                                                                          `json:"Status before,omitempty"`
-			SubmittedVia                  *string                                                                          `json:"Submitted via,omitempty"`
-			TagColor                      *string                                                                          `json:"Tag color,omitempty"`
-			TagName                       *string                                                                          `json:"Tag name,omitempty"`
-			TargetMember                  *string                                                                          `json:"Target member,omitempty"`
-			TaskID                        *string                                                                          `json:"Task ID,omitempty"`
-			ToWorkspace                   *string                                                                          `json:"To workspace,omitempty"`
-			ToWorkspaceID                 *float64                                                                         `json:"To workspace ID,omitempty"`
-			Tool                          *string                                                                          `json:"Tool,omitempty"`
-			UpdatedFields                 *[]string                                                                        `json:"Updated fields,omitempty"`
-			ViaPublicAPI                  *bool                                                                            `json:"Via public API,omitempty"`
-			Watermarked                   *bool                                                                            `json:"Watermarked,omitempty"`
-			Workspace                     *string                                                                          `json:"Workspace,omitempty"`
-			WorkspaceID                   *float64                                                                         `json:"Workspace ID,omitempty"`
-			WorkspaceDescription          *string                                                                          `json:"Workspace description,omitempty"`
-			WorkspaceName                 *string                                                                          `json:"Workspace name,omitempty"`
-			WorkspacePicture              *string                                                                          `json:"Workspace picture,omitempty"`
+			APIAccount                       *string                                                                          `json:"API account,omitempty"`
+			APIProjectID                     *string                                                                          `json:"API project ID,omitempty"`
+			AWSLicense                       *string                                                                          `json:"AWS license,omitempty"`
+			AcceptedBy                       *string                                                                          `json:"Accepted by,omitempty"`
+			Action                           *string                                                                          `json:"Action,omitempty"`
+			AdAccountID                      *string                                                                          `json:"Ad account ID,omitempty"`
+			AdCreativeID                     *string                                                                          `json:"Ad creative ID,omitempty"`
+			AdLevel                          *string                                                                          `json:"Ad level,omitempty"`
+			AdPublishBatchID                 *string                                                                          `json:"Ad publish batch ID,omitempty"`
+			AdReviewBatchID                  *string                                                                          `json:"Ad review batch ID,omitempty"`
+			AdReviewRequestID                *string                                                                          `json:"Ad review request ID,omitempty"`
+			AdRevisionID                     *string                                                                          `json:"Ad revision ID,omitempty"`
+			AdRevisionNumber                 *string                                                                          `json:"Ad revision number,omitempty"`
+			AdSyncBatchID                    *string                                                                          `json:"Ad sync batch ID,omitempty"`
+			AdSyncEndDate                    *string                                                                          `json:"Ad sync end date,omitempty"`
+			AdSyncRunID                      *string                                                                          `json:"Ad sync run ID,omitempty"`
+			AdSyncStartDate                  *string                                                                          `json:"Ad sync start date,omitempty"`
+			AddedMember                      *string                                                                          `json:"Added member,omitempty"`
+			AdsCreatedAs                     *string                                                                          `json:"Ads created as,omitempty"`
+			AdsOnboardingAnswers             *[]string                                                                        `json:"Ads onboarding answers,omitempty"`
+			AdsOnboardingCompleted           *bool                                                                            `json:"Ads onboarding completed,omitempty"`
+			AgentSessionID                   *string                                                                          `json:"Agent session ID,omitempty"`
+			AgentTagged                      *bool                                                                            `json:"Agent tagged,omitempty"`
+			Amount                           *float64                                                                         `json:"Amount,omitempty"`
+			AmountReceived                   *float64                                                                         `json:"Amount received,omitempty"`
+			Anonymous                        *bool                                                                            `json:"Anonymous,omitempty"`
+			AppStudioApp                     *string                                                                          `json:"App Studio app,omitempty"`
+			AppStudioAppID                   *string                                                                          `json:"App Studio app ID,omitempty"`
+			AppStudioDeploy                  *string                                                                          `json:"App Studio deploy,omitempty"`
+			AppStudioSession                 *string                                                                          `json:"App Studio session,omitempty"`
+			Application                      *string                                                                          `json:"Application,omitempty"`
+			AssetID                          *string                                                                          `json:"Asset ID,omitempty"`
+			AssetName                        *string                                                                          `json:"Asset name,omitempty"`
+			AssetType                        *string                                                                          `json:"Asset type,omitempty"`
+			Automatic                        *bool                                                                            `json:"Automatic,omitempty"`
+			BrandKitID                       *string                                                                          `json:"Brand kit ID,omitempty"`
+			CampaignSetupID                  *string                                                                          `json:"Campaign setup ID,omitempty"`
+			CampaignSetupType                *string                                                                          `json:"Campaign setup type,omitempty"`
+			CampaignSetupVersion             *float64                                                                         `json:"Campaign setup version,omitempty"`
+			CancelsAtPeriodEnd               *bool                                                                            `json:"Cancels at period end,omitempty"`
+			CommentID                        *string                                                                          `json:"Comment ID,omitempty"`
+			CommentTargetID                  *string                                                                          `json:"Comment target ID,omitempty"`
+			CommentTargetType                *string                                                                          `json:"Comment target type,omitempty"`
+			CommentText                      *string                                                                          `json:"Comment text,omitempty"`
+			Connector                        *string                                                                          `json:"Connector,omitempty"`
+			ContractEnd                      *string                                                                          `json:"Contract end,omitempty"`
+			ContractStart                    *string                                                                          `json:"Contract start,omitempty"`
+			CopiedFromAssetID                *string                                                                          `json:"Copied from asset ID,omitempty"`
+			CreativesCancelled               *float64                                                                         `json:"Creatives cancelled,omitempty"`
+			CreativesQueued                  *float64                                                                         `json:"Creatives queued,omitempty"`
+			CreativesRetried                 *float64                                                                         `json:"Creatives retried,omitempty"`
+			CreditsUsed                      *float64                                                                         `json:"Credits used,omitempty"`
+			DefaultProjectDiscoverability    *string                                                                          `json:"Default project discoverability,omitempty"`
+			DefaultTaskNameTemplate          *string                                                                          `json:"Default task name template,omitempty"`
+			DestinationCategoryID            *string                                                                          `json:"Destination category ID,omitempty"`
+			Direction                        *string                                                                          `json:"Direction,omitempty"`
+			DownloadedByOwner                *bool                                                                            `json:"Downloaded by owner,omitempty"`
+			EmailDomain                      *string                                                                          `json:"Email domain,omitempty"`
+			Enabled                          *bool                                                                            `json:"Enabled,omitempty"`
+			ErrorCode                        *string                                                                          `json:"Error code,omitempty"`
+			Filename                         *string                                                                          `json:"Filename,omitempty"`
+			FilesMoved                       *float64                                                                         `json:"Files moved,omitempty"`
+			FromWorkspace                    *string                                                                          `json:"From workspace,omitempty"`
+			FromWorkspaceID                  *float64                                                                         `json:"From workspace ID,omitempty"`
+			GroupName                        *string                                                                          `json:"Group name,omitempty"`
+			HardSpendCap                     *bool                                                                            `json:"Hard spend cap,omitempty"`
+			IntoANewTestAdSet                *bool                                                                            `json:"Into a new test ad set,omitempty"`
+			InvitedMember                    *string                                                                          `json:"Invited member,omitempty"`
+			JoinPolicy                       *string                                                                          `json:"Join policy,omitempty"`
+			LanguageModelOrProvider          *string                                                                          `json:"Language model or provider,omitempty"`
+			LinkType                         *string                                                                          `json:"Link type,omitempty"`
+			LoginMethod                      *string                                                                          `json:"Login method,omitempty"`
+			MediaIncluded                    *bool                                                                            `json:"Media included,omitempty"`
+			MemberEmail                      *string                                                                          `json:"Member email,omitempty"`
+			Mentions                         *float64                                                                         `json:"Mentions,omitempty"`
+			Method                           *string                                                                          `json:"Method,omitempty"`
+			Model                            *string                                                                          `json:"Model,omitempty"`
+			ModelsChanged                    *[]string                                                                        `json:"Models changed,omitempty"`
+			NewUser                          *bool                                                                            `json:"New User,omitempty"`
+			NewEmail                         *string                                                                          `json:"New email,omitempty"`
+			NewRole                          *string                                                                          `json:"New role,omitempty"`
+			NewText                          *string                                                                          `json:"New text,omitempty"`
+			NewValue                         *GetV1OrganizationWebappAuditLogs200JSONResponseBody_Data_Metadata_NewValue      `json:"New value,omitempty"`
+			Operation                        *string                                                                          `json:"Operation,omitempty"`
+			Organization                     *string                                                                          `json:"Organization,omitempty"`
+			Outcome                          *string                                                                          `json:"Outcome,omitempty"`
+			Plan                             *string                                                                          `json:"Plan,omitempty"`
+			Platform                         *string                                                                          `json:"Platform,omitempty"`
+			PlatformAdAccountID              *string                                                                          `json:"Platform ad account ID,omitempty"`
+			PlatformObjectID                 *string                                                                          `json:"Platform object ID,omitempty"`
+			PreviousEmail                    *string                                                                          `json:"Previous email,omitempty"`
+			PreviousProjectCreditCap         *float64                                                                         `json:"Previous project credit cap,omitempty"`
+			PreviousRole                     *string                                                                          `json:"Previous role,omitempty"`
+			PreviousSpendCap                 *float64                                                                         `json:"Previous spend cap,omitempty"`
+			PreviousText                     *string                                                                          `json:"Previous text,omitempty"`
+			PreviousValue                    *GetV1OrganizationWebappAuditLogs200JSONResponseBody_Data_Metadata_PreviousValue `json:"Previous value,omitempty"`
+			PreviouslySharedInProject        *string                                                                          `json:"Previously shared in project,omitempty"`
+			ProjectID                        *string                                                                          `json:"Project ID,omitempty"`
+			ProjectCreditCap                 *float64                                                                         `json:"Project credit cap,omitempty"`
+			Promotion                        *string                                                                          `json:"Promotion,omitempty"`
+			Provider                         *string                                                                          `json:"Provider,omitempty"`
+			PublishedAs                      *string                                                                          `json:"Published as,omitempty"`
+			Reactivated                      *bool                                                                            `json:"Reactivated,omitempty"`
+			ReadOrWrite                      *string                                                                          `json:"Read or write,omitempty"`
+			Reason                           *string                                                                          `json:"Reason,omitempty"`
+			RechargeAmountUSDCents           *float64                                                                         `json:"Recharge amount (USD cents),omitempty"`
+			RechargeBelowCredits             *float64                                                                         `json:"Recharge below (credits),omitempty"`
+			RemovedMember                    *string                                                                          `json:"Removed member,omitempty"`
+			RequestedVia                     *[]string                                                                        `json:"Requested via,omitempty"`
+			Result                           *string                                                                          `json:"Result,omitempty"`
+			ResultMetricID                   *string                                                                          `json:"Result metric ID,omitempty"`
+			ReviewDecision                   *string                                                                          `json:"Review decision,omitempty"`
+			Role                             *string                                                                          `json:"Role,omitempty"`
+			RootAssetID                      *string                                                                          `json:"Root asset ID,omitempty"`
+			SecretName                       *string                                                                          `json:"Secret name,omitempty"`
+			Selected                         *bool                                                                            `json:"Selected,omitempty"`
+			Setting                          *string                                                                          `json:"Setting,omitempty"`
+			SharedInProject                  *string                                                                          `json:"Shared in project,omitempty"`
+			SharedWithProjects               *[]string                                                                        `json:"Shared with projects,omitempty"`
+			SharedWithWorkspace              *bool                                                                            `json:"Shared with workspace,omitempty"`
+			Source                           *string                                                                          `json:"Source,omitempty"`
+			SourceApplication                *string                                                                          `json:"Source application,omitempty"`
+			SourceCategoryID                 *string                                                                          `json:"Source category ID,omitempty"`
+			SourceVersionAssetID             *string                                                                          `json:"Source version asset ID,omitempty"`
+			SpendCap                         *float64                                                                         `json:"Spend cap,omitempty"`
+			SpendCapUSDCents                 *float64                                                                         `json:"Spend cap (USD cents),omitempty"`
+			SpendCapChange                   *float64                                                                         `json:"Spend cap change,omitempty"`
+			SpendCapUsed                     *float64                                                                         `json:"Spend cap used,omitempty"`
+			StatusAfter                      *string                                                                          `json:"Status after,omitempty"`
+			StatusBefore                     *string                                                                          `json:"Status before,omitempty"`
+			SubmittedVia                     *string                                                                          `json:"Submitted via,omitempty"`
+			TagColor                         *string                                                                          `json:"Tag color,omitempty"`
+			TagName                          *string                                                                          `json:"Tag name,omitempty"`
+			TargetMember                     *string                                                                          `json:"Target member,omitempty"`
+			TaskID                           *string                                                                          `json:"Task ID,omitempty"`
+			TeammatesRunsRemovedFromWorkflow *bool                                                                            `json:"Teammates' runs removed from workflow,omitempty"`
+			ToWorkspace                      *string                                                                          `json:"To workspace,omitempty"`
+			ToWorkspaceID                    *float64                                                                         `json:"To workspace ID,omitempty"`
+			Tool                             *string                                                                          `json:"Tool,omitempty"`
+			UpdatedFields                    *[]string                                                                        `json:"Updated fields,omitempty"`
+			ViaPublicAPI                     *bool                                                                            `json:"Via public API,omitempty"`
+			Watermarked                      *bool                                                                            `json:"Watermarked,omitempty"`
+			WorkflowID                       *string                                                                          `json:"Workflow ID,omitempty"`
+			WorkflowName                     *string                                                                          `json:"Workflow name,omitempty"`
+			WorkflowVersion                  *float64                                                                         `json:"Workflow version,omitempty"`
+			Workspace                        *string                                                                          `json:"Workspace,omitempty"`
+			WorkspaceID                      *float64                                                                         `json:"Workspace ID,omitempty"`
+			WorkspaceDescription             *string                                                                          `json:"Workspace description,omitempty"`
+			WorkspaceName                    *string                                                                          `json:"Workspace name,omitempty"`
+			WorkspacePicture                 *string                                                                          `json:"Workspace picture,omitempty"`
 		} `json:"metadata"`
 
 		// Timestamp When the action occurred.
@@ -11236,149 +11334,156 @@ type GetV1OrganizationWebappAuditLogsEventIdResponse struct {
 
 		// Metadata Action-specific details.
 		Metadata struct {
-			APIAccount                    *string                                                                            `json:"API account,omitempty"`
-			APIProjectID                  *string                                                                            `json:"API project ID,omitempty"`
-			AWSLicense                    *string                                                                            `json:"AWS license,omitempty"`
-			AcceptedBy                    *string                                                                            `json:"Accepted by,omitempty"`
-			AdAccountID                   *string                                                                            `json:"Ad account ID,omitempty"`
-			AdCreativeID                  *string                                                                            `json:"Ad creative ID,omitempty"`
-			AdLevel                       *string                                                                            `json:"Ad level,omitempty"`
-			AdPublishBatchID              *string                                                                            `json:"Ad publish batch ID,omitempty"`
-			AdReviewBatchID               *string                                                                            `json:"Ad review batch ID,omitempty"`
-			AdReviewRequestID             *string                                                                            `json:"Ad review request ID,omitempty"`
-			AdRevisionID                  *string                                                                            `json:"Ad revision ID,omitempty"`
-			AdRevisionNumber              *string                                                                            `json:"Ad revision number,omitempty"`
-			AdSyncBatchID                 *string                                                                            `json:"Ad sync batch ID,omitempty"`
-			AdSyncEndDate                 *string                                                                            `json:"Ad sync end date,omitempty"`
-			AdSyncRunID                   *string                                                                            `json:"Ad sync run ID,omitempty"`
-			AdSyncStartDate               *string                                                                            `json:"Ad sync start date,omitempty"`
-			AddedMember                   *string                                                                            `json:"Added member,omitempty"`
-			AdsCreatedAs                  *string                                                                            `json:"Ads created as,omitempty"`
-			AdsOnboardingAnswers          *[]string                                                                          `json:"Ads onboarding answers,omitempty"`
-			AdsOnboardingCompleted        *bool                                                                              `json:"Ads onboarding completed,omitempty"`
-			AgentSessionID                *string                                                                            `json:"Agent session ID,omitempty"`
-			AgentTagged                   *bool                                                                              `json:"Agent tagged,omitempty"`
-			Amount                        *float64                                                                           `json:"Amount,omitempty"`
-			AmountReceived                *float64                                                                           `json:"Amount received,omitempty"`
-			Anonymous                     *bool                                                                              `json:"Anonymous,omitempty"`
-			AppStudioApp                  *string                                                                            `json:"App Studio app,omitempty"`
-			AppStudioAppID                *string                                                                            `json:"App Studio app ID,omitempty"`
-			AppStudioDeploy               *string                                                                            `json:"App Studio deploy,omitempty"`
-			AppStudioSession              *string                                                                            `json:"App Studio session,omitempty"`
-			Application                   *string                                                                            `json:"Application,omitempty"`
-			AssetID                       *string                                                                            `json:"Asset ID,omitempty"`
-			AssetName                     *string                                                                            `json:"Asset name,omitempty"`
-			AssetType                     *string                                                                            `json:"Asset type,omitempty"`
-			Automatic                     *bool                                                                              `json:"Automatic,omitempty"`
-			BrandKitID                    *string                                                                            `json:"Brand kit ID,omitempty"`
-			CampaignSetupID               *string                                                                            `json:"Campaign setup ID,omitempty"`
-			CampaignSetupType             *string                                                                            `json:"Campaign setup type,omitempty"`
-			CampaignSetupVersion          *float64                                                                           `json:"Campaign setup version,omitempty"`
-			CancelsAtPeriodEnd            *bool                                                                              `json:"Cancels at period end,omitempty"`
-			CommentID                     *string                                                                            `json:"Comment ID,omitempty"`
-			CommentTargetID               *string                                                                            `json:"Comment target ID,omitempty"`
-			CommentTargetType             *string                                                                            `json:"Comment target type,omitempty"`
-			CommentText                   *string                                                                            `json:"Comment text,omitempty"`
-			Connector                     *string                                                                            `json:"Connector,omitempty"`
-			ContractEnd                   *string                                                                            `json:"Contract end,omitempty"`
-			ContractStart                 *string                                                                            `json:"Contract start,omitempty"`
-			CreativesCancelled            *float64                                                                           `json:"Creatives cancelled,omitempty"`
-			CreativesQueued               *float64                                                                           `json:"Creatives queued,omitempty"`
-			CreativesRetried              *float64                                                                           `json:"Creatives retried,omitempty"`
-			CreditsUsed                   *float64                                                                           `json:"Credits used,omitempty"`
-			DefaultProjectDiscoverability *string                                                                            `json:"Default project discoverability,omitempty"`
-			DefaultTaskNameTemplate       *string                                                                            `json:"Default task name template,omitempty"`
-			DestinationCategoryID         *string                                                                            `json:"Destination category ID,omitempty"`
-			Direction                     *string                                                                            `json:"Direction,omitempty"`
-			DownloadedByOwner             *bool                                                                              `json:"Downloaded by owner,omitempty"`
-			EmailDomain                   *string                                                                            `json:"Email domain,omitempty"`
-			Enabled                       *bool                                                                              `json:"Enabled,omitempty"`
-			ErrorCode                     *string                                                                            `json:"Error code,omitempty"`
-			Filename                      *string                                                                            `json:"Filename,omitempty"`
-			FilesMoved                    *float64                                                                           `json:"Files moved,omitempty"`
-			FromWorkspace                 *string                                                                            `json:"From workspace,omitempty"`
-			FromWorkspaceID               *float64                                                                           `json:"From workspace ID,omitempty"`
-			GroupName                     *string                                                                            `json:"Group name,omitempty"`
-			HardSpendCap                  *bool                                                                              `json:"Hard spend cap,omitempty"`
-			IntoANewTestAdSet             *bool                                                                              `json:"Into a new test ad set,omitempty"`
-			InvitedMember                 *string                                                                            `json:"Invited member,omitempty"`
-			JoinPolicy                    *string                                                                            `json:"Join policy,omitempty"`
-			LanguageModelOrProvider       *string                                                                            `json:"Language model or provider,omitempty"`
-			LinkType                      *string                                                                            `json:"Link type,omitempty"`
-			LoginMethod                   *string                                                                            `json:"Login method,omitempty"`
-			MediaIncluded                 *bool                                                                              `json:"Media included,omitempty"`
-			MemberEmail                   *string                                                                            `json:"Member email,omitempty"`
-			Mentions                      *float64                                                                           `json:"Mentions,omitempty"`
-			Method                        *string                                                                            `json:"Method,omitempty"`
-			Model                         *string                                                                            `json:"Model,omitempty"`
-			ModelsChanged                 *[]string                                                                          `json:"Models changed,omitempty"`
-			NewUser                       *bool                                                                              `json:"New User,omitempty"`
-			NewEmail                      *string                                                                            `json:"New email,omitempty"`
-			NewRole                       *string                                                                            `json:"New role,omitempty"`
-			NewText                       *string                                                                            `json:"New text,omitempty"`
-			NewValue                      *GetV1OrganizationWebappAuditLogsEventId200JSONResponseBody_Metadata_NewValue      `json:"New value,omitempty"`
-			Operation                     *string                                                                            `json:"Operation,omitempty"`
-			Organization                  *string                                                                            `json:"Organization,omitempty"`
-			Outcome                       *string                                                                            `json:"Outcome,omitempty"`
-			Plan                          *string                                                                            `json:"Plan,omitempty"`
-			Platform                      *string                                                                            `json:"Platform,omitempty"`
-			PlatformAdAccountID           *string                                                                            `json:"Platform ad account ID,omitempty"`
-			PlatformObjectID              *string                                                                            `json:"Platform object ID,omitempty"`
-			PreviousEmail                 *string                                                                            `json:"Previous email,omitempty"`
-			PreviousProjectCreditCap      *float64                                                                           `json:"Previous project credit cap,omitempty"`
-			PreviousRole                  *string                                                                            `json:"Previous role,omitempty"`
-			PreviousSpendCap              *float64                                                                           `json:"Previous spend cap,omitempty"`
-			PreviousText                  *string                                                                            `json:"Previous text,omitempty"`
-			PreviousValue                 *GetV1OrganizationWebappAuditLogsEventId200JSONResponseBody_Metadata_PreviousValue `json:"Previous value,omitempty"`
-			PreviouslySharedInProject     *string                                                                            `json:"Previously shared in project,omitempty"`
-			ProjectID                     *string                                                                            `json:"Project ID,omitempty"`
-			ProjectCreditCap              *float64                                                                           `json:"Project credit cap,omitempty"`
-			Promotion                     *string                                                                            `json:"Promotion,omitempty"`
-			Provider                      *string                                                                            `json:"Provider,omitempty"`
-			Reactivated                   *bool                                                                              `json:"Reactivated,omitempty"`
-			ReadOrWrite                   *string                                                                            `json:"Read or write,omitempty"`
-			Reason                        *string                                                                            `json:"Reason,omitempty"`
-			RechargeAmountUSDCents        *float64                                                                           `json:"Recharge amount (USD cents),omitempty"`
-			RechargeBelowCredits          *float64                                                                           `json:"Recharge below (credits),omitempty"`
-			RemovedMember                 *string                                                                            `json:"Removed member,omitempty"`
-			RequestedVia                  *[]string                                                                          `json:"Requested via,omitempty"`
-			Result                        *string                                                                            `json:"Result,omitempty"`
-			ResultMetricID                *string                                                                            `json:"Result metric ID,omitempty"`
-			ReviewDecision                *string                                                                            `json:"Review decision,omitempty"`
-			Role                          *string                                                                            `json:"Role,omitempty"`
-			RootAssetID                   *string                                                                            `json:"Root asset ID,omitempty"`
-			SecretName                    *string                                                                            `json:"Secret name,omitempty"`
-			Selected                      *bool                                                                              `json:"Selected,omitempty"`
-			Setting                       *string                                                                            `json:"Setting,omitempty"`
-			SharedInProject               *string                                                                            `json:"Shared in project,omitempty"`
-			SharedWithProjects            *[]string                                                                          `json:"Shared with projects,omitempty"`
-			SharedWithWorkspace           *bool                                                                              `json:"Shared with workspace,omitempty"`
-			Source                        *string                                                                            `json:"Source,omitempty"`
-			SourceApplication             *string                                                                            `json:"Source application,omitempty"`
-			SourceCategoryID              *string                                                                            `json:"Source category ID,omitempty"`
-			SourceVersionAssetID          *string                                                                            `json:"Source version asset ID,omitempty"`
-			SpendCap                      *float64                                                                           `json:"Spend cap,omitempty"`
-			SpendCapUSDCents              *float64                                                                           `json:"Spend cap (USD cents),omitempty"`
-			SpendCapChange                *float64                                                                           `json:"Spend cap change,omitempty"`
-			SpendCapUsed                  *float64                                                                           `json:"Spend cap used,omitempty"`
-			StatusAfter                   *string                                                                            `json:"Status after,omitempty"`
-			StatusBefore                  *string                                                                            `json:"Status before,omitempty"`
-			SubmittedVia                  *string                                                                            `json:"Submitted via,omitempty"`
-			TagColor                      *string                                                                            `json:"Tag color,omitempty"`
-			TagName                       *string                                                                            `json:"Tag name,omitempty"`
-			TargetMember                  *string                                                                            `json:"Target member,omitempty"`
-			TaskID                        *string                                                                            `json:"Task ID,omitempty"`
-			ToWorkspace                   *string                                                                            `json:"To workspace,omitempty"`
-			ToWorkspaceID                 *float64                                                                           `json:"To workspace ID,omitempty"`
-			Tool                          *string                                                                            `json:"Tool,omitempty"`
-			UpdatedFields                 *[]string                                                                          `json:"Updated fields,omitempty"`
-			ViaPublicAPI                  *bool                                                                              `json:"Via public API,omitempty"`
-			Watermarked                   *bool                                                                              `json:"Watermarked,omitempty"`
-			Workspace                     *string                                                                            `json:"Workspace,omitempty"`
-			WorkspaceID                   *float64                                                                           `json:"Workspace ID,omitempty"`
-			WorkspaceDescription          *string                                                                            `json:"Workspace description,omitempty"`
-			WorkspaceName                 *string                                                                            `json:"Workspace name,omitempty"`
-			WorkspacePicture              *string                                                                            `json:"Workspace picture,omitempty"`
+			APIAccount                       *string                                                                            `json:"API account,omitempty"`
+			APIProjectID                     *string                                                                            `json:"API project ID,omitempty"`
+			AWSLicense                       *string                                                                            `json:"AWS license,omitempty"`
+			AcceptedBy                       *string                                                                            `json:"Accepted by,omitempty"`
+			Action                           *string                                                                            `json:"Action,omitempty"`
+			AdAccountID                      *string                                                                            `json:"Ad account ID,omitempty"`
+			AdCreativeID                     *string                                                                            `json:"Ad creative ID,omitempty"`
+			AdLevel                          *string                                                                            `json:"Ad level,omitempty"`
+			AdPublishBatchID                 *string                                                                            `json:"Ad publish batch ID,omitempty"`
+			AdReviewBatchID                  *string                                                                            `json:"Ad review batch ID,omitempty"`
+			AdReviewRequestID                *string                                                                            `json:"Ad review request ID,omitempty"`
+			AdRevisionID                     *string                                                                            `json:"Ad revision ID,omitempty"`
+			AdRevisionNumber                 *string                                                                            `json:"Ad revision number,omitempty"`
+			AdSyncBatchID                    *string                                                                            `json:"Ad sync batch ID,omitempty"`
+			AdSyncEndDate                    *string                                                                            `json:"Ad sync end date,omitempty"`
+			AdSyncRunID                      *string                                                                            `json:"Ad sync run ID,omitempty"`
+			AdSyncStartDate                  *string                                                                            `json:"Ad sync start date,omitempty"`
+			AddedMember                      *string                                                                            `json:"Added member,omitempty"`
+			AdsCreatedAs                     *string                                                                            `json:"Ads created as,omitempty"`
+			AdsOnboardingAnswers             *[]string                                                                          `json:"Ads onboarding answers,omitempty"`
+			AdsOnboardingCompleted           *bool                                                                              `json:"Ads onboarding completed,omitempty"`
+			AgentSessionID                   *string                                                                            `json:"Agent session ID,omitempty"`
+			AgentTagged                      *bool                                                                              `json:"Agent tagged,omitempty"`
+			Amount                           *float64                                                                           `json:"Amount,omitempty"`
+			AmountReceived                   *float64                                                                           `json:"Amount received,omitempty"`
+			Anonymous                        *bool                                                                              `json:"Anonymous,omitempty"`
+			AppStudioApp                     *string                                                                            `json:"App Studio app,omitempty"`
+			AppStudioAppID                   *string                                                                            `json:"App Studio app ID,omitempty"`
+			AppStudioDeploy                  *string                                                                            `json:"App Studio deploy,omitempty"`
+			AppStudioSession                 *string                                                                            `json:"App Studio session,omitempty"`
+			Application                      *string                                                                            `json:"Application,omitempty"`
+			AssetID                          *string                                                                            `json:"Asset ID,omitempty"`
+			AssetName                        *string                                                                            `json:"Asset name,omitempty"`
+			AssetType                        *string                                                                            `json:"Asset type,omitempty"`
+			Automatic                        *bool                                                                              `json:"Automatic,omitempty"`
+			BrandKitID                       *string                                                                            `json:"Brand kit ID,omitempty"`
+			CampaignSetupID                  *string                                                                            `json:"Campaign setup ID,omitempty"`
+			CampaignSetupType                *string                                                                            `json:"Campaign setup type,omitempty"`
+			CampaignSetupVersion             *float64                                                                           `json:"Campaign setup version,omitempty"`
+			CancelsAtPeriodEnd               *bool                                                                              `json:"Cancels at period end,omitempty"`
+			CommentID                        *string                                                                            `json:"Comment ID,omitempty"`
+			CommentTargetID                  *string                                                                            `json:"Comment target ID,omitempty"`
+			CommentTargetType                *string                                                                            `json:"Comment target type,omitempty"`
+			CommentText                      *string                                                                            `json:"Comment text,omitempty"`
+			Connector                        *string                                                                            `json:"Connector,omitempty"`
+			ContractEnd                      *string                                                                            `json:"Contract end,omitempty"`
+			ContractStart                    *string                                                                            `json:"Contract start,omitempty"`
+			CopiedFromAssetID                *string                                                                            `json:"Copied from asset ID,omitempty"`
+			CreativesCancelled               *float64                                                                           `json:"Creatives cancelled,omitempty"`
+			CreativesQueued                  *float64                                                                           `json:"Creatives queued,omitempty"`
+			CreativesRetried                 *float64                                                                           `json:"Creatives retried,omitempty"`
+			CreditsUsed                      *float64                                                                           `json:"Credits used,omitempty"`
+			DefaultProjectDiscoverability    *string                                                                            `json:"Default project discoverability,omitempty"`
+			DefaultTaskNameTemplate          *string                                                                            `json:"Default task name template,omitempty"`
+			DestinationCategoryID            *string                                                                            `json:"Destination category ID,omitempty"`
+			Direction                        *string                                                                            `json:"Direction,omitempty"`
+			DownloadedByOwner                *bool                                                                              `json:"Downloaded by owner,omitempty"`
+			EmailDomain                      *string                                                                            `json:"Email domain,omitempty"`
+			Enabled                          *bool                                                                              `json:"Enabled,omitempty"`
+			ErrorCode                        *string                                                                            `json:"Error code,omitempty"`
+			Filename                         *string                                                                            `json:"Filename,omitempty"`
+			FilesMoved                       *float64                                                                           `json:"Files moved,omitempty"`
+			FromWorkspace                    *string                                                                            `json:"From workspace,omitempty"`
+			FromWorkspaceID                  *float64                                                                           `json:"From workspace ID,omitempty"`
+			GroupName                        *string                                                                            `json:"Group name,omitempty"`
+			HardSpendCap                     *bool                                                                              `json:"Hard spend cap,omitempty"`
+			IntoANewTestAdSet                *bool                                                                              `json:"Into a new test ad set,omitempty"`
+			InvitedMember                    *string                                                                            `json:"Invited member,omitempty"`
+			JoinPolicy                       *string                                                                            `json:"Join policy,omitempty"`
+			LanguageModelOrProvider          *string                                                                            `json:"Language model or provider,omitempty"`
+			LinkType                         *string                                                                            `json:"Link type,omitempty"`
+			LoginMethod                      *string                                                                            `json:"Login method,omitempty"`
+			MediaIncluded                    *bool                                                                              `json:"Media included,omitempty"`
+			MemberEmail                      *string                                                                            `json:"Member email,omitempty"`
+			Mentions                         *float64                                                                           `json:"Mentions,omitempty"`
+			Method                           *string                                                                            `json:"Method,omitempty"`
+			Model                            *string                                                                            `json:"Model,omitempty"`
+			ModelsChanged                    *[]string                                                                          `json:"Models changed,omitempty"`
+			NewUser                          *bool                                                                              `json:"New User,omitempty"`
+			NewEmail                         *string                                                                            `json:"New email,omitempty"`
+			NewRole                          *string                                                                            `json:"New role,omitempty"`
+			NewText                          *string                                                                            `json:"New text,omitempty"`
+			NewValue                         *GetV1OrganizationWebappAuditLogsEventId200JSONResponseBody_Metadata_NewValue      `json:"New value,omitempty"`
+			Operation                        *string                                                                            `json:"Operation,omitempty"`
+			Organization                     *string                                                                            `json:"Organization,omitempty"`
+			Outcome                          *string                                                                            `json:"Outcome,omitempty"`
+			Plan                             *string                                                                            `json:"Plan,omitempty"`
+			Platform                         *string                                                                            `json:"Platform,omitempty"`
+			PlatformAdAccountID              *string                                                                            `json:"Platform ad account ID,omitempty"`
+			PlatformObjectID                 *string                                                                            `json:"Platform object ID,omitempty"`
+			PreviousEmail                    *string                                                                            `json:"Previous email,omitempty"`
+			PreviousProjectCreditCap         *float64                                                                           `json:"Previous project credit cap,omitempty"`
+			PreviousRole                     *string                                                                            `json:"Previous role,omitempty"`
+			PreviousSpendCap                 *float64                                                                           `json:"Previous spend cap,omitempty"`
+			PreviousText                     *string                                                                            `json:"Previous text,omitempty"`
+			PreviousValue                    *GetV1OrganizationWebappAuditLogsEventId200JSONResponseBody_Metadata_PreviousValue `json:"Previous value,omitempty"`
+			PreviouslySharedInProject        *string                                                                            `json:"Previously shared in project,omitempty"`
+			ProjectID                        *string                                                                            `json:"Project ID,omitempty"`
+			ProjectCreditCap                 *float64                                                                           `json:"Project credit cap,omitempty"`
+			Promotion                        *string                                                                            `json:"Promotion,omitempty"`
+			Provider                         *string                                                                            `json:"Provider,omitempty"`
+			PublishedAs                      *string                                                                            `json:"Published as,omitempty"`
+			Reactivated                      *bool                                                                              `json:"Reactivated,omitempty"`
+			ReadOrWrite                      *string                                                                            `json:"Read or write,omitempty"`
+			Reason                           *string                                                                            `json:"Reason,omitempty"`
+			RechargeAmountUSDCents           *float64                                                                           `json:"Recharge amount (USD cents),omitempty"`
+			RechargeBelowCredits             *float64                                                                           `json:"Recharge below (credits),omitempty"`
+			RemovedMember                    *string                                                                            `json:"Removed member,omitempty"`
+			RequestedVia                     *[]string                                                                          `json:"Requested via,omitempty"`
+			Result                           *string                                                                            `json:"Result,omitempty"`
+			ResultMetricID                   *string                                                                            `json:"Result metric ID,omitempty"`
+			ReviewDecision                   *string                                                                            `json:"Review decision,omitempty"`
+			Role                             *string                                                                            `json:"Role,omitempty"`
+			RootAssetID                      *string                                                                            `json:"Root asset ID,omitempty"`
+			SecretName                       *string                                                                            `json:"Secret name,omitempty"`
+			Selected                         *bool                                                                              `json:"Selected,omitempty"`
+			Setting                          *string                                                                            `json:"Setting,omitempty"`
+			SharedInProject                  *string                                                                            `json:"Shared in project,omitempty"`
+			SharedWithProjects               *[]string                                                                          `json:"Shared with projects,omitempty"`
+			SharedWithWorkspace              *bool                                                                              `json:"Shared with workspace,omitempty"`
+			Source                           *string                                                                            `json:"Source,omitempty"`
+			SourceApplication                *string                                                                            `json:"Source application,omitempty"`
+			SourceCategoryID                 *string                                                                            `json:"Source category ID,omitempty"`
+			SourceVersionAssetID             *string                                                                            `json:"Source version asset ID,omitempty"`
+			SpendCap                         *float64                                                                           `json:"Spend cap,omitempty"`
+			SpendCapUSDCents                 *float64                                                                           `json:"Spend cap (USD cents),omitempty"`
+			SpendCapChange                   *float64                                                                           `json:"Spend cap change,omitempty"`
+			SpendCapUsed                     *float64                                                                           `json:"Spend cap used,omitempty"`
+			StatusAfter                      *string                                                                            `json:"Status after,omitempty"`
+			StatusBefore                     *string                                                                            `json:"Status before,omitempty"`
+			SubmittedVia                     *string                                                                            `json:"Submitted via,omitempty"`
+			TagColor                         *string                                                                            `json:"Tag color,omitempty"`
+			TagName                          *string                                                                            `json:"Tag name,omitempty"`
+			TargetMember                     *string                                                                            `json:"Target member,omitempty"`
+			TaskID                           *string                                                                            `json:"Task ID,omitempty"`
+			TeammatesRunsRemovedFromWorkflow *bool                                                                              `json:"Teammates' runs removed from workflow,omitempty"`
+			ToWorkspace                      *string                                                                            `json:"To workspace,omitempty"`
+			ToWorkspaceID                    *float64                                                                           `json:"To workspace ID,omitempty"`
+			Tool                             *string                                                                            `json:"Tool,omitempty"`
+			UpdatedFields                    *[]string                                                                          `json:"Updated fields,omitempty"`
+			ViaPublicAPI                     *bool                                                                              `json:"Via public API,omitempty"`
+			Watermarked                      *bool                                                                              `json:"Watermarked,omitempty"`
+			WorkflowID                       *string                                                                            `json:"Workflow ID,omitempty"`
+			WorkflowName                     *string                                                                            `json:"Workflow name,omitempty"`
+			WorkflowVersion                  *float64                                                                           `json:"Workflow version,omitempty"`
+			Workspace                        *string                                                                            `json:"Workspace,omitempty"`
+			WorkspaceID                      *float64                                                                           `json:"Workspace ID,omitempty"`
+			WorkspaceDescription             *string                                                                            `json:"Workspace description,omitempty"`
+			WorkspaceName                    *string                                                                            `json:"Workspace name,omitempty"`
+			WorkspacePicture                 *string                                                                            `json:"Workspace picture,omitempty"`
 		} `json:"metadata"`
 
 		// RequestId Request ID for correlation with other logs.
@@ -11387,7 +11492,7 @@ type GetV1OrganizationWebappAuditLogsEventIdResponse struct {
 		// ResourceId ID of the affected resource, if any.
 		ResourceId *string `json:"resourceId"`
 
-		// ResourceType Type of the affected resource, if any. Currently one of `account_link`, `agent_custom_skill`, `asset`, `brand_kit`, `generation`, `invite_link`, `membership`, `organization`, `permission`, `promotion`, `session`, `shared_asset`, `sso_config`, `sso_domain_registration`, `subscription`, `team_settings`, `user`, `user_group`, `video_project`, `workspace`, or `workspace_tag`. New types may be added over time, so treat this as an open set.
+		// ResourceType Type of the affected resource, if any. Currently one of `account_link`, `agent_custom_skill`, `agent_operation`, `asset`, `brand_kit`, `generation`, `invite_link`, `membership`, `organization`, `permission`, `promotion`, `session`, `shared_asset`, `sso_config`, `sso_domain_registration`, `subscription`, `team_settings`, `user`, `user_group`, `video_project`, `workspace`, or `workspace_tag`. New types may be added over time, so treat this as an open set.
 		ResourceType *string `json:"resourceType"`
 
 		// Timestamp When the action occurred.
@@ -11430,149 +11535,156 @@ func (r GetV1OrganizationWebappAuditLogsEventIdResponse) GetJSON200() *struct {
 
 	// Metadata Action-specific details.
 	Metadata struct {
-		APIAccount                    *string                                                                            `json:"API account,omitempty"`
-		APIProjectID                  *string                                                                            `json:"API project ID,omitempty"`
-		AWSLicense                    *string                                                                            `json:"AWS license,omitempty"`
-		AcceptedBy                    *string                                                                            `json:"Accepted by,omitempty"`
-		AdAccountID                   *string                                                                            `json:"Ad account ID,omitempty"`
-		AdCreativeID                  *string                                                                            `json:"Ad creative ID,omitempty"`
-		AdLevel                       *string                                                                            `json:"Ad level,omitempty"`
-		AdPublishBatchID              *string                                                                            `json:"Ad publish batch ID,omitempty"`
-		AdReviewBatchID               *string                                                                            `json:"Ad review batch ID,omitempty"`
-		AdReviewRequestID             *string                                                                            `json:"Ad review request ID,omitempty"`
-		AdRevisionID                  *string                                                                            `json:"Ad revision ID,omitempty"`
-		AdRevisionNumber              *string                                                                            `json:"Ad revision number,omitempty"`
-		AdSyncBatchID                 *string                                                                            `json:"Ad sync batch ID,omitempty"`
-		AdSyncEndDate                 *string                                                                            `json:"Ad sync end date,omitempty"`
-		AdSyncRunID                   *string                                                                            `json:"Ad sync run ID,omitempty"`
-		AdSyncStartDate               *string                                                                            `json:"Ad sync start date,omitempty"`
-		AddedMember                   *string                                                                            `json:"Added member,omitempty"`
-		AdsCreatedAs                  *string                                                                            `json:"Ads created as,omitempty"`
-		AdsOnboardingAnswers          *[]string                                                                          `json:"Ads onboarding answers,omitempty"`
-		AdsOnboardingCompleted        *bool                                                                              `json:"Ads onboarding completed,omitempty"`
-		AgentSessionID                *string                                                                            `json:"Agent session ID,omitempty"`
-		AgentTagged                   *bool                                                                              `json:"Agent tagged,omitempty"`
-		Amount                        *float64                                                                           `json:"Amount,omitempty"`
-		AmountReceived                *float64                                                                           `json:"Amount received,omitempty"`
-		Anonymous                     *bool                                                                              `json:"Anonymous,omitempty"`
-		AppStudioApp                  *string                                                                            `json:"App Studio app,omitempty"`
-		AppStudioAppID                *string                                                                            `json:"App Studio app ID,omitempty"`
-		AppStudioDeploy               *string                                                                            `json:"App Studio deploy,omitempty"`
-		AppStudioSession              *string                                                                            `json:"App Studio session,omitempty"`
-		Application                   *string                                                                            `json:"Application,omitempty"`
-		AssetID                       *string                                                                            `json:"Asset ID,omitempty"`
-		AssetName                     *string                                                                            `json:"Asset name,omitempty"`
-		AssetType                     *string                                                                            `json:"Asset type,omitempty"`
-		Automatic                     *bool                                                                              `json:"Automatic,omitempty"`
-		BrandKitID                    *string                                                                            `json:"Brand kit ID,omitempty"`
-		CampaignSetupID               *string                                                                            `json:"Campaign setup ID,omitempty"`
-		CampaignSetupType             *string                                                                            `json:"Campaign setup type,omitempty"`
-		CampaignSetupVersion          *float64                                                                           `json:"Campaign setup version,omitempty"`
-		CancelsAtPeriodEnd            *bool                                                                              `json:"Cancels at period end,omitempty"`
-		CommentID                     *string                                                                            `json:"Comment ID,omitempty"`
-		CommentTargetID               *string                                                                            `json:"Comment target ID,omitempty"`
-		CommentTargetType             *string                                                                            `json:"Comment target type,omitempty"`
-		CommentText                   *string                                                                            `json:"Comment text,omitempty"`
-		Connector                     *string                                                                            `json:"Connector,omitempty"`
-		ContractEnd                   *string                                                                            `json:"Contract end,omitempty"`
-		ContractStart                 *string                                                                            `json:"Contract start,omitempty"`
-		CreativesCancelled            *float64                                                                           `json:"Creatives cancelled,omitempty"`
-		CreativesQueued               *float64                                                                           `json:"Creatives queued,omitempty"`
-		CreativesRetried              *float64                                                                           `json:"Creatives retried,omitempty"`
-		CreditsUsed                   *float64                                                                           `json:"Credits used,omitempty"`
-		DefaultProjectDiscoverability *string                                                                            `json:"Default project discoverability,omitempty"`
-		DefaultTaskNameTemplate       *string                                                                            `json:"Default task name template,omitempty"`
-		DestinationCategoryID         *string                                                                            `json:"Destination category ID,omitempty"`
-		Direction                     *string                                                                            `json:"Direction,omitempty"`
-		DownloadedByOwner             *bool                                                                              `json:"Downloaded by owner,omitempty"`
-		EmailDomain                   *string                                                                            `json:"Email domain,omitempty"`
-		Enabled                       *bool                                                                              `json:"Enabled,omitempty"`
-		ErrorCode                     *string                                                                            `json:"Error code,omitempty"`
-		Filename                      *string                                                                            `json:"Filename,omitempty"`
-		FilesMoved                    *float64                                                                           `json:"Files moved,omitempty"`
-		FromWorkspace                 *string                                                                            `json:"From workspace,omitempty"`
-		FromWorkspaceID               *float64                                                                           `json:"From workspace ID,omitempty"`
-		GroupName                     *string                                                                            `json:"Group name,omitempty"`
-		HardSpendCap                  *bool                                                                              `json:"Hard spend cap,omitempty"`
-		IntoANewTestAdSet             *bool                                                                              `json:"Into a new test ad set,omitempty"`
-		InvitedMember                 *string                                                                            `json:"Invited member,omitempty"`
-		JoinPolicy                    *string                                                                            `json:"Join policy,omitempty"`
-		LanguageModelOrProvider       *string                                                                            `json:"Language model or provider,omitempty"`
-		LinkType                      *string                                                                            `json:"Link type,omitempty"`
-		LoginMethod                   *string                                                                            `json:"Login method,omitempty"`
-		MediaIncluded                 *bool                                                                              `json:"Media included,omitempty"`
-		MemberEmail                   *string                                                                            `json:"Member email,omitempty"`
-		Mentions                      *float64                                                                           `json:"Mentions,omitempty"`
-		Method                        *string                                                                            `json:"Method,omitempty"`
-		Model                         *string                                                                            `json:"Model,omitempty"`
-		ModelsChanged                 *[]string                                                                          `json:"Models changed,omitempty"`
-		NewUser                       *bool                                                                              `json:"New User,omitempty"`
-		NewEmail                      *string                                                                            `json:"New email,omitempty"`
-		NewRole                       *string                                                                            `json:"New role,omitempty"`
-		NewText                       *string                                                                            `json:"New text,omitempty"`
-		NewValue                      *GetV1OrganizationWebappAuditLogsEventId200JSONResponseBody_Metadata_NewValue      `json:"New value,omitempty"`
-		Operation                     *string                                                                            `json:"Operation,omitempty"`
-		Organization                  *string                                                                            `json:"Organization,omitempty"`
-		Outcome                       *string                                                                            `json:"Outcome,omitempty"`
-		Plan                          *string                                                                            `json:"Plan,omitempty"`
-		Platform                      *string                                                                            `json:"Platform,omitempty"`
-		PlatformAdAccountID           *string                                                                            `json:"Platform ad account ID,omitempty"`
-		PlatformObjectID              *string                                                                            `json:"Platform object ID,omitempty"`
-		PreviousEmail                 *string                                                                            `json:"Previous email,omitempty"`
-		PreviousProjectCreditCap      *float64                                                                           `json:"Previous project credit cap,omitempty"`
-		PreviousRole                  *string                                                                            `json:"Previous role,omitempty"`
-		PreviousSpendCap              *float64                                                                           `json:"Previous spend cap,omitempty"`
-		PreviousText                  *string                                                                            `json:"Previous text,omitempty"`
-		PreviousValue                 *GetV1OrganizationWebappAuditLogsEventId200JSONResponseBody_Metadata_PreviousValue `json:"Previous value,omitempty"`
-		PreviouslySharedInProject     *string                                                                            `json:"Previously shared in project,omitempty"`
-		ProjectID                     *string                                                                            `json:"Project ID,omitempty"`
-		ProjectCreditCap              *float64                                                                           `json:"Project credit cap,omitempty"`
-		Promotion                     *string                                                                            `json:"Promotion,omitempty"`
-		Provider                      *string                                                                            `json:"Provider,omitempty"`
-		Reactivated                   *bool                                                                              `json:"Reactivated,omitempty"`
-		ReadOrWrite                   *string                                                                            `json:"Read or write,omitempty"`
-		Reason                        *string                                                                            `json:"Reason,omitempty"`
-		RechargeAmountUSDCents        *float64                                                                           `json:"Recharge amount (USD cents),omitempty"`
-		RechargeBelowCredits          *float64                                                                           `json:"Recharge below (credits),omitempty"`
-		RemovedMember                 *string                                                                            `json:"Removed member,omitempty"`
-		RequestedVia                  *[]string                                                                          `json:"Requested via,omitempty"`
-		Result                        *string                                                                            `json:"Result,omitempty"`
-		ResultMetricID                *string                                                                            `json:"Result metric ID,omitempty"`
-		ReviewDecision                *string                                                                            `json:"Review decision,omitempty"`
-		Role                          *string                                                                            `json:"Role,omitempty"`
-		RootAssetID                   *string                                                                            `json:"Root asset ID,omitempty"`
-		SecretName                    *string                                                                            `json:"Secret name,omitempty"`
-		Selected                      *bool                                                                              `json:"Selected,omitempty"`
-		Setting                       *string                                                                            `json:"Setting,omitempty"`
-		SharedInProject               *string                                                                            `json:"Shared in project,omitempty"`
-		SharedWithProjects            *[]string                                                                          `json:"Shared with projects,omitempty"`
-		SharedWithWorkspace           *bool                                                                              `json:"Shared with workspace,omitempty"`
-		Source                        *string                                                                            `json:"Source,omitempty"`
-		SourceApplication             *string                                                                            `json:"Source application,omitempty"`
-		SourceCategoryID              *string                                                                            `json:"Source category ID,omitempty"`
-		SourceVersionAssetID          *string                                                                            `json:"Source version asset ID,omitempty"`
-		SpendCap                      *float64                                                                           `json:"Spend cap,omitempty"`
-		SpendCapUSDCents              *float64                                                                           `json:"Spend cap (USD cents),omitempty"`
-		SpendCapChange                *float64                                                                           `json:"Spend cap change,omitempty"`
-		SpendCapUsed                  *float64                                                                           `json:"Spend cap used,omitempty"`
-		StatusAfter                   *string                                                                            `json:"Status after,omitempty"`
-		StatusBefore                  *string                                                                            `json:"Status before,omitempty"`
-		SubmittedVia                  *string                                                                            `json:"Submitted via,omitempty"`
-		TagColor                      *string                                                                            `json:"Tag color,omitempty"`
-		TagName                       *string                                                                            `json:"Tag name,omitempty"`
-		TargetMember                  *string                                                                            `json:"Target member,omitempty"`
-		TaskID                        *string                                                                            `json:"Task ID,omitempty"`
-		ToWorkspace                   *string                                                                            `json:"To workspace,omitempty"`
-		ToWorkspaceID                 *float64                                                                           `json:"To workspace ID,omitempty"`
-		Tool                          *string                                                                            `json:"Tool,omitempty"`
-		UpdatedFields                 *[]string                                                                          `json:"Updated fields,omitempty"`
-		ViaPublicAPI                  *bool                                                                              `json:"Via public API,omitempty"`
-		Watermarked                   *bool                                                                              `json:"Watermarked,omitempty"`
-		Workspace                     *string                                                                            `json:"Workspace,omitempty"`
-		WorkspaceID                   *float64                                                                           `json:"Workspace ID,omitempty"`
-		WorkspaceDescription          *string                                                                            `json:"Workspace description,omitempty"`
-		WorkspaceName                 *string                                                                            `json:"Workspace name,omitempty"`
-		WorkspacePicture              *string                                                                            `json:"Workspace picture,omitempty"`
+		APIAccount                       *string                                                                            `json:"API account,omitempty"`
+		APIProjectID                     *string                                                                            `json:"API project ID,omitempty"`
+		AWSLicense                       *string                                                                            `json:"AWS license,omitempty"`
+		AcceptedBy                       *string                                                                            `json:"Accepted by,omitempty"`
+		Action                           *string                                                                            `json:"Action,omitempty"`
+		AdAccountID                      *string                                                                            `json:"Ad account ID,omitempty"`
+		AdCreativeID                     *string                                                                            `json:"Ad creative ID,omitempty"`
+		AdLevel                          *string                                                                            `json:"Ad level,omitempty"`
+		AdPublishBatchID                 *string                                                                            `json:"Ad publish batch ID,omitempty"`
+		AdReviewBatchID                  *string                                                                            `json:"Ad review batch ID,omitempty"`
+		AdReviewRequestID                *string                                                                            `json:"Ad review request ID,omitempty"`
+		AdRevisionID                     *string                                                                            `json:"Ad revision ID,omitempty"`
+		AdRevisionNumber                 *string                                                                            `json:"Ad revision number,omitempty"`
+		AdSyncBatchID                    *string                                                                            `json:"Ad sync batch ID,omitempty"`
+		AdSyncEndDate                    *string                                                                            `json:"Ad sync end date,omitempty"`
+		AdSyncRunID                      *string                                                                            `json:"Ad sync run ID,omitempty"`
+		AdSyncStartDate                  *string                                                                            `json:"Ad sync start date,omitempty"`
+		AddedMember                      *string                                                                            `json:"Added member,omitempty"`
+		AdsCreatedAs                     *string                                                                            `json:"Ads created as,omitempty"`
+		AdsOnboardingAnswers             *[]string                                                                          `json:"Ads onboarding answers,omitempty"`
+		AdsOnboardingCompleted           *bool                                                                              `json:"Ads onboarding completed,omitempty"`
+		AgentSessionID                   *string                                                                            `json:"Agent session ID,omitempty"`
+		AgentTagged                      *bool                                                                              `json:"Agent tagged,omitempty"`
+		Amount                           *float64                                                                           `json:"Amount,omitempty"`
+		AmountReceived                   *float64                                                                           `json:"Amount received,omitempty"`
+		Anonymous                        *bool                                                                              `json:"Anonymous,omitempty"`
+		AppStudioApp                     *string                                                                            `json:"App Studio app,omitempty"`
+		AppStudioAppID                   *string                                                                            `json:"App Studio app ID,omitempty"`
+		AppStudioDeploy                  *string                                                                            `json:"App Studio deploy,omitempty"`
+		AppStudioSession                 *string                                                                            `json:"App Studio session,omitempty"`
+		Application                      *string                                                                            `json:"Application,omitempty"`
+		AssetID                          *string                                                                            `json:"Asset ID,omitempty"`
+		AssetName                        *string                                                                            `json:"Asset name,omitempty"`
+		AssetType                        *string                                                                            `json:"Asset type,omitempty"`
+		Automatic                        *bool                                                                              `json:"Automatic,omitempty"`
+		BrandKitID                       *string                                                                            `json:"Brand kit ID,omitempty"`
+		CampaignSetupID                  *string                                                                            `json:"Campaign setup ID,omitempty"`
+		CampaignSetupType                *string                                                                            `json:"Campaign setup type,omitempty"`
+		CampaignSetupVersion             *float64                                                                           `json:"Campaign setup version,omitempty"`
+		CancelsAtPeriodEnd               *bool                                                                              `json:"Cancels at period end,omitempty"`
+		CommentID                        *string                                                                            `json:"Comment ID,omitempty"`
+		CommentTargetID                  *string                                                                            `json:"Comment target ID,omitempty"`
+		CommentTargetType                *string                                                                            `json:"Comment target type,omitempty"`
+		CommentText                      *string                                                                            `json:"Comment text,omitempty"`
+		Connector                        *string                                                                            `json:"Connector,omitempty"`
+		ContractEnd                      *string                                                                            `json:"Contract end,omitempty"`
+		ContractStart                    *string                                                                            `json:"Contract start,omitempty"`
+		CopiedFromAssetID                *string                                                                            `json:"Copied from asset ID,omitempty"`
+		CreativesCancelled               *float64                                                                           `json:"Creatives cancelled,omitempty"`
+		CreativesQueued                  *float64                                                                           `json:"Creatives queued,omitempty"`
+		CreativesRetried                 *float64                                                                           `json:"Creatives retried,omitempty"`
+		CreditsUsed                      *float64                                                                           `json:"Credits used,omitempty"`
+		DefaultProjectDiscoverability    *string                                                                            `json:"Default project discoverability,omitempty"`
+		DefaultTaskNameTemplate          *string                                                                            `json:"Default task name template,omitempty"`
+		DestinationCategoryID            *string                                                                            `json:"Destination category ID,omitempty"`
+		Direction                        *string                                                                            `json:"Direction,omitempty"`
+		DownloadedByOwner                *bool                                                                              `json:"Downloaded by owner,omitempty"`
+		EmailDomain                      *string                                                                            `json:"Email domain,omitempty"`
+		Enabled                          *bool                                                                              `json:"Enabled,omitempty"`
+		ErrorCode                        *string                                                                            `json:"Error code,omitempty"`
+		Filename                         *string                                                                            `json:"Filename,omitempty"`
+		FilesMoved                       *float64                                                                           `json:"Files moved,omitempty"`
+		FromWorkspace                    *string                                                                            `json:"From workspace,omitempty"`
+		FromWorkspaceID                  *float64                                                                           `json:"From workspace ID,omitempty"`
+		GroupName                        *string                                                                            `json:"Group name,omitempty"`
+		HardSpendCap                     *bool                                                                              `json:"Hard spend cap,omitempty"`
+		IntoANewTestAdSet                *bool                                                                              `json:"Into a new test ad set,omitempty"`
+		InvitedMember                    *string                                                                            `json:"Invited member,omitempty"`
+		JoinPolicy                       *string                                                                            `json:"Join policy,omitempty"`
+		LanguageModelOrProvider          *string                                                                            `json:"Language model or provider,omitempty"`
+		LinkType                         *string                                                                            `json:"Link type,omitempty"`
+		LoginMethod                      *string                                                                            `json:"Login method,omitempty"`
+		MediaIncluded                    *bool                                                                              `json:"Media included,omitempty"`
+		MemberEmail                      *string                                                                            `json:"Member email,omitempty"`
+		Mentions                         *float64                                                                           `json:"Mentions,omitempty"`
+		Method                           *string                                                                            `json:"Method,omitempty"`
+		Model                            *string                                                                            `json:"Model,omitempty"`
+		ModelsChanged                    *[]string                                                                          `json:"Models changed,omitempty"`
+		NewUser                          *bool                                                                              `json:"New User,omitempty"`
+		NewEmail                         *string                                                                            `json:"New email,omitempty"`
+		NewRole                          *string                                                                            `json:"New role,omitempty"`
+		NewText                          *string                                                                            `json:"New text,omitempty"`
+		NewValue                         *GetV1OrganizationWebappAuditLogsEventId200JSONResponseBody_Metadata_NewValue      `json:"New value,omitempty"`
+		Operation                        *string                                                                            `json:"Operation,omitempty"`
+		Organization                     *string                                                                            `json:"Organization,omitempty"`
+		Outcome                          *string                                                                            `json:"Outcome,omitempty"`
+		Plan                             *string                                                                            `json:"Plan,omitempty"`
+		Platform                         *string                                                                            `json:"Platform,omitempty"`
+		PlatformAdAccountID              *string                                                                            `json:"Platform ad account ID,omitempty"`
+		PlatformObjectID                 *string                                                                            `json:"Platform object ID,omitempty"`
+		PreviousEmail                    *string                                                                            `json:"Previous email,omitempty"`
+		PreviousProjectCreditCap         *float64                                                                           `json:"Previous project credit cap,omitempty"`
+		PreviousRole                     *string                                                                            `json:"Previous role,omitempty"`
+		PreviousSpendCap                 *float64                                                                           `json:"Previous spend cap,omitempty"`
+		PreviousText                     *string                                                                            `json:"Previous text,omitempty"`
+		PreviousValue                    *GetV1OrganizationWebappAuditLogsEventId200JSONResponseBody_Metadata_PreviousValue `json:"Previous value,omitempty"`
+		PreviouslySharedInProject        *string                                                                            `json:"Previously shared in project,omitempty"`
+		ProjectID                        *string                                                                            `json:"Project ID,omitempty"`
+		ProjectCreditCap                 *float64                                                                           `json:"Project credit cap,omitempty"`
+		Promotion                        *string                                                                            `json:"Promotion,omitempty"`
+		Provider                         *string                                                                            `json:"Provider,omitempty"`
+		PublishedAs                      *string                                                                            `json:"Published as,omitempty"`
+		Reactivated                      *bool                                                                              `json:"Reactivated,omitempty"`
+		ReadOrWrite                      *string                                                                            `json:"Read or write,omitempty"`
+		Reason                           *string                                                                            `json:"Reason,omitempty"`
+		RechargeAmountUSDCents           *float64                                                                           `json:"Recharge amount (USD cents),omitempty"`
+		RechargeBelowCredits             *float64                                                                           `json:"Recharge below (credits),omitempty"`
+		RemovedMember                    *string                                                                            `json:"Removed member,omitempty"`
+		RequestedVia                     *[]string                                                                          `json:"Requested via,omitempty"`
+		Result                           *string                                                                            `json:"Result,omitempty"`
+		ResultMetricID                   *string                                                                            `json:"Result metric ID,omitempty"`
+		ReviewDecision                   *string                                                                            `json:"Review decision,omitempty"`
+		Role                             *string                                                                            `json:"Role,omitempty"`
+		RootAssetID                      *string                                                                            `json:"Root asset ID,omitempty"`
+		SecretName                       *string                                                                            `json:"Secret name,omitempty"`
+		Selected                         *bool                                                                              `json:"Selected,omitempty"`
+		Setting                          *string                                                                            `json:"Setting,omitempty"`
+		SharedInProject                  *string                                                                            `json:"Shared in project,omitempty"`
+		SharedWithProjects               *[]string                                                                          `json:"Shared with projects,omitempty"`
+		SharedWithWorkspace              *bool                                                                              `json:"Shared with workspace,omitempty"`
+		Source                           *string                                                                            `json:"Source,omitempty"`
+		SourceApplication                *string                                                                            `json:"Source application,omitempty"`
+		SourceCategoryID                 *string                                                                            `json:"Source category ID,omitempty"`
+		SourceVersionAssetID             *string                                                                            `json:"Source version asset ID,omitempty"`
+		SpendCap                         *float64                                                                           `json:"Spend cap,omitempty"`
+		SpendCapUSDCents                 *float64                                                                           `json:"Spend cap (USD cents),omitempty"`
+		SpendCapChange                   *float64                                                                           `json:"Spend cap change,omitempty"`
+		SpendCapUsed                     *float64                                                                           `json:"Spend cap used,omitempty"`
+		StatusAfter                      *string                                                                            `json:"Status after,omitempty"`
+		StatusBefore                     *string                                                                            `json:"Status before,omitempty"`
+		SubmittedVia                     *string                                                                            `json:"Submitted via,omitempty"`
+		TagColor                         *string                                                                            `json:"Tag color,omitempty"`
+		TagName                          *string                                                                            `json:"Tag name,omitempty"`
+		TargetMember                     *string                                                                            `json:"Target member,omitempty"`
+		TaskID                           *string                                                                            `json:"Task ID,omitempty"`
+		TeammatesRunsRemovedFromWorkflow *bool                                                                              `json:"Teammates' runs removed from workflow,omitempty"`
+		ToWorkspace                      *string                                                                            `json:"To workspace,omitempty"`
+		ToWorkspaceID                    *float64                                                                           `json:"To workspace ID,omitempty"`
+		Tool                             *string                                                                            `json:"Tool,omitempty"`
+		UpdatedFields                    *[]string                                                                          `json:"Updated fields,omitempty"`
+		ViaPublicAPI                     *bool                                                                              `json:"Via public API,omitempty"`
+		Watermarked                      *bool                                                                              `json:"Watermarked,omitempty"`
+		WorkflowID                       *string                                                                            `json:"Workflow ID,omitempty"`
+		WorkflowName                     *string                                                                            `json:"Workflow name,omitempty"`
+		WorkflowVersion                  *float64                                                                           `json:"Workflow version,omitempty"`
+		Workspace                        *string                                                                            `json:"Workspace,omitempty"`
+		WorkspaceID                      *float64                                                                           `json:"Workspace ID,omitempty"`
+		WorkspaceDescription             *string                                                                            `json:"Workspace description,omitempty"`
+		WorkspaceName                    *string                                                                            `json:"Workspace name,omitempty"`
+		WorkspacePicture                 *string                                                                            `json:"Workspace picture,omitempty"`
 	} `json:"metadata"`
 
 	// RequestId Request ID for correlation with other logs.
@@ -11581,7 +11693,7 @@ func (r GetV1OrganizationWebappAuditLogsEventIdResponse) GetJSON200() *struct {
 	// ResourceId ID of the affected resource, if any.
 	ResourceId *string `json:"resourceId"`
 
-	// ResourceType Type of the affected resource, if any. Currently one of `account_link`, `agent_custom_skill`, `asset`, `brand_kit`, `generation`, `invite_link`, `membership`, `organization`, `permission`, `promotion`, `session`, `shared_asset`, `sso_config`, `sso_domain_registration`, `subscription`, `team_settings`, `user`, `user_group`, `video_project`, `workspace`, or `workspace_tag`. New types may be added over time, so treat this as an open set.
+	// ResourceType Type of the affected resource, if any. Currently one of `account_link`, `agent_custom_skill`, `agent_operation`, `asset`, `brand_kit`, `generation`, `invite_link`, `membership`, `organization`, `permission`, `promotion`, `session`, `shared_asset`, `sso_config`, `sso_domain_registration`, `subscription`, `team_settings`, `user`, `user_group`, `video_project`, `workspace`, or `workspace_tag`. New types may be added over time, so treat this as an open set.
 	ResourceType *string `json:"resourceType"`
 
 	// Timestamp When the action occurred.
@@ -16184,7 +16296,7 @@ func (c *ClientWithResponses) PostV1ImageToVideoWithResponse(ctx context.Context
 
 // PostV1ImageUpscaleWithBodyWithResponse Image upscale
 //
-// Upscale an image with Magnific precision upscaling. Each input dimension must be between 300px and 8000px. Output width and height are the input dimensions multiplied by `scaleFactor` (default 2). Output width times height cannot exceed 25,300,000 pixels (~25.3 million).
+// Upscale an image. With `magnific_precision_upscaler_v2`, each input dimension must be between 300px and 8000px. Output width and height are the input dimensions multiplied by `scaleFactor` (default 2). Output width times height cannot exceed 25,300,000 pixels (~25.3 million). With `nano_banana_3_upscale`, the output keeps the input’s aspect ratio at the chosen `resolution`, and the input must be smaller than that size.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -16199,7 +16311,7 @@ func (c *ClientWithResponses) PostV1ImageUpscaleWithBodyWithResponse(ctx context
 
 // PostV1ImageUpscaleWithResponse Image upscale
 //
-// Upscale an image with Magnific precision upscaling. Each input dimension must be between 300px and 8000px. Output width and height are the input dimensions multiplied by `scaleFactor` (default 2). Output width times height cannot exceed 25,300,000 pixels (~25.3 million).
+// Upscale an image. With `magnific_precision_upscaler_v2`, each input dimension must be between 300px and 8000px. Output width and height are the input dimensions multiplied by `scaleFactor` (default 2). Output width times height cannot exceed 25,300,000 pixels (~25.3 million). With `nano_banana_3_upscale`, the output keeps the input’s aspect ratio at the chosen `resolution`, and the input must be smaller than that size.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -18547,6 +18659,9 @@ func ParseGetV1ModelCatalogResponse(rsp *http.Response) (*GetV1ModelCatalogRespo
 							// Label Human-readable description of the additive pricing factor (for example "Video reference", "Reference image or audio", "Detailed texture").
 							Label string `json:"label"`
 
+							// OnlyBeyondOutputDuration When true, charge only for the input video seconds in excess of the output duration.
+							OnlyBeyondOutputDuration *bool `json:"onlyBeyondOutputDuration,omitempty"`
+
 							// PerOutput Charges are always multiplied by the quantity of the declared unit. When true, this charge is also multiplied by the number of generated outputs (for example per generated image); when omitted or false, it is not multiplied by output count.
 							PerOutput *bool `json:"perOutput,omitempty"`
 
@@ -18560,11 +18675,20 @@ func ParseGetV1ModelCatalogResponse(rsp *http.Response) (*GetV1ModelCatalogRespo
 						// DefaultCredits Charge in credits when the request omits the billable quantity.
 						DefaultCredits *float64 `json:"defaultCredits,omitempty"`
 
+						// DefaultReservedImages Default number of images reserved upfront. When resolution is omitted, use the auto rate shown in credits. The final charge uses the number of images returned, including the base image, plus any source charge, rounded up to a whole credit.
+						DefaultReservedImages *int `json:"defaultReservedImages,omitempty"`
+
+						// DurationBasis Duration of the original generated audio before changes to playback speed.
+						DurationBasis *GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceDurationBasis `json:"durationBasis,omitempty"`
+
 						// MaximumCredits Highest rate in the declared unit when caller-selected options change the rate.
 						MaximumCredits *float64 `json:"maximumCredits,omitempty"`
 
 						// MinimumCredits Known request-level minimum charge in credits.
 						MinimumCredits *float64 `json:"minimumCredits,omitempty"`
+
+						// PerVariant When true, the rate applies to each requested variant.
+						PerVariant *bool `json:"perVariant,omitempty"`
 
 						// QuantityRounding Rounding applied after dividing the billable quantity by `unitsPerCharge`.
 						QuantityRounding *GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceQuantityRounding `json:"quantityRounding,omitempty"`
@@ -18582,6 +18706,9 @@ func ParseGetV1ModelCatalogResponse(rsp *http.Response) (*GetV1ModelCatalogRespo
 								// Label Human-readable description of the additive pricing factor (for example "Video reference", "Reference image or audio", "Detailed texture").
 								Label string `json:"label"`
 
+								// OnlyBeyondOutputDuration When true, charge only for the input video seconds in excess of the output duration.
+								OnlyBeyondOutputDuration *bool `json:"onlyBeyondOutputDuration,omitempty"`
+
 								// PerOutput Charges are always multiplied by the quantity of the declared unit. When true, this charge is also multiplied by the number of generated outputs (for example per generated image); when omitted or false, it is not multiplied by output count.
 								PerOutput *bool `json:"perOutput,omitempty"`
 
@@ -18591,6 +18718,12 @@ func ParseGetV1ModelCatalogResponse(rsp *http.Response) (*GetV1ModelCatalogRespo
 
 							// Credits Rate in the declared billing unit for this output configuration.
 							Credits float64 `json:"credits"`
+
+							// CreditsByAspectRatio Base credits by aspect ratio for this tier. Without an explicit aspect ratio, credits gives the highest rate.
+							CreditsByAspectRatio *map[string]float64 `json:"creditsByAspectRatio,omitempty"`
+
+							// CreditsByReferenceImageCount Full credits per output image by number of reference images. Replaces the zero-reference rate.
+							CreditsByReferenceImageCount *map[string]float64 `json:"creditsByReferenceImageCount,omitempty"`
 
 							// Quality Quality or speed tier (for example "low", "medium", "high", "standard", "detailed", "highspeed") when pricing varies by quality.
 							Quality *string `json:"quality,omitempty"`
@@ -18648,6 +18781,9 @@ func ParseGetV1ModelCatalogResponse(rsp *http.Response) (*GetV1ModelCatalogRespo
 						// Label Human-readable description of the additive pricing factor (for example "Video reference", "Reference image or audio", "Detailed texture").
 						Label string `json:"label"`
 
+						// OnlyBeyondOutputDuration When true, charge only for the input video seconds in excess of the output duration.
+						OnlyBeyondOutputDuration *bool `json:"onlyBeyondOutputDuration,omitempty"`
+
 						// PerOutput Charges are always multiplied by the quantity of the declared unit. When true, this charge is also multiplied by the number of generated outputs (for example per generated image); when omitted or false, it is not multiplied by output count.
 						PerOutput *bool `json:"perOutput,omitempty"`
 
@@ -18661,11 +18797,20 @@ func ParseGetV1ModelCatalogResponse(rsp *http.Response) (*GetV1ModelCatalogRespo
 					// DefaultCredits Charge in credits when the request omits the billable quantity.
 					DefaultCredits *float64 `json:"defaultCredits,omitempty"`
 
+					// DefaultReservedImages Default number of images reserved upfront. When resolution is omitted, use the auto rate shown in credits. The final charge uses the number of images returned, including the base image, plus any source charge, rounded up to a whole credit.
+					DefaultReservedImages *int `json:"defaultReservedImages,omitempty"`
+
+					// DurationBasis Duration of the original generated audio before changes to playback speed.
+					DurationBasis *GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceDurationBasis `json:"durationBasis,omitempty"`
+
 					// MaximumCredits Highest rate in the declared unit when caller-selected options change the rate.
 					MaximumCredits *float64 `json:"maximumCredits,omitempty"`
 
 					// MinimumCredits Known request-level minimum charge in credits.
 					MinimumCredits *float64 `json:"minimumCredits,omitempty"`
+
+					// PerVariant When true, the rate applies to each requested variant.
+					PerVariant *bool `json:"perVariant,omitempty"`
 
 					// QuantityRounding Rounding applied after dividing the billable quantity by `unitsPerCharge`.
 					QuantityRounding *GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceQuantityRounding `json:"quantityRounding,omitempty"`
@@ -18683,6 +18828,9 @@ func ParseGetV1ModelCatalogResponse(rsp *http.Response) (*GetV1ModelCatalogRespo
 							// Label Human-readable description of the additive pricing factor (for example "Video reference", "Reference image or audio", "Detailed texture").
 							Label string `json:"label"`
 
+							// OnlyBeyondOutputDuration When true, charge only for the input video seconds in excess of the output duration.
+							OnlyBeyondOutputDuration *bool `json:"onlyBeyondOutputDuration,omitempty"`
+
 							// PerOutput Charges are always multiplied by the quantity of the declared unit. When true, this charge is also multiplied by the number of generated outputs (for example per generated image); when omitted or false, it is not multiplied by output count.
 							PerOutput *bool `json:"perOutput,omitempty"`
 
@@ -18692,6 +18840,12 @@ func ParseGetV1ModelCatalogResponse(rsp *http.Response) (*GetV1ModelCatalogRespo
 
 						// Credits Rate in the declared billing unit for this output configuration.
 						Credits float64 `json:"credits"`
+
+						// CreditsByAspectRatio Base credits by aspect ratio for this tier. Without an explicit aspect ratio, credits gives the highest rate.
+						CreditsByAspectRatio *map[string]float64 `json:"creditsByAspectRatio,omitempty"`
+
+						// CreditsByReferenceImageCount Full credits per output image by number of reference images. Replaces the zero-reference rate.
+						CreditsByReferenceImageCount *map[string]float64 `json:"creditsByReferenceImageCount,omitempty"`
 
 						// Quality Quality or speed tier (for example "low", "medium", "high", "standard", "detailed", "highspeed") when pricing varies by quality.
 						Quality *string `json:"quality,omitempty"`
@@ -18892,149 +19046,156 @@ func ParseGetV1OrganizationWebappAuditLogsResponse(rsp *http.Response) (*GetV1Or
 
 				// Metadata Action-specific details.
 				Metadata struct {
-					APIAccount                    *string                                                                          `json:"API account,omitempty"`
-					APIProjectID                  *string                                                                          `json:"API project ID,omitempty"`
-					AWSLicense                    *string                                                                          `json:"AWS license,omitempty"`
-					AcceptedBy                    *string                                                                          `json:"Accepted by,omitempty"`
-					AdAccountID                   *string                                                                          `json:"Ad account ID,omitempty"`
-					AdCreativeID                  *string                                                                          `json:"Ad creative ID,omitempty"`
-					AdLevel                       *string                                                                          `json:"Ad level,omitempty"`
-					AdPublishBatchID              *string                                                                          `json:"Ad publish batch ID,omitempty"`
-					AdReviewBatchID               *string                                                                          `json:"Ad review batch ID,omitempty"`
-					AdReviewRequestID             *string                                                                          `json:"Ad review request ID,omitempty"`
-					AdRevisionID                  *string                                                                          `json:"Ad revision ID,omitempty"`
-					AdRevisionNumber              *string                                                                          `json:"Ad revision number,omitempty"`
-					AdSyncBatchID                 *string                                                                          `json:"Ad sync batch ID,omitempty"`
-					AdSyncEndDate                 *string                                                                          `json:"Ad sync end date,omitempty"`
-					AdSyncRunID                   *string                                                                          `json:"Ad sync run ID,omitempty"`
-					AdSyncStartDate               *string                                                                          `json:"Ad sync start date,omitempty"`
-					AddedMember                   *string                                                                          `json:"Added member,omitempty"`
-					AdsCreatedAs                  *string                                                                          `json:"Ads created as,omitempty"`
-					AdsOnboardingAnswers          *[]string                                                                        `json:"Ads onboarding answers,omitempty"`
-					AdsOnboardingCompleted        *bool                                                                            `json:"Ads onboarding completed,omitempty"`
-					AgentSessionID                *string                                                                          `json:"Agent session ID,omitempty"`
-					AgentTagged                   *bool                                                                            `json:"Agent tagged,omitempty"`
-					Amount                        *float64                                                                         `json:"Amount,omitempty"`
-					AmountReceived                *float64                                                                         `json:"Amount received,omitempty"`
-					Anonymous                     *bool                                                                            `json:"Anonymous,omitempty"`
-					AppStudioApp                  *string                                                                          `json:"App Studio app,omitempty"`
-					AppStudioAppID                *string                                                                          `json:"App Studio app ID,omitempty"`
-					AppStudioDeploy               *string                                                                          `json:"App Studio deploy,omitempty"`
-					AppStudioSession              *string                                                                          `json:"App Studio session,omitempty"`
-					Application                   *string                                                                          `json:"Application,omitempty"`
-					AssetID                       *string                                                                          `json:"Asset ID,omitempty"`
-					AssetName                     *string                                                                          `json:"Asset name,omitempty"`
-					AssetType                     *string                                                                          `json:"Asset type,omitempty"`
-					Automatic                     *bool                                                                            `json:"Automatic,omitempty"`
-					BrandKitID                    *string                                                                          `json:"Brand kit ID,omitempty"`
-					CampaignSetupID               *string                                                                          `json:"Campaign setup ID,omitempty"`
-					CampaignSetupType             *string                                                                          `json:"Campaign setup type,omitempty"`
-					CampaignSetupVersion          *float64                                                                         `json:"Campaign setup version,omitempty"`
-					CancelsAtPeriodEnd            *bool                                                                            `json:"Cancels at period end,omitempty"`
-					CommentID                     *string                                                                          `json:"Comment ID,omitempty"`
-					CommentTargetID               *string                                                                          `json:"Comment target ID,omitempty"`
-					CommentTargetType             *string                                                                          `json:"Comment target type,omitempty"`
-					CommentText                   *string                                                                          `json:"Comment text,omitempty"`
-					Connector                     *string                                                                          `json:"Connector,omitempty"`
-					ContractEnd                   *string                                                                          `json:"Contract end,omitempty"`
-					ContractStart                 *string                                                                          `json:"Contract start,omitempty"`
-					CreativesCancelled            *float64                                                                         `json:"Creatives cancelled,omitempty"`
-					CreativesQueued               *float64                                                                         `json:"Creatives queued,omitempty"`
-					CreativesRetried              *float64                                                                         `json:"Creatives retried,omitempty"`
-					CreditsUsed                   *float64                                                                         `json:"Credits used,omitempty"`
-					DefaultProjectDiscoverability *string                                                                          `json:"Default project discoverability,omitempty"`
-					DefaultTaskNameTemplate       *string                                                                          `json:"Default task name template,omitempty"`
-					DestinationCategoryID         *string                                                                          `json:"Destination category ID,omitempty"`
-					Direction                     *string                                                                          `json:"Direction,omitempty"`
-					DownloadedByOwner             *bool                                                                            `json:"Downloaded by owner,omitempty"`
-					EmailDomain                   *string                                                                          `json:"Email domain,omitempty"`
-					Enabled                       *bool                                                                            `json:"Enabled,omitempty"`
-					ErrorCode                     *string                                                                          `json:"Error code,omitempty"`
-					Filename                      *string                                                                          `json:"Filename,omitempty"`
-					FilesMoved                    *float64                                                                         `json:"Files moved,omitempty"`
-					FromWorkspace                 *string                                                                          `json:"From workspace,omitempty"`
-					FromWorkspaceID               *float64                                                                         `json:"From workspace ID,omitempty"`
-					GroupName                     *string                                                                          `json:"Group name,omitempty"`
-					HardSpendCap                  *bool                                                                            `json:"Hard spend cap,omitempty"`
-					IntoANewTestAdSet             *bool                                                                            `json:"Into a new test ad set,omitempty"`
-					InvitedMember                 *string                                                                          `json:"Invited member,omitempty"`
-					JoinPolicy                    *string                                                                          `json:"Join policy,omitempty"`
-					LanguageModelOrProvider       *string                                                                          `json:"Language model or provider,omitempty"`
-					LinkType                      *string                                                                          `json:"Link type,omitempty"`
-					LoginMethod                   *string                                                                          `json:"Login method,omitempty"`
-					MediaIncluded                 *bool                                                                            `json:"Media included,omitempty"`
-					MemberEmail                   *string                                                                          `json:"Member email,omitempty"`
-					Mentions                      *float64                                                                         `json:"Mentions,omitempty"`
-					Method                        *string                                                                          `json:"Method,omitempty"`
-					Model                         *string                                                                          `json:"Model,omitempty"`
-					ModelsChanged                 *[]string                                                                        `json:"Models changed,omitempty"`
-					NewUser                       *bool                                                                            `json:"New User,omitempty"`
-					NewEmail                      *string                                                                          `json:"New email,omitempty"`
-					NewRole                       *string                                                                          `json:"New role,omitempty"`
-					NewText                       *string                                                                          `json:"New text,omitempty"`
-					NewValue                      *GetV1OrganizationWebappAuditLogs200JSONResponseBody_Data_Metadata_NewValue      `json:"New value,omitempty"`
-					Operation                     *string                                                                          `json:"Operation,omitempty"`
-					Organization                  *string                                                                          `json:"Organization,omitempty"`
-					Outcome                       *string                                                                          `json:"Outcome,omitempty"`
-					Plan                          *string                                                                          `json:"Plan,omitempty"`
-					Platform                      *string                                                                          `json:"Platform,omitempty"`
-					PlatformAdAccountID           *string                                                                          `json:"Platform ad account ID,omitempty"`
-					PlatformObjectID              *string                                                                          `json:"Platform object ID,omitempty"`
-					PreviousEmail                 *string                                                                          `json:"Previous email,omitempty"`
-					PreviousProjectCreditCap      *float64                                                                         `json:"Previous project credit cap,omitempty"`
-					PreviousRole                  *string                                                                          `json:"Previous role,omitempty"`
-					PreviousSpendCap              *float64                                                                         `json:"Previous spend cap,omitempty"`
-					PreviousText                  *string                                                                          `json:"Previous text,omitempty"`
-					PreviousValue                 *GetV1OrganizationWebappAuditLogs200JSONResponseBody_Data_Metadata_PreviousValue `json:"Previous value,omitempty"`
-					PreviouslySharedInProject     *string                                                                          `json:"Previously shared in project,omitempty"`
-					ProjectID                     *string                                                                          `json:"Project ID,omitempty"`
-					ProjectCreditCap              *float64                                                                         `json:"Project credit cap,omitempty"`
-					Promotion                     *string                                                                          `json:"Promotion,omitempty"`
-					Provider                      *string                                                                          `json:"Provider,omitempty"`
-					Reactivated                   *bool                                                                            `json:"Reactivated,omitempty"`
-					ReadOrWrite                   *string                                                                          `json:"Read or write,omitempty"`
-					Reason                        *string                                                                          `json:"Reason,omitempty"`
-					RechargeAmountUSDCents        *float64                                                                         `json:"Recharge amount (USD cents),omitempty"`
-					RechargeBelowCredits          *float64                                                                         `json:"Recharge below (credits),omitempty"`
-					RemovedMember                 *string                                                                          `json:"Removed member,omitempty"`
-					RequestedVia                  *[]string                                                                        `json:"Requested via,omitempty"`
-					Result                        *string                                                                          `json:"Result,omitempty"`
-					ResultMetricID                *string                                                                          `json:"Result metric ID,omitempty"`
-					ReviewDecision                *string                                                                          `json:"Review decision,omitempty"`
-					Role                          *string                                                                          `json:"Role,omitempty"`
-					RootAssetID                   *string                                                                          `json:"Root asset ID,omitempty"`
-					SecretName                    *string                                                                          `json:"Secret name,omitempty"`
-					Selected                      *bool                                                                            `json:"Selected,omitempty"`
-					Setting                       *string                                                                          `json:"Setting,omitempty"`
-					SharedInProject               *string                                                                          `json:"Shared in project,omitempty"`
-					SharedWithProjects            *[]string                                                                        `json:"Shared with projects,omitempty"`
-					SharedWithWorkspace           *bool                                                                            `json:"Shared with workspace,omitempty"`
-					Source                        *string                                                                          `json:"Source,omitempty"`
-					SourceApplication             *string                                                                          `json:"Source application,omitempty"`
-					SourceCategoryID              *string                                                                          `json:"Source category ID,omitempty"`
-					SourceVersionAssetID          *string                                                                          `json:"Source version asset ID,omitempty"`
-					SpendCap                      *float64                                                                         `json:"Spend cap,omitempty"`
-					SpendCapUSDCents              *float64                                                                         `json:"Spend cap (USD cents),omitempty"`
-					SpendCapChange                *float64                                                                         `json:"Spend cap change,omitempty"`
-					SpendCapUsed                  *float64                                                                         `json:"Spend cap used,omitempty"`
-					StatusAfter                   *string                                                                          `json:"Status after,omitempty"`
-					StatusBefore                  *string                                                                          `json:"Status before,omitempty"`
-					SubmittedVia                  *string                                                                          `json:"Submitted via,omitempty"`
-					TagColor                      *string                                                                          `json:"Tag color,omitempty"`
-					TagName                       *string                                                                          `json:"Tag name,omitempty"`
-					TargetMember                  *string                                                                          `json:"Target member,omitempty"`
-					TaskID                        *string                                                                          `json:"Task ID,omitempty"`
-					ToWorkspace                   *string                                                                          `json:"To workspace,omitempty"`
-					ToWorkspaceID                 *float64                                                                         `json:"To workspace ID,omitempty"`
-					Tool                          *string                                                                          `json:"Tool,omitempty"`
-					UpdatedFields                 *[]string                                                                        `json:"Updated fields,omitempty"`
-					ViaPublicAPI                  *bool                                                                            `json:"Via public API,omitempty"`
-					Watermarked                   *bool                                                                            `json:"Watermarked,omitempty"`
-					Workspace                     *string                                                                          `json:"Workspace,omitempty"`
-					WorkspaceID                   *float64                                                                         `json:"Workspace ID,omitempty"`
-					WorkspaceDescription          *string                                                                          `json:"Workspace description,omitempty"`
-					WorkspaceName                 *string                                                                          `json:"Workspace name,omitempty"`
-					WorkspacePicture              *string                                                                          `json:"Workspace picture,omitempty"`
+					APIAccount                       *string                                                                          `json:"API account,omitempty"`
+					APIProjectID                     *string                                                                          `json:"API project ID,omitempty"`
+					AWSLicense                       *string                                                                          `json:"AWS license,omitempty"`
+					AcceptedBy                       *string                                                                          `json:"Accepted by,omitempty"`
+					Action                           *string                                                                          `json:"Action,omitempty"`
+					AdAccountID                      *string                                                                          `json:"Ad account ID,omitempty"`
+					AdCreativeID                     *string                                                                          `json:"Ad creative ID,omitempty"`
+					AdLevel                          *string                                                                          `json:"Ad level,omitempty"`
+					AdPublishBatchID                 *string                                                                          `json:"Ad publish batch ID,omitempty"`
+					AdReviewBatchID                  *string                                                                          `json:"Ad review batch ID,omitempty"`
+					AdReviewRequestID                *string                                                                          `json:"Ad review request ID,omitempty"`
+					AdRevisionID                     *string                                                                          `json:"Ad revision ID,omitempty"`
+					AdRevisionNumber                 *string                                                                          `json:"Ad revision number,omitempty"`
+					AdSyncBatchID                    *string                                                                          `json:"Ad sync batch ID,omitempty"`
+					AdSyncEndDate                    *string                                                                          `json:"Ad sync end date,omitempty"`
+					AdSyncRunID                      *string                                                                          `json:"Ad sync run ID,omitempty"`
+					AdSyncStartDate                  *string                                                                          `json:"Ad sync start date,omitempty"`
+					AddedMember                      *string                                                                          `json:"Added member,omitempty"`
+					AdsCreatedAs                     *string                                                                          `json:"Ads created as,omitempty"`
+					AdsOnboardingAnswers             *[]string                                                                        `json:"Ads onboarding answers,omitempty"`
+					AdsOnboardingCompleted           *bool                                                                            `json:"Ads onboarding completed,omitempty"`
+					AgentSessionID                   *string                                                                          `json:"Agent session ID,omitempty"`
+					AgentTagged                      *bool                                                                            `json:"Agent tagged,omitempty"`
+					Amount                           *float64                                                                         `json:"Amount,omitempty"`
+					AmountReceived                   *float64                                                                         `json:"Amount received,omitempty"`
+					Anonymous                        *bool                                                                            `json:"Anonymous,omitempty"`
+					AppStudioApp                     *string                                                                          `json:"App Studio app,omitempty"`
+					AppStudioAppID                   *string                                                                          `json:"App Studio app ID,omitempty"`
+					AppStudioDeploy                  *string                                                                          `json:"App Studio deploy,omitempty"`
+					AppStudioSession                 *string                                                                          `json:"App Studio session,omitempty"`
+					Application                      *string                                                                          `json:"Application,omitempty"`
+					AssetID                          *string                                                                          `json:"Asset ID,omitempty"`
+					AssetName                        *string                                                                          `json:"Asset name,omitempty"`
+					AssetType                        *string                                                                          `json:"Asset type,omitempty"`
+					Automatic                        *bool                                                                            `json:"Automatic,omitempty"`
+					BrandKitID                       *string                                                                          `json:"Brand kit ID,omitempty"`
+					CampaignSetupID                  *string                                                                          `json:"Campaign setup ID,omitempty"`
+					CampaignSetupType                *string                                                                          `json:"Campaign setup type,omitempty"`
+					CampaignSetupVersion             *float64                                                                         `json:"Campaign setup version,omitempty"`
+					CancelsAtPeriodEnd               *bool                                                                            `json:"Cancels at period end,omitempty"`
+					CommentID                        *string                                                                          `json:"Comment ID,omitempty"`
+					CommentTargetID                  *string                                                                          `json:"Comment target ID,omitempty"`
+					CommentTargetType                *string                                                                          `json:"Comment target type,omitempty"`
+					CommentText                      *string                                                                          `json:"Comment text,omitempty"`
+					Connector                        *string                                                                          `json:"Connector,omitempty"`
+					ContractEnd                      *string                                                                          `json:"Contract end,omitempty"`
+					ContractStart                    *string                                                                          `json:"Contract start,omitempty"`
+					CopiedFromAssetID                *string                                                                          `json:"Copied from asset ID,omitempty"`
+					CreativesCancelled               *float64                                                                         `json:"Creatives cancelled,omitempty"`
+					CreativesQueued                  *float64                                                                         `json:"Creatives queued,omitempty"`
+					CreativesRetried                 *float64                                                                         `json:"Creatives retried,omitempty"`
+					CreditsUsed                      *float64                                                                         `json:"Credits used,omitempty"`
+					DefaultProjectDiscoverability    *string                                                                          `json:"Default project discoverability,omitempty"`
+					DefaultTaskNameTemplate          *string                                                                          `json:"Default task name template,omitempty"`
+					DestinationCategoryID            *string                                                                          `json:"Destination category ID,omitempty"`
+					Direction                        *string                                                                          `json:"Direction,omitempty"`
+					DownloadedByOwner                *bool                                                                            `json:"Downloaded by owner,omitempty"`
+					EmailDomain                      *string                                                                          `json:"Email domain,omitempty"`
+					Enabled                          *bool                                                                            `json:"Enabled,omitempty"`
+					ErrorCode                        *string                                                                          `json:"Error code,omitempty"`
+					Filename                         *string                                                                          `json:"Filename,omitempty"`
+					FilesMoved                       *float64                                                                         `json:"Files moved,omitempty"`
+					FromWorkspace                    *string                                                                          `json:"From workspace,omitempty"`
+					FromWorkspaceID                  *float64                                                                         `json:"From workspace ID,omitempty"`
+					GroupName                        *string                                                                          `json:"Group name,omitempty"`
+					HardSpendCap                     *bool                                                                            `json:"Hard spend cap,omitempty"`
+					IntoANewTestAdSet                *bool                                                                            `json:"Into a new test ad set,omitempty"`
+					InvitedMember                    *string                                                                          `json:"Invited member,omitempty"`
+					JoinPolicy                       *string                                                                          `json:"Join policy,omitempty"`
+					LanguageModelOrProvider          *string                                                                          `json:"Language model or provider,omitempty"`
+					LinkType                         *string                                                                          `json:"Link type,omitempty"`
+					LoginMethod                      *string                                                                          `json:"Login method,omitempty"`
+					MediaIncluded                    *bool                                                                            `json:"Media included,omitempty"`
+					MemberEmail                      *string                                                                          `json:"Member email,omitempty"`
+					Mentions                         *float64                                                                         `json:"Mentions,omitempty"`
+					Method                           *string                                                                          `json:"Method,omitempty"`
+					Model                            *string                                                                          `json:"Model,omitempty"`
+					ModelsChanged                    *[]string                                                                        `json:"Models changed,omitempty"`
+					NewUser                          *bool                                                                            `json:"New User,omitempty"`
+					NewEmail                         *string                                                                          `json:"New email,omitempty"`
+					NewRole                          *string                                                                          `json:"New role,omitempty"`
+					NewText                          *string                                                                          `json:"New text,omitempty"`
+					NewValue                         *GetV1OrganizationWebappAuditLogs200JSONResponseBody_Data_Metadata_NewValue      `json:"New value,omitempty"`
+					Operation                        *string                                                                          `json:"Operation,omitempty"`
+					Organization                     *string                                                                          `json:"Organization,omitempty"`
+					Outcome                          *string                                                                          `json:"Outcome,omitempty"`
+					Plan                             *string                                                                          `json:"Plan,omitempty"`
+					Platform                         *string                                                                          `json:"Platform,omitempty"`
+					PlatformAdAccountID              *string                                                                          `json:"Platform ad account ID,omitempty"`
+					PlatformObjectID                 *string                                                                          `json:"Platform object ID,omitempty"`
+					PreviousEmail                    *string                                                                          `json:"Previous email,omitempty"`
+					PreviousProjectCreditCap         *float64                                                                         `json:"Previous project credit cap,omitempty"`
+					PreviousRole                     *string                                                                          `json:"Previous role,omitempty"`
+					PreviousSpendCap                 *float64                                                                         `json:"Previous spend cap,omitempty"`
+					PreviousText                     *string                                                                          `json:"Previous text,omitempty"`
+					PreviousValue                    *GetV1OrganizationWebappAuditLogs200JSONResponseBody_Data_Metadata_PreviousValue `json:"Previous value,omitempty"`
+					PreviouslySharedInProject        *string                                                                          `json:"Previously shared in project,omitempty"`
+					ProjectID                        *string                                                                          `json:"Project ID,omitempty"`
+					ProjectCreditCap                 *float64                                                                         `json:"Project credit cap,omitempty"`
+					Promotion                        *string                                                                          `json:"Promotion,omitempty"`
+					Provider                         *string                                                                          `json:"Provider,omitempty"`
+					PublishedAs                      *string                                                                          `json:"Published as,omitempty"`
+					Reactivated                      *bool                                                                            `json:"Reactivated,omitempty"`
+					ReadOrWrite                      *string                                                                          `json:"Read or write,omitempty"`
+					Reason                           *string                                                                          `json:"Reason,omitempty"`
+					RechargeAmountUSDCents           *float64                                                                         `json:"Recharge amount (USD cents),omitempty"`
+					RechargeBelowCredits             *float64                                                                         `json:"Recharge below (credits),omitempty"`
+					RemovedMember                    *string                                                                          `json:"Removed member,omitempty"`
+					RequestedVia                     *[]string                                                                        `json:"Requested via,omitempty"`
+					Result                           *string                                                                          `json:"Result,omitempty"`
+					ResultMetricID                   *string                                                                          `json:"Result metric ID,omitempty"`
+					ReviewDecision                   *string                                                                          `json:"Review decision,omitempty"`
+					Role                             *string                                                                          `json:"Role,omitempty"`
+					RootAssetID                      *string                                                                          `json:"Root asset ID,omitempty"`
+					SecretName                       *string                                                                          `json:"Secret name,omitempty"`
+					Selected                         *bool                                                                            `json:"Selected,omitempty"`
+					Setting                          *string                                                                          `json:"Setting,omitempty"`
+					SharedInProject                  *string                                                                          `json:"Shared in project,omitempty"`
+					SharedWithProjects               *[]string                                                                        `json:"Shared with projects,omitempty"`
+					SharedWithWorkspace              *bool                                                                            `json:"Shared with workspace,omitempty"`
+					Source                           *string                                                                          `json:"Source,omitempty"`
+					SourceApplication                *string                                                                          `json:"Source application,omitempty"`
+					SourceCategoryID                 *string                                                                          `json:"Source category ID,omitempty"`
+					SourceVersionAssetID             *string                                                                          `json:"Source version asset ID,omitempty"`
+					SpendCap                         *float64                                                                         `json:"Spend cap,omitempty"`
+					SpendCapUSDCents                 *float64                                                                         `json:"Spend cap (USD cents),omitempty"`
+					SpendCapChange                   *float64                                                                         `json:"Spend cap change,omitempty"`
+					SpendCapUsed                     *float64                                                                         `json:"Spend cap used,omitempty"`
+					StatusAfter                      *string                                                                          `json:"Status after,omitempty"`
+					StatusBefore                     *string                                                                          `json:"Status before,omitempty"`
+					SubmittedVia                     *string                                                                          `json:"Submitted via,omitempty"`
+					TagColor                         *string                                                                          `json:"Tag color,omitempty"`
+					TagName                          *string                                                                          `json:"Tag name,omitempty"`
+					TargetMember                     *string                                                                          `json:"Target member,omitempty"`
+					TaskID                           *string                                                                          `json:"Task ID,omitempty"`
+					TeammatesRunsRemovedFromWorkflow *bool                                                                            `json:"Teammates' runs removed from workflow,omitempty"`
+					ToWorkspace                      *string                                                                          `json:"To workspace,omitempty"`
+					ToWorkspaceID                    *float64                                                                         `json:"To workspace ID,omitempty"`
+					Tool                             *string                                                                          `json:"Tool,omitempty"`
+					UpdatedFields                    *[]string                                                                        `json:"Updated fields,omitempty"`
+					ViaPublicAPI                     *bool                                                                            `json:"Via public API,omitempty"`
+					Watermarked                      *bool                                                                            `json:"Watermarked,omitempty"`
+					WorkflowID                       *string                                                                          `json:"Workflow ID,omitempty"`
+					WorkflowName                     *string                                                                          `json:"Workflow name,omitempty"`
+					WorkflowVersion                  *float64                                                                         `json:"Workflow version,omitempty"`
+					Workspace                        *string                                                                          `json:"Workspace,omitempty"`
+					WorkspaceID                      *float64                                                                         `json:"Workspace ID,omitempty"`
+					WorkspaceDescription             *string                                                                          `json:"Workspace description,omitempty"`
+					WorkspaceName                    *string                                                                          `json:"Workspace name,omitempty"`
+					WorkspacePicture                 *string                                                                          `json:"Workspace picture,omitempty"`
 				} `json:"metadata"`
 
 				// Timestamp When the action occurred.
@@ -19099,149 +19260,156 @@ func ParseGetV1OrganizationWebappAuditLogsEventIdResponse(rsp *http.Response) (*
 
 			// Metadata Action-specific details.
 			Metadata struct {
-				APIAccount                    *string                                                                            `json:"API account,omitempty"`
-				APIProjectID                  *string                                                                            `json:"API project ID,omitempty"`
-				AWSLicense                    *string                                                                            `json:"AWS license,omitempty"`
-				AcceptedBy                    *string                                                                            `json:"Accepted by,omitempty"`
-				AdAccountID                   *string                                                                            `json:"Ad account ID,omitempty"`
-				AdCreativeID                  *string                                                                            `json:"Ad creative ID,omitempty"`
-				AdLevel                       *string                                                                            `json:"Ad level,omitempty"`
-				AdPublishBatchID              *string                                                                            `json:"Ad publish batch ID,omitempty"`
-				AdReviewBatchID               *string                                                                            `json:"Ad review batch ID,omitempty"`
-				AdReviewRequestID             *string                                                                            `json:"Ad review request ID,omitempty"`
-				AdRevisionID                  *string                                                                            `json:"Ad revision ID,omitempty"`
-				AdRevisionNumber              *string                                                                            `json:"Ad revision number,omitempty"`
-				AdSyncBatchID                 *string                                                                            `json:"Ad sync batch ID,omitempty"`
-				AdSyncEndDate                 *string                                                                            `json:"Ad sync end date,omitempty"`
-				AdSyncRunID                   *string                                                                            `json:"Ad sync run ID,omitempty"`
-				AdSyncStartDate               *string                                                                            `json:"Ad sync start date,omitempty"`
-				AddedMember                   *string                                                                            `json:"Added member,omitempty"`
-				AdsCreatedAs                  *string                                                                            `json:"Ads created as,omitempty"`
-				AdsOnboardingAnswers          *[]string                                                                          `json:"Ads onboarding answers,omitempty"`
-				AdsOnboardingCompleted        *bool                                                                              `json:"Ads onboarding completed,omitempty"`
-				AgentSessionID                *string                                                                            `json:"Agent session ID,omitempty"`
-				AgentTagged                   *bool                                                                              `json:"Agent tagged,omitempty"`
-				Amount                        *float64                                                                           `json:"Amount,omitempty"`
-				AmountReceived                *float64                                                                           `json:"Amount received,omitempty"`
-				Anonymous                     *bool                                                                              `json:"Anonymous,omitempty"`
-				AppStudioApp                  *string                                                                            `json:"App Studio app,omitempty"`
-				AppStudioAppID                *string                                                                            `json:"App Studio app ID,omitempty"`
-				AppStudioDeploy               *string                                                                            `json:"App Studio deploy,omitempty"`
-				AppStudioSession              *string                                                                            `json:"App Studio session,omitempty"`
-				Application                   *string                                                                            `json:"Application,omitempty"`
-				AssetID                       *string                                                                            `json:"Asset ID,omitempty"`
-				AssetName                     *string                                                                            `json:"Asset name,omitempty"`
-				AssetType                     *string                                                                            `json:"Asset type,omitempty"`
-				Automatic                     *bool                                                                              `json:"Automatic,omitempty"`
-				BrandKitID                    *string                                                                            `json:"Brand kit ID,omitempty"`
-				CampaignSetupID               *string                                                                            `json:"Campaign setup ID,omitempty"`
-				CampaignSetupType             *string                                                                            `json:"Campaign setup type,omitempty"`
-				CampaignSetupVersion          *float64                                                                           `json:"Campaign setup version,omitempty"`
-				CancelsAtPeriodEnd            *bool                                                                              `json:"Cancels at period end,omitempty"`
-				CommentID                     *string                                                                            `json:"Comment ID,omitempty"`
-				CommentTargetID               *string                                                                            `json:"Comment target ID,omitempty"`
-				CommentTargetType             *string                                                                            `json:"Comment target type,omitempty"`
-				CommentText                   *string                                                                            `json:"Comment text,omitempty"`
-				Connector                     *string                                                                            `json:"Connector,omitempty"`
-				ContractEnd                   *string                                                                            `json:"Contract end,omitempty"`
-				ContractStart                 *string                                                                            `json:"Contract start,omitempty"`
-				CreativesCancelled            *float64                                                                           `json:"Creatives cancelled,omitempty"`
-				CreativesQueued               *float64                                                                           `json:"Creatives queued,omitempty"`
-				CreativesRetried              *float64                                                                           `json:"Creatives retried,omitempty"`
-				CreditsUsed                   *float64                                                                           `json:"Credits used,omitempty"`
-				DefaultProjectDiscoverability *string                                                                            `json:"Default project discoverability,omitempty"`
-				DefaultTaskNameTemplate       *string                                                                            `json:"Default task name template,omitempty"`
-				DestinationCategoryID         *string                                                                            `json:"Destination category ID,omitempty"`
-				Direction                     *string                                                                            `json:"Direction,omitempty"`
-				DownloadedByOwner             *bool                                                                              `json:"Downloaded by owner,omitempty"`
-				EmailDomain                   *string                                                                            `json:"Email domain,omitempty"`
-				Enabled                       *bool                                                                              `json:"Enabled,omitempty"`
-				ErrorCode                     *string                                                                            `json:"Error code,omitempty"`
-				Filename                      *string                                                                            `json:"Filename,omitempty"`
-				FilesMoved                    *float64                                                                           `json:"Files moved,omitempty"`
-				FromWorkspace                 *string                                                                            `json:"From workspace,omitempty"`
-				FromWorkspaceID               *float64                                                                           `json:"From workspace ID,omitempty"`
-				GroupName                     *string                                                                            `json:"Group name,omitempty"`
-				HardSpendCap                  *bool                                                                              `json:"Hard spend cap,omitempty"`
-				IntoANewTestAdSet             *bool                                                                              `json:"Into a new test ad set,omitempty"`
-				InvitedMember                 *string                                                                            `json:"Invited member,omitempty"`
-				JoinPolicy                    *string                                                                            `json:"Join policy,omitempty"`
-				LanguageModelOrProvider       *string                                                                            `json:"Language model or provider,omitempty"`
-				LinkType                      *string                                                                            `json:"Link type,omitempty"`
-				LoginMethod                   *string                                                                            `json:"Login method,omitempty"`
-				MediaIncluded                 *bool                                                                              `json:"Media included,omitempty"`
-				MemberEmail                   *string                                                                            `json:"Member email,omitempty"`
-				Mentions                      *float64                                                                           `json:"Mentions,omitempty"`
-				Method                        *string                                                                            `json:"Method,omitempty"`
-				Model                         *string                                                                            `json:"Model,omitempty"`
-				ModelsChanged                 *[]string                                                                          `json:"Models changed,omitempty"`
-				NewUser                       *bool                                                                              `json:"New User,omitempty"`
-				NewEmail                      *string                                                                            `json:"New email,omitempty"`
-				NewRole                       *string                                                                            `json:"New role,omitempty"`
-				NewText                       *string                                                                            `json:"New text,omitempty"`
-				NewValue                      *GetV1OrganizationWebappAuditLogsEventId200JSONResponseBody_Metadata_NewValue      `json:"New value,omitempty"`
-				Operation                     *string                                                                            `json:"Operation,omitempty"`
-				Organization                  *string                                                                            `json:"Organization,omitempty"`
-				Outcome                       *string                                                                            `json:"Outcome,omitempty"`
-				Plan                          *string                                                                            `json:"Plan,omitempty"`
-				Platform                      *string                                                                            `json:"Platform,omitempty"`
-				PlatformAdAccountID           *string                                                                            `json:"Platform ad account ID,omitempty"`
-				PlatformObjectID              *string                                                                            `json:"Platform object ID,omitempty"`
-				PreviousEmail                 *string                                                                            `json:"Previous email,omitempty"`
-				PreviousProjectCreditCap      *float64                                                                           `json:"Previous project credit cap,omitempty"`
-				PreviousRole                  *string                                                                            `json:"Previous role,omitempty"`
-				PreviousSpendCap              *float64                                                                           `json:"Previous spend cap,omitempty"`
-				PreviousText                  *string                                                                            `json:"Previous text,omitempty"`
-				PreviousValue                 *GetV1OrganizationWebappAuditLogsEventId200JSONResponseBody_Metadata_PreviousValue `json:"Previous value,omitempty"`
-				PreviouslySharedInProject     *string                                                                            `json:"Previously shared in project,omitempty"`
-				ProjectID                     *string                                                                            `json:"Project ID,omitempty"`
-				ProjectCreditCap              *float64                                                                           `json:"Project credit cap,omitempty"`
-				Promotion                     *string                                                                            `json:"Promotion,omitempty"`
-				Provider                      *string                                                                            `json:"Provider,omitempty"`
-				Reactivated                   *bool                                                                              `json:"Reactivated,omitempty"`
-				ReadOrWrite                   *string                                                                            `json:"Read or write,omitempty"`
-				Reason                        *string                                                                            `json:"Reason,omitempty"`
-				RechargeAmountUSDCents        *float64                                                                           `json:"Recharge amount (USD cents),omitempty"`
-				RechargeBelowCredits          *float64                                                                           `json:"Recharge below (credits),omitempty"`
-				RemovedMember                 *string                                                                            `json:"Removed member,omitempty"`
-				RequestedVia                  *[]string                                                                          `json:"Requested via,omitempty"`
-				Result                        *string                                                                            `json:"Result,omitempty"`
-				ResultMetricID                *string                                                                            `json:"Result metric ID,omitempty"`
-				ReviewDecision                *string                                                                            `json:"Review decision,omitempty"`
-				Role                          *string                                                                            `json:"Role,omitempty"`
-				RootAssetID                   *string                                                                            `json:"Root asset ID,omitempty"`
-				SecretName                    *string                                                                            `json:"Secret name,omitempty"`
-				Selected                      *bool                                                                              `json:"Selected,omitempty"`
-				Setting                       *string                                                                            `json:"Setting,omitempty"`
-				SharedInProject               *string                                                                            `json:"Shared in project,omitempty"`
-				SharedWithProjects            *[]string                                                                          `json:"Shared with projects,omitempty"`
-				SharedWithWorkspace           *bool                                                                              `json:"Shared with workspace,omitempty"`
-				Source                        *string                                                                            `json:"Source,omitempty"`
-				SourceApplication             *string                                                                            `json:"Source application,omitempty"`
-				SourceCategoryID              *string                                                                            `json:"Source category ID,omitempty"`
-				SourceVersionAssetID          *string                                                                            `json:"Source version asset ID,omitempty"`
-				SpendCap                      *float64                                                                           `json:"Spend cap,omitempty"`
-				SpendCapUSDCents              *float64                                                                           `json:"Spend cap (USD cents),omitempty"`
-				SpendCapChange                *float64                                                                           `json:"Spend cap change,omitempty"`
-				SpendCapUsed                  *float64                                                                           `json:"Spend cap used,omitempty"`
-				StatusAfter                   *string                                                                            `json:"Status after,omitempty"`
-				StatusBefore                  *string                                                                            `json:"Status before,omitempty"`
-				SubmittedVia                  *string                                                                            `json:"Submitted via,omitempty"`
-				TagColor                      *string                                                                            `json:"Tag color,omitempty"`
-				TagName                       *string                                                                            `json:"Tag name,omitempty"`
-				TargetMember                  *string                                                                            `json:"Target member,omitempty"`
-				TaskID                        *string                                                                            `json:"Task ID,omitempty"`
-				ToWorkspace                   *string                                                                            `json:"To workspace,omitempty"`
-				ToWorkspaceID                 *float64                                                                           `json:"To workspace ID,omitempty"`
-				Tool                          *string                                                                            `json:"Tool,omitempty"`
-				UpdatedFields                 *[]string                                                                          `json:"Updated fields,omitempty"`
-				ViaPublicAPI                  *bool                                                                              `json:"Via public API,omitempty"`
-				Watermarked                   *bool                                                                              `json:"Watermarked,omitempty"`
-				Workspace                     *string                                                                            `json:"Workspace,omitempty"`
-				WorkspaceID                   *float64                                                                           `json:"Workspace ID,omitempty"`
-				WorkspaceDescription          *string                                                                            `json:"Workspace description,omitempty"`
-				WorkspaceName                 *string                                                                            `json:"Workspace name,omitempty"`
-				WorkspacePicture              *string                                                                            `json:"Workspace picture,omitempty"`
+				APIAccount                       *string                                                                            `json:"API account,omitempty"`
+				APIProjectID                     *string                                                                            `json:"API project ID,omitempty"`
+				AWSLicense                       *string                                                                            `json:"AWS license,omitempty"`
+				AcceptedBy                       *string                                                                            `json:"Accepted by,omitempty"`
+				Action                           *string                                                                            `json:"Action,omitempty"`
+				AdAccountID                      *string                                                                            `json:"Ad account ID,omitempty"`
+				AdCreativeID                     *string                                                                            `json:"Ad creative ID,omitempty"`
+				AdLevel                          *string                                                                            `json:"Ad level,omitempty"`
+				AdPublishBatchID                 *string                                                                            `json:"Ad publish batch ID,omitempty"`
+				AdReviewBatchID                  *string                                                                            `json:"Ad review batch ID,omitempty"`
+				AdReviewRequestID                *string                                                                            `json:"Ad review request ID,omitempty"`
+				AdRevisionID                     *string                                                                            `json:"Ad revision ID,omitempty"`
+				AdRevisionNumber                 *string                                                                            `json:"Ad revision number,omitempty"`
+				AdSyncBatchID                    *string                                                                            `json:"Ad sync batch ID,omitempty"`
+				AdSyncEndDate                    *string                                                                            `json:"Ad sync end date,omitempty"`
+				AdSyncRunID                      *string                                                                            `json:"Ad sync run ID,omitempty"`
+				AdSyncStartDate                  *string                                                                            `json:"Ad sync start date,omitempty"`
+				AddedMember                      *string                                                                            `json:"Added member,omitempty"`
+				AdsCreatedAs                     *string                                                                            `json:"Ads created as,omitempty"`
+				AdsOnboardingAnswers             *[]string                                                                          `json:"Ads onboarding answers,omitempty"`
+				AdsOnboardingCompleted           *bool                                                                              `json:"Ads onboarding completed,omitempty"`
+				AgentSessionID                   *string                                                                            `json:"Agent session ID,omitempty"`
+				AgentTagged                      *bool                                                                              `json:"Agent tagged,omitempty"`
+				Amount                           *float64                                                                           `json:"Amount,omitempty"`
+				AmountReceived                   *float64                                                                           `json:"Amount received,omitempty"`
+				Anonymous                        *bool                                                                              `json:"Anonymous,omitempty"`
+				AppStudioApp                     *string                                                                            `json:"App Studio app,omitempty"`
+				AppStudioAppID                   *string                                                                            `json:"App Studio app ID,omitempty"`
+				AppStudioDeploy                  *string                                                                            `json:"App Studio deploy,omitempty"`
+				AppStudioSession                 *string                                                                            `json:"App Studio session,omitempty"`
+				Application                      *string                                                                            `json:"Application,omitempty"`
+				AssetID                          *string                                                                            `json:"Asset ID,omitempty"`
+				AssetName                        *string                                                                            `json:"Asset name,omitempty"`
+				AssetType                        *string                                                                            `json:"Asset type,omitempty"`
+				Automatic                        *bool                                                                              `json:"Automatic,omitempty"`
+				BrandKitID                       *string                                                                            `json:"Brand kit ID,omitempty"`
+				CampaignSetupID                  *string                                                                            `json:"Campaign setup ID,omitempty"`
+				CampaignSetupType                *string                                                                            `json:"Campaign setup type,omitempty"`
+				CampaignSetupVersion             *float64                                                                           `json:"Campaign setup version,omitempty"`
+				CancelsAtPeriodEnd               *bool                                                                              `json:"Cancels at period end,omitempty"`
+				CommentID                        *string                                                                            `json:"Comment ID,omitempty"`
+				CommentTargetID                  *string                                                                            `json:"Comment target ID,omitempty"`
+				CommentTargetType                *string                                                                            `json:"Comment target type,omitempty"`
+				CommentText                      *string                                                                            `json:"Comment text,omitempty"`
+				Connector                        *string                                                                            `json:"Connector,omitempty"`
+				ContractEnd                      *string                                                                            `json:"Contract end,omitempty"`
+				ContractStart                    *string                                                                            `json:"Contract start,omitempty"`
+				CopiedFromAssetID                *string                                                                            `json:"Copied from asset ID,omitempty"`
+				CreativesCancelled               *float64                                                                           `json:"Creatives cancelled,omitempty"`
+				CreativesQueued                  *float64                                                                           `json:"Creatives queued,omitempty"`
+				CreativesRetried                 *float64                                                                           `json:"Creatives retried,omitempty"`
+				CreditsUsed                      *float64                                                                           `json:"Credits used,omitempty"`
+				DefaultProjectDiscoverability    *string                                                                            `json:"Default project discoverability,omitempty"`
+				DefaultTaskNameTemplate          *string                                                                            `json:"Default task name template,omitempty"`
+				DestinationCategoryID            *string                                                                            `json:"Destination category ID,omitempty"`
+				Direction                        *string                                                                            `json:"Direction,omitempty"`
+				DownloadedByOwner                *bool                                                                              `json:"Downloaded by owner,omitempty"`
+				EmailDomain                      *string                                                                            `json:"Email domain,omitempty"`
+				Enabled                          *bool                                                                              `json:"Enabled,omitempty"`
+				ErrorCode                        *string                                                                            `json:"Error code,omitempty"`
+				Filename                         *string                                                                            `json:"Filename,omitempty"`
+				FilesMoved                       *float64                                                                           `json:"Files moved,omitempty"`
+				FromWorkspace                    *string                                                                            `json:"From workspace,omitempty"`
+				FromWorkspaceID                  *float64                                                                           `json:"From workspace ID,omitempty"`
+				GroupName                        *string                                                                            `json:"Group name,omitempty"`
+				HardSpendCap                     *bool                                                                              `json:"Hard spend cap,omitempty"`
+				IntoANewTestAdSet                *bool                                                                              `json:"Into a new test ad set,omitempty"`
+				InvitedMember                    *string                                                                            `json:"Invited member,omitempty"`
+				JoinPolicy                       *string                                                                            `json:"Join policy,omitempty"`
+				LanguageModelOrProvider          *string                                                                            `json:"Language model or provider,omitempty"`
+				LinkType                         *string                                                                            `json:"Link type,omitempty"`
+				LoginMethod                      *string                                                                            `json:"Login method,omitempty"`
+				MediaIncluded                    *bool                                                                              `json:"Media included,omitempty"`
+				MemberEmail                      *string                                                                            `json:"Member email,omitempty"`
+				Mentions                         *float64                                                                           `json:"Mentions,omitempty"`
+				Method                           *string                                                                            `json:"Method,omitempty"`
+				Model                            *string                                                                            `json:"Model,omitempty"`
+				ModelsChanged                    *[]string                                                                          `json:"Models changed,omitempty"`
+				NewUser                          *bool                                                                              `json:"New User,omitempty"`
+				NewEmail                         *string                                                                            `json:"New email,omitempty"`
+				NewRole                          *string                                                                            `json:"New role,omitempty"`
+				NewText                          *string                                                                            `json:"New text,omitempty"`
+				NewValue                         *GetV1OrganizationWebappAuditLogsEventId200JSONResponseBody_Metadata_NewValue      `json:"New value,omitempty"`
+				Operation                        *string                                                                            `json:"Operation,omitempty"`
+				Organization                     *string                                                                            `json:"Organization,omitempty"`
+				Outcome                          *string                                                                            `json:"Outcome,omitempty"`
+				Plan                             *string                                                                            `json:"Plan,omitempty"`
+				Platform                         *string                                                                            `json:"Platform,omitempty"`
+				PlatformAdAccountID              *string                                                                            `json:"Platform ad account ID,omitempty"`
+				PlatformObjectID                 *string                                                                            `json:"Platform object ID,omitempty"`
+				PreviousEmail                    *string                                                                            `json:"Previous email,omitempty"`
+				PreviousProjectCreditCap         *float64                                                                           `json:"Previous project credit cap,omitempty"`
+				PreviousRole                     *string                                                                            `json:"Previous role,omitempty"`
+				PreviousSpendCap                 *float64                                                                           `json:"Previous spend cap,omitempty"`
+				PreviousText                     *string                                                                            `json:"Previous text,omitempty"`
+				PreviousValue                    *GetV1OrganizationWebappAuditLogsEventId200JSONResponseBody_Metadata_PreviousValue `json:"Previous value,omitempty"`
+				PreviouslySharedInProject        *string                                                                            `json:"Previously shared in project,omitempty"`
+				ProjectID                        *string                                                                            `json:"Project ID,omitempty"`
+				ProjectCreditCap                 *float64                                                                           `json:"Project credit cap,omitempty"`
+				Promotion                        *string                                                                            `json:"Promotion,omitempty"`
+				Provider                         *string                                                                            `json:"Provider,omitempty"`
+				PublishedAs                      *string                                                                            `json:"Published as,omitempty"`
+				Reactivated                      *bool                                                                              `json:"Reactivated,omitempty"`
+				ReadOrWrite                      *string                                                                            `json:"Read or write,omitempty"`
+				Reason                           *string                                                                            `json:"Reason,omitempty"`
+				RechargeAmountUSDCents           *float64                                                                           `json:"Recharge amount (USD cents),omitempty"`
+				RechargeBelowCredits             *float64                                                                           `json:"Recharge below (credits),omitempty"`
+				RemovedMember                    *string                                                                            `json:"Removed member,omitempty"`
+				RequestedVia                     *[]string                                                                          `json:"Requested via,omitempty"`
+				Result                           *string                                                                            `json:"Result,omitempty"`
+				ResultMetricID                   *string                                                                            `json:"Result metric ID,omitempty"`
+				ReviewDecision                   *string                                                                            `json:"Review decision,omitempty"`
+				Role                             *string                                                                            `json:"Role,omitempty"`
+				RootAssetID                      *string                                                                            `json:"Root asset ID,omitempty"`
+				SecretName                       *string                                                                            `json:"Secret name,omitempty"`
+				Selected                         *bool                                                                              `json:"Selected,omitempty"`
+				Setting                          *string                                                                            `json:"Setting,omitempty"`
+				SharedInProject                  *string                                                                            `json:"Shared in project,omitempty"`
+				SharedWithProjects               *[]string                                                                          `json:"Shared with projects,omitempty"`
+				SharedWithWorkspace              *bool                                                                              `json:"Shared with workspace,omitempty"`
+				Source                           *string                                                                            `json:"Source,omitempty"`
+				SourceApplication                *string                                                                            `json:"Source application,omitempty"`
+				SourceCategoryID                 *string                                                                            `json:"Source category ID,omitempty"`
+				SourceVersionAssetID             *string                                                                            `json:"Source version asset ID,omitempty"`
+				SpendCap                         *float64                                                                           `json:"Spend cap,omitempty"`
+				SpendCapUSDCents                 *float64                                                                           `json:"Spend cap (USD cents),omitempty"`
+				SpendCapChange                   *float64                                                                           `json:"Spend cap change,omitempty"`
+				SpendCapUsed                     *float64                                                                           `json:"Spend cap used,omitempty"`
+				StatusAfter                      *string                                                                            `json:"Status after,omitempty"`
+				StatusBefore                     *string                                                                            `json:"Status before,omitempty"`
+				SubmittedVia                     *string                                                                            `json:"Submitted via,omitempty"`
+				TagColor                         *string                                                                            `json:"Tag color,omitempty"`
+				TagName                          *string                                                                            `json:"Tag name,omitempty"`
+				TargetMember                     *string                                                                            `json:"Target member,omitempty"`
+				TaskID                           *string                                                                            `json:"Task ID,omitempty"`
+				TeammatesRunsRemovedFromWorkflow *bool                                                                              `json:"Teammates' runs removed from workflow,omitempty"`
+				ToWorkspace                      *string                                                                            `json:"To workspace,omitempty"`
+				ToWorkspaceID                    *float64                                                                           `json:"To workspace ID,omitempty"`
+				Tool                             *string                                                                            `json:"Tool,omitempty"`
+				UpdatedFields                    *[]string                                                                          `json:"Updated fields,omitempty"`
+				ViaPublicAPI                     *bool                                                                              `json:"Via public API,omitempty"`
+				Watermarked                      *bool                                                                              `json:"Watermarked,omitempty"`
+				WorkflowID                       *string                                                                            `json:"Workflow ID,omitempty"`
+				WorkflowName                     *string                                                                            `json:"Workflow name,omitempty"`
+				WorkflowVersion                  *float64                                                                           `json:"Workflow version,omitempty"`
+				Workspace                        *string                                                                            `json:"Workspace,omitempty"`
+				WorkspaceID                      *float64                                                                           `json:"Workspace ID,omitempty"`
+				WorkspaceDescription             *string                                                                            `json:"Workspace description,omitempty"`
+				WorkspaceName                    *string                                                                            `json:"Workspace name,omitempty"`
+				WorkspacePicture                 *string                                                                            `json:"Workspace picture,omitempty"`
 			} `json:"metadata"`
 
 			// RequestId Request ID for correlation with other logs.
@@ -19250,7 +19418,7 @@ func ParseGetV1OrganizationWebappAuditLogsEventIdResponse(rsp *http.Response) (*
 			// ResourceId ID of the affected resource, if any.
 			ResourceId *string `json:"resourceId"`
 
-			// ResourceType Type of the affected resource, if any. Currently one of `account_link`, `agent_custom_skill`, `asset`, `brand_kit`, `generation`, `invite_link`, `membership`, `organization`, `permission`, `promotion`, `session`, `shared_asset`, `sso_config`, `sso_domain_registration`, `subscription`, `team_settings`, `user`, `user_group`, `video_project`, `workspace`, or `workspace_tag`. New types may be added over time, so treat this as an open set.
+			// ResourceType Type of the affected resource, if any. Currently one of `account_link`, `agent_custom_skill`, `agent_operation`, `asset`, `brand_kit`, `generation`, `invite_link`, `membership`, `organization`, `permission`, `promotion`, `session`, `shared_asset`, `sso_config`, `sso_domain_registration`, `subscription`, `team_settings`, `user`, `user_group`, `video_project`, `workspace`, or `workspace_tag`. New types may be added over time, so treat this as an open set.
 			ResourceType *string `json:"resourceType"`
 
 			// Timestamp When the action occurred.

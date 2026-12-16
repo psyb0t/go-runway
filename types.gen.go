@@ -9438,6 +9438,108 @@ func (e PostV1ImageToVideoJSONBody31ReferenceVideosType) Valid() bool {
 	}
 }
 
+// Defines values for PostV1ImageToVideoJSONBody32Duration1.
+const (
+	PostV1ImageToVideoJSONBody32Duration1Auto PostV1ImageToVideoJSONBody32Duration1 = "auto"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToVideoJSONBody32Duration1 enum.
+func (e PostV1ImageToVideoJSONBody32Duration1) Valid() bool {
+	switch e {
+	case PostV1ImageToVideoJSONBody32Duration1Auto:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToVideoJSONBody32Model.
+const (
+	PostV1ImageToVideoJSONBody32ModelKling45 PostV1ImageToVideoJSONBody32Model = "kling_4_5"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToVideoJSONBody32Model enum.
+func (e PostV1ImageToVideoJSONBody32Model) Valid() bool {
+	switch e {
+	case PostV1ImageToVideoJSONBody32ModelKling45:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToVideoJSONBody32Ratio.
+const (
+	PostV1ImageToVideoJSONBody32RatioAuto1080p PostV1ImageToVideoJSONBody32Ratio = "auto_1080p"
+	PostV1ImageToVideoJSONBody32RatioAuto480p  PostV1ImageToVideoJSONBody32Ratio = "auto_480p"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToVideoJSONBody32Ratio enum.
+func (e PostV1ImageToVideoJSONBody32Ratio) Valid() bool {
+	switch e {
+	case PostV1ImageToVideoJSONBody32RatioAuto1080p:
+		return true
+	case PostV1ImageToVideoJSONBody32RatioAuto480p:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToVideoJSONBody33Model.
+const (
+	PostV1ImageToVideoJSONBody33ModelPixverseV7 PostV1ImageToVideoJSONBody33Model = "pixverse_v7"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToVideoJSONBody33Model enum.
+func (e PostV1ImageToVideoJSONBody33Model) Valid() bool {
+	switch e {
+	case PostV1ImageToVideoJSONBody33ModelPixverseV7:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToVideoJSONBody33PromptImage1Position.
+const (
+	PostV1ImageToVideoJSONBody33PromptImage1PositionFirst PostV1ImageToVideoJSONBody33PromptImage1Position = "first"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToVideoJSONBody33PromptImage1Position enum.
+func (e PostV1ImageToVideoJSONBody33PromptImage1Position) Valid() bool {
+	switch e {
+	case PostV1ImageToVideoJSONBody33PromptImage1PositionFirst:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageToVideoJSONBody33Resolution.
+const (
+	PostV1ImageToVideoJSONBody33ResolutionN1080p PostV1ImageToVideoJSONBody33Resolution = "1080p"
+	PostV1ImageToVideoJSONBody33ResolutionN2k    PostV1ImageToVideoJSONBody33Resolution = "2k"
+	PostV1ImageToVideoJSONBody33ResolutionN480p  PostV1ImageToVideoJSONBody33Resolution = "480p"
+	PostV1ImageToVideoJSONBody33ResolutionN720p  PostV1ImageToVideoJSONBody33Resolution = "720p"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToVideoJSONBody33Resolution enum.
+func (e PostV1ImageToVideoJSONBody33Resolution) Valid() bool {
+	switch e {
+	case PostV1ImageToVideoJSONBody33ResolutionN1080p:
+		return true
+	case PostV1ImageToVideoJSONBody33ResolutionN2k:
+		return true
+	case PostV1ImageToVideoJSONBody33ResolutionN480p:
+		return true
+	case PostV1ImageToVideoJSONBody33ResolutionN720p:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1ImageToVideo400JSONResponseBodyReason1.
 const (
 	PostV1ImageToVideo400JSONResponseBodyReason1SAFETYINPUTPUBLICFIGURE PostV1ImageToVideo400JSONResponseBodyReason1 = "SAFETY.INPUT.PUBLIC_FIGURE"
@@ -9975,6 +10077,42 @@ func (e PostV1ImageUpscaleJSONBody0ScaleFactor) Valid() bool {
 	case PostV1ImageUpscaleJSONBody0ScaleFactorN4:
 		return true
 	case PostV1ImageUpscaleJSONBody0ScaleFactorN8:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageUpscaleJSONBody1Model.
+const (
+	PostV1ImageUpscaleJSONBody1ModelNanoBanana3Upscale PostV1ImageUpscaleJSONBody1Model = "nano_banana_3_upscale"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageUpscaleJSONBody1Model enum.
+func (e PostV1ImageUpscaleJSONBody1Model) Valid() bool {
+	switch e {
+	case PostV1ImageUpscaleJSONBody1ModelNanoBanana3Upscale:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1ImageUpscaleJSONBody1Resolution.
+const (
+	PostV1ImageUpscaleJSONBody1ResolutionN2k PostV1ImageUpscaleJSONBody1Resolution = "2k"
+	PostV1ImageUpscaleJSONBody1ResolutionN4k PostV1ImageUpscaleJSONBody1Resolution = "4k"
+	PostV1ImageUpscaleJSONBody1ResolutionN8k PostV1ImageUpscaleJSONBody1Resolution = "8k"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageUpscaleJSONBody1Resolution enum.
+func (e PostV1ImageUpscaleJSONBody1Resolution) Valid() bool {
+	switch e {
+	case PostV1ImageUpscaleJSONBody1ResolutionN2k:
+		return true
+	case PostV1ImageUpscaleJSONBody1ResolutionN4k:
+		return true
+	case PostV1ImageUpscaleJSONBody1ResolutionN8k:
 		return true
 	default:
 		return false
@@ -10530,6 +10668,21 @@ func (e GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceChargesUnit) Valid
 	}
 }
 
+// Defines values for GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceDurationBasis.
+const (
+	GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceDurationBasisRawGenerated GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceDurationBasis = "raw_generated"
+)
+
+// Valid indicates whether the value is a known member of the GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceDurationBasis enum.
+func (e GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceDurationBasis) Valid() bool {
+	switch e {
+	case GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceDurationBasisRawGenerated:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceQuantityRounding.
 const (
 	GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceQuantityRoundingCeil  GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceQuantityRounding = "ceil"
@@ -10698,6 +10851,21 @@ func (e GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceChargesUnit) Va
 	}
 }
 
+// Defines values for GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceDurationBasis.
+const (
+	GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceDurationBasisRawGenerated GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceDurationBasis = "raw_generated"
+)
+
+// Valid indicates whether the value is a known member of the GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceDurationBasis enum.
+func (e GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceDurationBasis) Valid() bool {
+	switch e {
+	case GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceDurationBasisRawGenerated:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceQuantityRounding.
 const (
 	GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceQuantityRoundingCeil  GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceQuantityRounding = "ceil"
@@ -10857,6 +11025,7 @@ const (
 	PostV1OrganizationUsage200JSONResponseBodyModelsKling30Pro                    PostV1OrganizationUsage200JSONResponseBodyModels = "kling3.0_pro"
 	PostV1OrganizationUsage200JSONResponseBodyModelsKling30Standard               PostV1OrganizationUsage200JSONResponseBodyModels = "kling3.0_standard"
 	PostV1OrganizationUsage200JSONResponseBodyModelsKling4                        PostV1OrganizationUsage200JSONResponseBodyModels = "kling_4"
+	PostV1OrganizationUsage200JSONResponseBodyModelsKling45                       PostV1OrganizationUsage200JSONResponseBodyModels = "kling_4_5"
 	PostV1OrganizationUsage200JSONResponseBodyModelsKling4Flash                   PostV1OrganizationUsage200JSONResponseBodyModels = "kling_4_flash"
 	PostV1OrganizationUsage200JSONResponseBodyModelsKlingO34k                     PostV1OrganizationUsage200JSONResponseBodyModels = "klingO3_4k"
 	PostV1OrganizationUsage200JSONResponseBodyModelsKlingO3Pro                    PostV1OrganizationUsage200JSONResponseBodyModels = "klingO3_pro"
@@ -10866,10 +11035,14 @@ const (
 	PostV1OrganizationUsage200JSONResponseBodyModelsMarketingStockImage           PostV1OrganizationUsage200JSONResponseBodyModels = "marketing_stock_image"
 	PostV1OrganizationUsage200JSONResponseBodyModelsMinimaxH3Image                PostV1OrganizationUsage200JSONResponseBodyModels = "minimax_h3_image"
 	PostV1OrganizationUsage200JSONResponseBodyModelsMireloSfx20                   PostV1OrganizationUsage200JSONResponseBodyModels = "mirelo_sfx_2_0"
+	PostV1OrganizationUsage200JSONResponseBodyModelsMireloSfx21                   PostV1OrganizationUsage200JSONResponseBodyModels = "mirelo_sfx_2_1"
 	PostV1OrganizationUsage200JSONResponseBodyModelsMultiShotVideo                PostV1OrganizationUsage200JSONResponseBodyModels = "multi_shot_video"
 	PostV1OrganizationUsage200JSONResponseBodyModelsMuseImage                     PostV1OrganizationUsage200JSONResponseBodyModels = "muse_image"
 	PostV1OrganizationUsage200JSONResponseBodyModelsNanoBanana21                  PostV1OrganizationUsage200JSONResponseBodyModels = "nano_banana_2.1"
 	PostV1OrganizationUsage200JSONResponseBodyModelsNanoBanana3                   PostV1OrganizationUsage200JSONResponseBodyModels = "nano_banana_3"
+	PostV1OrganizationUsage200JSONResponseBodyModelsNanoBanana3Layers             PostV1OrganizationUsage200JSONResponseBodyModels = "nano_banana_3_layers"
+	PostV1OrganizationUsage200JSONResponseBodyModelsNanoBanana3Upscale            PostV1OrganizationUsage200JSONResponseBodyModels = "nano_banana_3_upscale"
+	PostV1OrganizationUsage200JSONResponseBodyModelsPixverseV7                    PostV1OrganizationUsage200JSONResponseBodyModels = "pixverse_v7"
 	PostV1OrganizationUsage200JSONResponseBodyModelsProductAd                     PostV1OrganizationUsage200JSONResponseBodyModels = "product_ad"
 	PostV1OrganizationUsage200JSONResponseBodyModelsProductCampaignImage          PostV1OrganizationUsage200JSONResponseBodyModels = "product_campaign_image"
 	PostV1OrganizationUsage200JSONResponseBodyModelsProductSwap                   PostV1OrganizationUsage200JSONResponseBodyModels = "product_swap"
@@ -11019,6 +11192,8 @@ func (e PostV1OrganizationUsage200JSONResponseBodyModels) Valid() bool {
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyModelsKling4:
 		return true
+	case PostV1OrganizationUsage200JSONResponseBodyModelsKling45:
+		return true
 	case PostV1OrganizationUsage200JSONResponseBodyModelsKling4Flash:
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyModelsKlingO34k:
@@ -11037,6 +11212,8 @@ func (e PostV1OrganizationUsage200JSONResponseBodyModels) Valid() bool {
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyModelsMireloSfx20:
 		return true
+	case PostV1OrganizationUsage200JSONResponseBodyModelsMireloSfx21:
+		return true
 	case PostV1OrganizationUsage200JSONResponseBodyModelsMultiShotVideo:
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyModelsMuseImage:
@@ -11044,6 +11221,12 @@ func (e PostV1OrganizationUsage200JSONResponseBodyModels) Valid() bool {
 	case PostV1OrganizationUsage200JSONResponseBodyModelsNanoBanana21:
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyModelsNanoBanana3:
+		return true
+	case PostV1OrganizationUsage200JSONResponseBodyModelsNanoBanana3Layers:
+		return true
+	case PostV1OrganizationUsage200JSONResponseBodyModelsNanoBanana3Upscale:
+		return true
+	case PostV1OrganizationUsage200JSONResponseBodyModelsPixverseV7:
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyModelsProductAd:
 		return true
@@ -11166,6 +11349,7 @@ const (
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelKling30Pro                    PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "kling3.0_pro"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelKling30Standard               PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "kling3.0_standard"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelKling4                        PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "kling_4"
+	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelKling45                       PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "kling_4_5"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelKling4Flash                   PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "kling_4_flash"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelKlingO34k                     PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "klingO3_4k"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelKlingO3Pro                    PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "klingO3_pro"
@@ -11175,10 +11359,14 @@ const (
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelMarketingStockImage           PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "marketing_stock_image"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelMinimaxH3Image                PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "minimax_h3_image"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelMireloSfx20                   PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "mirelo_sfx_2_0"
+	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelMireloSfx21                   PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "mirelo_sfx_2_1"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelMultiShotVideo                PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "multi_shot_video"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelMuseImage                     PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "muse_image"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelNanoBanana21                  PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "nano_banana_2.1"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelNanoBanana3                   PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "nano_banana_3"
+	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelNanoBanana3Layers             PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "nano_banana_3_layers"
+	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelNanoBanana3Upscale            PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "nano_banana_3_upscale"
+	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelPixverseV7                    PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "pixverse_v7"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelProductAd                     PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "product_ad"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelProductCampaignImage          PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "product_campaign_image"
 	PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelProductSwap                   PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel = "product_swap"
@@ -11328,6 +11516,8 @@ func (e PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel) Valid
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelKling4:
 		return true
+	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelKling45:
+		return true
 	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelKling4Flash:
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelKlingO34k:
@@ -11346,6 +11536,8 @@ func (e PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel) Valid
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelMireloSfx20:
 		return true
+	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelMireloSfx21:
+		return true
 	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelMultiShotVideo:
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelMuseImage:
@@ -11353,6 +11545,12 @@ func (e PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel) Valid
 	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelNanoBanana21:
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelNanoBanana3:
+		return true
+	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelNanoBanana3Layers:
+		return true
+	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelNanoBanana3Upscale:
+		return true
+	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelPixverseV7:
 		return true
 	case PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelProductAd:
 		return true
@@ -11441,6 +11639,8 @@ const (
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAdPublishBatchRetried                      GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AdPublishBatchRetried"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAdStatusChanged                            GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AdStatusChanged"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAdWorkspaceOnboardingUpdated               GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AdWorkspaceOnboardingUpdated"
+	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAgentActionApproved                        GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AgentActionApproved"
+	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAgentActionRejected                        GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AgentActionRejected"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAgentArtifactCommentCreated                GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AgentArtifactCommentCreated"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAgentArtifactCommentDeleted                GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AgentArtifactCommentDeleted"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAgentArtifactCommentUpdated                GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "AgentArtifactCommentUpdated"
@@ -11554,6 +11754,12 @@ const (
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionUserRegistered                             GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "UserRegistered"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionVideoProjectShared                         GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "VideoProjectShared"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionVideoProjectUnshared                       GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "VideoProjectUnshared"
+	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionWorkflowDeleted                            GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "WorkflowDeleted"
+	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionWorkflowPublished                          GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "WorkflowPublished"
+	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionWorkflowShared                             GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "WorkflowShared"
+	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionWorkflowSharedPublicly                     GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "WorkflowSharedPublicly"
+	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionWorkflowUnshared                           GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "WorkflowUnshared"
+	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionWorkflowUnsharedPublicly                   GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "WorkflowUnsharedPublicly"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionWorkspaceCountryLockUpdated                GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "WorkspaceCountryLockUpdated"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionWorkspaceCreated                           GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "WorkspaceCreated"
 	GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionWorkspaceDeleted                           GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction = "WorkspaceDeleted"
@@ -11614,6 +11820,10 @@ func (e GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction) Valid() b
 	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAdStatusChanged:
 		return true
 	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAdWorkspaceOnboardingUpdated:
+		return true
+	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAgentActionApproved:
+		return true
+	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAgentActionRejected:
 		return true
 	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionAgentArtifactCommentCreated:
 		return true
@@ -11841,6 +12051,18 @@ func (e GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction) Valid() b
 		return true
 	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionVideoProjectUnshared:
 		return true
+	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionWorkflowDeleted:
+		return true
+	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionWorkflowPublished:
+		return true
+	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionWorkflowShared:
+		return true
+	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionWorkflowSharedPublicly:
+		return true
+	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionWorkflowUnshared:
+		return true
+	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionWorkflowUnsharedPublicly:
+		return true
 	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionWorkspaceCountryLockUpdated:
 		return true
 	case GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataActionWorkspaceCreated:
@@ -11888,6 +12110,8 @@ const (
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAdPublishBatchRetried                      GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AdPublishBatchRetried"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAdStatusChanged                            GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AdStatusChanged"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAdWorkspaceOnboardingUpdated               GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AdWorkspaceOnboardingUpdated"
+	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAgentActionApproved                        GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AgentActionApproved"
+	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAgentActionRejected                        GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AgentActionRejected"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAgentArtifactCommentCreated                GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AgentArtifactCommentCreated"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAgentArtifactCommentDeleted                GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AgentArtifactCommentDeleted"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAgentArtifactCommentUpdated                GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "AgentArtifactCommentUpdated"
@@ -12001,6 +12225,12 @@ const (
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionUserRegistered                             GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "UserRegistered"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionVideoProjectShared                         GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "VideoProjectShared"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionVideoProjectUnshared                       GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "VideoProjectUnshared"
+	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionWorkflowDeleted                            GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "WorkflowDeleted"
+	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionWorkflowPublished                          GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "WorkflowPublished"
+	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionWorkflowShared                             GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "WorkflowShared"
+	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionWorkflowSharedPublicly                     GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "WorkflowSharedPublicly"
+	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionWorkflowUnshared                           GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "WorkflowUnshared"
+	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionWorkflowUnsharedPublicly                   GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "WorkflowUnsharedPublicly"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionWorkspaceCountryLockUpdated                GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "WorkspaceCountryLockUpdated"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionWorkspaceCreated                           GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "WorkspaceCreated"
 	GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionWorkspaceDeleted                           GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction = "WorkspaceDeleted"
@@ -12061,6 +12291,10 @@ func (e GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction) Valid(
 	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAdStatusChanged:
 		return true
 	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAdWorkspaceOnboardingUpdated:
+		return true
+	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAgentActionApproved:
+		return true
+	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAgentActionRejected:
 		return true
 	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionAgentArtifactCommentCreated:
 		return true
@@ -12287,6 +12521,18 @@ func (e GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction) Valid(
 	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionVideoProjectShared:
 		return true
 	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionVideoProjectUnshared:
+		return true
+	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionWorkflowDeleted:
+		return true
+	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionWorkflowPublished:
+		return true
+	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionWorkflowShared:
+		return true
+	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionWorkflowSharedPublicly:
+		return true
+	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionWorkflowUnshared:
+		return true
+	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionWorkflowUnsharedPublicly:
 		return true
 	case GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyActionWorkspaceCountryLockUpdated:
 		return true
@@ -17366,16 +17612,13 @@ func (e PostV1SoundEffectJSONBody0SampleRate) Valid() bool {
 
 // Defines values for PostV1SoundEffectJSONBody1Format.
 const (
-	PostV1SoundEffectJSONBody1FormatFlac PostV1SoundEffectJSONBody1Format = "flac"
-	PostV1SoundEffectJSONBody1FormatMp3  PostV1SoundEffectJSONBody1Format = "mp3"
-	PostV1SoundEffectJSONBody1FormatWav  PostV1SoundEffectJSONBody1Format = "wav"
+	PostV1SoundEffectJSONBody1FormatMp3 PostV1SoundEffectJSONBody1Format = "mp3"
+	PostV1SoundEffectJSONBody1FormatWav PostV1SoundEffectJSONBody1Format = "wav"
 )
 
 // Valid indicates whether the value is a known member of the PostV1SoundEffectJSONBody1Format enum.
 func (e PostV1SoundEffectJSONBody1Format) Valid() bool {
 	switch e {
-	case PostV1SoundEffectJSONBody1FormatFlac:
-		return true
 	case PostV1SoundEffectJSONBody1FormatMp3:
 		return true
 	case PostV1SoundEffectJSONBody1FormatWav:
@@ -17409,6 +17652,39 @@ const (
 func (e PostV1SoundEffectJSONBody2Model) Valid() bool {
 	switch e {
 	case PostV1SoundEffectJSONBody2ModelElevenTextToSoundV2:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1SoundEffectJSONBody3Format.
+const (
+	PostV1SoundEffectJSONBody3FormatMp3 PostV1SoundEffectJSONBody3Format = "mp3"
+	PostV1SoundEffectJSONBody3FormatWav PostV1SoundEffectJSONBody3Format = "wav"
+)
+
+// Valid indicates whether the value is a known member of the PostV1SoundEffectJSONBody3Format enum.
+func (e PostV1SoundEffectJSONBody3Format) Valid() bool {
+	switch e {
+	case PostV1SoundEffectJSONBody3FormatMp3:
+		return true
+	case PostV1SoundEffectJSONBody3FormatWav:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1SoundEffectJSONBody3Model.
+const (
+	PostV1SoundEffectJSONBody3ModelMireloSfx21 PostV1SoundEffectJSONBody3Model = "mirelo_sfx_2_1"
+)
+
+// Valid indicates whether the value is a known member of the PostV1SoundEffectJSONBody3Model enum.
+func (e PostV1SoundEffectJSONBody3Model) Valid() bool {
+	switch e {
+	case PostV1SoundEffectJSONBody3ModelMireloSfx21:
 		return true
 	default:
 		return false
@@ -22185,6 +22461,24 @@ func (e PostV1TextToImageJSONBody28Ratio) Valid() bool {
 	}
 }
 
+// Defines values for PostV1TextToImageJSONBody29Background.
+const (
+	PostV1TextToImageJSONBody29BackgroundOpaque      PostV1TextToImageJSONBody29Background = "opaque"
+	PostV1TextToImageJSONBody29BackgroundTransparent PostV1TextToImageJSONBody29Background = "transparent"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToImageJSONBody29Background enum.
+func (e PostV1TextToImageJSONBody29Background) Valid() bool {
+	switch e {
+	case PostV1TextToImageJSONBody29BackgroundOpaque:
+		return true
+	case PostV1TextToImageJSONBody29BackgroundTransparent:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1TextToImageJSONBody29Model.
 const (
 	PostV1TextToImageJSONBody29ModelNanoBanana3 PostV1TextToImageJSONBody29Model = "nano_banana_3"
@@ -22194,6 +22488,24 @@ const (
 func (e PostV1TextToImageJSONBody29Model) Valid() bool {
 	switch e {
 	case PostV1TextToImageJSONBody29ModelNanoBanana3:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToImageJSONBody29OutputFormat.
+const (
+	PostV1TextToImageJSONBody29OutputFormatPng PostV1TextToImageJSONBody29OutputFormat = "png"
+	PostV1TextToImageJSONBody29OutputFormatSvg PostV1TextToImageJSONBody29OutputFormat = "svg"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToImageJSONBody29OutputFormat enum.
+func (e PostV1TextToImageJSONBody29OutputFormat) Valid() bool {
+	switch e {
+	case PostV1TextToImageJSONBody29OutputFormatPng:
+		return true
+	case PostV1TextToImageJSONBody29OutputFormatSvg:
 		return true
 	default:
 		return false
@@ -22395,6 +22707,21 @@ func (e PostV1TextToImageJSONBody29ThinkingLevel) Valid() bool {
 	case PostV1TextToImageJSONBody29ThinkingLevelMedium:
 		return true
 	case PostV1TextToImageJSONBody29ThinkingLevelMinimal:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToImageJSONBody30Model.
+const (
+	PostV1TextToImageJSONBody30ModelNanoBanana3Layers PostV1TextToImageJSONBody30Model = "nano_banana_3_layers"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToImageJSONBody30Model enum.
+func (e PostV1TextToImageJSONBody30Model) Valid() bool {
+	switch e {
+	case PostV1TextToImageJSONBody30ModelNanoBanana3Layers:
 		return true
 	default:
 		return false
@@ -27165,6 +27492,24 @@ func (e PostV1TextToVideoJSONBody21Duration1) Valid() bool {
 	}
 }
 
+// Defines values for PostV1TextToVideoJSONBody21EnhanceResolution.
+const (
+	PostV1TextToVideoJSONBody21EnhanceResolutionN1080p PostV1TextToVideoJSONBody21EnhanceResolution = "1080p"
+	PostV1TextToVideoJSONBody21EnhanceResolutionN4k    PostV1TextToVideoJSONBody21EnhanceResolution = "4k"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToVideoJSONBody21EnhanceResolution enum.
+func (e PostV1TextToVideoJSONBody21EnhanceResolution) Valid() bool {
+	switch e {
+	case PostV1TextToVideoJSONBody21EnhanceResolutionN1080p:
+		return true
+	case PostV1TextToVideoJSONBody21EnhanceResolutionN4k:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1TextToVideoJSONBody21Model.
 const (
 	PostV1TextToVideoJSONBody21ModelSeedance25 PostV1TextToVideoJSONBody21Model = "seedance2_5"
@@ -28143,6 +28488,198 @@ func (e PostV1TextToVideoJSONBody30ReferenceVideosType) Valid() bool {
 	}
 }
 
+// Defines values for PostV1TextToVideoJSONBody31Duration1.
+const (
+	PostV1TextToVideoJSONBody31Duration1Auto PostV1TextToVideoJSONBody31Duration1 = "auto"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToVideoJSONBody31Duration1 enum.
+func (e PostV1TextToVideoJSONBody31Duration1) Valid() bool {
+	switch e {
+	case PostV1TextToVideoJSONBody31Duration1Auto:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToVideoJSONBody31Model.
+const (
+	PostV1TextToVideoJSONBody31ModelKling45 PostV1TextToVideoJSONBody31Model = "kling_4_5"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToVideoJSONBody31Model enum.
+func (e PostV1TextToVideoJSONBody31Model) Valid() bool {
+	switch e {
+	case PostV1TextToVideoJSONBody31ModelKling45:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToVideoJSONBody31Ratio.
+const (
+	PostV1TextToVideoJSONBody31RatioAuto1080p PostV1TextToVideoJSONBody31Ratio = "auto_1080p"
+	PostV1TextToVideoJSONBody31RatioAuto480p  PostV1TextToVideoJSONBody31Ratio = "auto_480p"
+	PostV1TextToVideoJSONBody31RatioN10801920 PostV1TextToVideoJSONBody31Ratio = "1080:1920"
+	PostV1TextToVideoJSONBody31RatioN12481664 PostV1TextToVideoJSONBody31Ratio = "1248:1664"
+	PostV1TextToVideoJSONBody31RatioN14401440 PostV1TextToVideoJSONBody31Ratio = "1440:1440"
+	PostV1TextToVideoJSONBody31RatioN16641248 PostV1TextToVideoJSONBody31Ratio = "1664:1248"
+	PostV1TextToVideoJSONBody31RatioN19201080 PostV1TextToVideoJSONBody31Ratio = "1920:1080"
+	PostV1TextToVideoJSONBody31RatioN2206946  PostV1TextToVideoJSONBody31Ratio = "2206:946"
+	PostV1TextToVideoJSONBody31RatioN480854   PostV1TextToVideoJSONBody31Ratio = "480:854"
+	PostV1TextToVideoJSONBody31RatioN560752   PostV1TextToVideoJSONBody31Ratio = "560:752"
+	PostV1TextToVideoJSONBody31RatioN640640   PostV1TextToVideoJSONBody31Ratio = "640:640"
+	PostV1TextToVideoJSONBody31RatioN752560   PostV1TextToVideoJSONBody31Ratio = "752:560"
+	PostV1TextToVideoJSONBody31RatioN854480   PostV1TextToVideoJSONBody31Ratio = "854:480"
+	PostV1TextToVideoJSONBody31RatioN992432   PostV1TextToVideoJSONBody31Ratio = "992:432"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToVideoJSONBody31Ratio enum.
+func (e PostV1TextToVideoJSONBody31Ratio) Valid() bool {
+	switch e {
+	case PostV1TextToVideoJSONBody31RatioAuto1080p:
+		return true
+	case PostV1TextToVideoJSONBody31RatioAuto480p:
+		return true
+	case PostV1TextToVideoJSONBody31RatioN10801920:
+		return true
+	case PostV1TextToVideoJSONBody31RatioN12481664:
+		return true
+	case PostV1TextToVideoJSONBody31RatioN14401440:
+		return true
+	case PostV1TextToVideoJSONBody31RatioN16641248:
+		return true
+	case PostV1TextToVideoJSONBody31RatioN19201080:
+		return true
+	case PostV1TextToVideoJSONBody31RatioN2206946:
+		return true
+	case PostV1TextToVideoJSONBody31RatioN480854:
+		return true
+	case PostV1TextToVideoJSONBody31RatioN560752:
+		return true
+	case PostV1TextToVideoJSONBody31RatioN640640:
+		return true
+	case PostV1TextToVideoJSONBody31RatioN752560:
+		return true
+	case PostV1TextToVideoJSONBody31RatioN854480:
+		return true
+	case PostV1TextToVideoJSONBody31RatioN992432:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToVideoJSONBody32Model.
+const (
+	PostV1TextToVideoJSONBody32ModelPixverseV7 PostV1TextToVideoJSONBody32Model = "pixverse_v7"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToVideoJSONBody32Model enum.
+func (e PostV1TextToVideoJSONBody32Model) Valid() bool {
+	switch e {
+	case PostV1TextToVideoJSONBody32ModelPixverseV7:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToVideoJSONBody32Ratio.
+const (
+	PostV1TextToVideoJSONBody32RatioAuto PostV1TextToVideoJSONBody32Ratio = "auto"
+	PostV1TextToVideoJSONBody32RatioN11  PostV1TextToVideoJSONBody32Ratio = "1:1"
+	PostV1TextToVideoJSONBody32RatioN169 PostV1TextToVideoJSONBody32Ratio = "16:9"
+	PostV1TextToVideoJSONBody32RatioN219 PostV1TextToVideoJSONBody32Ratio = "21:9"
+	PostV1TextToVideoJSONBody32RatioN23  PostV1TextToVideoJSONBody32Ratio = "2:3"
+	PostV1TextToVideoJSONBody32RatioN32  PostV1TextToVideoJSONBody32Ratio = "3:2"
+	PostV1TextToVideoJSONBody32RatioN34  PostV1TextToVideoJSONBody32Ratio = "3:4"
+	PostV1TextToVideoJSONBody32RatioN43  PostV1TextToVideoJSONBody32Ratio = "4:3"
+	PostV1TextToVideoJSONBody32RatioN916 PostV1TextToVideoJSONBody32Ratio = "9:16"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToVideoJSONBody32Ratio enum.
+func (e PostV1TextToVideoJSONBody32Ratio) Valid() bool {
+	switch e {
+	case PostV1TextToVideoJSONBody32RatioAuto:
+		return true
+	case PostV1TextToVideoJSONBody32RatioN11:
+		return true
+	case PostV1TextToVideoJSONBody32RatioN169:
+		return true
+	case PostV1TextToVideoJSONBody32RatioN219:
+		return true
+	case PostV1TextToVideoJSONBody32RatioN23:
+		return true
+	case PostV1TextToVideoJSONBody32RatioN32:
+		return true
+	case PostV1TextToVideoJSONBody32RatioN34:
+		return true
+	case PostV1TextToVideoJSONBody32RatioN43:
+		return true
+	case PostV1TextToVideoJSONBody32RatioN916:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToVideoJSONBody32ReferenceAudioType.
+const (
+	PostV1TextToVideoJSONBody32ReferenceAudioTypeAudio PostV1TextToVideoJSONBody32ReferenceAudioType = "audio"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToVideoJSONBody32ReferenceAudioType enum.
+func (e PostV1TextToVideoJSONBody32ReferenceAudioType) Valid() bool {
+	switch e {
+	case PostV1TextToVideoJSONBody32ReferenceAudioTypeAudio:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToVideoJSONBody32ReferenceVideosType.
+const (
+	PostV1TextToVideoJSONBody32ReferenceVideosTypeVideo PostV1TextToVideoJSONBody32ReferenceVideosType = "video"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToVideoJSONBody32ReferenceVideosType enum.
+func (e PostV1TextToVideoJSONBody32ReferenceVideosType) Valid() bool {
+	switch e {
+	case PostV1TextToVideoJSONBody32ReferenceVideosTypeVideo:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1TextToVideoJSONBody32Resolution.
+const (
+	PostV1TextToVideoJSONBody32ResolutionN1080p PostV1TextToVideoJSONBody32Resolution = "1080p"
+	PostV1TextToVideoJSONBody32ResolutionN2k    PostV1TextToVideoJSONBody32Resolution = "2k"
+	PostV1TextToVideoJSONBody32ResolutionN480p  PostV1TextToVideoJSONBody32Resolution = "480p"
+	PostV1TextToVideoJSONBody32ResolutionN720p  PostV1TextToVideoJSONBody32Resolution = "720p"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToVideoJSONBody32Resolution enum.
+func (e PostV1TextToVideoJSONBody32Resolution) Valid() bool {
+	switch e {
+	case PostV1TextToVideoJSONBody32ResolutionN1080p:
+		return true
+	case PostV1TextToVideoJSONBody32ResolutionN2k:
+		return true
+	case PostV1TextToVideoJSONBody32ResolutionN480p:
+		return true
+	case PostV1TextToVideoJSONBody32ResolutionN720p:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1TextToVideo400JSONResponseBodyReason1.
 const (
 	PostV1TextToVideo400JSONResponseBodyReason1SAFETYINPUTPUBLICFIGURE PostV1TextToVideo400JSONResponseBodyReason1 = "SAFETY.INPUT.PUBLIC_FIGURE"
@@ -28643,16 +29180,13 @@ func (e PostV1UploadsJSONBodyType) Valid() bool {
 
 // Defines values for PostV1VideoToAudioJSONBody0Format.
 const (
-	PostV1VideoToAudioJSONBody0FormatFlac PostV1VideoToAudioJSONBody0Format = "flac"
-	PostV1VideoToAudioJSONBody0FormatMp3  PostV1VideoToAudioJSONBody0Format = "mp3"
-	PostV1VideoToAudioJSONBody0FormatWav  PostV1VideoToAudioJSONBody0Format = "wav"
+	PostV1VideoToAudioJSONBody0FormatMp3 PostV1VideoToAudioJSONBody0Format = "mp3"
+	PostV1VideoToAudioJSONBody0FormatWav PostV1VideoToAudioJSONBody0Format = "wav"
 )
 
 // Valid indicates whether the value is a known member of the PostV1VideoToAudioJSONBody0Format enum.
 func (e PostV1VideoToAudioJSONBody0Format) Valid() bool {
 	switch e {
-	case PostV1VideoToAudioJSONBody0FormatFlac:
-		return true
 	case PostV1VideoToAudioJSONBody0FormatMp3:
 		return true
 	case PostV1VideoToAudioJSONBody0FormatWav:
@@ -28839,6 +29373,39 @@ func (e PostV1VideoToAudioJSONBody1TargetLanguage) Valid() bool {
 	case PostV1VideoToAudioJSONBody1TargetLanguageVi:
 		return true
 	case PostV1VideoToAudioJSONBody1TargetLanguageZh:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1VideoToAudioJSONBody2Format.
+const (
+	PostV1VideoToAudioJSONBody2FormatMp3 PostV1VideoToAudioJSONBody2Format = "mp3"
+	PostV1VideoToAudioJSONBody2FormatWav PostV1VideoToAudioJSONBody2Format = "wav"
+)
+
+// Valid indicates whether the value is a known member of the PostV1VideoToAudioJSONBody2Format enum.
+func (e PostV1VideoToAudioJSONBody2Format) Valid() bool {
+	switch e {
+	case PostV1VideoToAudioJSONBody2FormatMp3:
+		return true
+	case PostV1VideoToAudioJSONBody2FormatWav:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1VideoToAudioJSONBody2Model.
+const (
+	PostV1VideoToAudioJSONBody2ModelMireloSfx21 PostV1VideoToAudioJSONBody2Model = "mirelo_sfx_2_1"
+)
+
+// Valid indicates whether the value is a known member of the PostV1VideoToAudioJSONBody2Model enum.
+func (e PostV1VideoToAudioJSONBody2Model) Valid() bool {
+	switch e {
+	case PostV1VideoToAudioJSONBody2ModelMireloSfx21:
 		return true
 	default:
 		return false
@@ -31797,6 +32364,114 @@ const (
 func (e PostV1VideoToVideoJSONBody18ReferenceVideosType) Valid() bool {
 	switch e {
 	case PostV1VideoToVideoJSONBody18ReferenceVideosTypeVideo:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1VideoToVideoJSONBody19Model.
+const (
+	PostV1VideoToVideoJSONBody19ModelPixverseV7 PostV1VideoToVideoJSONBody19Model = "pixverse_v7"
+)
+
+// Valid indicates whether the value is a known member of the PostV1VideoToVideoJSONBody19Model enum.
+func (e PostV1VideoToVideoJSONBody19Model) Valid() bool {
+	switch e {
+	case PostV1VideoToVideoJSONBody19ModelPixverseV7:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1VideoToVideoJSONBody19Ratio.
+const (
+	PostV1VideoToVideoJSONBody19RatioAuto PostV1VideoToVideoJSONBody19Ratio = "auto"
+	PostV1VideoToVideoJSONBody19RatioN11  PostV1VideoToVideoJSONBody19Ratio = "1:1"
+	PostV1VideoToVideoJSONBody19RatioN169 PostV1VideoToVideoJSONBody19Ratio = "16:9"
+	PostV1VideoToVideoJSONBody19RatioN219 PostV1VideoToVideoJSONBody19Ratio = "21:9"
+	PostV1VideoToVideoJSONBody19RatioN23  PostV1VideoToVideoJSONBody19Ratio = "2:3"
+	PostV1VideoToVideoJSONBody19RatioN32  PostV1VideoToVideoJSONBody19Ratio = "3:2"
+	PostV1VideoToVideoJSONBody19RatioN34  PostV1VideoToVideoJSONBody19Ratio = "3:4"
+	PostV1VideoToVideoJSONBody19RatioN43  PostV1VideoToVideoJSONBody19Ratio = "4:3"
+	PostV1VideoToVideoJSONBody19RatioN916 PostV1VideoToVideoJSONBody19Ratio = "9:16"
+)
+
+// Valid indicates whether the value is a known member of the PostV1VideoToVideoJSONBody19Ratio enum.
+func (e PostV1VideoToVideoJSONBody19Ratio) Valid() bool {
+	switch e {
+	case PostV1VideoToVideoJSONBody19RatioAuto:
+		return true
+	case PostV1VideoToVideoJSONBody19RatioN11:
+		return true
+	case PostV1VideoToVideoJSONBody19RatioN169:
+		return true
+	case PostV1VideoToVideoJSONBody19RatioN219:
+		return true
+	case PostV1VideoToVideoJSONBody19RatioN23:
+		return true
+	case PostV1VideoToVideoJSONBody19RatioN32:
+		return true
+	case PostV1VideoToVideoJSONBody19RatioN34:
+		return true
+	case PostV1VideoToVideoJSONBody19RatioN43:
+		return true
+	case PostV1VideoToVideoJSONBody19RatioN916:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1VideoToVideoJSONBody19ReferenceAudioType.
+const (
+	PostV1VideoToVideoJSONBody19ReferenceAudioTypeAudio PostV1VideoToVideoJSONBody19ReferenceAudioType = "audio"
+)
+
+// Valid indicates whether the value is a known member of the PostV1VideoToVideoJSONBody19ReferenceAudioType enum.
+func (e PostV1VideoToVideoJSONBody19ReferenceAudioType) Valid() bool {
+	switch e {
+	case PostV1VideoToVideoJSONBody19ReferenceAudioTypeAudio:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1VideoToVideoJSONBody19ReferenceVideosType.
+const (
+	PostV1VideoToVideoJSONBody19ReferenceVideosTypeVideo PostV1VideoToVideoJSONBody19ReferenceVideosType = "video"
+)
+
+// Valid indicates whether the value is a known member of the PostV1VideoToVideoJSONBody19ReferenceVideosType enum.
+func (e PostV1VideoToVideoJSONBody19ReferenceVideosType) Valid() bool {
+	switch e {
+	case PostV1VideoToVideoJSONBody19ReferenceVideosTypeVideo:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PostV1VideoToVideoJSONBody19Resolution.
+const (
+	PostV1VideoToVideoJSONBody19ResolutionN1080p PostV1VideoToVideoJSONBody19Resolution = "1080p"
+	PostV1VideoToVideoJSONBody19ResolutionN2k    PostV1VideoToVideoJSONBody19Resolution = "2k"
+	PostV1VideoToVideoJSONBody19ResolutionN480p  PostV1VideoToVideoJSONBody19Resolution = "480p"
+	PostV1VideoToVideoJSONBody19ResolutionN720p  PostV1VideoToVideoJSONBody19Resolution = "720p"
+)
+
+// Valid indicates whether the value is a known member of the PostV1VideoToVideoJSONBody19Resolution enum.
+func (e PostV1VideoToVideoJSONBody19Resolution) Valid() bool {
+	switch e {
+	case PostV1VideoToVideoJSONBody19ResolutionN1080p:
+		return true
+	case PostV1VideoToVideoJSONBody19ResolutionN2k:
+		return true
+	case PostV1VideoToVideoJSONBody19ResolutionN480p:
+		return true
+	case PostV1VideoToVideoJSONBody19ResolutionN720p:
 		return true
 	default:
 		return false
@@ -39503,7 +40178,7 @@ type PostV1ImageToVideoJSONBody13 struct {
 	// Bitrate Bitrate of the output video. `high` keeps more detail with fewer compression artifacts, at a larger file size. Defaults to `standard`.
 	Bitrate *PostV1ImageToVideoJSONBody13Bitrate `json:"bitrate,omitempty"`
 
-	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front; unused credits are refunded after the generation finishes.
+	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front, except a Seedance 2.5 `edit`, which is billed on its source clip's length; unused credits are refunded after the generation finishes.
 	Duration *PostV1ImageToVideoJSONBody_13_Duration `json:"duration,omitempty"`
 	Model    PostV1ImageToVideoJSONBody13Model       `json:"model"`
 
@@ -39618,7 +40293,7 @@ type PostV1ImageToVideoJSONBody14 struct {
 	// Bitrate Bitrate of the output video. `high` keeps more detail with fewer compression artifacts, at a larger file size. Defaults to `standard`.
 	Bitrate *PostV1ImageToVideoJSONBody14Bitrate `json:"bitrate,omitempty"`
 
-	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front; unused credits are refunded after the generation finishes.
+	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front, except a Seedance 2.5 `edit`, which is billed on its source clip's length; unused credits are refunded after the generation finishes.
 	Duration *PostV1ImageToVideoJSONBody_14_Duration `json:"duration,omitempty"`
 	Model    PostV1ImageToVideoJSONBody14Model       `json:"model"`
 
@@ -39733,7 +40408,7 @@ type PostV1ImageToVideoJSONBody15 struct {
 	// Bitrate Bitrate of the output video. `high` keeps more detail with fewer compression artifacts, at a larger file size. Defaults to `standard`.
 	Bitrate *PostV1ImageToVideoJSONBody15Bitrate `json:"bitrate,omitempty"`
 
-	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front; unused credits are refunded after the generation finishes.
+	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front, except a Seedance 2.5 `edit`, which is billed on its source clip's length; unused credits are refunded after the generation finishes.
 	Duration *PostV1ImageToVideoJSONBody_15_Duration `json:"duration,omitempty"`
 	Model    PostV1ImageToVideoJSONBody15Model       `json:"model"`
 
@@ -40327,14 +41002,14 @@ type PostV1ImageToVideoJSONBody22 struct {
 	// Audio Whether to generate audio for the video.
 	Audio *bool `json:"audio,omitempty"`
 
-	// Draft Generate a cheap 480p preview instead of a full-quality video. The returned task ID can later be enhanced to a 1080p video with the same content by passing it as `draftTaskId` to `text_to_video`. Drafts can be enhanced within 14 days of creation. Defaults to false.
+	// Draft Generate a cheap 480p preview instead of a full-quality video. The returned task ID can later be enhanced to a 1080p or 4K video with the same content by passing it as `draftTaskId` to `text_to_video`. Drafts can be enhanced within 14 days of creation. Defaults to false.
 	Draft *bool `json:"draft,omitempty"`
 
-	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front; unused credits are refunded after the generation finishes.
+	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front, except a Seedance 2.5 `edit`, which is billed on its source clip's length; unused credits are refunded after the generation finishes.
 	Duration *PostV1ImageToVideoJSONBody_22_Duration `json:"duration,omitempty"`
 	Model    PostV1ImageToVideoJSONBody22Model       `json:"model"`
 
-	// OutputFormat Container for the output video. `mov` keeps high colour precision for grading and compositing. Defaults to `mp4`. Draft mode only supports `mp4`.
+	// OutputFormat Container for the output video. `mov` keeps high colour precision for grading and compositing. Defaults to `mp4`. Draft previews only support `mp4`; enhanced drafts (`draftTaskId`) support both `mp4` and `mov`.
 	OutputFormat *PostV1ImageToVideoJSONBody22OutputFormat `json:"outputFormat,omitempty"`
 
 	// PromptImage An image or array of images. Use position `first`/`last` for keyframe mode, or omit position for reference images. The two modes cannot be mixed.
@@ -41022,7 +41697,7 @@ type PostV1ImageToVideoJSONBody29 struct {
 	// Audio Whether to generate audio for the video.
 	Audio *bool `json:"audio,omitempty"`
 
-	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front; unused credits are refunded after the generation finishes.
+	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front, except a Seedance 2.5 `edit`, which is billed on its source clip's length; unused credits are refunded after the generation finishes.
 	Duration *PostV1ImageToVideoJSONBody_29_Duration `json:"duration,omitempty"`
 	Model    PostV1ImageToVideoJSONBody29Model       `json:"model"`
 
@@ -41372,6 +42047,137 @@ type PostV1ImageToVideoJSONBody_31_ReferenceVideos_Uri struct {
 	union json.RawMessage
 }
 
+// PostV1ImageToVideoJSONBody32 defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody32 struct {
+	// Draft Generate a 480p preview instead of a 1080p video. The returned task ID can later be enhanced to a 1080p video with the same content by passing it as `draftTaskId` to `text_to_video`. Drafts can be enhanced within 14 days of creation. Defaults to false.
+	Draft *bool `json:"draft,omitempty"`
+
+	// Duration The duration of the output video in seconds (3–45), or `"auto"` to let the model recognize the duration from the prompt (defaulting to 30 seconds if unrecognized). `"auto"` reserves the 45-second maximum up front and refunds unused credits after completion.
+	Duration *PostV1ImageToVideoJSONBody_32_Duration `json:"duration,omitempty"`
+	Model    PostV1ImageToVideoJSONBody32Model       `json:"model"`
+
+	// PromptImage A first-frame image URL or data URI, or an array of up to two frames with `position: "first"` and/or `"last"`. The output video follows the frame aspect ratio.
+	PromptImage PostV1ImageToVideoJSONBody_32_PromptImage `json:"promptImage"`
+
+	// PromptText A text prompt describing what should happen in the video.
+	PromptText *string `json:"promptText,omitempty"`
+
+	// Ratio The output quality tier. The video keeps the input frame aspect ratio; `auto_480p` generates a draft preview.
+	Ratio *PostV1ImageToVideoJSONBody32Ratio `json:"ratio,omitempty"`
+}
+
+// PostV1ImageToVideoJSONBody32Duration0 defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody32Duration0 = int
+
+// PostV1ImageToVideoJSONBody32Duration1 defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody32Duration1 string
+
+// PostV1ImageToVideoJSONBody_32_Duration defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody_32_Duration struct {
+	union json.RawMessage
+}
+
+// PostV1ImageToVideoJSONBody32Model defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody32Model string
+
+// PostV1ImageToVideoJSONBody32PromptImage0 defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody32PromptImage0 struct {
+	union json.RawMessage
+}
+
+// PostV1ImageToVideoJSONBody32PromptImage00 defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody32PromptImage00 = string
+
+// PostV1ImageToVideoJSONBody32PromptImage01 defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody32PromptImage01 = string
+
+// PostV1ImageToVideoJSONBody32PromptImage02 defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody32PromptImage02 = string
+
+// PostV1ImageToVideoJSONBody32PromptImage1 defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody32PromptImage1 = []interface{}
+
+// PostV1ImageToVideoJSONBody_32_PromptImage defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody_32_PromptImage struct {
+	union json.RawMessage
+}
+
+// PostV1ImageToVideoJSONBody32Ratio defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody32Ratio string
+
+// PostV1ImageToVideoJSONBody33 defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody33 struct {
+	// Audio Whether to generate synchronized native audio with the video.
+	Audio *bool `json:"audio,omitempty"`
+
+	// Duration The number of seconds of duration for the output video.
+	Duration *int                              `json:"duration,omitempty"`
+	Model    PostV1ImageToVideoJSONBody33Model `json:"model"`
+
+	// PromptImage The first frame of the output video. The output follows the input image aspect ratio. See [our docs](/assets/inputs#images) on image inputs for more information.
+	PromptImage PostV1ImageToVideoJSONBody_33_PromptImage `json:"promptImage"`
+
+	// PromptText An optional text prompt describing motion or changes from the first frame.
+	PromptText *string `json:"promptText,omitempty"`
+
+	// Resolution The output video resolution. Output aspect ratio follows the input image.
+	Resolution *PostV1ImageToVideoJSONBody33Resolution `json:"resolution,omitempty"`
+
+	// Seed If unspecified, a random seed is chosen. Using the same seed for an identical request produces similar results.
+	Seed *int `json:"seed,omitempty"`
+}
+
+// PostV1ImageToVideoJSONBody33Model defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody33Model string
+
+// PostV1ImageToVideoJSONBody33PromptImage0 defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody33PromptImage0 struct {
+	union json.RawMessage
+}
+
+// PostV1ImageToVideoJSONBody33PromptImage00 defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody33PromptImage00 = string
+
+// PostV1ImageToVideoJSONBody33PromptImage01 defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody33PromptImage01 = string
+
+// PostV1ImageToVideoJSONBody33PromptImage02 defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody33PromptImage02 = string
+
+// PostV1ImageToVideoJSONBody33PromptImage1 defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody33PromptImage1 = []struct {
+	// Position The position of the image in the output video. "first" will use the image as the first frame of the video.
+	Position PostV1ImageToVideoJSONBody33PromptImage1Position `json:"position"`
+
+	// Uri A HTTPS URL, Runway or data URI containing an encoded image. See [our docs](/assets/inputs#images) on image inputs for more information.
+	Uri PostV1ImageToVideoJSONBody_33_PromptImage_1_Uri `json:"uri"`
+}
+
+// PostV1ImageToVideoJSONBody33PromptImage1Position defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody33PromptImage1Position string
+
+// PostV1ImageToVideoJSONBody33PromptImage1Uri0 defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody33PromptImage1Uri0 = string
+
+// PostV1ImageToVideoJSONBody33PromptImage1Uri1 defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody33PromptImage1Uri1 = string
+
+// PostV1ImageToVideoJSONBody33PromptImage1Uri2 defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody33PromptImage1Uri2 = string
+
+// PostV1ImageToVideoJSONBody_33_PromptImage_1_Uri defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody_33_PromptImage_1_Uri struct {
+	union json.RawMessage
+}
+
+// PostV1ImageToVideoJSONBody_33_PromptImage defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody_33_PromptImage struct {
+	union json.RawMessage
+}
+
+// PostV1ImageToVideoJSONBody33Resolution defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody33Resolution string
+
 // PostV1ImageToVideo400JSONResponseBodyIssuesPath0 defines parameters for PostV1ImageToVideo.
 type PostV1ImageToVideo400JSONResponseBodyIssuesPath0 = string
 
@@ -41521,14 +42327,14 @@ type PostV1ImageUpscaleParams struct {
 
 // PostV1ImageUpscaleJSONBody0 defines parameters for PostV1ImageUpscale.
 type PostV1ImageUpscaleJSONBody0 struct {
-	// Flavor Optimization preset: `sublime` (illustration), `photo` (photographic), or `photo_denoiser` (noisy photos).
+	// Flavor Optimization preset: `sublime` (illustration), `photo` (photographic), or `photo_denoiser` (noisy photos). `photo` and `photo_denoiser` support a `scaleFactor` of at most 2.
 	Flavor *PostV1ImageUpscaleJSONBody0Flavor `json:"flavor,omitempty"`
 
 	// ImageUri Image to upscale. See [image inputs](/assets/inputs#images) for URL, upload, and file size limits.
 	ImageUri PostV1ImageUpscaleJSONBody_0_ImageUri `json:"imageUri"`
 	Model    PostV1ImageUpscaleJSONBody0Model      `json:"model"`
 
-	// ScaleFactor Multiplies each input dimension to produce output width and height. Defaults to 2.
+	// ScaleFactor Multiplies each input dimension to produce output width and height. Defaults to 2. The `photo` and `photo_denoiser` flavors support at most 2.
 	ScaleFactor *PostV1ImageUpscaleJSONBody0ScaleFactor `json:"scaleFactor,omitempty"`
 
 	// Sharpen Sharpness intensity from 0 (none) to 100.
@@ -41563,6 +42369,36 @@ type PostV1ImageUpscaleJSONBody0Model string
 
 // PostV1ImageUpscaleJSONBody0ScaleFactor defines parameters for PostV1ImageUpscale.
 type PostV1ImageUpscaleJSONBody0ScaleFactor float64
+
+// PostV1ImageUpscaleJSONBody1 defines parameters for PostV1ImageUpscale.
+type PostV1ImageUpscaleJSONBody1 struct {
+	// ImageUri Image to upscale. See [image inputs](/assets/inputs#images) for URL, upload, and file size limits.
+	ImageUri PostV1ImageUpscaleJSONBody_1_ImageUri `json:"imageUri"`
+	Model    PostV1ImageUpscaleJSONBody1Model      `json:"model"`
+
+	// Resolution The size to upscale to. The output keeps the image's aspect ratio. The image must be smaller than this size. Defaults to 2k.
+	Resolution *PostV1ImageUpscaleJSONBody1Resolution `json:"resolution,omitempty"`
+}
+
+// PostV1ImageUpscaleJSONBody1ImageUri0 defines parameters for PostV1ImageUpscale.
+type PostV1ImageUpscaleJSONBody1ImageUri0 = string
+
+// PostV1ImageUpscaleJSONBody1ImageUri1 defines parameters for PostV1ImageUpscale.
+type PostV1ImageUpscaleJSONBody1ImageUri1 = string
+
+// PostV1ImageUpscaleJSONBody1ImageUri2 defines parameters for PostV1ImageUpscale.
+type PostV1ImageUpscaleJSONBody1ImageUri2 = string
+
+// PostV1ImageUpscaleJSONBody_1_ImageUri defines parameters for PostV1ImageUpscale.
+type PostV1ImageUpscaleJSONBody_1_ImageUri struct {
+	union json.RawMessage
+}
+
+// PostV1ImageUpscaleJSONBody1Model defines parameters for PostV1ImageUpscale.
+type PostV1ImageUpscaleJSONBody1Model string
+
+// PostV1ImageUpscaleJSONBody1Resolution defines parameters for PostV1ImageUpscale.
+type PostV1ImageUpscaleJSONBody1Resolution string
 
 // PostV1ImageUpscale400JSONResponseBodyIssuesPath0 defines parameters for PostV1ImageUpscale.
 type PostV1ImageUpscale400JSONResponseBodyIssuesPath0 = string
@@ -41722,6 +42558,9 @@ type GetV1ModelCatalogParamsIncludePrice string
 // GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceChargesUnit defines parameters for GetV1ModelCatalog.
 type GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceChargesUnit string
 
+// GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceDurationBasis defines parameters for GetV1ModelCatalog.
+type GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceDurationBasis string
+
 // GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceQuantityRounding defines parameters for GetV1ModelCatalog.
 type GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceQuantityRounding string
 
@@ -41742,6 +42581,9 @@ type GetV1ModelCatalog200JSONResponseBodySchemaVersion float64
 
 // GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceChargesUnit defines parameters for GetV1ModelCatalog.
 type GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceChargesUnit string
+
+// GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceDurationBasis defines parameters for GetV1ModelCatalog.
+type GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceDurationBasis string
 
 // GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceQuantityRounding defines parameters for GetV1ModelCatalog.
 type GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceQuantityRounding string
@@ -41790,7 +42632,7 @@ type GetV1OrganizationWebappAuditLogsParams struct {
 	// WorkspaceIds Restrict results to these workspace IDs, as a comma-separated list of up to 50 IDs. Defaults to every workspace you administer in the organization.
 	WorkspaceIds *string `form:"workspaceIds,omitempty" json:"workspaceIds,omitempty"`
 
-	// Actions Restrict results to these audit log actions, as a comma-separated list of up to 50 actions. Allowed values: `AgentArtifactCommentCreated`, `AgentArtifactCommentUpdated`, `AgentArtifactCommentDeleted`, `AgentArtifactCreated`, `AgentArtifactVersionSaved`, `AgentArtifactSessionAttached`, `AgentArtifactSessionDetached`, `UserLogin`, `PasswordChanged`, `EmailChangeRequested`, `EmailChanged`, `UserRegistered`, `UserAccountDeleted`, `WorkspaceCreated`, `WorkspaceDeleted`, `MemberInvited`, `MemberInviteReminderSent`, `MemberRemoved`, `MemberRoleChanged`, `InviteAccepted`, `MemberJoinedViaDomain`, `TeamSettingsUpdated`, `InviteLinkToggled`, `UserGroupCreated`, `UserGroupUpdated`, `UserGroupDeleted`, `UserGroupArchived`, `UserGroupRestored`, `UserGroupMemberAdded`, `UserGroupMemberRemoved`, `UserGroupCreditCapUpdated`, `UserGroupVisibilityUpdated`, `SSOLogin`, `SSOUserProvisioned`, `SSOConfigCreated`, `SSOUserAutoAddedToTeam`, `SSODomainRegistrationCloned`, `AssetCreated`, `AssetUpdated`, `AssetDeleted`, `AssetDownloaded`, `AssetShared`, `AssetUnshared`, `CommentCreated`, `CommentEdited`, `CommentDeleted`, `CommentAgentCallRun`, `CommentRemovedByModerator`, `CommentRestoredByModerator`, `CommentRemovalReasonChanged`, `PermissionGranted`, `PermissionUpdated`, `PermissionRevoked`, `PermissionAccepted`, `SubscriptionCancelled`, `SubscriptionReactivatedWithOffer`, `SubscriptionPlanSwitched`, `CreditsTransferred`, `SeatsTransferred`, `SessionShared`, `SessionUnshared`, `SessionMadePrivateByAdmin`, `VideoProjectShared`, `VideoProjectUnshared`, `BrandKitShared`, `BrandKitUnshared`, `AgentCustomSkillCreated`, `AgentCustomSkillDeleted`, `AgentCustomSkillShared`, `AgentCustomSkillUnshared`, `AgentSessionShared`, `AgentSessionUnshared`, `AgentConnectorLinkTokenCreated`, `AgentConnectorConnected`, `AgentConnectorDisconnected`, `AgentConnectorAssetExported`, `AgentConnectorSessionEnabled`, `AgentConnectorSessionDisabled`, `GenerationCreated`, `StudioSessionOpened`, `AppStudioAiRunOpened`, `AppStudioConnectorRunOpened`, `AppStudioAppCreated`, `AppStudioAppPublished`, `AppStudioAppVisibilityChanged`, `AppStudioAppRenamed`, `AppStudioAppDeleted`, `AppStudioAppCoOwnerChanged`, `AppStudioAppSecretChanged`, `AppStudioAppRunwayAccessGranted`, `AppStudioAppRunwayAccessRevoked`, `AppStudioAppPinned`, `AppStudioAppUnpinned`, `AppStudioConnectorConnected`, `AppStudioConnectorDisconnected`, `AppStudioConnectorAppGranted`, `AppStudioConnectorAppRevoked`, `AppStudioConnectorPolicyChanged`, `AppStudioConnectorToolCalled`, `AccountLinkCreated`, `AccountLinkDeleted`, `AdConnectionAuthorizationStarted`, `AdConnectionConnected`, `AdAccountSelectionUpdated`, `AdAccountSyncRequested`, `AdConnectionDisconnected`, `AdWorkspaceOnboardingUpdated`, `AdCreativeReviewSubmitted`, `AdCreativeReviewCancelled`, `AdCreativeReviewDecided`, `AdCreativeApprovalRevoked`, `AdCreativeArchived`, `AdCreativeUnarchived`, `AdCreativeCopyUpdated`, `AdPublishBatchQueued`, `AdPublishBatchCancelled`, `AdPublishBatchRetried`, `AdStatusChanged`, `AdCampaignSetupDrafted`, `AdCampaignSetupDiscarded`, `AdCampaignSetupConfirmed`, `AdCampaignSetupCancelled`, `AdCampaignSetupRetried`, `OrganizationSettingsUpdated`, `OrganizationDisabledModelsUpdated`, `OrganizationAgentSandboxUpdated`, `OrganizationApiAccountReleased`, `OrganizationApiAccountMemberInvited`, `OrganizationApiAccountMemberRoleChanged`, `OrganizationApiAccountMemberRemoved`, `WorkspaceCountryLockUpdated`, `WorkspaceTagCreated`, `WorkspaceTagUpdated`, `WorkspaceTagDeleted`, `WorkspaceTagAssigned`, `WorkspaceTagUnassigned`, `MeteredBillingConfigUpdated`, `MeteredBillingRefillTriggered`, `MeteredBillingRetryTriggered`, `EnterpriseSpendCapEnforcementUpdated`, `OnboardingBonusGranted`, `PromotionCreditsGranted`, `CreditsGranted`, `SpendCapAmountChanged`, `AwsMarketplaceEnterpriseSubscriptionLinked`.
+	// Actions Restrict results to these audit log actions, as a comma-separated list of up to 50 actions. Allowed values: `AgentArtifactCommentCreated`, `AgentArtifactCommentUpdated`, `AgentArtifactCommentDeleted`, `AgentArtifactCreated`, `AgentArtifactVersionSaved`, `AgentArtifactSessionAttached`, `AgentArtifactSessionDetached`, `UserLogin`, `PasswordChanged`, `EmailChangeRequested`, `EmailChanged`, `UserRegistered`, `UserAccountDeleted`, `WorkspaceCreated`, `WorkspaceDeleted`, `MemberInvited`, `MemberInviteReminderSent`, `MemberRemoved`, `MemberRoleChanged`, `InviteAccepted`, `MemberJoinedViaDomain`, `TeamSettingsUpdated`, `InviteLinkToggled`, `UserGroupCreated`, `UserGroupUpdated`, `UserGroupDeleted`, `UserGroupArchived`, `UserGroupRestored`, `UserGroupMemberAdded`, `UserGroupMemberRemoved`, `UserGroupCreditCapUpdated`, `UserGroupVisibilityUpdated`, `SSOLogin`, `SSOUserProvisioned`, `SSOConfigCreated`, `SSOUserAutoAddedToTeam`, `SSODomainRegistrationCloned`, `AssetCreated`, `AssetUpdated`, `AssetDeleted`, `AssetDownloaded`, `AssetShared`, `AssetUnshared`, `CommentCreated`, `CommentEdited`, `CommentDeleted`, `CommentAgentCallRun`, `CommentRemovedByModerator`, `CommentRestoredByModerator`, `CommentRemovalReasonChanged`, `PermissionGranted`, `PermissionUpdated`, `PermissionRevoked`, `PermissionAccepted`, `SubscriptionCancelled`, `SubscriptionReactivatedWithOffer`, `SubscriptionPlanSwitched`, `CreditsTransferred`, `SeatsTransferred`, `SessionShared`, `SessionUnshared`, `SessionMadePrivateByAdmin`, `VideoProjectShared`, `VideoProjectUnshared`, `BrandKitShared`, `BrandKitUnshared`, `WorkflowShared`, `WorkflowUnshared`, `WorkflowSharedPublicly`, `WorkflowUnsharedPublicly`, `WorkflowPublished`, `WorkflowDeleted`, `AgentCustomSkillCreated`, `AgentCustomSkillDeleted`, `AgentCustomSkillShared`, `AgentCustomSkillUnshared`, `AgentSessionShared`, `AgentSessionUnshared`, `AgentActionApproved`, `AgentActionRejected`, `AgentConnectorLinkTokenCreated`, `AgentConnectorConnected`, `AgentConnectorDisconnected`, `AgentConnectorAssetExported`, `AgentConnectorSessionEnabled`, `AgentConnectorSessionDisabled`, `GenerationCreated`, `StudioSessionOpened`, `AppStudioAiRunOpened`, `AppStudioConnectorRunOpened`, `AppStudioAppCreated`, `AppStudioAppPublished`, `AppStudioAppVisibilityChanged`, `AppStudioAppRenamed`, `AppStudioAppDeleted`, `AppStudioAppCoOwnerChanged`, `AppStudioAppSecretChanged`, `AppStudioAppRunwayAccessGranted`, `AppStudioAppRunwayAccessRevoked`, `AppStudioAppPinned`, `AppStudioAppUnpinned`, `AppStudioConnectorConnected`, `AppStudioConnectorDisconnected`, `AppStudioConnectorAppGranted`, `AppStudioConnectorAppRevoked`, `AppStudioConnectorPolicyChanged`, `AppStudioConnectorToolCalled`, `AccountLinkCreated`, `AccountLinkDeleted`, `AdConnectionAuthorizationStarted`, `AdConnectionConnected`, `AdAccountSelectionUpdated`, `AdAccountSyncRequested`, `AdConnectionDisconnected`, `AdWorkspaceOnboardingUpdated`, `AdCreativeReviewSubmitted`, `AdCreativeReviewCancelled`, `AdCreativeReviewDecided`, `AdCreativeApprovalRevoked`, `AdCreativeArchived`, `AdCreativeUnarchived`, `AdCreativeCopyUpdated`, `AdPublishBatchQueued`, `AdPublishBatchCancelled`, `AdPublishBatchRetried`, `AdStatusChanged`, `AdCampaignSetupDrafted`, `AdCampaignSetupDiscarded`, `AdCampaignSetupConfirmed`, `AdCampaignSetupCancelled`, `AdCampaignSetupRetried`, `OrganizationSettingsUpdated`, `OrganizationDisabledModelsUpdated`, `OrganizationAgentSandboxUpdated`, `OrganizationApiAccountReleased`, `OrganizationApiAccountMemberInvited`, `OrganizationApiAccountMemberRoleChanged`, `OrganizationApiAccountMemberRemoved`, `WorkspaceCountryLockUpdated`, `WorkspaceTagCreated`, `WorkspaceTagUpdated`, `WorkspaceTagDeleted`, `WorkspaceTagAssigned`, `WorkspaceTagUnassigned`, `MeteredBillingConfigUpdated`, `MeteredBillingRefillTriggered`, `MeteredBillingRetryTriggered`, `EnterpriseSpendCapEnforcementUpdated`, `OnboardingBonusGranted`, `PromotionCreditsGranted`, `CreditsGranted`, `SpendCapAmountChanged`, `AwsMarketplaceEnterpriseSubscriptionLinked`.
 	Actions *string `form:"actions,omitempty" json:"actions,omitempty"`
 
 	// ActorEmails Restrict results to entries performed by the users with these emails, as a comma-separated list of up to 50 emails.
@@ -44194,6 +45036,34 @@ type PostV1SoundEffectJSONBody2 struct {
 // PostV1SoundEffectJSONBody2Model defines parameters for PostV1SoundEffect.
 type PostV1SoundEffectJSONBody2Model string
 
+// PostV1SoundEffectJSONBody3 defines parameters for PostV1SoundEffect.
+type PostV1SoundEffectJSONBody3 struct {
+	// Duration The duration of the generated audio in seconds.
+	Duration float64 `json:"duration"`
+
+	// Format The format of the generated audio.
+	Format *PostV1SoundEffectJSONBody3Format `json:"format,omitempty"`
+	Model  PostV1SoundEffectJSONBody3Model   `json:"model"`
+
+	// NegativePrompt Sounds to avoid in the generated audio.
+	NegativePrompt *string `json:"negativePrompt,omitempty"`
+
+	// NumVariants The number of audio variations to generate.
+	NumVariants *int `json:"numVariants,omitempty"`
+
+	// PromptText A description of the sound effects to generate.
+	PromptText string `json:"promptText"`
+
+	// Seed A seed for reproducible generation.
+	Seed *int `json:"seed,omitempty"`
+}
+
+// PostV1SoundEffectJSONBody3Format defines parameters for PostV1SoundEffect.
+type PostV1SoundEffectJSONBody3Format string
+
+// PostV1SoundEffectJSONBody3Model defines parameters for PostV1SoundEffect.
+type PostV1SoundEffectJSONBody3Model string
+
 // PostV1SoundEffect400JSONResponseBodyIssuesPath0 defines parameters for PostV1SoundEffect.
 type PostV1SoundEffect400JSONResponseBodyIssuesPath0 = string
 
@@ -46193,16 +47063,24 @@ type PostV1TextToImageJSONBody_28_ReferenceImages_Uri struct {
 
 // PostV1TextToImageJSONBody29 defines parameters for PostV1TextToImage.
 type PostV1TextToImageJSONBody29 struct {
-	Model PostV1TextToImageJSONBody29Model `json:"model"`
+	// Background Use `transparent` to return a PNG with an alpha channel, or `opaque` for a solid background. Omit it to let the model decide.
+	Background *PostV1TextToImageJSONBody29Background `json:"background,omitempty"`
+
+	// MaskUri A mask for editing part of the single reference image, the same size as that image. White (or painted, on a transparent mask) areas are edited and black areas are preserved. The mask must contain both. Mask edits render at 1K and are billed at the 1K price.
+	MaskUri *PostV1TextToImageJSONBody_29_MaskUri `json:"maskUri,omitempty"`
+	Model   PostV1TextToImageJSONBody29Model      `json:"model"`
 
 	// OutputCount The number of images to generate. Increasing this number will affect the number of credits consumed by the generation.
 	OutputCount *int `json:"outputCount,omitempty"`
 
+	// OutputFormat Defaults to `png`. Use `svg` for an editable design: text and shapes are SVG elements and illustrated parts are embedded images, so the design can be changed in a vector editor. `svg` makes one design per request at a 1K or 2K `ratio`, picks its own background, always uses `medium` thinking, is not available with `maskUri`, and is billed at a flat 24 credits.
+	OutputFormat *PostV1TextToImageJSONBody29OutputFormat `json:"outputFormat,omitempty"`
+
 	// PromptText A description of the image you want to generate, or of the changes to make to the reference images.
 	PromptText string `json:"promptText"`
 
-	// Ratio The resolution of the output image.
-	Ratio PostV1TextToImageJSONBody29Ratio `json:"ratio"`
+	// Ratio The resolution of the output image. Required unless `maskUri` is set; a mask edit keeps the shape of the image being edited and renders at 1K.
+	Ratio *PostV1TextToImageJSONBody29Ratio `json:"ratio,omitempty"`
 
 	// ReferenceImages Up to 14 images to edit, combine, or use as references for the output.
 	ReferenceImages *[]struct {
@@ -46217,8 +47095,28 @@ type PostV1TextToImageJSONBody29 struct {
 	ThinkingLevel *PostV1TextToImageJSONBody29ThinkingLevel `json:"thinkingLevel,omitempty"`
 }
 
+// PostV1TextToImageJSONBody29Background defines parameters for PostV1TextToImage.
+type PostV1TextToImageJSONBody29Background string
+
+// PostV1TextToImageJSONBody29MaskUri0 defines parameters for PostV1TextToImage.
+type PostV1TextToImageJSONBody29MaskUri0 = string
+
+// PostV1TextToImageJSONBody29MaskUri1 defines parameters for PostV1TextToImage.
+type PostV1TextToImageJSONBody29MaskUri1 = string
+
+// PostV1TextToImageJSONBody29MaskUri2 defines parameters for PostV1TextToImage.
+type PostV1TextToImageJSONBody29MaskUri2 = string
+
+// PostV1TextToImageJSONBody_29_MaskUri defines parameters for PostV1TextToImage.
+type PostV1TextToImageJSONBody_29_MaskUri struct {
+	union json.RawMessage
+}
+
 // PostV1TextToImageJSONBody29Model defines parameters for PostV1TextToImage.
 type PostV1TextToImageJSONBody29Model string
+
+// PostV1TextToImageJSONBody29OutputFormat defines parameters for PostV1TextToImage.
+type PostV1TextToImageJSONBody29OutputFormat string
 
 // PostV1TextToImageJSONBody29Ratio defines parameters for PostV1TextToImage.
 type PostV1TextToImageJSONBody29Ratio string
@@ -46239,6 +47137,37 @@ type PostV1TextToImageJSONBody_29_ReferenceImages_Uri struct {
 
 // PostV1TextToImageJSONBody29ThinkingLevel defines parameters for PostV1TextToImage.
 type PostV1TextToImageJSONBody29ThinkingLevel string
+
+// PostV1TextToImageJSONBody30 defines parameters for PostV1TextToImage.
+type PostV1TextToImageJSONBody30 struct {
+	Model PostV1TextToImageJSONBody30Model `json:"model"`
+
+	// PromptText Optional instructions describing which elements to separate. Omit to let the model choose the layers.
+	PromptText *string `json:"promptText,omitempty"`
+
+	// ReferenceImages The image to split into editable layers. Each layer is a transparent PNG, and its position on the image is returned in the completed task’s layers field. If the model returns only foreground layers, the first layer is this image as the full-canvas background, in its original format and without a position.
+	ReferenceImages []struct {
+		// Uri A HTTPS URL, Runway or data URI containing an encoded image. See [our docs](/assets/inputs#images) on image inputs for more information.
+		Uri PostV1TextToImageJSONBody_30_ReferenceImages_Uri `json:"uri"`
+	} `json:"referenceImages"`
+}
+
+// PostV1TextToImageJSONBody30Model defines parameters for PostV1TextToImage.
+type PostV1TextToImageJSONBody30Model string
+
+// PostV1TextToImageJSONBody30ReferenceImagesUri0 defines parameters for PostV1TextToImage.
+type PostV1TextToImageJSONBody30ReferenceImagesUri0 = string
+
+// PostV1TextToImageJSONBody30ReferenceImagesUri1 defines parameters for PostV1TextToImage.
+type PostV1TextToImageJSONBody30ReferenceImagesUri1 = string
+
+// PostV1TextToImageJSONBody30ReferenceImagesUri2 defines parameters for PostV1TextToImage.
+type PostV1TextToImageJSONBody30ReferenceImagesUri2 = string
+
+// PostV1TextToImageJSONBody_30_ReferenceImages_Uri defines parameters for PostV1TextToImage.
+type PostV1TextToImageJSONBody_30_ReferenceImages_Uri struct {
+	union json.RawMessage
+}
 
 // PostV1TextToImage400JSONResponseBodyIssuesPath0 defines parameters for PostV1TextToImage.
 type PostV1TextToImage400JSONResponseBodyIssuesPath0 = string
@@ -47860,7 +48789,7 @@ type PostV1TextToVideoJSONBody12 struct {
 	// Bitrate Bitrate of the output video. `high` keeps more detail with fewer compression artifacts, at a larger file size. Defaults to `standard`.
 	Bitrate *PostV1TextToVideoJSONBody12Bitrate `json:"bitrate,omitempty"`
 
-	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front; unused credits are refunded after the generation finishes.
+	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front, except a Seedance 2.5 `edit`, which is billed on its source clip's length; unused credits are refunded after the generation finishes.
 	Duration *PostV1TextToVideoJSONBody_12_Duration `json:"duration,omitempty"`
 	Model    PostV1TextToVideoJSONBody12Model       `json:"model"`
 
@@ -47972,7 +48901,7 @@ type PostV1TextToVideoJSONBody13 struct {
 	// Bitrate Bitrate of the output video. `high` keeps more detail with fewer compression artifacts, at a larger file size. Defaults to `standard`.
 	Bitrate *PostV1TextToVideoJSONBody13Bitrate `json:"bitrate,omitempty"`
 
-	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front; unused credits are refunded after the generation finishes.
+	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front, except a Seedance 2.5 `edit`, which is billed on its source clip's length; unused credits are refunded after the generation finishes.
 	Duration *PostV1TextToVideoJSONBody_13_Duration `json:"duration,omitempty"`
 	Model    PostV1TextToVideoJSONBody13Model       `json:"model"`
 
@@ -48084,7 +49013,7 @@ type PostV1TextToVideoJSONBody14 struct {
 	// Bitrate Bitrate of the output video. `high` keeps more detail with fewer compression artifacts, at a larger file size. Defaults to `standard`.
 	Bitrate *PostV1TextToVideoJSONBody14Bitrate `json:"bitrate,omitempty"`
 
-	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front; unused credits are refunded after the generation finishes.
+	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front, except a Seedance 2.5 `edit`, which is billed on its source clip's length; unused credits are refunded after the generation finishes.
 	Duration *PostV1TextToVideoJSONBody_14_Duration `json:"duration,omitempty"`
 	Model    PostV1TextToVideoJSONBody14Model       `json:"model"`
 
@@ -48560,17 +49489,20 @@ type PostV1TextToVideoJSONBody21 struct {
 	// Audio Whether to generate audio for the video. Defaults to `true`.
 	Audio *bool `json:"audio,omitempty"`
 
-	// Draft Generate a cheap 480p preview instead of a full-quality video. The returned task ID can later be enhanced to a 1080p video with the same content by passing it as `draftTaskId` to `text_to_video`. Drafts can be enhanced within 14 days of creation. Defaults to false.
+	// Draft Generate a cheap 480p preview instead of a full-quality video. The returned task ID can later be enhanced to a 1080p or 4K video with the same content by passing it as `draftTaskId` to `text_to_video`. Drafts can be enhanced within 14 days of creation. Defaults to false.
 	Draft *bool `json:"draft,omitempty"`
 
-	// DraftTaskId The ID of a succeeded draft task to enhance to 1080p. The draft is regenerated with its original prompt, references, and settings, so no other generation fields may be provided.
+	// DraftTaskId The ID of a succeeded draft task to enhance to 1080p or 4K. The draft is regenerated with its original prompt, references, and settings; only `enhanceResolution` and `outputFormat` may be provided alongside `draftTaskId`.
 	DraftTaskId *openapi_types.UUID `json:"draftTaskId,omitempty"`
 
-	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front; unused credits are refunded after the generation finishes. Defaults to 5.
+	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front, except a Seedance 2.5 `edit`, which is billed on its source clip's length; unused credits are refunded after the generation finishes. Defaults to 5.
 	Duration *PostV1TextToVideoJSONBody_21_Duration `json:"duration,omitempty"`
-	Model    PostV1TextToVideoJSONBody21Model       `json:"model"`
 
-	// OutputFormat Container for the output video. `mov` keeps high colour precision for grading and compositing. Defaults to `mp4`. Draft mode only supports `mp4`.
+	// EnhanceResolution Target resolution when enhancing a draft with `draftTaskId` (`1080p` or `4k`). Defaults to `1080p`. Only valid when `draftTaskId` is provided; use `ratio` for new generations.
+	EnhanceResolution *PostV1TextToVideoJSONBody21EnhanceResolution `json:"enhanceResolution,omitempty"`
+	Model             PostV1TextToVideoJSONBody21Model              `json:"model"`
+
+	// OutputFormat Container for the output video. `mov` keeps high colour precision for grading and compositing. Defaults to `mp4`. Draft previews only support `mp4`; enhanced drafts (`draftTaskId`) support both `mp4` and `mov`.
 	OutputFormat *PostV1TextToVideoJSONBody21OutputFormat `json:"outputFormat,omitempty"`
 
 	// PromptText An optional text prompt up to 15000 characters describing what should appear in the output.
@@ -48615,6 +49547,9 @@ type PostV1TextToVideoJSONBody21Duration1 string
 type PostV1TextToVideoJSONBody_21_Duration struct {
 	union json.RawMessage
 }
+
+// PostV1TextToVideoJSONBody21EnhanceResolution defines parameters for PostV1TextToVideo.
+type PostV1TextToVideoJSONBody21EnhanceResolution string
 
 // PostV1TextToVideoJSONBody21Model defines parameters for PostV1TextToVideo.
 type PostV1TextToVideoJSONBody21Model string
@@ -49035,7 +49970,7 @@ type PostV1TextToVideoJSONBody28 struct {
 	// Audio Whether to generate audio for the video. Defaults to `true`.
 	Audio *bool `json:"audio,omitempty"`
 
-	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front; unused credits are refunded after the generation finishes. Defaults to 5.
+	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front, except a Seedance 2.5 `edit`, which is billed on its source clip's length; unused credits are refunded after the generation finishes. Defaults to 5.
 	Duration *PostV1TextToVideoJSONBody_28_Duration `json:"duration,omitempty"`
 	Model    PostV1TextToVideoJSONBody28Model       `json:"model"`
 
@@ -49326,6 +50261,146 @@ type PostV1TextToVideoJSONBody_30_References_Uri struct {
 	union json.RawMessage
 }
 
+// PostV1TextToVideoJSONBody31 defines parameters for PostV1TextToVideo.
+type PostV1TextToVideoJSONBody31 struct {
+	// Draft Generate a 480p preview instead of a 1080p video. The returned task ID can later be enhanced to a 1080p video with the same content by passing it as `draftTaskId` to `text_to_video`. Drafts can be enhanced within 14 days of creation. Defaults to false.
+	Draft *bool `json:"draft,omitempty"`
+
+	// DraftTaskId The ID of a succeeded draft task to enhance to 1080p. The draft is regenerated with its original prompt, frames, and settings, so no other generation fields may be provided.
+	DraftTaskId *openapi_types.UUID `json:"draftTaskId,omitempty"`
+
+	// Duration The duration of the output video in seconds (3–45), or `"auto"` to let the model recognize the duration from the prompt (defaulting to 30 seconds if unrecognized). `"auto"` reserves the 45-second maximum up front and refunds unused credits after completion.
+	Duration *PostV1TextToVideoJSONBody_31_Duration `json:"duration,omitempty"`
+	Model    PostV1TextToVideoJSONBody31Model       `json:"model"`
+
+	// PromptText A text prompt describing what should happen in the video.
+	PromptText *string `json:"promptText,omitempty"`
+
+	// Ratio The resolution of the output video, as `<width>:<height>`, or `auto_480p` / `auto_1080p` to let the model infer the aspect ratio from the prompt (falling back to `16:9`). 480p ratios generate a draft preview; defaults to `1920:1080`.
+	Ratio *PostV1TextToVideoJSONBody31Ratio `json:"ratio,omitempty"`
+}
+
+// PostV1TextToVideoJSONBody31Duration0 defines parameters for PostV1TextToVideo.
+type PostV1TextToVideoJSONBody31Duration0 = int
+
+// PostV1TextToVideoJSONBody31Duration1 defines parameters for PostV1TextToVideo.
+type PostV1TextToVideoJSONBody31Duration1 string
+
+// PostV1TextToVideoJSONBody_31_Duration defines parameters for PostV1TextToVideo.
+type PostV1TextToVideoJSONBody_31_Duration struct {
+	union json.RawMessage
+}
+
+// PostV1TextToVideoJSONBody31Model defines parameters for PostV1TextToVideo.
+type PostV1TextToVideoJSONBody31Model string
+
+// PostV1TextToVideoJSONBody31Ratio defines parameters for PostV1TextToVideo.
+type PostV1TextToVideoJSONBody31Ratio string
+
+// PostV1TextToVideoJSONBody32 defines parameters for PostV1TextToVideo.
+type PostV1TextToVideoJSONBody32 struct {
+	// Audio Whether to generate synchronized native audio with the video.
+	Audio *bool `json:"audio,omitempty"`
+
+	// Duration The number of seconds of duration for the output video.
+	Duration *int                             `json:"duration,omitempty"`
+	Model    PostV1TextToVideoJSONBody32Model `json:"model"`
+
+	// PromptText A non-empty text prompt describing what should appear in the output. Refer to reference assets as @Image1, @Video1, or @Audio1 (or @<tag> for tagged image references).
+	PromptText string `json:"promptText"`
+
+	// Ratio The aspect ratio of the output video. Use `auto` only when supplying at least one image or video reference.
+	Ratio *PostV1TextToVideoJSONBody32Ratio `json:"ratio,omitempty"`
+
+	// ReferenceAudio An optional array of audio references, each 3 to 30 seconds long (30 seconds combined). Requires at least one image or video reference.
+	ReferenceAudio *[]struct {
+		Type PostV1TextToVideoJSONBody32ReferenceAudioType `json:"type"`
+
+		// Uri A HTTPS URL, Runway or data URI containing an encoded audio. See [our docs](/assets/inputs#audio) on audio inputs for more information.
+		Uri PostV1TextToVideoJSONBody_32_ReferenceAudio_Uri `json:"uri"`
+	} `json:"referenceAudio,omitempty"`
+
+	// ReferenceVideos An optional array of MP4 or MOV video references, each 3 to 30 seconds long (30 seconds combined). Reference video seconds are billed at the output resolution rate. See [our docs](/assets/inputs#videos) on video inputs for more information.
+	ReferenceVideos *[]struct {
+		Type PostV1TextToVideoJSONBody32ReferenceVideosType `json:"type"`
+
+		// Uri A HTTPS URL, Runway or data URI containing an encoded video. See [our docs](/assets/inputs#videos) on video inputs for more information.
+		Uri PostV1TextToVideoJSONBody_32_ReferenceVideos_Uri `json:"uri"`
+	} `json:"referenceVideos,omitempty"`
+
+	// References Images of characters, objects, or styles to reference in the video (up to 30). Address them in `promptText` as `@Image1`, `@Image2`, or `@<tag>` when a tag is supplied. See [our docs](/assets/inputs#images) on image inputs for more information.
+	References *[]struct {
+		// Tag A tag to identify the reference image, so the prompt can mention it as `@tag`. Must be 3-16 characters, start with a letter, and use only letters, digits, and underscores.
+		Tag *string `json:"tag,omitempty"`
+
+		// Uri A HTTPS URL, Runway or data URI containing an encoded image. See [our docs](/assets/inputs#images) on image inputs for more information.
+		Uri PostV1TextToVideoJSONBody_32_References_Uri `json:"uri"`
+	} `json:"references,omitempty"`
+
+	// Resolution The output video resolution.
+	Resolution *PostV1TextToVideoJSONBody32Resolution `json:"resolution,omitempty"`
+
+	// Seed If unspecified, a random seed is chosen. Using the same seed for an identical request produces similar results.
+	Seed *int `json:"seed,omitempty"`
+}
+
+// PostV1TextToVideoJSONBody32Model defines parameters for PostV1TextToVideo.
+type PostV1TextToVideoJSONBody32Model string
+
+// PostV1TextToVideoJSONBody32Ratio defines parameters for PostV1TextToVideo.
+type PostV1TextToVideoJSONBody32Ratio string
+
+// PostV1TextToVideoJSONBody32ReferenceAudioType defines parameters for PostV1TextToVideo.
+type PostV1TextToVideoJSONBody32ReferenceAudioType string
+
+// PostV1TextToVideoJSONBody32ReferenceAudioUri0 defines parameters for PostV1TextToVideo.
+type PostV1TextToVideoJSONBody32ReferenceAudioUri0 = string
+
+// PostV1TextToVideoJSONBody32ReferenceAudioUri1 defines parameters for PostV1TextToVideo.
+type PostV1TextToVideoJSONBody32ReferenceAudioUri1 = string
+
+// PostV1TextToVideoJSONBody32ReferenceAudioUri2 defines parameters for PostV1TextToVideo.
+type PostV1TextToVideoJSONBody32ReferenceAudioUri2 = string
+
+// PostV1TextToVideoJSONBody_32_ReferenceAudio_Uri defines parameters for PostV1TextToVideo.
+type PostV1TextToVideoJSONBody_32_ReferenceAudio_Uri struct {
+	union json.RawMessage
+}
+
+// PostV1TextToVideoJSONBody32ReferenceVideosType defines parameters for PostV1TextToVideo.
+type PostV1TextToVideoJSONBody32ReferenceVideosType string
+
+// PostV1TextToVideoJSONBody32ReferenceVideosUri0 defines parameters for PostV1TextToVideo.
+type PostV1TextToVideoJSONBody32ReferenceVideosUri0 = string
+
+// PostV1TextToVideoJSONBody32ReferenceVideosUri1 defines parameters for PostV1TextToVideo.
+type PostV1TextToVideoJSONBody32ReferenceVideosUri1 = string
+
+// PostV1TextToVideoJSONBody32ReferenceVideosUri2 defines parameters for PostV1TextToVideo.
+type PostV1TextToVideoJSONBody32ReferenceVideosUri2 = string
+
+// PostV1TextToVideoJSONBody_32_ReferenceVideos_Uri defines parameters for PostV1TextToVideo.
+type PostV1TextToVideoJSONBody_32_ReferenceVideos_Uri struct {
+	union json.RawMessage
+}
+
+// PostV1TextToVideoJSONBody32ReferencesUri0 defines parameters for PostV1TextToVideo.
+type PostV1TextToVideoJSONBody32ReferencesUri0 = string
+
+// PostV1TextToVideoJSONBody32ReferencesUri1 defines parameters for PostV1TextToVideo.
+type PostV1TextToVideoJSONBody32ReferencesUri1 = string
+
+// PostV1TextToVideoJSONBody32ReferencesUri2 defines parameters for PostV1TextToVideo.
+type PostV1TextToVideoJSONBody32ReferencesUri2 = string
+
+// PostV1TextToVideoJSONBody_32_References_Uri defines parameters for PostV1TextToVideo.
+type PostV1TextToVideoJSONBody_32_References_Uri struct {
+	union json.RawMessage
+}
+
+// PostV1TextToVideoJSONBody32Resolution defines parameters for PostV1TextToVideo.
+type PostV1TextToVideoJSONBody32Resolution string
+
 // PostV1TextToVideo400JSONResponseBodyIssuesPath0 defines parameters for PostV1TextToVideo.
 type PostV1TextToVideo400JSONResponseBodyIssuesPath0 = string
 
@@ -49570,6 +50645,53 @@ type PostV1VideoToAudioJSONBody1VideoUri2 = string
 
 // PostV1VideoToAudioJSONBody_1_VideoUri defines parameters for PostV1VideoToAudio.
 type PostV1VideoToAudioJSONBody_1_VideoUri struct {
+	union json.RawMessage
+}
+
+// PostV1VideoToAudioJSONBody2 defines parameters for PostV1VideoToAudio.
+type PostV1VideoToAudioJSONBody2 struct {
+	Duration float64 `json:"duration"`
+
+	// Format The format of the generated audio.
+	Format *PostV1VideoToAudioJSONBody2Format `json:"format,omitempty"`
+	Model  PostV1VideoToAudioJSONBody2Model   `json:"model"`
+
+	// NegativePrompt Sounds to avoid in the generated audio.
+	NegativePrompt *string `json:"negativePrompt,omitempty"`
+
+	// NumVariants The number of audio variations to generate.
+	NumVariants *int `json:"numVariants,omitempty"`
+
+	// PreserveSpeech Whether to preserve dialogue from the input video. Disabling this does not guarantee speech-free output.
+	PreserveSpeech *bool `json:"preserveSpeech,omitempty"`
+
+	// PromptText A description of the sound effects to generate.
+	PromptText *string `json:"promptText,omitempty"`
+
+	// Seed A seed for reproducible generation.
+	Seed *int `json:"seed,omitempty"`
+
+	// VideoUri The video to generate synchronized sound effects for. The output is audio only.
+	VideoUri PostV1VideoToAudioJSONBody_2_VideoUri `json:"videoUri"`
+}
+
+// PostV1VideoToAudioJSONBody2Format defines parameters for PostV1VideoToAudio.
+type PostV1VideoToAudioJSONBody2Format string
+
+// PostV1VideoToAudioJSONBody2Model defines parameters for PostV1VideoToAudio.
+type PostV1VideoToAudioJSONBody2Model string
+
+// PostV1VideoToAudioJSONBody2VideoUri0 defines parameters for PostV1VideoToAudio.
+type PostV1VideoToAudioJSONBody2VideoUri0 = string
+
+// PostV1VideoToAudioJSONBody2VideoUri1 defines parameters for PostV1VideoToAudio.
+type PostV1VideoToAudioJSONBody2VideoUri1 = string
+
+// PostV1VideoToAudioJSONBody2VideoUri2 defines parameters for PostV1VideoToAudio.
+type PostV1VideoToAudioJSONBody2VideoUri2 = string
+
+// PostV1VideoToAudioJSONBody_2_VideoUri defines parameters for PostV1VideoToAudio.
+type PostV1VideoToAudioJSONBody_2_VideoUri struct {
 	union json.RawMessage
 }
 
@@ -50446,7 +51568,7 @@ type PostV1VideoToVideoJSONBody5 struct {
 	// Bitrate Bitrate of the output video. `high` keeps more detail with fewer compression artifacts, at a larger file size. Defaults to `standard`.
 	Bitrate *PostV1VideoToVideoJSONBody5Bitrate `json:"bitrate,omitempty"`
 
-	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front; unused credits are refunded after the generation finishes.
+	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front, except a Seedance 2.5 `edit`, which is billed on its source clip's length; unused credits are refunded after the generation finishes.
 	Duration *PostV1VideoToVideoJSONBody_5_Duration `json:"duration,omitempty"`
 	Model    PostV1VideoToVideoJSONBody5Model       `json:"model"`
 
@@ -50575,7 +51697,7 @@ type PostV1VideoToVideoJSONBody6 struct {
 	// Bitrate Bitrate of the output video. `high` keeps more detail with fewer compression artifacts, at a larger file size. Defaults to `standard`.
 	Bitrate *PostV1VideoToVideoJSONBody6Bitrate `json:"bitrate,omitempty"`
 
-	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front; unused credits are refunded after the generation finishes.
+	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front, except a Seedance 2.5 `edit`, which is billed on its source clip's length; unused credits are refunded after the generation finishes.
 	Duration *PostV1VideoToVideoJSONBody_6_Duration `json:"duration,omitempty"`
 	Model    PostV1VideoToVideoJSONBody6Model       `json:"model"`
 
@@ -50704,7 +51826,7 @@ type PostV1VideoToVideoJSONBody7 struct {
 	// Bitrate Bitrate of the output video. `high` keeps more detail with fewer compression artifacts, at a larger file size. Defaults to `standard`.
 	Bitrate *PostV1VideoToVideoJSONBody7Bitrate `json:"bitrate,omitempty"`
 
-	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front; unused credits are refunded after the generation finishes.
+	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front, except a Seedance 2.5 `edit`, which is billed on its source clip's length; unused credits are refunded after the generation finishes.
 	Duration *PostV1VideoToVideoJSONBody_7_Duration `json:"duration,omitempty"`
 	Model    PostV1VideoToVideoJSONBody7Model       `json:"model"`
 
@@ -50951,17 +52073,17 @@ type PostV1VideoToVideoJSONBody10 struct {
 	// Audio Whether to generate audio for the video.
 	Audio *bool `json:"audio,omitempty"`
 
-	// Draft Generate a cheap 480p preview instead of a full-quality video. The returned task ID can later be enhanced to a 1080p video with the same content by passing it as `draftTaskId` to `text_to_video`. Drafts can be enhanced within 14 days of creation. Defaults to false.
+	// Draft Generate a cheap 480p preview instead of a full-quality video. The returned task ID can later be enhanced to a 1080p or 4K video with the same content by passing it as `draftTaskId` to `text_to_video`. Drafts can be enhanced within 14 days of creation. Defaults to false.
 	Draft *bool `json:"draft,omitempty"`
 
-	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front; unused credits are refunded after the generation finishes. Defaults to 5.
+	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front, except a Seedance 2.5 `edit`, which is billed on its source clip's length; unused credits are refunded after the generation finishes. Defaults to 5.
 	Duration *PostV1VideoToVideoJSONBody_10_Duration `json:"duration,omitempty"`
 
 	// Mode How the input video is used. `reference` (the default) generates a new video conditioned on the input video and accepts `duration` and `ratio`. `extend` continues the input video, requires `promptText`, and matches the input aspect ratio, so `ratio` may not be provided. `edit` modifies the input video in place, requires `promptText`, requires `duration: "auto"`, and does not accept `ratio`.
 	Mode  *PostV1VideoToVideoJSONBody10Mode `json:"mode,omitempty"`
 	Model PostV1VideoToVideoJSONBody10Model `json:"model"`
 
-	// OutputFormat Container for the output video. `mov` keeps high colour precision for grading and compositing. Defaults to `mp4`. Draft mode only supports `mp4`.
+	// OutputFormat Container for the output video. `mov` keeps high colour precision for grading and compositing. Defaults to `mp4`. Draft previews only support `mp4`; enhanced drafts (`draftTaskId`) support both `mp4` and `mov`.
 	OutputFormat *PostV1VideoToVideoJSONBody10OutputFormat `json:"outputFormat,omitempty"`
 
 	// PromptText An optional text prompt up to 15000 characters describing what should appear in the output.
@@ -51533,7 +52655,7 @@ type PostV1VideoToVideoJSONBody16 struct {
 	// Audio Whether to generate audio for the video.
 	Audio *bool `json:"audio,omitempty"`
 
-	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front; unused credits are refunded after the generation finishes. Defaults to 5.
+	// Duration Seconds of video to generate, or `auto` to let the model choose. `auto` is billed at the variant maximum up front, except a Seedance 2.5 `edit`, which is billed on its source clip's length; unused credits are refunded after the generation finishes. Defaults to 5.
 	Duration *PostV1VideoToVideoJSONBody_16_Duration `json:"duration,omitempty"`
 
 	// Mode How the input video is used. `reference` (the default) generates a new video conditioned on the input video and accepts `duration` and `ratio`. `extend` continues the input video, requires `promptText`, and matches the input aspect ratio, so `ratio` may not be provided. `edit` modifies the input video in place, requires `promptText`, requires `duration: "auto"`, and does not accept `ratio`.
@@ -51892,6 +53014,127 @@ type PostV1VideoToVideoJSONBody18ReferencesUri2 = string
 type PostV1VideoToVideoJSONBody_18_References_Uri struct {
 	union json.RawMessage
 }
+
+// PostV1VideoToVideoJSONBody19 defines parameters for PostV1VideoToVideo.
+type PostV1VideoToVideoJSONBody19 struct {
+	// Audio Whether to generate synchronized native audio with the video.
+	Audio *bool `json:"audio,omitempty"`
+
+	// Duration The number of seconds of duration for the output video.
+	Duration *int                              `json:"duration,omitempty"`
+	Model    PostV1VideoToVideoJSONBody19Model `json:"model"`
+
+	// PromptText A non-empty text prompt describing what should appear in the output. Refer to reference assets as @Image1, @Video1, or @Audio1 (or @<tag> for tagged image references).
+	PromptText string `json:"promptText"`
+
+	// PromptVideo The primary MP4 or MOV reference video (3–30 seconds). Combined with any additional `referenceVideos`, total reference video duration must not exceed 30 seconds. Reference video seconds are billed at the output resolution rate.
+	PromptVideo PostV1VideoToVideoJSONBody_19_PromptVideo `json:"promptVideo"`
+
+	// Ratio The aspect ratio of the output video, or `auto` to let the model choose framing from the references.
+	Ratio *PostV1VideoToVideoJSONBody19Ratio `json:"ratio,omitempty"`
+
+	// ReferenceAudio An optional array of audio references, each 3 to 30 seconds long (30 seconds combined). Requires at least one image or video reference.
+	ReferenceAudio *[]struct {
+		Type PostV1VideoToVideoJSONBody19ReferenceAudioType `json:"type"`
+
+		// Uri A HTTPS URL, Runway or data URI containing an encoded audio. See [our docs](/assets/inputs#audio) on audio inputs for more information.
+		Uri PostV1VideoToVideoJSONBody_19_ReferenceAudio_Uri `json:"uri"`
+	} `json:"referenceAudio,omitempty"`
+
+	// ReferenceVideos An optional array of MP4 or MOV video references, each 3 to 30 seconds long (30 seconds combined). Reference video seconds are billed at the output resolution rate. See [our docs](/assets/inputs#videos) on video inputs for more information.
+	ReferenceVideos *[]struct {
+		Type PostV1VideoToVideoJSONBody19ReferenceVideosType `json:"type"`
+
+		// Uri A HTTPS URL, Runway or data URI containing an encoded video. See [our docs](/assets/inputs#videos) on video inputs for more information.
+		Uri PostV1VideoToVideoJSONBody_19_ReferenceVideos_Uri `json:"uri"`
+	} `json:"referenceVideos,omitempty"`
+
+	// References Images of characters, objects, or styles to reference in the video (up to 30). Address them in `promptText` as `@Image1`, `@Image2`, or `@<tag>` when a tag is supplied. See [our docs](/assets/inputs#images) on image inputs for more information.
+	References *[]struct {
+		// Tag A tag to identify the reference image, so the prompt can mention it as `@tag`. Must be 3-16 characters, start with a letter, and use only letters, digits, and underscores.
+		Tag *string `json:"tag,omitempty"`
+
+		// Uri A HTTPS URL, Runway or data URI containing an encoded image. See [our docs](/assets/inputs#images) on image inputs for more information.
+		Uri PostV1VideoToVideoJSONBody_19_References_Uri `json:"uri"`
+	} `json:"references,omitempty"`
+
+	// Resolution The output video resolution.
+	Resolution *PostV1VideoToVideoJSONBody19Resolution `json:"resolution,omitempty"`
+
+	// Seed If unspecified, a random seed is chosen. Using the same seed for an identical request produces similar results.
+	Seed *int `json:"seed,omitempty"`
+}
+
+// PostV1VideoToVideoJSONBody19Model defines parameters for PostV1VideoToVideo.
+type PostV1VideoToVideoJSONBody19Model string
+
+// PostV1VideoToVideoJSONBody19PromptVideo0 defines parameters for PostV1VideoToVideo.
+type PostV1VideoToVideoJSONBody19PromptVideo0 = string
+
+// PostV1VideoToVideoJSONBody19PromptVideo1 defines parameters for PostV1VideoToVideo.
+type PostV1VideoToVideoJSONBody19PromptVideo1 = string
+
+// PostV1VideoToVideoJSONBody19PromptVideo2 defines parameters for PostV1VideoToVideo.
+type PostV1VideoToVideoJSONBody19PromptVideo2 = string
+
+// PostV1VideoToVideoJSONBody_19_PromptVideo defines parameters for PostV1VideoToVideo.
+type PostV1VideoToVideoJSONBody_19_PromptVideo struct {
+	union json.RawMessage
+}
+
+// PostV1VideoToVideoJSONBody19Ratio defines parameters for PostV1VideoToVideo.
+type PostV1VideoToVideoJSONBody19Ratio string
+
+// PostV1VideoToVideoJSONBody19ReferenceAudioType defines parameters for PostV1VideoToVideo.
+type PostV1VideoToVideoJSONBody19ReferenceAudioType string
+
+// PostV1VideoToVideoJSONBody19ReferenceAudioUri0 defines parameters for PostV1VideoToVideo.
+type PostV1VideoToVideoJSONBody19ReferenceAudioUri0 = string
+
+// PostV1VideoToVideoJSONBody19ReferenceAudioUri1 defines parameters for PostV1VideoToVideo.
+type PostV1VideoToVideoJSONBody19ReferenceAudioUri1 = string
+
+// PostV1VideoToVideoJSONBody19ReferenceAudioUri2 defines parameters for PostV1VideoToVideo.
+type PostV1VideoToVideoJSONBody19ReferenceAudioUri2 = string
+
+// PostV1VideoToVideoJSONBody_19_ReferenceAudio_Uri defines parameters for PostV1VideoToVideo.
+type PostV1VideoToVideoJSONBody_19_ReferenceAudio_Uri struct {
+	union json.RawMessage
+}
+
+// PostV1VideoToVideoJSONBody19ReferenceVideosType defines parameters for PostV1VideoToVideo.
+type PostV1VideoToVideoJSONBody19ReferenceVideosType string
+
+// PostV1VideoToVideoJSONBody19ReferenceVideosUri0 defines parameters for PostV1VideoToVideo.
+type PostV1VideoToVideoJSONBody19ReferenceVideosUri0 = string
+
+// PostV1VideoToVideoJSONBody19ReferenceVideosUri1 defines parameters for PostV1VideoToVideo.
+type PostV1VideoToVideoJSONBody19ReferenceVideosUri1 = string
+
+// PostV1VideoToVideoJSONBody19ReferenceVideosUri2 defines parameters for PostV1VideoToVideo.
+type PostV1VideoToVideoJSONBody19ReferenceVideosUri2 = string
+
+// PostV1VideoToVideoJSONBody_19_ReferenceVideos_Uri defines parameters for PostV1VideoToVideo.
+type PostV1VideoToVideoJSONBody_19_ReferenceVideos_Uri struct {
+	union json.RawMessage
+}
+
+// PostV1VideoToVideoJSONBody19ReferencesUri0 defines parameters for PostV1VideoToVideo.
+type PostV1VideoToVideoJSONBody19ReferencesUri0 = string
+
+// PostV1VideoToVideoJSONBody19ReferencesUri1 defines parameters for PostV1VideoToVideo.
+type PostV1VideoToVideoJSONBody19ReferencesUri1 = string
+
+// PostV1VideoToVideoJSONBody19ReferencesUri2 defines parameters for PostV1VideoToVideo.
+type PostV1VideoToVideoJSONBody19ReferencesUri2 = string
+
+// PostV1VideoToVideoJSONBody_19_References_Uri defines parameters for PostV1VideoToVideo.
+type PostV1VideoToVideoJSONBody_19_References_Uri struct {
+	union json.RawMessage
+}
+
+// PostV1VideoToVideoJSONBody19Resolution defines parameters for PostV1VideoToVideo.
+type PostV1VideoToVideoJSONBody19Resolution string
 
 // PostV1VideoToVideo400JSONResponseBodyIssuesPath0 defines parameters for PostV1VideoToVideo.
 type PostV1VideoToVideo400JSONResponseBodyIssuesPath0 = string
@@ -65562,6 +66805,58 @@ func (t *PostV1ImageToVideoJSONBody) MergePostV1ImageToVideoJSONBody31(v PostV1I
 	return err
 }
 
+// AsPostV1ImageToVideoJSONBody32 returns the union data inside the PostV1ImageToVideoJSONBody as a PostV1ImageToVideoJSONBody32
+func (t PostV1ImageToVideoJSONBody) AsPostV1ImageToVideoJSONBody32() (PostV1ImageToVideoJSONBody32, error) {
+	var body PostV1ImageToVideoJSONBody32
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToVideoJSONBody32 overwrites any union data inside the PostV1ImageToVideoJSONBody as the provided PostV1ImageToVideoJSONBody32
+func (t *PostV1ImageToVideoJSONBody) FromPostV1ImageToVideoJSONBody32(v PostV1ImageToVideoJSONBody32) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToVideoJSONBody32 performs a merge with any union data inside the PostV1ImageToVideoJSONBody, using the provided PostV1ImageToVideoJSONBody32
+func (t *PostV1ImageToVideoJSONBody) MergePostV1ImageToVideoJSONBody32(v PostV1ImageToVideoJSONBody32) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToVideoJSONBody33 returns the union data inside the PostV1ImageToVideoJSONBody as a PostV1ImageToVideoJSONBody33
+func (t PostV1ImageToVideoJSONBody) AsPostV1ImageToVideoJSONBody33() (PostV1ImageToVideoJSONBody33, error) {
+	var body PostV1ImageToVideoJSONBody33
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToVideoJSONBody33 overwrites any union data inside the PostV1ImageToVideoJSONBody as the provided PostV1ImageToVideoJSONBody33
+func (t *PostV1ImageToVideoJSONBody) FromPostV1ImageToVideoJSONBody33(v PostV1ImageToVideoJSONBody33) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToVideoJSONBody33 performs a merge with any union data inside the PostV1ImageToVideoJSONBody, using the provided PostV1ImageToVideoJSONBody33
+func (t *PostV1ImageToVideoJSONBody) MergePostV1ImageToVideoJSONBody33(v PostV1ImageToVideoJSONBody33) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
 func (t PostV1ImageToVideoJSONBody) MarshalJSON() ([]byte, error) {
 	b, err := t.union.MarshalJSON()
 	return b, err
@@ -76008,6 +77303,456 @@ func (t *PostV1ImageToVideoJSONBody_31_ReferenceVideos_Uri) UnmarshalJSON(b []by
 	return err
 }
 
+// AsPostV1ImageToVideoJSONBody32Duration0 returns the union data inside the PostV1ImageToVideoJSONBody_32_Duration as a PostV1ImageToVideoJSONBody32Duration0
+func (t PostV1ImageToVideoJSONBody_32_Duration) AsPostV1ImageToVideoJSONBody32Duration0() (PostV1ImageToVideoJSONBody32Duration0, error) {
+	var body PostV1ImageToVideoJSONBody32Duration0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToVideoJSONBody32Duration0 overwrites any union data inside the PostV1ImageToVideoJSONBody_32_Duration as the provided PostV1ImageToVideoJSONBody32Duration0
+func (t *PostV1ImageToVideoJSONBody_32_Duration) FromPostV1ImageToVideoJSONBody32Duration0(v PostV1ImageToVideoJSONBody32Duration0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToVideoJSONBody32Duration0 performs a merge with any union data inside the PostV1ImageToVideoJSONBody_32_Duration, using the provided PostV1ImageToVideoJSONBody32Duration0
+func (t *PostV1ImageToVideoJSONBody_32_Duration) MergePostV1ImageToVideoJSONBody32Duration0(v PostV1ImageToVideoJSONBody32Duration0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToVideoJSONBody32Duration1 returns the union data inside the PostV1ImageToVideoJSONBody_32_Duration as a PostV1ImageToVideoJSONBody32Duration1
+func (t PostV1ImageToVideoJSONBody_32_Duration) AsPostV1ImageToVideoJSONBody32Duration1() (PostV1ImageToVideoJSONBody32Duration1, error) {
+	var body PostV1ImageToVideoJSONBody32Duration1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToVideoJSONBody32Duration1 overwrites any union data inside the PostV1ImageToVideoJSONBody_32_Duration as the provided PostV1ImageToVideoJSONBody32Duration1
+func (t *PostV1ImageToVideoJSONBody_32_Duration) FromPostV1ImageToVideoJSONBody32Duration1(v PostV1ImageToVideoJSONBody32Duration1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToVideoJSONBody32Duration1 performs a merge with any union data inside the PostV1ImageToVideoJSONBody_32_Duration, using the provided PostV1ImageToVideoJSONBody32Duration1
+func (t *PostV1ImageToVideoJSONBody_32_Duration) MergePostV1ImageToVideoJSONBody32Duration1(v PostV1ImageToVideoJSONBody32Duration1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1ImageToVideoJSONBody_32_Duration) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1ImageToVideoJSONBody_32_Duration) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1ImageToVideoJSONBody32PromptImage00 returns the union data inside the PostV1ImageToVideoJSONBody32PromptImage0 as a PostV1ImageToVideoJSONBody32PromptImage00
+func (t PostV1ImageToVideoJSONBody32PromptImage0) AsPostV1ImageToVideoJSONBody32PromptImage00() (PostV1ImageToVideoJSONBody32PromptImage00, error) {
+	var body PostV1ImageToVideoJSONBody32PromptImage00
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToVideoJSONBody32PromptImage00 overwrites any union data inside the PostV1ImageToVideoJSONBody32PromptImage0 as the provided PostV1ImageToVideoJSONBody32PromptImage00
+func (t *PostV1ImageToVideoJSONBody32PromptImage0) FromPostV1ImageToVideoJSONBody32PromptImage00(v PostV1ImageToVideoJSONBody32PromptImage00) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToVideoJSONBody32PromptImage00 performs a merge with any union data inside the PostV1ImageToVideoJSONBody32PromptImage0, using the provided PostV1ImageToVideoJSONBody32PromptImage00
+func (t *PostV1ImageToVideoJSONBody32PromptImage0) MergePostV1ImageToVideoJSONBody32PromptImage00(v PostV1ImageToVideoJSONBody32PromptImage00) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToVideoJSONBody32PromptImage01 returns the union data inside the PostV1ImageToVideoJSONBody32PromptImage0 as a PostV1ImageToVideoJSONBody32PromptImage01
+func (t PostV1ImageToVideoJSONBody32PromptImage0) AsPostV1ImageToVideoJSONBody32PromptImage01() (PostV1ImageToVideoJSONBody32PromptImage01, error) {
+	var body PostV1ImageToVideoJSONBody32PromptImage01
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToVideoJSONBody32PromptImage01 overwrites any union data inside the PostV1ImageToVideoJSONBody32PromptImage0 as the provided PostV1ImageToVideoJSONBody32PromptImage01
+func (t *PostV1ImageToVideoJSONBody32PromptImage0) FromPostV1ImageToVideoJSONBody32PromptImage01(v PostV1ImageToVideoJSONBody32PromptImage01) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToVideoJSONBody32PromptImage01 performs a merge with any union data inside the PostV1ImageToVideoJSONBody32PromptImage0, using the provided PostV1ImageToVideoJSONBody32PromptImage01
+func (t *PostV1ImageToVideoJSONBody32PromptImage0) MergePostV1ImageToVideoJSONBody32PromptImage01(v PostV1ImageToVideoJSONBody32PromptImage01) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToVideoJSONBody32PromptImage02 returns the union data inside the PostV1ImageToVideoJSONBody32PromptImage0 as a PostV1ImageToVideoJSONBody32PromptImage02
+func (t PostV1ImageToVideoJSONBody32PromptImage0) AsPostV1ImageToVideoJSONBody32PromptImage02() (PostV1ImageToVideoJSONBody32PromptImage02, error) {
+	var body PostV1ImageToVideoJSONBody32PromptImage02
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToVideoJSONBody32PromptImage02 overwrites any union data inside the PostV1ImageToVideoJSONBody32PromptImage0 as the provided PostV1ImageToVideoJSONBody32PromptImage02
+func (t *PostV1ImageToVideoJSONBody32PromptImage0) FromPostV1ImageToVideoJSONBody32PromptImage02(v PostV1ImageToVideoJSONBody32PromptImage02) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToVideoJSONBody32PromptImage02 performs a merge with any union data inside the PostV1ImageToVideoJSONBody32PromptImage0, using the provided PostV1ImageToVideoJSONBody32PromptImage02
+func (t *PostV1ImageToVideoJSONBody32PromptImage0) MergePostV1ImageToVideoJSONBody32PromptImage02(v PostV1ImageToVideoJSONBody32PromptImage02) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1ImageToVideoJSONBody32PromptImage0) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1ImageToVideoJSONBody32PromptImage0) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1ImageToVideoJSONBody32PromptImage0 returns the union data inside the PostV1ImageToVideoJSONBody_32_PromptImage as a PostV1ImageToVideoJSONBody32PromptImage0
+func (t PostV1ImageToVideoJSONBody_32_PromptImage) AsPostV1ImageToVideoJSONBody32PromptImage0() (PostV1ImageToVideoJSONBody32PromptImage0, error) {
+	var body PostV1ImageToVideoJSONBody32PromptImage0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToVideoJSONBody32PromptImage0 overwrites any union data inside the PostV1ImageToVideoJSONBody_32_PromptImage as the provided PostV1ImageToVideoJSONBody32PromptImage0
+func (t *PostV1ImageToVideoJSONBody_32_PromptImage) FromPostV1ImageToVideoJSONBody32PromptImage0(v PostV1ImageToVideoJSONBody32PromptImage0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToVideoJSONBody32PromptImage0 performs a merge with any union data inside the PostV1ImageToVideoJSONBody_32_PromptImage, using the provided PostV1ImageToVideoJSONBody32PromptImage0
+func (t *PostV1ImageToVideoJSONBody_32_PromptImage) MergePostV1ImageToVideoJSONBody32PromptImage0(v PostV1ImageToVideoJSONBody32PromptImage0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToVideoJSONBody32PromptImage1 returns the union data inside the PostV1ImageToVideoJSONBody_32_PromptImage as a PostV1ImageToVideoJSONBody32PromptImage1
+func (t PostV1ImageToVideoJSONBody_32_PromptImage) AsPostV1ImageToVideoJSONBody32PromptImage1() (PostV1ImageToVideoJSONBody32PromptImage1, error) {
+	var body PostV1ImageToVideoJSONBody32PromptImage1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToVideoJSONBody32PromptImage1 overwrites any union data inside the PostV1ImageToVideoJSONBody_32_PromptImage as the provided PostV1ImageToVideoJSONBody32PromptImage1
+func (t *PostV1ImageToVideoJSONBody_32_PromptImage) FromPostV1ImageToVideoJSONBody32PromptImage1(v PostV1ImageToVideoJSONBody32PromptImage1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToVideoJSONBody32PromptImage1 performs a merge with any union data inside the PostV1ImageToVideoJSONBody_32_PromptImage, using the provided PostV1ImageToVideoJSONBody32PromptImage1
+func (t *PostV1ImageToVideoJSONBody_32_PromptImage) MergePostV1ImageToVideoJSONBody32PromptImage1(v PostV1ImageToVideoJSONBody32PromptImage1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1ImageToVideoJSONBody_32_PromptImage) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1ImageToVideoJSONBody_32_PromptImage) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1ImageToVideoJSONBody33PromptImage00 returns the union data inside the PostV1ImageToVideoJSONBody33PromptImage0 as a PostV1ImageToVideoJSONBody33PromptImage00
+func (t PostV1ImageToVideoJSONBody33PromptImage0) AsPostV1ImageToVideoJSONBody33PromptImage00() (PostV1ImageToVideoJSONBody33PromptImage00, error) {
+	var body PostV1ImageToVideoJSONBody33PromptImage00
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToVideoJSONBody33PromptImage00 overwrites any union data inside the PostV1ImageToVideoJSONBody33PromptImage0 as the provided PostV1ImageToVideoJSONBody33PromptImage00
+func (t *PostV1ImageToVideoJSONBody33PromptImage0) FromPostV1ImageToVideoJSONBody33PromptImage00(v PostV1ImageToVideoJSONBody33PromptImage00) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToVideoJSONBody33PromptImage00 performs a merge with any union data inside the PostV1ImageToVideoJSONBody33PromptImage0, using the provided PostV1ImageToVideoJSONBody33PromptImage00
+func (t *PostV1ImageToVideoJSONBody33PromptImage0) MergePostV1ImageToVideoJSONBody33PromptImage00(v PostV1ImageToVideoJSONBody33PromptImage00) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToVideoJSONBody33PromptImage01 returns the union data inside the PostV1ImageToVideoJSONBody33PromptImage0 as a PostV1ImageToVideoJSONBody33PromptImage01
+func (t PostV1ImageToVideoJSONBody33PromptImage0) AsPostV1ImageToVideoJSONBody33PromptImage01() (PostV1ImageToVideoJSONBody33PromptImage01, error) {
+	var body PostV1ImageToVideoJSONBody33PromptImage01
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToVideoJSONBody33PromptImage01 overwrites any union data inside the PostV1ImageToVideoJSONBody33PromptImage0 as the provided PostV1ImageToVideoJSONBody33PromptImage01
+func (t *PostV1ImageToVideoJSONBody33PromptImage0) FromPostV1ImageToVideoJSONBody33PromptImage01(v PostV1ImageToVideoJSONBody33PromptImage01) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToVideoJSONBody33PromptImage01 performs a merge with any union data inside the PostV1ImageToVideoJSONBody33PromptImage0, using the provided PostV1ImageToVideoJSONBody33PromptImage01
+func (t *PostV1ImageToVideoJSONBody33PromptImage0) MergePostV1ImageToVideoJSONBody33PromptImage01(v PostV1ImageToVideoJSONBody33PromptImage01) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToVideoJSONBody33PromptImage02 returns the union data inside the PostV1ImageToVideoJSONBody33PromptImage0 as a PostV1ImageToVideoJSONBody33PromptImage02
+func (t PostV1ImageToVideoJSONBody33PromptImage0) AsPostV1ImageToVideoJSONBody33PromptImage02() (PostV1ImageToVideoJSONBody33PromptImage02, error) {
+	var body PostV1ImageToVideoJSONBody33PromptImage02
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToVideoJSONBody33PromptImage02 overwrites any union data inside the PostV1ImageToVideoJSONBody33PromptImage0 as the provided PostV1ImageToVideoJSONBody33PromptImage02
+func (t *PostV1ImageToVideoJSONBody33PromptImage0) FromPostV1ImageToVideoJSONBody33PromptImage02(v PostV1ImageToVideoJSONBody33PromptImage02) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToVideoJSONBody33PromptImage02 performs a merge with any union data inside the PostV1ImageToVideoJSONBody33PromptImage0, using the provided PostV1ImageToVideoJSONBody33PromptImage02
+func (t *PostV1ImageToVideoJSONBody33PromptImage0) MergePostV1ImageToVideoJSONBody33PromptImage02(v PostV1ImageToVideoJSONBody33PromptImage02) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1ImageToVideoJSONBody33PromptImage0) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1ImageToVideoJSONBody33PromptImage0) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1ImageToVideoJSONBody33PromptImage1Uri0 returns the union data inside the PostV1ImageToVideoJSONBody_33_PromptImage_1_Uri as a PostV1ImageToVideoJSONBody33PromptImage1Uri0
+func (t PostV1ImageToVideoJSONBody_33_PromptImage_1_Uri) AsPostV1ImageToVideoJSONBody33PromptImage1Uri0() (PostV1ImageToVideoJSONBody33PromptImage1Uri0, error) {
+	var body PostV1ImageToVideoJSONBody33PromptImage1Uri0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToVideoJSONBody33PromptImage1Uri0 overwrites any union data inside the PostV1ImageToVideoJSONBody_33_PromptImage_1_Uri as the provided PostV1ImageToVideoJSONBody33PromptImage1Uri0
+func (t *PostV1ImageToVideoJSONBody_33_PromptImage_1_Uri) FromPostV1ImageToVideoJSONBody33PromptImage1Uri0(v PostV1ImageToVideoJSONBody33PromptImage1Uri0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToVideoJSONBody33PromptImage1Uri0 performs a merge with any union data inside the PostV1ImageToVideoJSONBody_33_PromptImage_1_Uri, using the provided PostV1ImageToVideoJSONBody33PromptImage1Uri0
+func (t *PostV1ImageToVideoJSONBody_33_PromptImage_1_Uri) MergePostV1ImageToVideoJSONBody33PromptImage1Uri0(v PostV1ImageToVideoJSONBody33PromptImage1Uri0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToVideoJSONBody33PromptImage1Uri1 returns the union data inside the PostV1ImageToVideoJSONBody_33_PromptImage_1_Uri as a PostV1ImageToVideoJSONBody33PromptImage1Uri1
+func (t PostV1ImageToVideoJSONBody_33_PromptImage_1_Uri) AsPostV1ImageToVideoJSONBody33PromptImage1Uri1() (PostV1ImageToVideoJSONBody33PromptImage1Uri1, error) {
+	var body PostV1ImageToVideoJSONBody33PromptImage1Uri1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToVideoJSONBody33PromptImage1Uri1 overwrites any union data inside the PostV1ImageToVideoJSONBody_33_PromptImage_1_Uri as the provided PostV1ImageToVideoJSONBody33PromptImage1Uri1
+func (t *PostV1ImageToVideoJSONBody_33_PromptImage_1_Uri) FromPostV1ImageToVideoJSONBody33PromptImage1Uri1(v PostV1ImageToVideoJSONBody33PromptImage1Uri1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToVideoJSONBody33PromptImage1Uri1 performs a merge with any union data inside the PostV1ImageToVideoJSONBody_33_PromptImage_1_Uri, using the provided PostV1ImageToVideoJSONBody33PromptImage1Uri1
+func (t *PostV1ImageToVideoJSONBody_33_PromptImage_1_Uri) MergePostV1ImageToVideoJSONBody33PromptImage1Uri1(v PostV1ImageToVideoJSONBody33PromptImage1Uri1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToVideoJSONBody33PromptImage1Uri2 returns the union data inside the PostV1ImageToVideoJSONBody_33_PromptImage_1_Uri as a PostV1ImageToVideoJSONBody33PromptImage1Uri2
+func (t PostV1ImageToVideoJSONBody_33_PromptImage_1_Uri) AsPostV1ImageToVideoJSONBody33PromptImage1Uri2() (PostV1ImageToVideoJSONBody33PromptImage1Uri2, error) {
+	var body PostV1ImageToVideoJSONBody33PromptImage1Uri2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToVideoJSONBody33PromptImage1Uri2 overwrites any union data inside the PostV1ImageToVideoJSONBody_33_PromptImage_1_Uri as the provided PostV1ImageToVideoJSONBody33PromptImage1Uri2
+func (t *PostV1ImageToVideoJSONBody_33_PromptImage_1_Uri) FromPostV1ImageToVideoJSONBody33PromptImage1Uri2(v PostV1ImageToVideoJSONBody33PromptImage1Uri2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToVideoJSONBody33PromptImage1Uri2 performs a merge with any union data inside the PostV1ImageToVideoJSONBody_33_PromptImage_1_Uri, using the provided PostV1ImageToVideoJSONBody33PromptImage1Uri2
+func (t *PostV1ImageToVideoJSONBody_33_PromptImage_1_Uri) MergePostV1ImageToVideoJSONBody33PromptImage1Uri2(v PostV1ImageToVideoJSONBody33PromptImage1Uri2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1ImageToVideoJSONBody_33_PromptImage_1_Uri) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1ImageToVideoJSONBody_33_PromptImage_1_Uri) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1ImageToVideoJSONBody33PromptImage0 returns the union data inside the PostV1ImageToVideoJSONBody_33_PromptImage as a PostV1ImageToVideoJSONBody33PromptImage0
+func (t PostV1ImageToVideoJSONBody_33_PromptImage) AsPostV1ImageToVideoJSONBody33PromptImage0() (PostV1ImageToVideoJSONBody33PromptImage0, error) {
+	var body PostV1ImageToVideoJSONBody33PromptImage0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToVideoJSONBody33PromptImage0 overwrites any union data inside the PostV1ImageToVideoJSONBody_33_PromptImage as the provided PostV1ImageToVideoJSONBody33PromptImage0
+func (t *PostV1ImageToVideoJSONBody_33_PromptImage) FromPostV1ImageToVideoJSONBody33PromptImage0(v PostV1ImageToVideoJSONBody33PromptImage0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToVideoJSONBody33PromptImage0 performs a merge with any union data inside the PostV1ImageToVideoJSONBody_33_PromptImage, using the provided PostV1ImageToVideoJSONBody33PromptImage0
+func (t *PostV1ImageToVideoJSONBody_33_PromptImage) MergePostV1ImageToVideoJSONBody33PromptImage0(v PostV1ImageToVideoJSONBody33PromptImage0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageToVideoJSONBody33PromptImage1 returns the union data inside the PostV1ImageToVideoJSONBody_33_PromptImage as a PostV1ImageToVideoJSONBody33PromptImage1
+func (t PostV1ImageToVideoJSONBody_33_PromptImage) AsPostV1ImageToVideoJSONBody33PromptImage1() (PostV1ImageToVideoJSONBody33PromptImage1, error) {
+	var body PostV1ImageToVideoJSONBody33PromptImage1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageToVideoJSONBody33PromptImage1 overwrites any union data inside the PostV1ImageToVideoJSONBody_33_PromptImage as the provided PostV1ImageToVideoJSONBody33PromptImage1
+func (t *PostV1ImageToVideoJSONBody_33_PromptImage) FromPostV1ImageToVideoJSONBody33PromptImage1(v PostV1ImageToVideoJSONBody33PromptImage1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageToVideoJSONBody33PromptImage1 performs a merge with any union data inside the PostV1ImageToVideoJSONBody_33_PromptImage, using the provided PostV1ImageToVideoJSONBody33PromptImage1
+func (t *PostV1ImageToVideoJSONBody_33_PromptImage) MergePostV1ImageToVideoJSONBody33PromptImage1(v PostV1ImageToVideoJSONBody33PromptImage1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1ImageToVideoJSONBody_33_PromptImage) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1ImageToVideoJSONBody_33_PromptImage) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsPostV1ImageToVideo400JSONResponseBodyIssuesPath0 returns the union data inside the PostV1ImageToVideo400JSONResponseBody_Issues_Path_Item as a PostV1ImageToVideo400JSONResponseBodyIssuesPath0
 func (t PostV1ImageToVideo400JSONResponseBody_Issues_Path_Item) AsPostV1ImageToVideo400JSONResponseBodyIssuesPath0() (PostV1ImageToVideo400JSONResponseBodyIssuesPath0, error) {
 	var body PostV1ImageToVideo400JSONResponseBodyIssuesPath0
@@ -76990,6 +78735,32 @@ func (t *PostV1ImageUpscaleJSONBody) MergePostV1ImageUpscaleJSONBody0(v PostV1Im
 	return err
 }
 
+// AsPostV1ImageUpscaleJSONBody1 returns the union data inside the PostV1ImageUpscaleJSONBody as a PostV1ImageUpscaleJSONBody1
+func (t PostV1ImageUpscaleJSONBody) AsPostV1ImageUpscaleJSONBody1() (PostV1ImageUpscaleJSONBody1, error) {
+	var body PostV1ImageUpscaleJSONBody1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageUpscaleJSONBody1 overwrites any union data inside the PostV1ImageUpscaleJSONBody as the provided PostV1ImageUpscaleJSONBody1
+func (t *PostV1ImageUpscaleJSONBody) FromPostV1ImageUpscaleJSONBody1(v PostV1ImageUpscaleJSONBody1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageUpscaleJSONBody1 performs a merge with any union data inside the PostV1ImageUpscaleJSONBody, using the provided PostV1ImageUpscaleJSONBody1
+func (t *PostV1ImageUpscaleJSONBody) MergePostV1ImageUpscaleJSONBody1(v PostV1ImageUpscaleJSONBody1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
 func (t PostV1ImageUpscaleJSONBody) MarshalJSON() ([]byte, error) {
 	b, err := t.union.MarshalJSON()
 	return b, err
@@ -77084,6 +78855,94 @@ func (t PostV1ImageUpscaleJSONBody_0_ImageUri) MarshalJSON() ([]byte, error) {
 }
 
 func (t *PostV1ImageUpscaleJSONBody_0_ImageUri) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1ImageUpscaleJSONBody1ImageUri0 returns the union data inside the PostV1ImageUpscaleJSONBody_1_ImageUri as a PostV1ImageUpscaleJSONBody1ImageUri0
+func (t PostV1ImageUpscaleJSONBody_1_ImageUri) AsPostV1ImageUpscaleJSONBody1ImageUri0() (PostV1ImageUpscaleJSONBody1ImageUri0, error) {
+	var body PostV1ImageUpscaleJSONBody1ImageUri0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageUpscaleJSONBody1ImageUri0 overwrites any union data inside the PostV1ImageUpscaleJSONBody_1_ImageUri as the provided PostV1ImageUpscaleJSONBody1ImageUri0
+func (t *PostV1ImageUpscaleJSONBody_1_ImageUri) FromPostV1ImageUpscaleJSONBody1ImageUri0(v PostV1ImageUpscaleJSONBody1ImageUri0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageUpscaleJSONBody1ImageUri0 performs a merge with any union data inside the PostV1ImageUpscaleJSONBody_1_ImageUri, using the provided PostV1ImageUpscaleJSONBody1ImageUri0
+func (t *PostV1ImageUpscaleJSONBody_1_ImageUri) MergePostV1ImageUpscaleJSONBody1ImageUri0(v PostV1ImageUpscaleJSONBody1ImageUri0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageUpscaleJSONBody1ImageUri1 returns the union data inside the PostV1ImageUpscaleJSONBody_1_ImageUri as a PostV1ImageUpscaleJSONBody1ImageUri1
+func (t PostV1ImageUpscaleJSONBody_1_ImageUri) AsPostV1ImageUpscaleJSONBody1ImageUri1() (PostV1ImageUpscaleJSONBody1ImageUri1, error) {
+	var body PostV1ImageUpscaleJSONBody1ImageUri1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageUpscaleJSONBody1ImageUri1 overwrites any union data inside the PostV1ImageUpscaleJSONBody_1_ImageUri as the provided PostV1ImageUpscaleJSONBody1ImageUri1
+func (t *PostV1ImageUpscaleJSONBody_1_ImageUri) FromPostV1ImageUpscaleJSONBody1ImageUri1(v PostV1ImageUpscaleJSONBody1ImageUri1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageUpscaleJSONBody1ImageUri1 performs a merge with any union data inside the PostV1ImageUpscaleJSONBody_1_ImageUri, using the provided PostV1ImageUpscaleJSONBody1ImageUri1
+func (t *PostV1ImageUpscaleJSONBody_1_ImageUri) MergePostV1ImageUpscaleJSONBody1ImageUri1(v PostV1ImageUpscaleJSONBody1ImageUri1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1ImageUpscaleJSONBody1ImageUri2 returns the union data inside the PostV1ImageUpscaleJSONBody_1_ImageUri as a PostV1ImageUpscaleJSONBody1ImageUri2
+func (t PostV1ImageUpscaleJSONBody_1_ImageUri) AsPostV1ImageUpscaleJSONBody1ImageUri2() (PostV1ImageUpscaleJSONBody1ImageUri2, error) {
+	var body PostV1ImageUpscaleJSONBody1ImageUri2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1ImageUpscaleJSONBody1ImageUri2 overwrites any union data inside the PostV1ImageUpscaleJSONBody_1_ImageUri as the provided PostV1ImageUpscaleJSONBody1ImageUri2
+func (t *PostV1ImageUpscaleJSONBody_1_ImageUri) FromPostV1ImageUpscaleJSONBody1ImageUri2(v PostV1ImageUpscaleJSONBody1ImageUri2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1ImageUpscaleJSONBody1ImageUri2 performs a merge with any union data inside the PostV1ImageUpscaleJSONBody_1_ImageUri, using the provided PostV1ImageUpscaleJSONBody1ImageUri2
+func (t *PostV1ImageUpscaleJSONBody_1_ImageUri) MergePostV1ImageUpscaleJSONBody1ImageUri2(v PostV1ImageUpscaleJSONBody1ImageUri2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1ImageUpscaleJSONBody_1_ImageUri) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1ImageUpscaleJSONBody_1_ImageUri) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -87196,6 +89055,32 @@ func (t *PostV1SoundEffectJSONBody) MergePostV1SoundEffectJSONBody2(v PostV1Soun
 	return err
 }
 
+// AsPostV1SoundEffectJSONBody3 returns the union data inside the PostV1SoundEffectJSONBody as a PostV1SoundEffectJSONBody3
+func (t PostV1SoundEffectJSONBody) AsPostV1SoundEffectJSONBody3() (PostV1SoundEffectJSONBody3, error) {
+	var body PostV1SoundEffectJSONBody3
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1SoundEffectJSONBody3 overwrites any union data inside the PostV1SoundEffectJSONBody as the provided PostV1SoundEffectJSONBody3
+func (t *PostV1SoundEffectJSONBody) FromPostV1SoundEffectJSONBody3(v PostV1SoundEffectJSONBody3) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1SoundEffectJSONBody3 performs a merge with any union data inside the PostV1SoundEffectJSONBody, using the provided PostV1SoundEffectJSONBody3
+func (t *PostV1SoundEffectJSONBody) MergePostV1SoundEffectJSONBody3(v PostV1SoundEffectJSONBody3) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
 func (t PostV1SoundEffectJSONBody) MarshalJSON() ([]byte, error) {
 	b, err := t.union.MarshalJSON()
 	return b, err
@@ -90462,6 +92347,32 @@ func (t *PostV1TextToImageJSONBody) MergePostV1TextToImageJSONBody29(v PostV1Tex
 	return err
 }
 
+// AsPostV1TextToImageJSONBody30 returns the union data inside the PostV1TextToImageJSONBody as a PostV1TextToImageJSONBody30
+func (t PostV1TextToImageJSONBody) AsPostV1TextToImageJSONBody30() (PostV1TextToImageJSONBody30, error) {
+	var body PostV1TextToImageJSONBody30
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToImageJSONBody30 overwrites any union data inside the PostV1TextToImageJSONBody as the provided PostV1TextToImageJSONBody30
+func (t *PostV1TextToImageJSONBody) FromPostV1TextToImageJSONBody30(v PostV1TextToImageJSONBody30) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToImageJSONBody30 performs a merge with any union data inside the PostV1TextToImageJSONBody, using the provided PostV1TextToImageJSONBody30
+func (t *PostV1TextToImageJSONBody) MergePostV1TextToImageJSONBody30(v PostV1TextToImageJSONBody30) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
 func (t PostV1TextToImageJSONBody) MarshalJSON() ([]byte, error) {
 	b, err := t.union.MarshalJSON()
 	return b, err
@@ -93086,6 +94997,94 @@ func (t *PostV1TextToImageJSONBody_28_ReferenceImages_Uri) UnmarshalJSON(b []byt
 	return err
 }
 
+// AsPostV1TextToImageJSONBody29MaskUri0 returns the union data inside the PostV1TextToImageJSONBody_29_MaskUri as a PostV1TextToImageJSONBody29MaskUri0
+func (t PostV1TextToImageJSONBody_29_MaskUri) AsPostV1TextToImageJSONBody29MaskUri0() (PostV1TextToImageJSONBody29MaskUri0, error) {
+	var body PostV1TextToImageJSONBody29MaskUri0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToImageJSONBody29MaskUri0 overwrites any union data inside the PostV1TextToImageJSONBody_29_MaskUri as the provided PostV1TextToImageJSONBody29MaskUri0
+func (t *PostV1TextToImageJSONBody_29_MaskUri) FromPostV1TextToImageJSONBody29MaskUri0(v PostV1TextToImageJSONBody29MaskUri0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToImageJSONBody29MaskUri0 performs a merge with any union data inside the PostV1TextToImageJSONBody_29_MaskUri, using the provided PostV1TextToImageJSONBody29MaskUri0
+func (t *PostV1TextToImageJSONBody_29_MaskUri) MergePostV1TextToImageJSONBody29MaskUri0(v PostV1TextToImageJSONBody29MaskUri0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToImageJSONBody29MaskUri1 returns the union data inside the PostV1TextToImageJSONBody_29_MaskUri as a PostV1TextToImageJSONBody29MaskUri1
+func (t PostV1TextToImageJSONBody_29_MaskUri) AsPostV1TextToImageJSONBody29MaskUri1() (PostV1TextToImageJSONBody29MaskUri1, error) {
+	var body PostV1TextToImageJSONBody29MaskUri1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToImageJSONBody29MaskUri1 overwrites any union data inside the PostV1TextToImageJSONBody_29_MaskUri as the provided PostV1TextToImageJSONBody29MaskUri1
+func (t *PostV1TextToImageJSONBody_29_MaskUri) FromPostV1TextToImageJSONBody29MaskUri1(v PostV1TextToImageJSONBody29MaskUri1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToImageJSONBody29MaskUri1 performs a merge with any union data inside the PostV1TextToImageJSONBody_29_MaskUri, using the provided PostV1TextToImageJSONBody29MaskUri1
+func (t *PostV1TextToImageJSONBody_29_MaskUri) MergePostV1TextToImageJSONBody29MaskUri1(v PostV1TextToImageJSONBody29MaskUri1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToImageJSONBody29MaskUri2 returns the union data inside the PostV1TextToImageJSONBody_29_MaskUri as a PostV1TextToImageJSONBody29MaskUri2
+func (t PostV1TextToImageJSONBody_29_MaskUri) AsPostV1TextToImageJSONBody29MaskUri2() (PostV1TextToImageJSONBody29MaskUri2, error) {
+	var body PostV1TextToImageJSONBody29MaskUri2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToImageJSONBody29MaskUri2 overwrites any union data inside the PostV1TextToImageJSONBody_29_MaskUri as the provided PostV1TextToImageJSONBody29MaskUri2
+func (t *PostV1TextToImageJSONBody_29_MaskUri) FromPostV1TextToImageJSONBody29MaskUri2(v PostV1TextToImageJSONBody29MaskUri2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToImageJSONBody29MaskUri2 performs a merge with any union data inside the PostV1TextToImageJSONBody_29_MaskUri, using the provided PostV1TextToImageJSONBody29MaskUri2
+func (t *PostV1TextToImageJSONBody_29_MaskUri) MergePostV1TextToImageJSONBody29MaskUri2(v PostV1TextToImageJSONBody29MaskUri2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1TextToImageJSONBody_29_MaskUri) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1TextToImageJSONBody_29_MaskUri) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsPostV1TextToImageJSONBody29ReferenceImagesUri0 returns the union data inside the PostV1TextToImageJSONBody_29_ReferenceImages_Uri as a PostV1TextToImageJSONBody29ReferenceImagesUri0
 func (t PostV1TextToImageJSONBody_29_ReferenceImages_Uri) AsPostV1TextToImageJSONBody29ReferenceImagesUri0() (PostV1TextToImageJSONBody29ReferenceImagesUri0, error) {
 	var body PostV1TextToImageJSONBody29ReferenceImagesUri0
@@ -93170,6 +95169,94 @@ func (t PostV1TextToImageJSONBody_29_ReferenceImages_Uri) MarshalJSON() ([]byte,
 }
 
 func (t *PostV1TextToImageJSONBody_29_ReferenceImages_Uri) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1TextToImageJSONBody30ReferenceImagesUri0 returns the union data inside the PostV1TextToImageJSONBody_30_ReferenceImages_Uri as a PostV1TextToImageJSONBody30ReferenceImagesUri0
+func (t PostV1TextToImageJSONBody_30_ReferenceImages_Uri) AsPostV1TextToImageJSONBody30ReferenceImagesUri0() (PostV1TextToImageJSONBody30ReferenceImagesUri0, error) {
+	var body PostV1TextToImageJSONBody30ReferenceImagesUri0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToImageJSONBody30ReferenceImagesUri0 overwrites any union data inside the PostV1TextToImageJSONBody_30_ReferenceImages_Uri as the provided PostV1TextToImageJSONBody30ReferenceImagesUri0
+func (t *PostV1TextToImageJSONBody_30_ReferenceImages_Uri) FromPostV1TextToImageJSONBody30ReferenceImagesUri0(v PostV1TextToImageJSONBody30ReferenceImagesUri0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToImageJSONBody30ReferenceImagesUri0 performs a merge with any union data inside the PostV1TextToImageJSONBody_30_ReferenceImages_Uri, using the provided PostV1TextToImageJSONBody30ReferenceImagesUri0
+func (t *PostV1TextToImageJSONBody_30_ReferenceImages_Uri) MergePostV1TextToImageJSONBody30ReferenceImagesUri0(v PostV1TextToImageJSONBody30ReferenceImagesUri0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToImageJSONBody30ReferenceImagesUri1 returns the union data inside the PostV1TextToImageJSONBody_30_ReferenceImages_Uri as a PostV1TextToImageJSONBody30ReferenceImagesUri1
+func (t PostV1TextToImageJSONBody_30_ReferenceImages_Uri) AsPostV1TextToImageJSONBody30ReferenceImagesUri1() (PostV1TextToImageJSONBody30ReferenceImagesUri1, error) {
+	var body PostV1TextToImageJSONBody30ReferenceImagesUri1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToImageJSONBody30ReferenceImagesUri1 overwrites any union data inside the PostV1TextToImageJSONBody_30_ReferenceImages_Uri as the provided PostV1TextToImageJSONBody30ReferenceImagesUri1
+func (t *PostV1TextToImageJSONBody_30_ReferenceImages_Uri) FromPostV1TextToImageJSONBody30ReferenceImagesUri1(v PostV1TextToImageJSONBody30ReferenceImagesUri1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToImageJSONBody30ReferenceImagesUri1 performs a merge with any union data inside the PostV1TextToImageJSONBody_30_ReferenceImages_Uri, using the provided PostV1TextToImageJSONBody30ReferenceImagesUri1
+func (t *PostV1TextToImageJSONBody_30_ReferenceImages_Uri) MergePostV1TextToImageJSONBody30ReferenceImagesUri1(v PostV1TextToImageJSONBody30ReferenceImagesUri1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToImageJSONBody30ReferenceImagesUri2 returns the union data inside the PostV1TextToImageJSONBody_30_ReferenceImages_Uri as a PostV1TextToImageJSONBody30ReferenceImagesUri2
+func (t PostV1TextToImageJSONBody_30_ReferenceImages_Uri) AsPostV1TextToImageJSONBody30ReferenceImagesUri2() (PostV1TextToImageJSONBody30ReferenceImagesUri2, error) {
+	var body PostV1TextToImageJSONBody30ReferenceImagesUri2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToImageJSONBody30ReferenceImagesUri2 overwrites any union data inside the PostV1TextToImageJSONBody_30_ReferenceImages_Uri as the provided PostV1TextToImageJSONBody30ReferenceImagesUri2
+func (t *PostV1TextToImageJSONBody_30_ReferenceImages_Uri) FromPostV1TextToImageJSONBody30ReferenceImagesUri2(v PostV1TextToImageJSONBody30ReferenceImagesUri2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToImageJSONBody30ReferenceImagesUri2 performs a merge with any union data inside the PostV1TextToImageJSONBody_30_ReferenceImages_Uri, using the provided PostV1TextToImageJSONBody30ReferenceImagesUri2
+func (t *PostV1TextToImageJSONBody_30_ReferenceImages_Uri) MergePostV1TextToImageJSONBody30ReferenceImagesUri2(v PostV1TextToImageJSONBody30ReferenceImagesUri2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1TextToImageJSONBody_30_ReferenceImages_Uri) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1TextToImageJSONBody_30_ReferenceImages_Uri) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -98808,6 +100895,58 @@ func (t *PostV1TextToVideoJSONBody) MergePostV1TextToVideoJSONBody30(v PostV1Tex
 	return err
 }
 
+// AsPostV1TextToVideoJSONBody31 returns the union data inside the PostV1TextToVideoJSONBody as a PostV1TextToVideoJSONBody31
+func (t PostV1TextToVideoJSONBody) AsPostV1TextToVideoJSONBody31() (PostV1TextToVideoJSONBody31, error) {
+	var body PostV1TextToVideoJSONBody31
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToVideoJSONBody31 overwrites any union data inside the PostV1TextToVideoJSONBody as the provided PostV1TextToVideoJSONBody31
+func (t *PostV1TextToVideoJSONBody) FromPostV1TextToVideoJSONBody31(v PostV1TextToVideoJSONBody31) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToVideoJSONBody31 performs a merge with any union data inside the PostV1TextToVideoJSONBody, using the provided PostV1TextToVideoJSONBody31
+func (t *PostV1TextToVideoJSONBody) MergePostV1TextToVideoJSONBody31(v PostV1TextToVideoJSONBody31) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToVideoJSONBody32 returns the union data inside the PostV1TextToVideoJSONBody as a PostV1TextToVideoJSONBody32
+func (t PostV1TextToVideoJSONBody) AsPostV1TextToVideoJSONBody32() (PostV1TextToVideoJSONBody32, error) {
+	var body PostV1TextToVideoJSONBody32
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToVideoJSONBody32 overwrites any union data inside the PostV1TextToVideoJSONBody as the provided PostV1TextToVideoJSONBody32
+func (t *PostV1TextToVideoJSONBody) FromPostV1TextToVideoJSONBody32(v PostV1TextToVideoJSONBody32) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToVideoJSONBody32 performs a merge with any union data inside the PostV1TextToVideoJSONBody, using the provided PostV1TextToVideoJSONBody32
+func (t *PostV1TextToVideoJSONBody) MergePostV1TextToVideoJSONBody32(v PostV1TextToVideoJSONBody32) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
 func (t PostV1TextToVideoJSONBody) MarshalJSON() ([]byte, error) {
 	b, err := t.union.MarshalJSON()
 	return b, err
@@ -103212,6 +105351,332 @@ func (t *PostV1TextToVideoJSONBody_30_References_Uri) UnmarshalJSON(b []byte) er
 	return err
 }
 
+// AsPostV1TextToVideoJSONBody31Duration0 returns the union data inside the PostV1TextToVideoJSONBody_31_Duration as a PostV1TextToVideoJSONBody31Duration0
+func (t PostV1TextToVideoJSONBody_31_Duration) AsPostV1TextToVideoJSONBody31Duration0() (PostV1TextToVideoJSONBody31Duration0, error) {
+	var body PostV1TextToVideoJSONBody31Duration0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToVideoJSONBody31Duration0 overwrites any union data inside the PostV1TextToVideoJSONBody_31_Duration as the provided PostV1TextToVideoJSONBody31Duration0
+func (t *PostV1TextToVideoJSONBody_31_Duration) FromPostV1TextToVideoJSONBody31Duration0(v PostV1TextToVideoJSONBody31Duration0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToVideoJSONBody31Duration0 performs a merge with any union data inside the PostV1TextToVideoJSONBody_31_Duration, using the provided PostV1TextToVideoJSONBody31Duration0
+func (t *PostV1TextToVideoJSONBody_31_Duration) MergePostV1TextToVideoJSONBody31Duration0(v PostV1TextToVideoJSONBody31Duration0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToVideoJSONBody31Duration1 returns the union data inside the PostV1TextToVideoJSONBody_31_Duration as a PostV1TextToVideoJSONBody31Duration1
+func (t PostV1TextToVideoJSONBody_31_Duration) AsPostV1TextToVideoJSONBody31Duration1() (PostV1TextToVideoJSONBody31Duration1, error) {
+	var body PostV1TextToVideoJSONBody31Duration1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToVideoJSONBody31Duration1 overwrites any union data inside the PostV1TextToVideoJSONBody_31_Duration as the provided PostV1TextToVideoJSONBody31Duration1
+func (t *PostV1TextToVideoJSONBody_31_Duration) FromPostV1TextToVideoJSONBody31Duration1(v PostV1TextToVideoJSONBody31Duration1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToVideoJSONBody31Duration1 performs a merge with any union data inside the PostV1TextToVideoJSONBody_31_Duration, using the provided PostV1TextToVideoJSONBody31Duration1
+func (t *PostV1TextToVideoJSONBody_31_Duration) MergePostV1TextToVideoJSONBody31Duration1(v PostV1TextToVideoJSONBody31Duration1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1TextToVideoJSONBody_31_Duration) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1TextToVideoJSONBody_31_Duration) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1TextToVideoJSONBody32ReferenceAudioUri0 returns the union data inside the PostV1TextToVideoJSONBody_32_ReferenceAudio_Uri as a PostV1TextToVideoJSONBody32ReferenceAudioUri0
+func (t PostV1TextToVideoJSONBody_32_ReferenceAudio_Uri) AsPostV1TextToVideoJSONBody32ReferenceAudioUri0() (PostV1TextToVideoJSONBody32ReferenceAudioUri0, error) {
+	var body PostV1TextToVideoJSONBody32ReferenceAudioUri0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToVideoJSONBody32ReferenceAudioUri0 overwrites any union data inside the PostV1TextToVideoJSONBody_32_ReferenceAudio_Uri as the provided PostV1TextToVideoJSONBody32ReferenceAudioUri0
+func (t *PostV1TextToVideoJSONBody_32_ReferenceAudio_Uri) FromPostV1TextToVideoJSONBody32ReferenceAudioUri0(v PostV1TextToVideoJSONBody32ReferenceAudioUri0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToVideoJSONBody32ReferenceAudioUri0 performs a merge with any union data inside the PostV1TextToVideoJSONBody_32_ReferenceAudio_Uri, using the provided PostV1TextToVideoJSONBody32ReferenceAudioUri0
+func (t *PostV1TextToVideoJSONBody_32_ReferenceAudio_Uri) MergePostV1TextToVideoJSONBody32ReferenceAudioUri0(v PostV1TextToVideoJSONBody32ReferenceAudioUri0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToVideoJSONBody32ReferenceAudioUri1 returns the union data inside the PostV1TextToVideoJSONBody_32_ReferenceAudio_Uri as a PostV1TextToVideoJSONBody32ReferenceAudioUri1
+func (t PostV1TextToVideoJSONBody_32_ReferenceAudio_Uri) AsPostV1TextToVideoJSONBody32ReferenceAudioUri1() (PostV1TextToVideoJSONBody32ReferenceAudioUri1, error) {
+	var body PostV1TextToVideoJSONBody32ReferenceAudioUri1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToVideoJSONBody32ReferenceAudioUri1 overwrites any union data inside the PostV1TextToVideoJSONBody_32_ReferenceAudio_Uri as the provided PostV1TextToVideoJSONBody32ReferenceAudioUri1
+func (t *PostV1TextToVideoJSONBody_32_ReferenceAudio_Uri) FromPostV1TextToVideoJSONBody32ReferenceAudioUri1(v PostV1TextToVideoJSONBody32ReferenceAudioUri1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToVideoJSONBody32ReferenceAudioUri1 performs a merge with any union data inside the PostV1TextToVideoJSONBody_32_ReferenceAudio_Uri, using the provided PostV1TextToVideoJSONBody32ReferenceAudioUri1
+func (t *PostV1TextToVideoJSONBody_32_ReferenceAudio_Uri) MergePostV1TextToVideoJSONBody32ReferenceAudioUri1(v PostV1TextToVideoJSONBody32ReferenceAudioUri1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToVideoJSONBody32ReferenceAudioUri2 returns the union data inside the PostV1TextToVideoJSONBody_32_ReferenceAudio_Uri as a PostV1TextToVideoJSONBody32ReferenceAudioUri2
+func (t PostV1TextToVideoJSONBody_32_ReferenceAudio_Uri) AsPostV1TextToVideoJSONBody32ReferenceAudioUri2() (PostV1TextToVideoJSONBody32ReferenceAudioUri2, error) {
+	var body PostV1TextToVideoJSONBody32ReferenceAudioUri2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToVideoJSONBody32ReferenceAudioUri2 overwrites any union data inside the PostV1TextToVideoJSONBody_32_ReferenceAudio_Uri as the provided PostV1TextToVideoJSONBody32ReferenceAudioUri2
+func (t *PostV1TextToVideoJSONBody_32_ReferenceAudio_Uri) FromPostV1TextToVideoJSONBody32ReferenceAudioUri2(v PostV1TextToVideoJSONBody32ReferenceAudioUri2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToVideoJSONBody32ReferenceAudioUri2 performs a merge with any union data inside the PostV1TextToVideoJSONBody_32_ReferenceAudio_Uri, using the provided PostV1TextToVideoJSONBody32ReferenceAudioUri2
+func (t *PostV1TextToVideoJSONBody_32_ReferenceAudio_Uri) MergePostV1TextToVideoJSONBody32ReferenceAudioUri2(v PostV1TextToVideoJSONBody32ReferenceAudioUri2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1TextToVideoJSONBody_32_ReferenceAudio_Uri) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1TextToVideoJSONBody_32_ReferenceAudio_Uri) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1TextToVideoJSONBody32ReferenceVideosUri0 returns the union data inside the PostV1TextToVideoJSONBody_32_ReferenceVideos_Uri as a PostV1TextToVideoJSONBody32ReferenceVideosUri0
+func (t PostV1TextToVideoJSONBody_32_ReferenceVideos_Uri) AsPostV1TextToVideoJSONBody32ReferenceVideosUri0() (PostV1TextToVideoJSONBody32ReferenceVideosUri0, error) {
+	var body PostV1TextToVideoJSONBody32ReferenceVideosUri0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToVideoJSONBody32ReferenceVideosUri0 overwrites any union data inside the PostV1TextToVideoJSONBody_32_ReferenceVideos_Uri as the provided PostV1TextToVideoJSONBody32ReferenceVideosUri0
+func (t *PostV1TextToVideoJSONBody_32_ReferenceVideos_Uri) FromPostV1TextToVideoJSONBody32ReferenceVideosUri0(v PostV1TextToVideoJSONBody32ReferenceVideosUri0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToVideoJSONBody32ReferenceVideosUri0 performs a merge with any union data inside the PostV1TextToVideoJSONBody_32_ReferenceVideos_Uri, using the provided PostV1TextToVideoJSONBody32ReferenceVideosUri0
+func (t *PostV1TextToVideoJSONBody_32_ReferenceVideos_Uri) MergePostV1TextToVideoJSONBody32ReferenceVideosUri0(v PostV1TextToVideoJSONBody32ReferenceVideosUri0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToVideoJSONBody32ReferenceVideosUri1 returns the union data inside the PostV1TextToVideoJSONBody_32_ReferenceVideos_Uri as a PostV1TextToVideoJSONBody32ReferenceVideosUri1
+func (t PostV1TextToVideoJSONBody_32_ReferenceVideos_Uri) AsPostV1TextToVideoJSONBody32ReferenceVideosUri1() (PostV1TextToVideoJSONBody32ReferenceVideosUri1, error) {
+	var body PostV1TextToVideoJSONBody32ReferenceVideosUri1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToVideoJSONBody32ReferenceVideosUri1 overwrites any union data inside the PostV1TextToVideoJSONBody_32_ReferenceVideos_Uri as the provided PostV1TextToVideoJSONBody32ReferenceVideosUri1
+func (t *PostV1TextToVideoJSONBody_32_ReferenceVideos_Uri) FromPostV1TextToVideoJSONBody32ReferenceVideosUri1(v PostV1TextToVideoJSONBody32ReferenceVideosUri1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToVideoJSONBody32ReferenceVideosUri1 performs a merge with any union data inside the PostV1TextToVideoJSONBody_32_ReferenceVideos_Uri, using the provided PostV1TextToVideoJSONBody32ReferenceVideosUri1
+func (t *PostV1TextToVideoJSONBody_32_ReferenceVideos_Uri) MergePostV1TextToVideoJSONBody32ReferenceVideosUri1(v PostV1TextToVideoJSONBody32ReferenceVideosUri1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToVideoJSONBody32ReferenceVideosUri2 returns the union data inside the PostV1TextToVideoJSONBody_32_ReferenceVideos_Uri as a PostV1TextToVideoJSONBody32ReferenceVideosUri2
+func (t PostV1TextToVideoJSONBody_32_ReferenceVideos_Uri) AsPostV1TextToVideoJSONBody32ReferenceVideosUri2() (PostV1TextToVideoJSONBody32ReferenceVideosUri2, error) {
+	var body PostV1TextToVideoJSONBody32ReferenceVideosUri2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToVideoJSONBody32ReferenceVideosUri2 overwrites any union data inside the PostV1TextToVideoJSONBody_32_ReferenceVideos_Uri as the provided PostV1TextToVideoJSONBody32ReferenceVideosUri2
+func (t *PostV1TextToVideoJSONBody_32_ReferenceVideos_Uri) FromPostV1TextToVideoJSONBody32ReferenceVideosUri2(v PostV1TextToVideoJSONBody32ReferenceVideosUri2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToVideoJSONBody32ReferenceVideosUri2 performs a merge with any union data inside the PostV1TextToVideoJSONBody_32_ReferenceVideos_Uri, using the provided PostV1TextToVideoJSONBody32ReferenceVideosUri2
+func (t *PostV1TextToVideoJSONBody_32_ReferenceVideos_Uri) MergePostV1TextToVideoJSONBody32ReferenceVideosUri2(v PostV1TextToVideoJSONBody32ReferenceVideosUri2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1TextToVideoJSONBody_32_ReferenceVideos_Uri) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1TextToVideoJSONBody_32_ReferenceVideos_Uri) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1TextToVideoJSONBody32ReferencesUri0 returns the union data inside the PostV1TextToVideoJSONBody_32_References_Uri as a PostV1TextToVideoJSONBody32ReferencesUri0
+func (t PostV1TextToVideoJSONBody_32_References_Uri) AsPostV1TextToVideoJSONBody32ReferencesUri0() (PostV1TextToVideoJSONBody32ReferencesUri0, error) {
+	var body PostV1TextToVideoJSONBody32ReferencesUri0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToVideoJSONBody32ReferencesUri0 overwrites any union data inside the PostV1TextToVideoJSONBody_32_References_Uri as the provided PostV1TextToVideoJSONBody32ReferencesUri0
+func (t *PostV1TextToVideoJSONBody_32_References_Uri) FromPostV1TextToVideoJSONBody32ReferencesUri0(v PostV1TextToVideoJSONBody32ReferencesUri0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToVideoJSONBody32ReferencesUri0 performs a merge with any union data inside the PostV1TextToVideoJSONBody_32_References_Uri, using the provided PostV1TextToVideoJSONBody32ReferencesUri0
+func (t *PostV1TextToVideoJSONBody_32_References_Uri) MergePostV1TextToVideoJSONBody32ReferencesUri0(v PostV1TextToVideoJSONBody32ReferencesUri0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToVideoJSONBody32ReferencesUri1 returns the union data inside the PostV1TextToVideoJSONBody_32_References_Uri as a PostV1TextToVideoJSONBody32ReferencesUri1
+func (t PostV1TextToVideoJSONBody_32_References_Uri) AsPostV1TextToVideoJSONBody32ReferencesUri1() (PostV1TextToVideoJSONBody32ReferencesUri1, error) {
+	var body PostV1TextToVideoJSONBody32ReferencesUri1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToVideoJSONBody32ReferencesUri1 overwrites any union data inside the PostV1TextToVideoJSONBody_32_References_Uri as the provided PostV1TextToVideoJSONBody32ReferencesUri1
+func (t *PostV1TextToVideoJSONBody_32_References_Uri) FromPostV1TextToVideoJSONBody32ReferencesUri1(v PostV1TextToVideoJSONBody32ReferencesUri1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToVideoJSONBody32ReferencesUri1 performs a merge with any union data inside the PostV1TextToVideoJSONBody_32_References_Uri, using the provided PostV1TextToVideoJSONBody32ReferencesUri1
+func (t *PostV1TextToVideoJSONBody_32_References_Uri) MergePostV1TextToVideoJSONBody32ReferencesUri1(v PostV1TextToVideoJSONBody32ReferencesUri1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1TextToVideoJSONBody32ReferencesUri2 returns the union data inside the PostV1TextToVideoJSONBody_32_References_Uri as a PostV1TextToVideoJSONBody32ReferencesUri2
+func (t PostV1TextToVideoJSONBody_32_References_Uri) AsPostV1TextToVideoJSONBody32ReferencesUri2() (PostV1TextToVideoJSONBody32ReferencesUri2, error) {
+	var body PostV1TextToVideoJSONBody32ReferencesUri2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1TextToVideoJSONBody32ReferencesUri2 overwrites any union data inside the PostV1TextToVideoJSONBody_32_References_Uri as the provided PostV1TextToVideoJSONBody32ReferencesUri2
+func (t *PostV1TextToVideoJSONBody_32_References_Uri) FromPostV1TextToVideoJSONBody32ReferencesUri2(v PostV1TextToVideoJSONBody32ReferencesUri2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1TextToVideoJSONBody32ReferencesUri2 performs a merge with any union data inside the PostV1TextToVideoJSONBody_32_References_Uri, using the provided PostV1TextToVideoJSONBody32ReferencesUri2
+func (t *PostV1TextToVideoJSONBody_32_References_Uri) MergePostV1TextToVideoJSONBody32ReferencesUri2(v PostV1TextToVideoJSONBody32ReferencesUri2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1TextToVideoJSONBody_32_References_Uri) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1TextToVideoJSONBody_32_References_Uri) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsPostV1TextToVideo400JSONResponseBodyIssuesPath0 returns the union data inside the PostV1TextToVideo400JSONResponseBody_Issues_Path_Item as a PostV1TextToVideo400JSONResponseBodyIssuesPath0
 func (t PostV1TextToVideo400JSONResponseBody_Issues_Path_Item) AsPostV1TextToVideo400JSONResponseBodyIssuesPath0() (PostV1TextToVideo400JSONResponseBodyIssuesPath0, error) {
 	var body PostV1TextToVideo400JSONResponseBodyIssuesPath0
@@ -104220,6 +106685,32 @@ func (t *PostV1VideoToAudioJSONBody) MergePostV1VideoToAudioJSONBody1(v PostV1Vi
 	return err
 }
 
+// AsPostV1VideoToAudioJSONBody2 returns the union data inside the PostV1VideoToAudioJSONBody as a PostV1VideoToAudioJSONBody2
+func (t PostV1VideoToAudioJSONBody) AsPostV1VideoToAudioJSONBody2() (PostV1VideoToAudioJSONBody2, error) {
+	var body PostV1VideoToAudioJSONBody2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1VideoToAudioJSONBody2 overwrites any union data inside the PostV1VideoToAudioJSONBody as the provided PostV1VideoToAudioJSONBody2
+func (t *PostV1VideoToAudioJSONBody) FromPostV1VideoToAudioJSONBody2(v PostV1VideoToAudioJSONBody2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1VideoToAudioJSONBody2 performs a merge with any union data inside the PostV1VideoToAudioJSONBody, using the provided PostV1VideoToAudioJSONBody2
+func (t *PostV1VideoToAudioJSONBody) MergePostV1VideoToAudioJSONBody2(v PostV1VideoToAudioJSONBody2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
 func (t PostV1VideoToAudioJSONBody) MarshalJSON() ([]byte, error) {
 	b, err := t.union.MarshalJSON()
 	return b, err
@@ -104402,6 +106893,94 @@ func (t PostV1VideoToAudioJSONBody_1_VideoUri) MarshalJSON() ([]byte, error) {
 }
 
 func (t *PostV1VideoToAudioJSONBody_1_VideoUri) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1VideoToAudioJSONBody2VideoUri0 returns the union data inside the PostV1VideoToAudioJSONBody_2_VideoUri as a PostV1VideoToAudioJSONBody2VideoUri0
+func (t PostV1VideoToAudioJSONBody_2_VideoUri) AsPostV1VideoToAudioJSONBody2VideoUri0() (PostV1VideoToAudioJSONBody2VideoUri0, error) {
+	var body PostV1VideoToAudioJSONBody2VideoUri0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1VideoToAudioJSONBody2VideoUri0 overwrites any union data inside the PostV1VideoToAudioJSONBody_2_VideoUri as the provided PostV1VideoToAudioJSONBody2VideoUri0
+func (t *PostV1VideoToAudioJSONBody_2_VideoUri) FromPostV1VideoToAudioJSONBody2VideoUri0(v PostV1VideoToAudioJSONBody2VideoUri0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1VideoToAudioJSONBody2VideoUri0 performs a merge with any union data inside the PostV1VideoToAudioJSONBody_2_VideoUri, using the provided PostV1VideoToAudioJSONBody2VideoUri0
+func (t *PostV1VideoToAudioJSONBody_2_VideoUri) MergePostV1VideoToAudioJSONBody2VideoUri0(v PostV1VideoToAudioJSONBody2VideoUri0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1VideoToAudioJSONBody2VideoUri1 returns the union data inside the PostV1VideoToAudioJSONBody_2_VideoUri as a PostV1VideoToAudioJSONBody2VideoUri1
+func (t PostV1VideoToAudioJSONBody_2_VideoUri) AsPostV1VideoToAudioJSONBody2VideoUri1() (PostV1VideoToAudioJSONBody2VideoUri1, error) {
+	var body PostV1VideoToAudioJSONBody2VideoUri1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1VideoToAudioJSONBody2VideoUri1 overwrites any union data inside the PostV1VideoToAudioJSONBody_2_VideoUri as the provided PostV1VideoToAudioJSONBody2VideoUri1
+func (t *PostV1VideoToAudioJSONBody_2_VideoUri) FromPostV1VideoToAudioJSONBody2VideoUri1(v PostV1VideoToAudioJSONBody2VideoUri1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1VideoToAudioJSONBody2VideoUri1 performs a merge with any union data inside the PostV1VideoToAudioJSONBody_2_VideoUri, using the provided PostV1VideoToAudioJSONBody2VideoUri1
+func (t *PostV1VideoToAudioJSONBody_2_VideoUri) MergePostV1VideoToAudioJSONBody2VideoUri1(v PostV1VideoToAudioJSONBody2VideoUri1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1VideoToAudioJSONBody2VideoUri2 returns the union data inside the PostV1VideoToAudioJSONBody_2_VideoUri as a PostV1VideoToAudioJSONBody2VideoUri2
+func (t PostV1VideoToAudioJSONBody_2_VideoUri) AsPostV1VideoToAudioJSONBody2VideoUri2() (PostV1VideoToAudioJSONBody2VideoUri2, error) {
+	var body PostV1VideoToAudioJSONBody2VideoUri2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1VideoToAudioJSONBody2VideoUri2 overwrites any union data inside the PostV1VideoToAudioJSONBody_2_VideoUri as the provided PostV1VideoToAudioJSONBody2VideoUri2
+func (t *PostV1VideoToAudioJSONBody_2_VideoUri) FromPostV1VideoToAudioJSONBody2VideoUri2(v PostV1VideoToAudioJSONBody2VideoUri2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1VideoToAudioJSONBody2VideoUri2 performs a merge with any union data inside the PostV1VideoToAudioJSONBody_2_VideoUri, using the provided PostV1VideoToAudioJSONBody2VideoUri2
+func (t *PostV1VideoToAudioJSONBody_2_VideoUri) MergePostV1VideoToAudioJSONBody2VideoUri2(v PostV1VideoToAudioJSONBody2VideoUri2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1VideoToAudioJSONBody_2_VideoUri) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1VideoToAudioJSONBody_2_VideoUri) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -106926,6 +109505,32 @@ func (t *PostV1VideoToVideoJSONBody) FromPostV1VideoToVideoJSONBody18(v PostV1Vi
 
 // MergePostV1VideoToVideoJSONBody18 performs a merge with any union data inside the PostV1VideoToVideoJSONBody, using the provided PostV1VideoToVideoJSONBody18
 func (t *PostV1VideoToVideoJSONBody) MergePostV1VideoToVideoJSONBody18(v PostV1VideoToVideoJSONBody18) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1VideoToVideoJSONBody19 returns the union data inside the PostV1VideoToVideoJSONBody as a PostV1VideoToVideoJSONBody19
+func (t PostV1VideoToVideoJSONBody) AsPostV1VideoToVideoJSONBody19() (PostV1VideoToVideoJSONBody19, error) {
+	var body PostV1VideoToVideoJSONBody19
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1VideoToVideoJSONBody19 overwrites any union data inside the PostV1VideoToVideoJSONBody as the provided PostV1VideoToVideoJSONBody19
+func (t *PostV1VideoToVideoJSONBody) FromPostV1VideoToVideoJSONBody19(v PostV1VideoToVideoJSONBody19) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1VideoToVideoJSONBody19 performs a merge with any union data inside the PostV1VideoToVideoJSONBody, using the provided PostV1VideoToVideoJSONBody19
+func (t *PostV1VideoToVideoJSONBody) MergePostV1VideoToVideoJSONBody19(v PostV1VideoToVideoJSONBody19) error {
 	b, err := json.Marshal(v)
 	if err != nil {
 		return err
@@ -113318,6 +115923,358 @@ func (t PostV1VideoToVideoJSONBody_18_References_Uri) MarshalJSON() ([]byte, err
 }
 
 func (t *PostV1VideoToVideoJSONBody_18_References_Uri) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1VideoToVideoJSONBody19PromptVideo0 returns the union data inside the PostV1VideoToVideoJSONBody_19_PromptVideo as a PostV1VideoToVideoJSONBody19PromptVideo0
+func (t PostV1VideoToVideoJSONBody_19_PromptVideo) AsPostV1VideoToVideoJSONBody19PromptVideo0() (PostV1VideoToVideoJSONBody19PromptVideo0, error) {
+	var body PostV1VideoToVideoJSONBody19PromptVideo0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1VideoToVideoJSONBody19PromptVideo0 overwrites any union data inside the PostV1VideoToVideoJSONBody_19_PromptVideo as the provided PostV1VideoToVideoJSONBody19PromptVideo0
+func (t *PostV1VideoToVideoJSONBody_19_PromptVideo) FromPostV1VideoToVideoJSONBody19PromptVideo0(v PostV1VideoToVideoJSONBody19PromptVideo0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1VideoToVideoJSONBody19PromptVideo0 performs a merge with any union data inside the PostV1VideoToVideoJSONBody_19_PromptVideo, using the provided PostV1VideoToVideoJSONBody19PromptVideo0
+func (t *PostV1VideoToVideoJSONBody_19_PromptVideo) MergePostV1VideoToVideoJSONBody19PromptVideo0(v PostV1VideoToVideoJSONBody19PromptVideo0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1VideoToVideoJSONBody19PromptVideo1 returns the union data inside the PostV1VideoToVideoJSONBody_19_PromptVideo as a PostV1VideoToVideoJSONBody19PromptVideo1
+func (t PostV1VideoToVideoJSONBody_19_PromptVideo) AsPostV1VideoToVideoJSONBody19PromptVideo1() (PostV1VideoToVideoJSONBody19PromptVideo1, error) {
+	var body PostV1VideoToVideoJSONBody19PromptVideo1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1VideoToVideoJSONBody19PromptVideo1 overwrites any union data inside the PostV1VideoToVideoJSONBody_19_PromptVideo as the provided PostV1VideoToVideoJSONBody19PromptVideo1
+func (t *PostV1VideoToVideoJSONBody_19_PromptVideo) FromPostV1VideoToVideoJSONBody19PromptVideo1(v PostV1VideoToVideoJSONBody19PromptVideo1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1VideoToVideoJSONBody19PromptVideo1 performs a merge with any union data inside the PostV1VideoToVideoJSONBody_19_PromptVideo, using the provided PostV1VideoToVideoJSONBody19PromptVideo1
+func (t *PostV1VideoToVideoJSONBody_19_PromptVideo) MergePostV1VideoToVideoJSONBody19PromptVideo1(v PostV1VideoToVideoJSONBody19PromptVideo1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1VideoToVideoJSONBody19PromptVideo2 returns the union data inside the PostV1VideoToVideoJSONBody_19_PromptVideo as a PostV1VideoToVideoJSONBody19PromptVideo2
+func (t PostV1VideoToVideoJSONBody_19_PromptVideo) AsPostV1VideoToVideoJSONBody19PromptVideo2() (PostV1VideoToVideoJSONBody19PromptVideo2, error) {
+	var body PostV1VideoToVideoJSONBody19PromptVideo2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1VideoToVideoJSONBody19PromptVideo2 overwrites any union data inside the PostV1VideoToVideoJSONBody_19_PromptVideo as the provided PostV1VideoToVideoJSONBody19PromptVideo2
+func (t *PostV1VideoToVideoJSONBody_19_PromptVideo) FromPostV1VideoToVideoJSONBody19PromptVideo2(v PostV1VideoToVideoJSONBody19PromptVideo2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1VideoToVideoJSONBody19PromptVideo2 performs a merge with any union data inside the PostV1VideoToVideoJSONBody_19_PromptVideo, using the provided PostV1VideoToVideoJSONBody19PromptVideo2
+func (t *PostV1VideoToVideoJSONBody_19_PromptVideo) MergePostV1VideoToVideoJSONBody19PromptVideo2(v PostV1VideoToVideoJSONBody19PromptVideo2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1VideoToVideoJSONBody_19_PromptVideo) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1VideoToVideoJSONBody_19_PromptVideo) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1VideoToVideoJSONBody19ReferenceAudioUri0 returns the union data inside the PostV1VideoToVideoJSONBody_19_ReferenceAudio_Uri as a PostV1VideoToVideoJSONBody19ReferenceAudioUri0
+func (t PostV1VideoToVideoJSONBody_19_ReferenceAudio_Uri) AsPostV1VideoToVideoJSONBody19ReferenceAudioUri0() (PostV1VideoToVideoJSONBody19ReferenceAudioUri0, error) {
+	var body PostV1VideoToVideoJSONBody19ReferenceAudioUri0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1VideoToVideoJSONBody19ReferenceAudioUri0 overwrites any union data inside the PostV1VideoToVideoJSONBody_19_ReferenceAudio_Uri as the provided PostV1VideoToVideoJSONBody19ReferenceAudioUri0
+func (t *PostV1VideoToVideoJSONBody_19_ReferenceAudio_Uri) FromPostV1VideoToVideoJSONBody19ReferenceAudioUri0(v PostV1VideoToVideoJSONBody19ReferenceAudioUri0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1VideoToVideoJSONBody19ReferenceAudioUri0 performs a merge with any union data inside the PostV1VideoToVideoJSONBody_19_ReferenceAudio_Uri, using the provided PostV1VideoToVideoJSONBody19ReferenceAudioUri0
+func (t *PostV1VideoToVideoJSONBody_19_ReferenceAudio_Uri) MergePostV1VideoToVideoJSONBody19ReferenceAudioUri0(v PostV1VideoToVideoJSONBody19ReferenceAudioUri0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1VideoToVideoJSONBody19ReferenceAudioUri1 returns the union data inside the PostV1VideoToVideoJSONBody_19_ReferenceAudio_Uri as a PostV1VideoToVideoJSONBody19ReferenceAudioUri1
+func (t PostV1VideoToVideoJSONBody_19_ReferenceAudio_Uri) AsPostV1VideoToVideoJSONBody19ReferenceAudioUri1() (PostV1VideoToVideoJSONBody19ReferenceAudioUri1, error) {
+	var body PostV1VideoToVideoJSONBody19ReferenceAudioUri1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1VideoToVideoJSONBody19ReferenceAudioUri1 overwrites any union data inside the PostV1VideoToVideoJSONBody_19_ReferenceAudio_Uri as the provided PostV1VideoToVideoJSONBody19ReferenceAudioUri1
+func (t *PostV1VideoToVideoJSONBody_19_ReferenceAudio_Uri) FromPostV1VideoToVideoJSONBody19ReferenceAudioUri1(v PostV1VideoToVideoJSONBody19ReferenceAudioUri1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1VideoToVideoJSONBody19ReferenceAudioUri1 performs a merge with any union data inside the PostV1VideoToVideoJSONBody_19_ReferenceAudio_Uri, using the provided PostV1VideoToVideoJSONBody19ReferenceAudioUri1
+func (t *PostV1VideoToVideoJSONBody_19_ReferenceAudio_Uri) MergePostV1VideoToVideoJSONBody19ReferenceAudioUri1(v PostV1VideoToVideoJSONBody19ReferenceAudioUri1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1VideoToVideoJSONBody19ReferenceAudioUri2 returns the union data inside the PostV1VideoToVideoJSONBody_19_ReferenceAudio_Uri as a PostV1VideoToVideoJSONBody19ReferenceAudioUri2
+func (t PostV1VideoToVideoJSONBody_19_ReferenceAudio_Uri) AsPostV1VideoToVideoJSONBody19ReferenceAudioUri2() (PostV1VideoToVideoJSONBody19ReferenceAudioUri2, error) {
+	var body PostV1VideoToVideoJSONBody19ReferenceAudioUri2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1VideoToVideoJSONBody19ReferenceAudioUri2 overwrites any union data inside the PostV1VideoToVideoJSONBody_19_ReferenceAudio_Uri as the provided PostV1VideoToVideoJSONBody19ReferenceAudioUri2
+func (t *PostV1VideoToVideoJSONBody_19_ReferenceAudio_Uri) FromPostV1VideoToVideoJSONBody19ReferenceAudioUri2(v PostV1VideoToVideoJSONBody19ReferenceAudioUri2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1VideoToVideoJSONBody19ReferenceAudioUri2 performs a merge with any union data inside the PostV1VideoToVideoJSONBody_19_ReferenceAudio_Uri, using the provided PostV1VideoToVideoJSONBody19ReferenceAudioUri2
+func (t *PostV1VideoToVideoJSONBody_19_ReferenceAudio_Uri) MergePostV1VideoToVideoJSONBody19ReferenceAudioUri2(v PostV1VideoToVideoJSONBody19ReferenceAudioUri2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1VideoToVideoJSONBody_19_ReferenceAudio_Uri) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1VideoToVideoJSONBody_19_ReferenceAudio_Uri) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1VideoToVideoJSONBody19ReferenceVideosUri0 returns the union data inside the PostV1VideoToVideoJSONBody_19_ReferenceVideos_Uri as a PostV1VideoToVideoJSONBody19ReferenceVideosUri0
+func (t PostV1VideoToVideoJSONBody_19_ReferenceVideos_Uri) AsPostV1VideoToVideoJSONBody19ReferenceVideosUri0() (PostV1VideoToVideoJSONBody19ReferenceVideosUri0, error) {
+	var body PostV1VideoToVideoJSONBody19ReferenceVideosUri0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1VideoToVideoJSONBody19ReferenceVideosUri0 overwrites any union data inside the PostV1VideoToVideoJSONBody_19_ReferenceVideos_Uri as the provided PostV1VideoToVideoJSONBody19ReferenceVideosUri0
+func (t *PostV1VideoToVideoJSONBody_19_ReferenceVideos_Uri) FromPostV1VideoToVideoJSONBody19ReferenceVideosUri0(v PostV1VideoToVideoJSONBody19ReferenceVideosUri0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1VideoToVideoJSONBody19ReferenceVideosUri0 performs a merge with any union data inside the PostV1VideoToVideoJSONBody_19_ReferenceVideos_Uri, using the provided PostV1VideoToVideoJSONBody19ReferenceVideosUri0
+func (t *PostV1VideoToVideoJSONBody_19_ReferenceVideos_Uri) MergePostV1VideoToVideoJSONBody19ReferenceVideosUri0(v PostV1VideoToVideoJSONBody19ReferenceVideosUri0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1VideoToVideoJSONBody19ReferenceVideosUri1 returns the union data inside the PostV1VideoToVideoJSONBody_19_ReferenceVideos_Uri as a PostV1VideoToVideoJSONBody19ReferenceVideosUri1
+func (t PostV1VideoToVideoJSONBody_19_ReferenceVideos_Uri) AsPostV1VideoToVideoJSONBody19ReferenceVideosUri1() (PostV1VideoToVideoJSONBody19ReferenceVideosUri1, error) {
+	var body PostV1VideoToVideoJSONBody19ReferenceVideosUri1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1VideoToVideoJSONBody19ReferenceVideosUri1 overwrites any union data inside the PostV1VideoToVideoJSONBody_19_ReferenceVideos_Uri as the provided PostV1VideoToVideoJSONBody19ReferenceVideosUri1
+func (t *PostV1VideoToVideoJSONBody_19_ReferenceVideos_Uri) FromPostV1VideoToVideoJSONBody19ReferenceVideosUri1(v PostV1VideoToVideoJSONBody19ReferenceVideosUri1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1VideoToVideoJSONBody19ReferenceVideosUri1 performs a merge with any union data inside the PostV1VideoToVideoJSONBody_19_ReferenceVideos_Uri, using the provided PostV1VideoToVideoJSONBody19ReferenceVideosUri1
+func (t *PostV1VideoToVideoJSONBody_19_ReferenceVideos_Uri) MergePostV1VideoToVideoJSONBody19ReferenceVideosUri1(v PostV1VideoToVideoJSONBody19ReferenceVideosUri1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1VideoToVideoJSONBody19ReferenceVideosUri2 returns the union data inside the PostV1VideoToVideoJSONBody_19_ReferenceVideos_Uri as a PostV1VideoToVideoJSONBody19ReferenceVideosUri2
+func (t PostV1VideoToVideoJSONBody_19_ReferenceVideos_Uri) AsPostV1VideoToVideoJSONBody19ReferenceVideosUri2() (PostV1VideoToVideoJSONBody19ReferenceVideosUri2, error) {
+	var body PostV1VideoToVideoJSONBody19ReferenceVideosUri2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1VideoToVideoJSONBody19ReferenceVideosUri2 overwrites any union data inside the PostV1VideoToVideoJSONBody_19_ReferenceVideos_Uri as the provided PostV1VideoToVideoJSONBody19ReferenceVideosUri2
+func (t *PostV1VideoToVideoJSONBody_19_ReferenceVideos_Uri) FromPostV1VideoToVideoJSONBody19ReferenceVideosUri2(v PostV1VideoToVideoJSONBody19ReferenceVideosUri2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1VideoToVideoJSONBody19ReferenceVideosUri2 performs a merge with any union data inside the PostV1VideoToVideoJSONBody_19_ReferenceVideos_Uri, using the provided PostV1VideoToVideoJSONBody19ReferenceVideosUri2
+func (t *PostV1VideoToVideoJSONBody_19_ReferenceVideos_Uri) MergePostV1VideoToVideoJSONBody19ReferenceVideosUri2(v PostV1VideoToVideoJSONBody19ReferenceVideosUri2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1VideoToVideoJSONBody_19_ReferenceVideos_Uri) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1VideoToVideoJSONBody_19_ReferenceVideos_Uri) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPostV1VideoToVideoJSONBody19ReferencesUri0 returns the union data inside the PostV1VideoToVideoJSONBody_19_References_Uri as a PostV1VideoToVideoJSONBody19ReferencesUri0
+func (t PostV1VideoToVideoJSONBody_19_References_Uri) AsPostV1VideoToVideoJSONBody19ReferencesUri0() (PostV1VideoToVideoJSONBody19ReferencesUri0, error) {
+	var body PostV1VideoToVideoJSONBody19ReferencesUri0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1VideoToVideoJSONBody19ReferencesUri0 overwrites any union data inside the PostV1VideoToVideoJSONBody_19_References_Uri as the provided PostV1VideoToVideoJSONBody19ReferencesUri0
+func (t *PostV1VideoToVideoJSONBody_19_References_Uri) FromPostV1VideoToVideoJSONBody19ReferencesUri0(v PostV1VideoToVideoJSONBody19ReferencesUri0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1VideoToVideoJSONBody19ReferencesUri0 performs a merge with any union data inside the PostV1VideoToVideoJSONBody_19_References_Uri, using the provided PostV1VideoToVideoJSONBody19ReferencesUri0
+func (t *PostV1VideoToVideoJSONBody_19_References_Uri) MergePostV1VideoToVideoJSONBody19ReferencesUri0(v PostV1VideoToVideoJSONBody19ReferencesUri0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1VideoToVideoJSONBody19ReferencesUri1 returns the union data inside the PostV1VideoToVideoJSONBody_19_References_Uri as a PostV1VideoToVideoJSONBody19ReferencesUri1
+func (t PostV1VideoToVideoJSONBody_19_References_Uri) AsPostV1VideoToVideoJSONBody19ReferencesUri1() (PostV1VideoToVideoJSONBody19ReferencesUri1, error) {
+	var body PostV1VideoToVideoJSONBody19ReferencesUri1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1VideoToVideoJSONBody19ReferencesUri1 overwrites any union data inside the PostV1VideoToVideoJSONBody_19_References_Uri as the provided PostV1VideoToVideoJSONBody19ReferencesUri1
+func (t *PostV1VideoToVideoJSONBody_19_References_Uri) FromPostV1VideoToVideoJSONBody19ReferencesUri1(v PostV1VideoToVideoJSONBody19ReferencesUri1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1VideoToVideoJSONBody19ReferencesUri1 performs a merge with any union data inside the PostV1VideoToVideoJSONBody_19_References_Uri, using the provided PostV1VideoToVideoJSONBody19ReferencesUri1
+func (t *PostV1VideoToVideoJSONBody_19_References_Uri) MergePostV1VideoToVideoJSONBody19ReferencesUri1(v PostV1VideoToVideoJSONBody19ReferencesUri1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPostV1VideoToVideoJSONBody19ReferencesUri2 returns the union data inside the PostV1VideoToVideoJSONBody_19_References_Uri as a PostV1VideoToVideoJSONBody19ReferencesUri2
+func (t PostV1VideoToVideoJSONBody_19_References_Uri) AsPostV1VideoToVideoJSONBody19ReferencesUri2() (PostV1VideoToVideoJSONBody19ReferencesUri2, error) {
+	var body PostV1VideoToVideoJSONBody19ReferencesUri2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPostV1VideoToVideoJSONBody19ReferencesUri2 overwrites any union data inside the PostV1VideoToVideoJSONBody_19_References_Uri as the provided PostV1VideoToVideoJSONBody19ReferencesUri2
+func (t *PostV1VideoToVideoJSONBody_19_References_Uri) FromPostV1VideoToVideoJSONBody19ReferencesUri2(v PostV1VideoToVideoJSONBody19ReferencesUri2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePostV1VideoToVideoJSONBody19ReferencesUri2 performs a merge with any union data inside the PostV1VideoToVideoJSONBody_19_References_Uri, using the provided PostV1VideoToVideoJSONBody19ReferencesUri2
+func (t *PostV1VideoToVideoJSONBody_19_References_Uri) MergePostV1VideoToVideoJSONBody19ReferencesUri2(v PostV1VideoToVideoJSONBody19ReferencesUri2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PostV1VideoToVideoJSONBody_19_References_Uri) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PostV1VideoToVideoJSONBody_19_References_Uri) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
