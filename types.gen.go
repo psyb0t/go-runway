@@ -9300,6 +9300,24 @@ func (e PostV1ImageToVideoJSONBody30ReferenceVideosType) Valid() bool {
 	}
 }
 
+// Defines values for PostV1ImageToVideoJSONBody31DynamicRange.
+const (
+	PostV1ImageToVideoJSONBody31DynamicRangeHdr PostV1ImageToVideoJSONBody31DynamicRange = "hdr"
+	PostV1ImageToVideoJSONBody31DynamicRangeSdr PostV1ImageToVideoJSONBody31DynamicRange = "sdr"
+)
+
+// Valid indicates whether the value is a known member of the PostV1ImageToVideoJSONBody31DynamicRange enum.
+func (e PostV1ImageToVideoJSONBody31DynamicRange) Valid() bool {
+	switch e {
+	case PostV1ImageToVideoJSONBody31DynamicRangeHdr:
+		return true
+	case PostV1ImageToVideoJSONBody31DynamicRangeSdr:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1ImageToVideoJSONBody31Model.
 const (
 	PostV1ImageToVideoJSONBody31ModelHappywanPrime PostV1ImageToVideoJSONBody31Model = "happywan_prime"
@@ -9337,6 +9355,7 @@ func (e PostV1ImageToVideoJSONBody31PromptImage1Position) Valid() bool {
 const (
 	PostV1ImageToVideoJSONBody31RatioAuto1080p PostV1ImageToVideoJSONBody31Ratio = "auto_1080p"
 	PostV1ImageToVideoJSONBody31RatioAuto480p  PostV1ImageToVideoJSONBody31Ratio = "auto_480p"
+	PostV1ImageToVideoJSONBody31RatioAuto4k    PostV1ImageToVideoJSONBody31Ratio = "auto_4k"
 	PostV1ImageToVideoJSONBody31RatioAuto720p  PostV1ImageToVideoJSONBody31Ratio = "auto_720p"
 	PostV1ImageToVideoJSONBody31RatioN10801920 PostV1ImageToVideoJSONBody31Ratio = "1080:1920"
 	PostV1ImageToVideoJSONBody31RatioN1112834  PostV1ImageToVideoJSONBody31Ratio = "1112:834"
@@ -9346,7 +9365,14 @@ const (
 	PostV1ImageToVideoJSONBody31RatioN1470630  PostV1ImageToVideoJSONBody31Ratio = "1470:630"
 	PostV1ImageToVideoJSONBody31RatioN16641248 PostV1ImageToVideoJSONBody31Ratio = "1664:1248"
 	PostV1ImageToVideoJSONBody31RatioN19201080 PostV1ImageToVideoJSONBody31Ratio = "1920:1080"
+	PostV1ImageToVideoJSONBody31RatioN21603840 PostV1ImageToVideoJSONBody31Ratio = "2160:3840"
 	PostV1ImageToVideoJSONBody31RatioN2206946  PostV1ImageToVideoJSONBody31Ratio = "2206:946"
+	PostV1ImageToVideoJSONBody31RatioN25023336 PostV1ImageToVideoJSONBody31Ratio = "2502:3336"
+	PostV1ImageToVideoJSONBody31RatioN28802880 PostV1ImageToVideoJSONBody31Ratio = "2880:2880"
+	PostV1ImageToVideoJSONBody31RatioN33362502 PostV1ImageToVideoJSONBody31Ratio = "3336:2502"
+	PostV1ImageToVideoJSONBody31RatioN38402160 PostV1ImageToVideoJSONBody31Ratio = "3840:2160"
+	PostV1ImageToVideoJSONBody31RatioN40962160 PostV1ImageToVideoJSONBody31Ratio = "4096:2160"
+	PostV1ImageToVideoJSONBody31RatioN44101890 PostV1ImageToVideoJSONBody31Ratio = "4410:1890"
 	PostV1ImageToVideoJSONBody31RatioN480854   PostV1ImageToVideoJSONBody31Ratio = "480:854"
 	PostV1ImageToVideoJSONBody31RatioN560752   PostV1ImageToVideoJSONBody31Ratio = "560:752"
 	PostV1ImageToVideoJSONBody31RatioN640640   PostV1ImageToVideoJSONBody31Ratio = "640:640"
@@ -9364,6 +9390,8 @@ func (e PostV1ImageToVideoJSONBody31Ratio) Valid() bool {
 	case PostV1ImageToVideoJSONBody31RatioAuto1080p:
 		return true
 	case PostV1ImageToVideoJSONBody31RatioAuto480p:
+		return true
+	case PostV1ImageToVideoJSONBody31RatioAuto4k:
 		return true
 	case PostV1ImageToVideoJSONBody31RatioAuto720p:
 		return true
@@ -9383,7 +9411,21 @@ func (e PostV1ImageToVideoJSONBody31Ratio) Valid() bool {
 		return true
 	case PostV1ImageToVideoJSONBody31RatioN19201080:
 		return true
+	case PostV1ImageToVideoJSONBody31RatioN21603840:
+		return true
 	case PostV1ImageToVideoJSONBody31RatioN2206946:
+		return true
+	case PostV1ImageToVideoJSONBody31RatioN25023336:
+		return true
+	case PostV1ImageToVideoJSONBody31RatioN28802880:
+		return true
+	case PostV1ImageToVideoJSONBody31RatioN33362502:
+		return true
+	case PostV1ImageToVideoJSONBody31RatioN38402160:
+		return true
+	case PostV1ImageToVideoJSONBody31RatioN40962160:
+		return true
+	case PostV1ImageToVideoJSONBody31RatioN44101890:
 		return true
 	case PostV1ImageToVideoJSONBody31RatioN480854:
 		return true
@@ -28368,6 +28410,24 @@ func (e PostV1TextToVideoJSONBody29ReferenceVideosType) Valid() bool {
 	}
 }
 
+// Defines values for PostV1TextToVideoJSONBody30DynamicRange.
+const (
+	PostV1TextToVideoJSONBody30DynamicRangeHdr PostV1TextToVideoJSONBody30DynamicRange = "hdr"
+	PostV1TextToVideoJSONBody30DynamicRangeSdr PostV1TextToVideoJSONBody30DynamicRange = "sdr"
+)
+
+// Valid indicates whether the value is a known member of the PostV1TextToVideoJSONBody30DynamicRange enum.
+func (e PostV1TextToVideoJSONBody30DynamicRange) Valid() bool {
+	switch e {
+	case PostV1TextToVideoJSONBody30DynamicRangeHdr:
+		return true
+	case PostV1TextToVideoJSONBody30DynamicRangeSdr:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1TextToVideoJSONBody30Model.
 const (
 	PostV1TextToVideoJSONBody30ModelHappywanPrime PostV1TextToVideoJSONBody30Model = "happywan_prime"
@@ -28387,6 +28447,7 @@ func (e PostV1TextToVideoJSONBody30Model) Valid() bool {
 const (
 	PostV1TextToVideoJSONBody30RatioAuto1080p PostV1TextToVideoJSONBody30Ratio = "auto_1080p"
 	PostV1TextToVideoJSONBody30RatioAuto480p  PostV1TextToVideoJSONBody30Ratio = "auto_480p"
+	PostV1TextToVideoJSONBody30RatioAuto4k    PostV1TextToVideoJSONBody30Ratio = "auto_4k"
 	PostV1TextToVideoJSONBody30RatioAuto720p  PostV1TextToVideoJSONBody30Ratio = "auto_720p"
 	PostV1TextToVideoJSONBody30RatioN10801920 PostV1TextToVideoJSONBody30Ratio = "1080:1920"
 	PostV1TextToVideoJSONBody30RatioN1112834  PostV1TextToVideoJSONBody30Ratio = "1112:834"
@@ -28396,7 +28457,14 @@ const (
 	PostV1TextToVideoJSONBody30RatioN1470630  PostV1TextToVideoJSONBody30Ratio = "1470:630"
 	PostV1TextToVideoJSONBody30RatioN16641248 PostV1TextToVideoJSONBody30Ratio = "1664:1248"
 	PostV1TextToVideoJSONBody30RatioN19201080 PostV1TextToVideoJSONBody30Ratio = "1920:1080"
+	PostV1TextToVideoJSONBody30RatioN21603840 PostV1TextToVideoJSONBody30Ratio = "2160:3840"
 	PostV1TextToVideoJSONBody30RatioN2206946  PostV1TextToVideoJSONBody30Ratio = "2206:946"
+	PostV1TextToVideoJSONBody30RatioN25023336 PostV1TextToVideoJSONBody30Ratio = "2502:3336"
+	PostV1TextToVideoJSONBody30RatioN28802880 PostV1TextToVideoJSONBody30Ratio = "2880:2880"
+	PostV1TextToVideoJSONBody30RatioN33362502 PostV1TextToVideoJSONBody30Ratio = "3336:2502"
+	PostV1TextToVideoJSONBody30RatioN38402160 PostV1TextToVideoJSONBody30Ratio = "3840:2160"
+	PostV1TextToVideoJSONBody30RatioN40962160 PostV1TextToVideoJSONBody30Ratio = "4096:2160"
+	PostV1TextToVideoJSONBody30RatioN44101890 PostV1TextToVideoJSONBody30Ratio = "4410:1890"
 	PostV1TextToVideoJSONBody30RatioN480854   PostV1TextToVideoJSONBody30Ratio = "480:854"
 	PostV1TextToVideoJSONBody30RatioN560752   PostV1TextToVideoJSONBody30Ratio = "560:752"
 	PostV1TextToVideoJSONBody30RatioN640640   PostV1TextToVideoJSONBody30Ratio = "640:640"
@@ -28414,6 +28482,8 @@ func (e PostV1TextToVideoJSONBody30Ratio) Valid() bool {
 	case PostV1TextToVideoJSONBody30RatioAuto1080p:
 		return true
 	case PostV1TextToVideoJSONBody30RatioAuto480p:
+		return true
+	case PostV1TextToVideoJSONBody30RatioAuto4k:
 		return true
 	case PostV1TextToVideoJSONBody30RatioAuto720p:
 		return true
@@ -28433,7 +28503,21 @@ func (e PostV1TextToVideoJSONBody30Ratio) Valid() bool {
 		return true
 	case PostV1TextToVideoJSONBody30RatioN19201080:
 		return true
+	case PostV1TextToVideoJSONBody30RatioN21603840:
+		return true
 	case PostV1TextToVideoJSONBody30RatioN2206946:
+		return true
+	case PostV1TextToVideoJSONBody30RatioN25023336:
+		return true
+	case PostV1TextToVideoJSONBody30RatioN28802880:
+		return true
+	case PostV1TextToVideoJSONBody30RatioN33362502:
+		return true
+	case PostV1TextToVideoJSONBody30RatioN38402160:
+		return true
+	case PostV1TextToVideoJSONBody30RatioN40962160:
+		return true
+	case PostV1TextToVideoJSONBody30RatioN44101890:
 		return true
 	case PostV1TextToVideoJSONBody30RatioN480854:
 		return true
@@ -32229,6 +32313,24 @@ func (e PostV1VideoToVideoJSONBody17ReferenceVideosType) Valid() bool {
 	}
 }
 
+// Defines values for PostV1VideoToVideoJSONBody18DynamicRange.
+const (
+	PostV1VideoToVideoJSONBody18DynamicRangeHdr PostV1VideoToVideoJSONBody18DynamicRange = "hdr"
+	PostV1VideoToVideoJSONBody18DynamicRangeSdr PostV1VideoToVideoJSONBody18DynamicRange = "sdr"
+)
+
+// Valid indicates whether the value is a known member of the PostV1VideoToVideoJSONBody18DynamicRange enum.
+func (e PostV1VideoToVideoJSONBody18DynamicRange) Valid() bool {
+	switch e {
+	case PostV1VideoToVideoJSONBody18DynamicRangeHdr:
+		return true
+	case PostV1VideoToVideoJSONBody18DynamicRangeSdr:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PostV1VideoToVideoJSONBody18Mode.
 const (
 	PostV1VideoToVideoJSONBody18ModeEdit      PostV1VideoToVideoJSONBody18Mode = "edit"
@@ -32269,6 +32371,7 @@ func (e PostV1VideoToVideoJSONBody18Model) Valid() bool {
 const (
 	PostV1VideoToVideoJSONBody18RatioAuto1080p PostV1VideoToVideoJSONBody18Ratio = "auto_1080p"
 	PostV1VideoToVideoJSONBody18RatioAuto480p  PostV1VideoToVideoJSONBody18Ratio = "auto_480p"
+	PostV1VideoToVideoJSONBody18RatioAuto4k    PostV1VideoToVideoJSONBody18Ratio = "auto_4k"
 	PostV1VideoToVideoJSONBody18RatioAuto720p  PostV1VideoToVideoJSONBody18Ratio = "auto_720p"
 	PostV1VideoToVideoJSONBody18RatioN10801920 PostV1VideoToVideoJSONBody18Ratio = "1080:1920"
 	PostV1VideoToVideoJSONBody18RatioN1112834  PostV1VideoToVideoJSONBody18Ratio = "1112:834"
@@ -32278,7 +32381,14 @@ const (
 	PostV1VideoToVideoJSONBody18RatioN1470630  PostV1VideoToVideoJSONBody18Ratio = "1470:630"
 	PostV1VideoToVideoJSONBody18RatioN16641248 PostV1VideoToVideoJSONBody18Ratio = "1664:1248"
 	PostV1VideoToVideoJSONBody18RatioN19201080 PostV1VideoToVideoJSONBody18Ratio = "1920:1080"
+	PostV1VideoToVideoJSONBody18RatioN21603840 PostV1VideoToVideoJSONBody18Ratio = "2160:3840"
 	PostV1VideoToVideoJSONBody18RatioN2206946  PostV1VideoToVideoJSONBody18Ratio = "2206:946"
+	PostV1VideoToVideoJSONBody18RatioN25023336 PostV1VideoToVideoJSONBody18Ratio = "2502:3336"
+	PostV1VideoToVideoJSONBody18RatioN28802880 PostV1VideoToVideoJSONBody18Ratio = "2880:2880"
+	PostV1VideoToVideoJSONBody18RatioN33362502 PostV1VideoToVideoJSONBody18Ratio = "3336:2502"
+	PostV1VideoToVideoJSONBody18RatioN38402160 PostV1VideoToVideoJSONBody18Ratio = "3840:2160"
+	PostV1VideoToVideoJSONBody18RatioN40962160 PostV1VideoToVideoJSONBody18Ratio = "4096:2160"
+	PostV1VideoToVideoJSONBody18RatioN44101890 PostV1VideoToVideoJSONBody18Ratio = "4410:1890"
 	PostV1VideoToVideoJSONBody18RatioN480854   PostV1VideoToVideoJSONBody18Ratio = "480:854"
 	PostV1VideoToVideoJSONBody18RatioN560752   PostV1VideoToVideoJSONBody18Ratio = "560:752"
 	PostV1VideoToVideoJSONBody18RatioN640640   PostV1VideoToVideoJSONBody18Ratio = "640:640"
@@ -32296,6 +32406,8 @@ func (e PostV1VideoToVideoJSONBody18Ratio) Valid() bool {
 	case PostV1VideoToVideoJSONBody18RatioAuto1080p:
 		return true
 	case PostV1VideoToVideoJSONBody18RatioAuto480p:
+		return true
+	case PostV1VideoToVideoJSONBody18RatioAuto4k:
 		return true
 	case PostV1VideoToVideoJSONBody18RatioAuto720p:
 		return true
@@ -32315,7 +32427,21 @@ func (e PostV1VideoToVideoJSONBody18Ratio) Valid() bool {
 		return true
 	case PostV1VideoToVideoJSONBody18RatioN19201080:
 		return true
+	case PostV1VideoToVideoJSONBody18RatioN21603840:
+		return true
 	case PostV1VideoToVideoJSONBody18RatioN2206946:
+		return true
+	case PostV1VideoToVideoJSONBody18RatioN25023336:
+		return true
+	case PostV1VideoToVideoJSONBody18RatioN28802880:
+		return true
+	case PostV1VideoToVideoJSONBody18RatioN33362502:
+		return true
+	case PostV1VideoToVideoJSONBody18RatioN38402160:
+		return true
+	case PostV1VideoToVideoJSONBody18RatioN40962160:
+		return true
+	case PostV1VideoToVideoJSONBody18RatioN44101890:
 		return true
 	case PostV1VideoToVideoJSONBody18RatioN480854:
 		return true
@@ -41933,8 +42059,11 @@ type PostV1ImageToVideoJSONBody31 struct {
 	Audio *bool `json:"audio,omitempty"`
 
 	// Duration The number of seconds of duration for the output video.
-	Duration *int                              `json:"duration,omitempty"`
-	Model    PostV1ImageToVideoJSONBody31Model `json:"model"`
+	Duration *int `json:"duration,omitempty"`
+
+	// DynamicRange The dynamic range of the output video. Defaults to `sdr`. Only 4K supports `hdr`. Both 4K ranges produce a 10-bit HEVC MP4.
+	DynamicRange *PostV1ImageToVideoJSONBody31DynamicRange `json:"dynamicRange,omitempty"`
+	Model        PostV1ImageToVideoJSONBody31Model         `json:"model"`
 
 	// PromptImage An image or array of images. A bare image URI is treated as the `first` frame. Use position `first`/`last` for keyframe mode, or omit position for reference images. The two modes cannot be mixed, and keyframe mode cannot be combined with `referenceVideos` or `referenceAudio`.
 	PromptImage PostV1ImageToVideoJSONBody_31_PromptImage `json:"promptImage"`
@@ -41942,7 +42071,7 @@ type PostV1ImageToVideoJSONBody31 struct {
 	// PromptText A text prompt describing the output. Refer to inputs as Image 1, Video 1 or Audio 1, numbered in the order you add each type.
 	PromptText string `json:"promptText"`
 
-	// Ratio The resolution of the output video, as `<width>:<height>`, or `auto_480p`, `auto_720p` or `auto_1080p` to follow the framing of the inputs at that quality tier.
+	// Ratio The output size as `<width>:<height>`, or `auto_480p`, `auto_720p`, `auto_1080p` (default) or `auto_4k` to follow the input framing. Keyframes cannot use `3840:2160` or `4096:2160`. Use unpositioned reference images for those sizes.
 	Ratio *PostV1ImageToVideoJSONBody31Ratio `json:"ratio,omitempty"`
 
 	// ReferenceAudio An optional array of audio references, each 2 to 45 seconds long. The combined duration across all audio references must not exceed 45 seconds. Not allowed in keyframe mode (a bare `promptImage` string or an array with `position` set).
@@ -41961,6 +42090,9 @@ type PostV1ImageToVideoJSONBody31 struct {
 		Uri PostV1ImageToVideoJSONBody_31_ReferenceVideos_Uri `json:"uri"`
 	} `json:"referenceVideos,omitempty"`
 }
+
+// PostV1ImageToVideoJSONBody31DynamicRange defines parameters for PostV1ImageToVideo.
+type PostV1ImageToVideoJSONBody31DynamicRange string
 
 // PostV1ImageToVideoJSONBody31Model defines parameters for PostV1ImageToVideo.
 type PostV1ImageToVideoJSONBody31Model string
@@ -50175,13 +50307,16 @@ type PostV1TextToVideoJSONBody30 struct {
 	Audio *bool `json:"audio,omitempty"`
 
 	// Duration The number of seconds of duration for the output video.
-	Duration *int                             `json:"duration,omitempty"`
-	Model    PostV1TextToVideoJSONBody30Model `json:"model"`
+	Duration *int `json:"duration,omitempty"`
+
+	// DynamicRange The dynamic range of the output video. Defaults to `sdr`. Only 4K supports `hdr`. Both 4K ranges produce a 10-bit HEVC MP4.
+	DynamicRange *PostV1TextToVideoJSONBody30DynamicRange `json:"dynamicRange,omitempty"`
+	Model        PostV1TextToVideoJSONBody30Model         `json:"model"`
 
 	// PromptText A text prompt describing the output. Refer to inputs as Image 1, Video 1 or Audio 1, numbered in the order you add each type.
 	PromptText string `json:"promptText"`
 
-	// Ratio The resolution of the output video, as `<width>:<height>`, or `auto_480p`, `auto_720p` or `auto_1080p` to follow the framing of the inputs at that quality tier.
+	// Ratio The output size as `<width>:<height>`, or `auto_480p`, `auto_720p`, `auto_1080p` (default) or `auto_4k` to follow the input framing.
 	Ratio *PostV1TextToVideoJSONBody30Ratio `json:"ratio,omitempty"`
 
 	// ReferenceAudio An optional array of audio references, each 2 to 45 seconds long. The combined duration across all audio references must not exceed 45 seconds.
@@ -50206,6 +50341,9 @@ type PostV1TextToVideoJSONBody30 struct {
 		Uri PostV1TextToVideoJSONBody_30_References_Uri `json:"uri"`
 	} `json:"references,omitempty"`
 }
+
+// PostV1TextToVideoJSONBody30DynamicRange defines parameters for PostV1TextToVideo.
+type PostV1TextToVideoJSONBody30DynamicRange string
 
 // PostV1TextToVideoJSONBody30Model defines parameters for PostV1TextToVideo.
 type PostV1TextToVideoJSONBody30Model string
@@ -52908,7 +53046,10 @@ type PostV1VideoToVideoJSONBody18 struct {
 	// Duration The number of seconds of duration for the output video. May not be provided when `mode` is `edit`.
 	Duration *int `json:"duration,omitempty"`
 
-	// Mode How the input video is used. `reference` (the default) generates a new video with the input video as context, beside any other references. `edit` changes the input video in place: the output follows its length and framing, so `duration` may not be provided and `ratio` only picks the quality tier (`auto_480p`, `auto_720p` or `auto_1080p`). `extend` generates new footage before or after the input video, as the prompt says, for `duration` seconds; it follows the input's framing, so `ratio` only picks the quality tier, and it takes no other references.
+	// DynamicRange The dynamic range of the output video. Defaults to `sdr`. Only 4K supports `hdr`. Both 4K ranges produce a 10-bit HEVC MP4.
+	DynamicRange *PostV1VideoToVideoJSONBody18DynamicRange `json:"dynamicRange,omitempty"`
+
+	// Mode How the input video is used. `reference` (the default) generates a new video with the input video as context, beside any other references. `edit` changes the input video in place: the output follows its length and framing, so `duration` may not be provided and `ratio` only picks the quality tier. `extend` generates new footage before or after the input video, as the prompt says, for `duration` seconds; it follows the input's framing, so `ratio` only picks the quality tier, and it takes no other references.
 	Mode  *PostV1VideoToVideoJSONBody18Mode `json:"mode,omitempty"`
 	Model PostV1VideoToVideoJSONBody18Model `json:"model"`
 
@@ -52918,7 +53059,7 @@ type PostV1VideoToVideoJSONBody18 struct {
 	// PromptVideo The input video, 2 to 45 seconds long. In `reference` mode it counts toward the 45-second budget shared with `referenceVideos`.
 	PromptVideo PostV1VideoToVideoJSONBody_18_PromptVideo `json:"promptVideo"`
 
-	// Ratio The resolution of the output video, as `<width>:<height>`, or `auto_480p`, `auto_720p` or `auto_1080p` to follow the framing of the inputs at that quality tier. When `mode` is `edit` or `extend`, only `auto_480p`, `auto_720p`, or `auto_1080p` may be provided.
+	// Ratio The output size as `<width>:<height>`, or `auto_480p`, `auto_720p`, `auto_1080p` (default) or `auto_4k` to follow the input framing. For `edit` and `extend`, only `auto_` ratios are allowed.
 	Ratio *PostV1VideoToVideoJSONBody18Ratio `json:"ratio,omitempty"`
 
 	// ReferenceAudio An optional array of audio references, each 2 to 45 seconds long. The combined duration across all audio references must not exceed 45 seconds. Not allowed when `mode` is `extend`.
@@ -52943,6 +53084,9 @@ type PostV1VideoToVideoJSONBody18 struct {
 		Uri PostV1VideoToVideoJSONBody_18_References_Uri `json:"uri"`
 	} `json:"references,omitempty"`
 }
+
+// PostV1VideoToVideoJSONBody18DynamicRange defines parameters for PostV1VideoToVideo.
+type PostV1VideoToVideoJSONBody18DynamicRange string
 
 // PostV1VideoToVideoJSONBody18Mode defines parameters for PostV1VideoToVideo.
 type PostV1VideoToVideoJSONBody18Mode string

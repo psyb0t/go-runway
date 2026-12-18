@@ -2,6 +2,12 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.14.1, 2026-12-18
+
+- Added the optional field `DynamicRange` to `PostV1ImageToVideoJSONBody31`, `PostV1TextToVideoJSONBody30` and `PostV1VideoToVideoJSONBody18`, with the enum types `PostV1ImageToVideoJSONBody31DynamicRange`, `PostV1TextToVideoJSONBody30DynamicRange` and `PostV1VideoToVideoJSONBody18DynamicRange`. Each has the constants `Hdr` and `Sdr` and a `Valid` method. Only 4K output supports `hdr`.
+- Added the ratio constants `Auto4k`, `N21603840`, `N25023336`, `N28802880`, `N33362502`, `N38402160`, `N40962160` and `N44101890` to the `PostV1ImageToVideoJSONBody31Ratio`, `PostV1TextToVideoJSONBody30Ratio` and `PostV1VideoToVideoJSONBody18Ratio` enums. `Valid` accepts them.
+- Updated the `Ratio` doc comments on those three request bodies: `auto_1080p` is the default, and keyframes cannot use `3840:2160` or `4096:2160`.
+
 ## v0.14.0, 2026-12-16
 
 - Removed the constants `PostV1SoundEffectJSONBody1FormatFlac` and `PostV1VideoToAudioJSONBody0FormatFlac`. The flac output format is gone from those endpoints.
