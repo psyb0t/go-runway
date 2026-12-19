@@ -2,6 +2,16 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.15.0, 2026-12-19
+
+- Changed `JSON200` and `GetJSON200` on `GetV1OrganizationWebappAuditLogsResponse` and `GetV1OrganizationWebappAuditLogsEventIdResponse`. The metadata structs gained the optional fields `ApprovalsWithdrawn`, `ApprovedAdRevisionID`, `Integration`, `PreviouslySelfApprovalAllowed` and `PreviouslyWhoCouldApprove`. Code that names the old anonymous struct type must change.
+- Added the audit log action constants `AdApprovalRuleUpdated`, `AdCreativeApprovedRevisionSuperseded`, `IntegrationLinkConnected` and `IntegrationLinkRemoved` to the `GetV1OrganizationWebappAuditLogs200JSONResponseBodyDataAction` and `GetV1OrganizationWebappAuditLogsEventId200JSONResponseBodyAction` enums.
+- Added new request body variants with `From` and `Merge` union methods: `PostV1ImageToMeshJSONBody3`, `PostV1ImageToVideoJSONBody34`, `PostV1TextToImageJSONBody31` and `PostV1TextToImageJSONBody32`, `PostV1TextToMusicJSONBody1`, `PostV1TextToSpeechJSONBody8` and `PostV1TextToSpeechJSONBody9`, `PostV1TextToVideoJSONBody33` and `PostV1TextToVideoJSONBody34`, `PostV1VideoToVideoJSONBody20`. Each has its own enum types with `Valid` methods.
+- Added the models `seed3d_3_0`, `seedance2_6`, `krea_image_3`, `muse_image_2`, `ace_music_v1`, `fish_drama_3`, `fish_s2_1_pro` and `muse_video_2` as constants on the new request body model enums and on `PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModel`.
+- Added the constants `PostV1GenerateMeshJSONBodyInput1ReferenceImagesTypeTop` and `PostV1GenerateMeshJSONBodyInput1ReferenceImagesTypeBottom`.
+- Added the price unit constants `GetV1ModelCatalog200JSONResponseBodyModelsEntriesPriceUnitCreditsPerGeneration` and `GetV1ModelCatalog200JSONResponseBodyUngroupedEntriesPriceUnitCreditsPerGeneration`.
+- Updated the `DefaultCredits` doc comment in the model catalog price structs: it is the total charge with all pricing options at their defaults.
+
 ## v0.14.1, 2026-12-18
 
 - Added the optional field `DynamicRange` to `PostV1ImageToVideoJSONBody31`, `PostV1TextToVideoJSONBody30` and `PostV1VideoToVideoJSONBody18`, with the enum types `PostV1ImageToVideoJSONBody31DynamicRange`, `PostV1TextToVideoJSONBody30DynamicRange` and `PostV1VideoToVideoJSONBody18DynamicRange`. Each has the constants `Hdr` and `Sdr` and a `Valid` method. Only 4K output supports `hdr`.

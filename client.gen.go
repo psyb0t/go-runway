@@ -10195,7 +10195,7 @@ type GetV1ModelCatalogResponse struct {
 					// Credits Base or default rate in the declared unit. Caller-selected options such as audio, higher resolutions, reference inputs, or per-task minimums can increase cost.
 					Credits float64 `json:"credits"`
 
-					// DefaultCredits Charge in credits when the request omits the billable quantity.
+					// DefaultCredits Total charge in credits with all pricing options at their defaults. This amount does not apply when another input selects a different rate or determines the duration.
 					DefaultCredits *float64 `json:"defaultCredits,omitempty"`
 
 					// DefaultReservedImages Default number of images reserved upfront. When resolution is omitted, use the auto rate shown in credits. The final charge uses the number of images returned, including the base image, plus any source charge, rounded up to a whole credit.
@@ -10317,7 +10317,7 @@ type GetV1ModelCatalogResponse struct {
 				// Credits Base or default rate in the declared unit. Caller-selected options such as audio, higher resolutions, reference inputs, or per-task minimums can increase cost.
 				Credits float64 `json:"credits"`
 
-				// DefaultCredits Charge in credits when the request omits the billable quantity.
+				// DefaultCredits Total charge in credits with all pricing options at their defaults. This amount does not apply when another input selects a different rate or determines the duration.
 				DefaultCredits *float64 `json:"defaultCredits,omitempty"`
 
 				// DefaultReservedImages Default number of images reserved upfront. When resolution is omitted, use the auto rate shown in credits. The final charge uses the number of images returned, including the base image, plus any source charge, rounded up to a whole credit.
@@ -10434,7 +10434,7 @@ func (r GetV1ModelCatalogResponse) GetJSON200() *struct {
 				// Credits Base or default rate in the declared unit. Caller-selected options such as audio, higher resolutions, reference inputs, or per-task minimums can increase cost.
 				Credits float64 `json:"credits"`
 
-				// DefaultCredits Charge in credits when the request omits the billable quantity.
+				// DefaultCredits Total charge in credits with all pricing options at their defaults. This amount does not apply when another input selects a different rate or determines the duration.
 				DefaultCredits *float64 `json:"defaultCredits,omitempty"`
 
 				// DefaultReservedImages Default number of images reserved upfront. When resolution is omitted, use the auto rate shown in credits. The final charge uses the number of images returned, including the base image, plus any source charge, rounded up to a whole credit.
@@ -10556,7 +10556,7 @@ func (r GetV1ModelCatalogResponse) GetJSON200() *struct {
 			// Credits Base or default rate in the declared unit. Caller-selected options such as audio, higher resolutions, reference inputs, or per-task minimums can increase cost.
 			Credits float64 `json:"credits"`
 
-			// DefaultCredits Charge in credits when the request omits the billable quantity.
+			// DefaultCredits Total charge in credits with all pricing options at their defaults. This amount does not apply when another input selects a different rate or determines the duration.
 			DefaultCredits *float64 `json:"defaultCredits,omitempty"`
 
 			// DefaultReservedImages Default number of images reserved upfront. When resolution is omitted, use the auto rate shown in credits. The final charge uses the number of images returned, including the base image, plus any source charge, rounded up to a whole credit.
@@ -10949,6 +10949,8 @@ type GetV1OrganizationWebappAuditLogsResponse struct {
 				AppStudioDeploy                  *string                                                                          `json:"App Studio deploy,omitempty"`
 				AppStudioSession                 *string                                                                          `json:"App Studio session,omitempty"`
 				Application                      *string                                                                          `json:"Application,omitempty"`
+				ApprovalsWithdrawn               *float64                                                                         `json:"Approvals withdrawn,omitempty"`
+				ApprovedAdRevisionID             *string                                                                          `json:"Approved ad revision ID,omitempty"`
 				AssetID                          *string                                                                          `json:"Asset ID,omitempty"`
 				AssetName                        *string                                                                          `json:"Asset name,omitempty"`
 				AssetType                        *string                                                                          `json:"Asset type,omitempty"`
@@ -10984,6 +10986,7 @@ type GetV1OrganizationWebappAuditLogsResponse struct {
 				FromWorkspaceID                  *float64                                                                         `json:"From workspace ID,omitempty"`
 				GroupName                        *string                                                                          `json:"Group name,omitempty"`
 				HardSpendCap                     *bool                                                                            `json:"Hard spend cap,omitempty"`
+				Integration                      *string                                                                          `json:"Integration,omitempty"`
 				IntoANewTestAdSet                *bool                                                                            `json:"Into a new test ad set,omitempty"`
 				InvitedMember                    *string                                                                          `json:"Invited member,omitempty"`
 				JoinPolicy                       *string                                                                          `json:"Join policy,omitempty"`
@@ -11014,7 +11017,9 @@ type GetV1OrganizationWebappAuditLogsResponse struct {
 				PreviousSpendCap                 *float64                                                                         `json:"Previous spend cap,omitempty"`
 				PreviousText                     *string                                                                          `json:"Previous text,omitempty"`
 				PreviousValue                    *GetV1OrganizationWebappAuditLogs200JSONResponseBody_Data_Metadata_PreviousValue `json:"Previous value,omitempty"`
+				PreviouslySelfApprovalAllowed    *bool                                                                            `json:"Previously self-approval allowed,omitempty"`
 				PreviouslySharedInProject        *string                                                                          `json:"Previously shared in project,omitempty"`
+				PreviouslyWhoCouldApprove        *[]float64                                                                       `json:"Previously who could approve,omitempty"`
 				ProjectID                        *string                                                                          `json:"Project ID,omitempty"`
 				ProjectCreditCap                 *float64                                                                         `json:"Project credit cap,omitempty"`
 				Promotion                        *string                                                                          `json:"Promotion,omitempty"`
@@ -11034,6 +11039,7 @@ type GetV1OrganizationWebappAuditLogsResponse struct {
 				RootAssetID                      *string                                                                          `json:"Root asset ID,omitempty"`
 				SecretName                       *string                                                                          `json:"Secret name,omitempty"`
 				Selected                         *bool                                                                            `json:"Selected,omitempty"`
+				SelfApprovalAllowed              *bool                                                                            `json:"Self-approval allowed,omitempty"`
 				Setting                          *string                                                                          `json:"Setting,omitempty"`
 				SharedInProject                  *string                                                                          `json:"Shared in project,omitempty"`
 				SharedWithProjects               *[]string                                                                        `json:"Shared with projects,omitempty"`
@@ -11049,6 +11055,7 @@ type GetV1OrganizationWebappAuditLogsResponse struct {
 				StatusAfter                      *string                                                                          `json:"Status after,omitempty"`
 				StatusBefore                     *string                                                                          `json:"Status before,omitempty"`
 				SubmittedVia                     *string                                                                          `json:"Submitted via,omitempty"`
+				SupersededAdRevisionID           *string                                                                          `json:"Superseded ad revision ID,omitempty"`
 				TagColor                         *string                                                                          `json:"Tag color,omitempty"`
 				TagName                          *string                                                                          `json:"Tag name,omitempty"`
 				TargetMember                     *string                                                                          `json:"Target member,omitempty"`
@@ -11060,6 +11067,7 @@ type GetV1OrganizationWebappAuditLogsResponse struct {
 				UpdatedFields                    *[]string                                                                        `json:"Updated fields,omitempty"`
 				ViaPublicAPI                     *bool                                                                            `json:"Via public API,omitempty"`
 				Watermarked                      *bool                                                                            `json:"Watermarked,omitempty"`
+				WhoCanApprove                    *[]float64                                                                       `json:"Who can approve,omitempty"`
 				WorkflowID                       *string                                                                          `json:"Workflow ID,omitempty"`
 				WorkflowName                     *string                                                                          `json:"Workflow name,omitempty"`
 				WorkflowVersion                  *float64                                                                         `json:"Workflow version,omitempty"`
@@ -11140,6 +11148,8 @@ func (r GetV1OrganizationWebappAuditLogsResponse) GetJSON200() *struct {
 			AppStudioDeploy                  *string                                                                          `json:"App Studio deploy,omitempty"`
 			AppStudioSession                 *string                                                                          `json:"App Studio session,omitempty"`
 			Application                      *string                                                                          `json:"Application,omitempty"`
+			ApprovalsWithdrawn               *float64                                                                         `json:"Approvals withdrawn,omitempty"`
+			ApprovedAdRevisionID             *string                                                                          `json:"Approved ad revision ID,omitempty"`
 			AssetID                          *string                                                                          `json:"Asset ID,omitempty"`
 			AssetName                        *string                                                                          `json:"Asset name,omitempty"`
 			AssetType                        *string                                                                          `json:"Asset type,omitempty"`
@@ -11175,6 +11185,7 @@ func (r GetV1OrganizationWebappAuditLogsResponse) GetJSON200() *struct {
 			FromWorkspaceID                  *float64                                                                         `json:"From workspace ID,omitempty"`
 			GroupName                        *string                                                                          `json:"Group name,omitempty"`
 			HardSpendCap                     *bool                                                                            `json:"Hard spend cap,omitempty"`
+			Integration                      *string                                                                          `json:"Integration,omitempty"`
 			IntoANewTestAdSet                *bool                                                                            `json:"Into a new test ad set,omitempty"`
 			InvitedMember                    *string                                                                          `json:"Invited member,omitempty"`
 			JoinPolicy                       *string                                                                          `json:"Join policy,omitempty"`
@@ -11205,7 +11216,9 @@ func (r GetV1OrganizationWebappAuditLogsResponse) GetJSON200() *struct {
 			PreviousSpendCap                 *float64                                                                         `json:"Previous spend cap,omitempty"`
 			PreviousText                     *string                                                                          `json:"Previous text,omitempty"`
 			PreviousValue                    *GetV1OrganizationWebappAuditLogs200JSONResponseBody_Data_Metadata_PreviousValue `json:"Previous value,omitempty"`
+			PreviouslySelfApprovalAllowed    *bool                                                                            `json:"Previously self-approval allowed,omitempty"`
 			PreviouslySharedInProject        *string                                                                          `json:"Previously shared in project,omitempty"`
+			PreviouslyWhoCouldApprove        *[]float64                                                                       `json:"Previously who could approve,omitempty"`
 			ProjectID                        *string                                                                          `json:"Project ID,omitempty"`
 			ProjectCreditCap                 *float64                                                                         `json:"Project credit cap,omitempty"`
 			Promotion                        *string                                                                          `json:"Promotion,omitempty"`
@@ -11225,6 +11238,7 @@ func (r GetV1OrganizationWebappAuditLogsResponse) GetJSON200() *struct {
 			RootAssetID                      *string                                                                          `json:"Root asset ID,omitempty"`
 			SecretName                       *string                                                                          `json:"Secret name,omitempty"`
 			Selected                         *bool                                                                            `json:"Selected,omitempty"`
+			SelfApprovalAllowed              *bool                                                                            `json:"Self-approval allowed,omitempty"`
 			Setting                          *string                                                                          `json:"Setting,omitempty"`
 			SharedInProject                  *string                                                                          `json:"Shared in project,omitempty"`
 			SharedWithProjects               *[]string                                                                        `json:"Shared with projects,omitempty"`
@@ -11240,6 +11254,7 @@ func (r GetV1OrganizationWebappAuditLogsResponse) GetJSON200() *struct {
 			StatusAfter                      *string                                                                          `json:"Status after,omitempty"`
 			StatusBefore                     *string                                                                          `json:"Status before,omitempty"`
 			SubmittedVia                     *string                                                                          `json:"Submitted via,omitempty"`
+			SupersededAdRevisionID           *string                                                                          `json:"Superseded ad revision ID,omitempty"`
 			TagColor                         *string                                                                          `json:"Tag color,omitempty"`
 			TagName                          *string                                                                          `json:"Tag name,omitempty"`
 			TargetMember                     *string                                                                          `json:"Target member,omitempty"`
@@ -11251,6 +11266,7 @@ func (r GetV1OrganizationWebappAuditLogsResponse) GetJSON200() *struct {
 			UpdatedFields                    *[]string                                                                        `json:"Updated fields,omitempty"`
 			ViaPublicAPI                     *bool                                                                            `json:"Via public API,omitempty"`
 			Watermarked                      *bool                                                                            `json:"Watermarked,omitempty"`
+			WhoCanApprove                    *[]float64                                                                       `json:"Who can approve,omitempty"`
 			WorkflowID                       *string                                                                          `json:"Workflow ID,omitempty"`
 			WorkflowName                     *string                                                                          `json:"Workflow name,omitempty"`
 			WorkflowVersion                  *float64                                                                         `json:"Workflow version,omitempty"`
@@ -11365,6 +11381,8 @@ type GetV1OrganizationWebappAuditLogsEventIdResponse struct {
 			AppStudioDeploy                  *string                                                                            `json:"App Studio deploy,omitempty"`
 			AppStudioSession                 *string                                                                            `json:"App Studio session,omitempty"`
 			Application                      *string                                                                            `json:"Application,omitempty"`
+			ApprovalsWithdrawn               *float64                                                                           `json:"Approvals withdrawn,omitempty"`
+			ApprovedAdRevisionID             *string                                                                            `json:"Approved ad revision ID,omitempty"`
 			AssetID                          *string                                                                            `json:"Asset ID,omitempty"`
 			AssetName                        *string                                                                            `json:"Asset name,omitempty"`
 			AssetType                        *string                                                                            `json:"Asset type,omitempty"`
@@ -11400,6 +11418,7 @@ type GetV1OrganizationWebappAuditLogsEventIdResponse struct {
 			FromWorkspaceID                  *float64                                                                           `json:"From workspace ID,omitempty"`
 			GroupName                        *string                                                                            `json:"Group name,omitempty"`
 			HardSpendCap                     *bool                                                                              `json:"Hard spend cap,omitempty"`
+			Integration                      *string                                                                            `json:"Integration,omitempty"`
 			IntoANewTestAdSet                *bool                                                                              `json:"Into a new test ad set,omitempty"`
 			InvitedMember                    *string                                                                            `json:"Invited member,omitempty"`
 			JoinPolicy                       *string                                                                            `json:"Join policy,omitempty"`
@@ -11430,7 +11449,9 @@ type GetV1OrganizationWebappAuditLogsEventIdResponse struct {
 			PreviousSpendCap                 *float64                                                                           `json:"Previous spend cap,omitempty"`
 			PreviousText                     *string                                                                            `json:"Previous text,omitempty"`
 			PreviousValue                    *GetV1OrganizationWebappAuditLogsEventId200JSONResponseBody_Metadata_PreviousValue `json:"Previous value,omitempty"`
+			PreviouslySelfApprovalAllowed    *bool                                                                              `json:"Previously self-approval allowed,omitempty"`
 			PreviouslySharedInProject        *string                                                                            `json:"Previously shared in project,omitempty"`
+			PreviouslyWhoCouldApprove        *[]float64                                                                         `json:"Previously who could approve,omitempty"`
 			ProjectID                        *string                                                                            `json:"Project ID,omitempty"`
 			ProjectCreditCap                 *float64                                                                           `json:"Project credit cap,omitempty"`
 			Promotion                        *string                                                                            `json:"Promotion,omitempty"`
@@ -11450,6 +11471,7 @@ type GetV1OrganizationWebappAuditLogsEventIdResponse struct {
 			RootAssetID                      *string                                                                            `json:"Root asset ID,omitempty"`
 			SecretName                       *string                                                                            `json:"Secret name,omitempty"`
 			Selected                         *bool                                                                              `json:"Selected,omitempty"`
+			SelfApprovalAllowed              *bool                                                                              `json:"Self-approval allowed,omitempty"`
 			Setting                          *string                                                                            `json:"Setting,omitempty"`
 			SharedInProject                  *string                                                                            `json:"Shared in project,omitempty"`
 			SharedWithProjects               *[]string                                                                          `json:"Shared with projects,omitempty"`
@@ -11465,6 +11487,7 @@ type GetV1OrganizationWebappAuditLogsEventIdResponse struct {
 			StatusAfter                      *string                                                                            `json:"Status after,omitempty"`
 			StatusBefore                     *string                                                                            `json:"Status before,omitempty"`
 			SubmittedVia                     *string                                                                            `json:"Submitted via,omitempty"`
+			SupersededAdRevisionID           *string                                                                            `json:"Superseded ad revision ID,omitempty"`
 			TagColor                         *string                                                                            `json:"Tag color,omitempty"`
 			TagName                          *string                                                                            `json:"Tag name,omitempty"`
 			TargetMember                     *string                                                                            `json:"Target member,omitempty"`
@@ -11476,6 +11499,7 @@ type GetV1OrganizationWebappAuditLogsEventIdResponse struct {
 			UpdatedFields                    *[]string                                                                          `json:"Updated fields,omitempty"`
 			ViaPublicAPI                     *bool                                                                              `json:"Via public API,omitempty"`
 			Watermarked                      *bool                                                                              `json:"Watermarked,omitempty"`
+			WhoCanApprove                    *[]float64                                                                         `json:"Who can approve,omitempty"`
 			WorkflowID                       *string                                                                            `json:"Workflow ID,omitempty"`
 			WorkflowName                     *string                                                                            `json:"Workflow name,omitempty"`
 			WorkflowVersion                  *float64                                                                           `json:"Workflow version,omitempty"`
@@ -11566,6 +11590,8 @@ func (r GetV1OrganizationWebappAuditLogsEventIdResponse) GetJSON200() *struct {
 		AppStudioDeploy                  *string                                                                            `json:"App Studio deploy,omitempty"`
 		AppStudioSession                 *string                                                                            `json:"App Studio session,omitempty"`
 		Application                      *string                                                                            `json:"Application,omitempty"`
+		ApprovalsWithdrawn               *float64                                                                           `json:"Approvals withdrawn,omitempty"`
+		ApprovedAdRevisionID             *string                                                                            `json:"Approved ad revision ID,omitempty"`
 		AssetID                          *string                                                                            `json:"Asset ID,omitempty"`
 		AssetName                        *string                                                                            `json:"Asset name,omitempty"`
 		AssetType                        *string                                                                            `json:"Asset type,omitempty"`
@@ -11601,6 +11627,7 @@ func (r GetV1OrganizationWebappAuditLogsEventIdResponse) GetJSON200() *struct {
 		FromWorkspaceID                  *float64                                                                           `json:"From workspace ID,omitempty"`
 		GroupName                        *string                                                                            `json:"Group name,omitempty"`
 		HardSpendCap                     *bool                                                                              `json:"Hard spend cap,omitempty"`
+		Integration                      *string                                                                            `json:"Integration,omitempty"`
 		IntoANewTestAdSet                *bool                                                                              `json:"Into a new test ad set,omitempty"`
 		InvitedMember                    *string                                                                            `json:"Invited member,omitempty"`
 		JoinPolicy                       *string                                                                            `json:"Join policy,omitempty"`
@@ -11631,7 +11658,9 @@ func (r GetV1OrganizationWebappAuditLogsEventIdResponse) GetJSON200() *struct {
 		PreviousSpendCap                 *float64                                                                           `json:"Previous spend cap,omitempty"`
 		PreviousText                     *string                                                                            `json:"Previous text,omitempty"`
 		PreviousValue                    *GetV1OrganizationWebappAuditLogsEventId200JSONResponseBody_Metadata_PreviousValue `json:"Previous value,omitempty"`
+		PreviouslySelfApprovalAllowed    *bool                                                                              `json:"Previously self-approval allowed,omitempty"`
 		PreviouslySharedInProject        *string                                                                            `json:"Previously shared in project,omitempty"`
+		PreviouslyWhoCouldApprove        *[]float64                                                                         `json:"Previously who could approve,omitempty"`
 		ProjectID                        *string                                                                            `json:"Project ID,omitempty"`
 		ProjectCreditCap                 *float64                                                                           `json:"Project credit cap,omitempty"`
 		Promotion                        *string                                                                            `json:"Promotion,omitempty"`
@@ -11651,6 +11680,7 @@ func (r GetV1OrganizationWebappAuditLogsEventIdResponse) GetJSON200() *struct {
 		RootAssetID                      *string                                                                            `json:"Root asset ID,omitempty"`
 		SecretName                       *string                                                                            `json:"Secret name,omitempty"`
 		Selected                         *bool                                                                              `json:"Selected,omitempty"`
+		SelfApprovalAllowed              *bool                                                                              `json:"Self-approval allowed,omitempty"`
 		Setting                          *string                                                                            `json:"Setting,omitempty"`
 		SharedInProject                  *string                                                                            `json:"Shared in project,omitempty"`
 		SharedWithProjects               *[]string                                                                          `json:"Shared with projects,omitempty"`
@@ -11666,6 +11696,7 @@ func (r GetV1OrganizationWebappAuditLogsEventIdResponse) GetJSON200() *struct {
 		StatusAfter                      *string                                                                            `json:"Status after,omitempty"`
 		StatusBefore                     *string                                                                            `json:"Status before,omitempty"`
 		SubmittedVia                     *string                                                                            `json:"Submitted via,omitempty"`
+		SupersededAdRevisionID           *string                                                                            `json:"Superseded ad revision ID,omitempty"`
 		TagColor                         *string                                                                            `json:"Tag color,omitempty"`
 		TagName                          *string                                                                            `json:"Tag name,omitempty"`
 		TargetMember                     *string                                                                            `json:"Target member,omitempty"`
@@ -11677,6 +11708,7 @@ func (r GetV1OrganizationWebappAuditLogsEventIdResponse) GetJSON200() *struct {
 		UpdatedFields                    *[]string                                                                          `json:"Updated fields,omitempty"`
 		ViaPublicAPI                     *bool                                                                              `json:"Via public API,omitempty"`
 		Watermarked                      *bool                                                                              `json:"Watermarked,omitempty"`
+		WhoCanApprove                    *[]float64                                                                         `json:"Who can approve,omitempty"`
 		WorkflowID                       *string                                                                            `json:"Workflow ID,omitempty"`
 		WorkflowName                     *string                                                                            `json:"Workflow name,omitempty"`
 		WorkflowVersion                  *float64                                                                           `json:"Workflow version,omitempty"`
@@ -18672,7 +18704,7 @@ func ParseGetV1ModelCatalogResponse(rsp *http.Response) (*GetV1ModelCatalogRespo
 						// Credits Base or default rate in the declared unit. Caller-selected options such as audio, higher resolutions, reference inputs, or per-task minimums can increase cost.
 						Credits float64 `json:"credits"`
 
-						// DefaultCredits Charge in credits when the request omits the billable quantity.
+						// DefaultCredits Total charge in credits with all pricing options at their defaults. This amount does not apply when another input selects a different rate or determines the duration.
 						DefaultCredits *float64 `json:"defaultCredits,omitempty"`
 
 						// DefaultReservedImages Default number of images reserved upfront. When resolution is omitted, use the auto rate shown in credits. The final charge uses the number of images returned, including the base image, plus any source charge, rounded up to a whole credit.
@@ -18794,7 +18826,7 @@ func ParseGetV1ModelCatalogResponse(rsp *http.Response) (*GetV1ModelCatalogRespo
 					// Credits Base or default rate in the declared unit. Caller-selected options such as audio, higher resolutions, reference inputs, or per-task minimums can increase cost.
 					Credits float64 `json:"credits"`
 
-					// DefaultCredits Charge in credits when the request omits the billable quantity.
+					// DefaultCredits Total charge in credits with all pricing options at their defaults. This amount does not apply when another input selects a different rate or determines the duration.
 					DefaultCredits *float64 `json:"defaultCredits,omitempty"`
 
 					// DefaultReservedImages Default number of images reserved upfront. When resolution is omitted, use the auto rate shown in credits. The final charge uses the number of images returned, including the base image, plus any source charge, rounded up to a whole credit.
@@ -19077,6 +19109,8 @@ func ParseGetV1OrganizationWebappAuditLogsResponse(rsp *http.Response) (*GetV1Or
 					AppStudioDeploy                  *string                                                                          `json:"App Studio deploy,omitempty"`
 					AppStudioSession                 *string                                                                          `json:"App Studio session,omitempty"`
 					Application                      *string                                                                          `json:"Application,omitempty"`
+					ApprovalsWithdrawn               *float64                                                                         `json:"Approvals withdrawn,omitempty"`
+					ApprovedAdRevisionID             *string                                                                          `json:"Approved ad revision ID,omitempty"`
 					AssetID                          *string                                                                          `json:"Asset ID,omitempty"`
 					AssetName                        *string                                                                          `json:"Asset name,omitempty"`
 					AssetType                        *string                                                                          `json:"Asset type,omitempty"`
@@ -19112,6 +19146,7 @@ func ParseGetV1OrganizationWebappAuditLogsResponse(rsp *http.Response) (*GetV1Or
 					FromWorkspaceID                  *float64                                                                         `json:"From workspace ID,omitempty"`
 					GroupName                        *string                                                                          `json:"Group name,omitempty"`
 					HardSpendCap                     *bool                                                                            `json:"Hard spend cap,omitempty"`
+					Integration                      *string                                                                          `json:"Integration,omitempty"`
 					IntoANewTestAdSet                *bool                                                                            `json:"Into a new test ad set,omitempty"`
 					InvitedMember                    *string                                                                          `json:"Invited member,omitempty"`
 					JoinPolicy                       *string                                                                          `json:"Join policy,omitempty"`
@@ -19142,7 +19177,9 @@ func ParseGetV1OrganizationWebappAuditLogsResponse(rsp *http.Response) (*GetV1Or
 					PreviousSpendCap                 *float64                                                                         `json:"Previous spend cap,omitempty"`
 					PreviousText                     *string                                                                          `json:"Previous text,omitempty"`
 					PreviousValue                    *GetV1OrganizationWebappAuditLogs200JSONResponseBody_Data_Metadata_PreviousValue `json:"Previous value,omitempty"`
+					PreviouslySelfApprovalAllowed    *bool                                                                            `json:"Previously self-approval allowed,omitempty"`
 					PreviouslySharedInProject        *string                                                                          `json:"Previously shared in project,omitempty"`
+					PreviouslyWhoCouldApprove        *[]float64                                                                       `json:"Previously who could approve,omitempty"`
 					ProjectID                        *string                                                                          `json:"Project ID,omitempty"`
 					ProjectCreditCap                 *float64                                                                         `json:"Project credit cap,omitempty"`
 					Promotion                        *string                                                                          `json:"Promotion,omitempty"`
@@ -19162,6 +19199,7 @@ func ParseGetV1OrganizationWebappAuditLogsResponse(rsp *http.Response) (*GetV1Or
 					RootAssetID                      *string                                                                          `json:"Root asset ID,omitempty"`
 					SecretName                       *string                                                                          `json:"Secret name,omitempty"`
 					Selected                         *bool                                                                            `json:"Selected,omitempty"`
+					SelfApprovalAllowed              *bool                                                                            `json:"Self-approval allowed,omitempty"`
 					Setting                          *string                                                                          `json:"Setting,omitempty"`
 					SharedInProject                  *string                                                                          `json:"Shared in project,omitempty"`
 					SharedWithProjects               *[]string                                                                        `json:"Shared with projects,omitempty"`
@@ -19177,6 +19215,7 @@ func ParseGetV1OrganizationWebappAuditLogsResponse(rsp *http.Response) (*GetV1Or
 					StatusAfter                      *string                                                                          `json:"Status after,omitempty"`
 					StatusBefore                     *string                                                                          `json:"Status before,omitempty"`
 					SubmittedVia                     *string                                                                          `json:"Submitted via,omitempty"`
+					SupersededAdRevisionID           *string                                                                          `json:"Superseded ad revision ID,omitempty"`
 					TagColor                         *string                                                                          `json:"Tag color,omitempty"`
 					TagName                          *string                                                                          `json:"Tag name,omitempty"`
 					TargetMember                     *string                                                                          `json:"Target member,omitempty"`
@@ -19188,6 +19227,7 @@ func ParseGetV1OrganizationWebappAuditLogsResponse(rsp *http.Response) (*GetV1Or
 					UpdatedFields                    *[]string                                                                        `json:"Updated fields,omitempty"`
 					ViaPublicAPI                     *bool                                                                            `json:"Via public API,omitempty"`
 					Watermarked                      *bool                                                                            `json:"Watermarked,omitempty"`
+					WhoCanApprove                    *[]float64                                                                       `json:"Who can approve,omitempty"`
 					WorkflowID                       *string                                                                          `json:"Workflow ID,omitempty"`
 					WorkflowName                     *string                                                                          `json:"Workflow name,omitempty"`
 					WorkflowVersion                  *float64                                                                         `json:"Workflow version,omitempty"`
@@ -19291,6 +19331,8 @@ func ParseGetV1OrganizationWebappAuditLogsEventIdResponse(rsp *http.Response) (*
 				AppStudioDeploy                  *string                                                                            `json:"App Studio deploy,omitempty"`
 				AppStudioSession                 *string                                                                            `json:"App Studio session,omitempty"`
 				Application                      *string                                                                            `json:"Application,omitempty"`
+				ApprovalsWithdrawn               *float64                                                                           `json:"Approvals withdrawn,omitempty"`
+				ApprovedAdRevisionID             *string                                                                            `json:"Approved ad revision ID,omitempty"`
 				AssetID                          *string                                                                            `json:"Asset ID,omitempty"`
 				AssetName                        *string                                                                            `json:"Asset name,omitempty"`
 				AssetType                        *string                                                                            `json:"Asset type,omitempty"`
@@ -19326,6 +19368,7 @@ func ParseGetV1OrganizationWebappAuditLogsEventIdResponse(rsp *http.Response) (*
 				FromWorkspaceID                  *float64                                                                           `json:"From workspace ID,omitempty"`
 				GroupName                        *string                                                                            `json:"Group name,omitempty"`
 				HardSpendCap                     *bool                                                                              `json:"Hard spend cap,omitempty"`
+				Integration                      *string                                                                            `json:"Integration,omitempty"`
 				IntoANewTestAdSet                *bool                                                                              `json:"Into a new test ad set,omitempty"`
 				InvitedMember                    *string                                                                            `json:"Invited member,omitempty"`
 				JoinPolicy                       *string                                                                            `json:"Join policy,omitempty"`
@@ -19356,7 +19399,9 @@ func ParseGetV1OrganizationWebappAuditLogsEventIdResponse(rsp *http.Response) (*
 				PreviousSpendCap                 *float64                                                                           `json:"Previous spend cap,omitempty"`
 				PreviousText                     *string                                                                            `json:"Previous text,omitempty"`
 				PreviousValue                    *GetV1OrganizationWebappAuditLogsEventId200JSONResponseBody_Metadata_PreviousValue `json:"Previous value,omitempty"`
+				PreviouslySelfApprovalAllowed    *bool                                                                              `json:"Previously self-approval allowed,omitempty"`
 				PreviouslySharedInProject        *string                                                                            `json:"Previously shared in project,omitempty"`
+				PreviouslyWhoCouldApprove        *[]float64                                                                         `json:"Previously who could approve,omitempty"`
 				ProjectID                        *string                                                                            `json:"Project ID,omitempty"`
 				ProjectCreditCap                 *float64                                                                           `json:"Project credit cap,omitempty"`
 				Promotion                        *string                                                                            `json:"Promotion,omitempty"`
@@ -19376,6 +19421,7 @@ func ParseGetV1OrganizationWebappAuditLogsEventIdResponse(rsp *http.Response) (*
 				RootAssetID                      *string                                                                            `json:"Root asset ID,omitempty"`
 				SecretName                       *string                                                                            `json:"Secret name,omitempty"`
 				Selected                         *bool                                                                              `json:"Selected,omitempty"`
+				SelfApprovalAllowed              *bool                                                                              `json:"Self-approval allowed,omitempty"`
 				Setting                          *string                                                                            `json:"Setting,omitempty"`
 				SharedInProject                  *string                                                                            `json:"Shared in project,omitempty"`
 				SharedWithProjects               *[]string                                                                          `json:"Shared with projects,omitempty"`
@@ -19391,6 +19437,7 @@ func ParseGetV1OrganizationWebappAuditLogsEventIdResponse(rsp *http.Response) (*
 				StatusAfter                      *string                                                                            `json:"Status after,omitempty"`
 				StatusBefore                     *string                                                                            `json:"Status before,omitempty"`
 				SubmittedVia                     *string                                                                            `json:"Submitted via,omitempty"`
+				SupersededAdRevisionID           *string                                                                            `json:"Superseded ad revision ID,omitempty"`
 				TagColor                         *string                                                                            `json:"Tag color,omitempty"`
 				TagName                          *string                                                                            `json:"Tag name,omitempty"`
 				TargetMember                     *string                                                                            `json:"Target member,omitempty"`
@@ -19402,6 +19449,7 @@ func ParseGetV1OrganizationWebappAuditLogsEventIdResponse(rsp *http.Response) (*
 				UpdatedFields                    *[]string                                                                          `json:"Updated fields,omitempty"`
 				ViaPublicAPI                     *bool                                                                              `json:"Via public API,omitempty"`
 				Watermarked                      *bool                                                                              `json:"Watermarked,omitempty"`
+				WhoCanApprove                    *[]float64                                                                         `json:"Who can approve,omitempty"`
 				WorkflowID                       *string                                                                            `json:"Workflow ID,omitempty"`
 				WorkflowName                     *string                                                                            `json:"Workflow name,omitempty"`
 				WorkflowVersion                  *float64                                                                           `json:"Workflow version,omitempty"`
