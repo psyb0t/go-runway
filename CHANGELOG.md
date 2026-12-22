@@ -2,6 +2,16 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.16.0, 2026-12-22
+
+- Changed `JSON200` and `GetJSON200` on `GetV1OrganizationWebappAuditLogsResponse` and `GetV1OrganizationWebappAuditLogsEventIdResponse`. The metadata structs gained the optional field `PreviousContractEnd`. Code that names the old anonymous struct type must change.
+- Added the `PreviousContractEnd` field (`json:"Previous contract end"`) to the task response bodies in `client.gen.go`.
+- Added the request body variants `PostV1ImageToMeshJSONBody4` and `PostV1TextToMeshJSONBody2`, with `As`, `From` and `Merge` union methods such as `AsPostV1ImageToMeshJSONBody4` and `FromPostV1TextToMeshJSONBody2`. They add the enum types `...GeometryQuality`, `...Model`, `...TextureQuality`, and for image to mesh also `...Orientation`, `...TextureAlignment` and `...ReferenceImagesType`, each with a `Valid` method. The reference image `Uri` is the union `PostV1ImageToMeshJSONBody_4_ReferenceImages_Uri`.
+- Added the model constants `PostV1ImageToMeshJSONBody4ModelTripo3dH35`, `PostV1TextToMeshJSONBody2ModelTripo3dH35`, `PostV1OrganizationUsage200JSONResponseBodyModelsTripo3dH35` and `PostV1OrganizationUsage200JSONResponseBodyResultsUsedCreditsModelTripo3dH35`.
+- Added the constants `PostV1GenerateMeshJSONBodyInput0TextureQualityExtreme` and `PostV1GenerateMeshJSONBodyInput1TextureQualityExtreme`.
+- Added the optional fields `ReferenceAudio` and `ReferenceVideos` to `PostV1TextToVideoJSONBody33`, with the types `PostV1TextToVideoJSONBody33ReferenceAudioType` and `PostV1TextToVideoJSONBody33ReferenceVideosType` (constants `...TypeAudio` and `...TypeVideo`, each with `Valid`) and the `Uri` unions `PostV1TextToVideoJSONBody_33_ReferenceAudio_Uri` and `PostV1TextToVideoJSONBody_33_ReferenceVideos_Uri`.
+- Updated the `FaceLimit` doc comments on the mesh request bodies and the `PromptText` doc comments on `PostV1TextToVideoJSONBody33` and the text to speech body: they now describe reference videos and audio, and bracketed delivery cues.
+
 ## v0.15.0, 2026-12-19
 
 - Changed `JSON200` and `GetJSON200` on `GetV1OrganizationWebappAuditLogsResponse` and `GetV1OrganizationWebappAuditLogsEventIdResponse`. The metadata structs gained the optional fields `ApprovalsWithdrawn`, `ApprovedAdRevisionID`, `Integration`, `PreviouslySelfApprovalAllowed` and `PreviouslyWhoCouldApprove`. Code that names the old anonymous struct type must change.

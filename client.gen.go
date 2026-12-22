@@ -11011,6 +11011,7 @@ type GetV1OrganizationWebappAuditLogsResponse struct {
 				Platform                         *string                                                                          `json:"Platform,omitempty"`
 				PlatformAdAccountID              *string                                                                          `json:"Platform ad account ID,omitempty"`
 				PlatformObjectID                 *string                                                                          `json:"Platform object ID,omitempty"`
+				PreviousContractEnd              *string                                                                          `json:"Previous contract end,omitempty"`
 				PreviousEmail                    *string                                                                          `json:"Previous email,omitempty"`
 				PreviousProjectCreditCap         *float64                                                                         `json:"Previous project credit cap,omitempty"`
 				PreviousRole                     *string                                                                          `json:"Previous role,omitempty"`
@@ -11037,6 +11038,7 @@ type GetV1OrganizationWebappAuditLogsResponse struct {
 				ReviewDecision                   *string                                                                          `json:"Review decision,omitempty"`
 				Role                             *string                                                                          `json:"Role,omitempty"`
 				RootAssetID                      *string                                                                          `json:"Root asset ID,omitempty"`
+				Seats                            *float64                                                                         `json:"Seats,omitempty"`
 				SecretName                       *string                                                                          `json:"Secret name,omitempty"`
 				Selected                         *bool                                                                            `json:"Selected,omitempty"`
 				SelfApprovalAllowed              *bool                                                                            `json:"Self-approval allowed,omitempty"`
@@ -11210,6 +11212,7 @@ func (r GetV1OrganizationWebappAuditLogsResponse) GetJSON200() *struct {
 			Platform                         *string                                                                          `json:"Platform,omitempty"`
 			PlatformAdAccountID              *string                                                                          `json:"Platform ad account ID,omitempty"`
 			PlatformObjectID                 *string                                                                          `json:"Platform object ID,omitempty"`
+			PreviousContractEnd              *string                                                                          `json:"Previous contract end,omitempty"`
 			PreviousEmail                    *string                                                                          `json:"Previous email,omitempty"`
 			PreviousProjectCreditCap         *float64                                                                         `json:"Previous project credit cap,omitempty"`
 			PreviousRole                     *string                                                                          `json:"Previous role,omitempty"`
@@ -11236,6 +11239,7 @@ func (r GetV1OrganizationWebappAuditLogsResponse) GetJSON200() *struct {
 			ReviewDecision                   *string                                                                          `json:"Review decision,omitempty"`
 			Role                             *string                                                                          `json:"Role,omitempty"`
 			RootAssetID                      *string                                                                          `json:"Root asset ID,omitempty"`
+			Seats                            *float64                                                                         `json:"Seats,omitempty"`
 			SecretName                       *string                                                                          `json:"Secret name,omitempty"`
 			Selected                         *bool                                                                            `json:"Selected,omitempty"`
 			SelfApprovalAllowed              *bool                                                                            `json:"Self-approval allowed,omitempty"`
@@ -11443,6 +11447,7 @@ type GetV1OrganizationWebappAuditLogsEventIdResponse struct {
 			Platform                         *string                                                                            `json:"Platform,omitempty"`
 			PlatformAdAccountID              *string                                                                            `json:"Platform ad account ID,omitempty"`
 			PlatformObjectID                 *string                                                                            `json:"Platform object ID,omitempty"`
+			PreviousContractEnd              *string                                                                            `json:"Previous contract end,omitempty"`
 			PreviousEmail                    *string                                                                            `json:"Previous email,omitempty"`
 			PreviousProjectCreditCap         *float64                                                                           `json:"Previous project credit cap,omitempty"`
 			PreviousRole                     *string                                                                            `json:"Previous role,omitempty"`
@@ -11469,6 +11474,7 @@ type GetV1OrganizationWebappAuditLogsEventIdResponse struct {
 			ReviewDecision                   *string                                                                            `json:"Review decision,omitempty"`
 			Role                             *string                                                                            `json:"Role,omitempty"`
 			RootAssetID                      *string                                                                            `json:"Root asset ID,omitempty"`
+			Seats                            *float64                                                                           `json:"Seats,omitempty"`
 			SecretName                       *string                                                                            `json:"Secret name,omitempty"`
 			Selected                         *bool                                                                              `json:"Selected,omitempty"`
 			SelfApprovalAllowed              *bool                                                                              `json:"Self-approval allowed,omitempty"`
@@ -11652,6 +11658,7 @@ func (r GetV1OrganizationWebappAuditLogsEventIdResponse) GetJSON200() *struct {
 		Platform                         *string                                                                            `json:"Platform,omitempty"`
 		PlatformAdAccountID              *string                                                                            `json:"Platform ad account ID,omitempty"`
 		PlatformObjectID                 *string                                                                            `json:"Platform object ID,omitempty"`
+		PreviousContractEnd              *string                                                                            `json:"Previous contract end,omitempty"`
 		PreviousEmail                    *string                                                                            `json:"Previous email,omitempty"`
 		PreviousProjectCreditCap         *float64                                                                           `json:"Previous project credit cap,omitempty"`
 		PreviousRole                     *string                                                                            `json:"Previous role,omitempty"`
@@ -11678,6 +11685,7 @@ func (r GetV1OrganizationWebappAuditLogsEventIdResponse) GetJSON200() *struct {
 		ReviewDecision                   *string                                                                            `json:"Review decision,omitempty"`
 		Role                             *string                                                                            `json:"Role,omitempty"`
 		RootAssetID                      *string                                                                            `json:"Root asset ID,omitempty"`
+		Seats                            *float64                                                                           `json:"Seats,omitempty"`
 		SecretName                       *string                                                                            `json:"Secret name,omitempty"`
 		Selected                         *bool                                                                              `json:"Selected,omitempty"`
 		SelfApprovalAllowed              *bool                                                                              `json:"Self-approval allowed,omitempty"`
@@ -19171,6 +19179,7 @@ func ParseGetV1OrganizationWebappAuditLogsResponse(rsp *http.Response) (*GetV1Or
 					Platform                         *string                                                                          `json:"Platform,omitempty"`
 					PlatformAdAccountID              *string                                                                          `json:"Platform ad account ID,omitempty"`
 					PlatformObjectID                 *string                                                                          `json:"Platform object ID,omitempty"`
+					PreviousContractEnd              *string                                                                          `json:"Previous contract end,omitempty"`
 					PreviousEmail                    *string                                                                          `json:"Previous email,omitempty"`
 					PreviousProjectCreditCap         *float64                                                                         `json:"Previous project credit cap,omitempty"`
 					PreviousRole                     *string                                                                          `json:"Previous role,omitempty"`
@@ -19197,6 +19206,7 @@ func ParseGetV1OrganizationWebappAuditLogsResponse(rsp *http.Response) (*GetV1Or
 					ReviewDecision                   *string                                                                          `json:"Review decision,omitempty"`
 					Role                             *string                                                                          `json:"Role,omitempty"`
 					RootAssetID                      *string                                                                          `json:"Root asset ID,omitempty"`
+					Seats                            *float64                                                                         `json:"Seats,omitempty"`
 					SecretName                       *string                                                                          `json:"Secret name,omitempty"`
 					Selected                         *bool                                                                            `json:"Selected,omitempty"`
 					SelfApprovalAllowed              *bool                                                                            `json:"Self-approval allowed,omitempty"`
@@ -19393,6 +19403,7 @@ func ParseGetV1OrganizationWebappAuditLogsEventIdResponse(rsp *http.Response) (*
 				Platform                         *string                                                                            `json:"Platform,omitempty"`
 				PlatformAdAccountID              *string                                                                            `json:"Platform ad account ID,omitempty"`
 				PlatformObjectID                 *string                                                                            `json:"Platform object ID,omitempty"`
+				PreviousContractEnd              *string                                                                            `json:"Previous contract end,omitempty"`
 				PreviousEmail                    *string                                                                            `json:"Previous email,omitempty"`
 				PreviousProjectCreditCap         *float64                                                                           `json:"Previous project credit cap,omitempty"`
 				PreviousRole                     *string                                                                            `json:"Previous role,omitempty"`
@@ -19419,6 +19430,7 @@ func ParseGetV1OrganizationWebappAuditLogsEventIdResponse(rsp *http.Response) (*
 				ReviewDecision                   *string                                                                            `json:"Review decision,omitempty"`
 				Role                             *string                                                                            `json:"Role,omitempty"`
 				RootAssetID                      *string                                                                            `json:"Root asset ID,omitempty"`
+				Seats                            *float64                                                                           `json:"Seats,omitempty"`
 				SecretName                       *string                                                                            `json:"Secret name,omitempty"`
 				Selected                         *bool                                                                              `json:"Selected,omitempty"`
 				SelfApprovalAllowed              *bool                                                                              `json:"Self-approval allowed,omitempty"`
